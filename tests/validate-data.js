@@ -118,6 +118,27 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [miembros:${members} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'quiz' && d.config && d.config.sequence) {
+    const o = d.config.sequence;
+    const KINDS = ['add', 'sub', 'parity', 'multiples', 'mul', 'div', 'growing', 'alt', 'squares', 'cubes', 'triangular', 'fibonacci', 'primes'];
+    if (!o.prompts || !o.prompts.next || !o.prompts.middle) err('config.sequence.prompts necesita next y middle');
+    if (!o.words || !o.words.blank || !o.words.plus || !o.words.minus) err('config.sequence.words necesita blank, plus y minus');
+    for (const k of KINDS) if (!(o.explain || {})[k]) err(`config.sequence.explain.${k} falta`);
+    for (const c of game.courses) {
+      const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!lvl.max || !Array.isArray(lvl.patterns) || lvl.patterns.length < 4) { err(`${c}: necesita max y al menos 4 patrones`); continue; }
+      for (const p of lvl.patterns) {
+        if (!KINDS.includes(p.kind)) err(`${c}: tipo de serie desconocido ${p.kind}`);
+        if ((p.kind === 'primes' || p.kind === 'cubes') && c !== 'p6') err(`${c}: ${p.kind} solo en p6`);
+        if (!p.length || p.length < 4 || p.length > 8) err(`${c}/${p.kind}: length debe estar entre 4 y 8`);
+      }
+      info.push(`${c}:${lvl.patterns.length}pat`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };
