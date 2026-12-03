@@ -46,7 +46,10 @@ class MoveEngine extends GameEngine {
 
     this.bindCommonStage();
     Cole.speak(`${round.title}. ${round.detail}`, 'es-ES');
-    window.requestAnimationFrame(() => document.getElementById('game-prompt').focus({ preventScroll: true }));
+    window.requestAnimationFrame(() => {
+      const prompt = document.getElementById('game-prompt');
+      if (prompt) prompt.focus({ preventScroll: true });
+    });
 
     const timer = document.getElementById('move-timer');
     document.getElementById('start-timer').addEventListener('click', event => {
