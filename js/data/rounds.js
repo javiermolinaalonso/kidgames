@@ -384,6 +384,61 @@ function generateOrderRounds(data, count, courseId) {
 }
 
 /* ==========================================================================
+   ¿Qué hora es? (QuizEngine, config.clock). Rondas generadas: un reloj analógico
+   ({clock:h:m}) y la hora escrita en opciones. Las palabras ("en punto", "y media"...)
+   y la dificultad por curso (minutos permitidos, nº de opciones) viven en el JSON.
+   ========================================================================== */
+
+function clockText(cfg, hours, minutes) {
+  const w = cfg.words;
+  const spoken = minutes > 30 ? (hours % 12) + 1 : hours;
+  const hour = spoken === 1 ? w.hourOne : w.hour.split('{h}').join(spoken);
+  const fixed = { 0: w.oclock, 15: w.quarter, 30: w.half, 45: w.quarterTo }[minutes];
+  const phrase = fixed || (minutes < 30 ? w.plus : w.minus).split('{n}').join(w.numbers[String(minutes < 30 ? minutes : 60 - minutes)]);
+  return `${hour} ${phrase}`;
+}
+
+function generateClockRounds(data, count, courseId) {
+  const cfg = data.config.clock;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.clock sin nivel para el curso ${courseId}`);
+  const used = new Set();
+  const rounds = [];
+
+  for (let i = 0; i < count; i++) {
+    let hours, minutes, key;
+    for (let attempt = 0; attempt < 20; attempt++) {
+      hours = randomInt(1, 12);
+      minutes = level.minutes[randomInt(0, level.minutes.length - 1)];
+      key = `${hours}:${minutes}`;
+      if (!used.has(key)) break;
+    }
+    used.add(key);
+    const correct = clockText(cfg, hours, minutes);
+    // Errores típicos: cambiar las agujas, equivocarse de hora, de minutos o de lado
+    const swapped = [(minutes / 5) || 12, (hours * 5) % 60];
+    const candidates = [
+      clockText(cfg, swapped[0], swapped[1]),
+      clockText(cfg, (hours % 12) + 1, minutes),
+      clockText(cfg, ((hours + 10) % 12) + 1, minutes),
+      clockText(cfg, hours, (minutes + 30) % 60),
+      clockText(cfg, hours, minutes === 0 ? 30 : 0),
+      clockText(cfg, hours, level.minutes.includes(minutes + 15) ? minutes + 15 : (minutes + 45) % 60)
+    ];
+    const distractors = Cole.shuffle(Array.from(new Set(candidates.filter(text => text !== correct)))).slice(0, level.options - 1);
+    const prompt = cfg.prompt;
+    rounds.push({
+      prompt,
+      say: cfg.say || prompt,
+      visual: resolveTokens(`<div class="clock-visual">{clock:${hours}:${minutes}}</div>`),
+      options: Cole.shuffle([{ label: correct, correct: true }, ...distractors.map(label => ({ label }))]),
+      explanation: cfg.explain.split('{n}').join(minutes / 5 || 12).split('{time}').join(correct.charAt(0).toLowerCase() + correct.slice(1))
+    });
+  }
+  return rounds;
+}
+
+/* ==========================================================================
    Emparejar pares de texto (MatchEngine, config.match.kind = "pairs").
    data.pairs[] = { id, mode, item, target, courses? }; cada modo tiene su
    enunciado en config.match.modes y la dificultad por curso en byCourse
