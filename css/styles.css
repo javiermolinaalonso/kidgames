@@ -2144,6 +2144,13 @@ a {
   line-height: 1;
 }
 
+/* Formas SVG como icono de contenedor (las cestas del semáforo de alimentos) */
+.bin-emoji .shape-svg {
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
 .bin-label {
   font-family: var(--font-display);
   font-size: .88rem;
