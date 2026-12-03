@@ -283,3 +283,101 @@ function generateMatchRounds(data, count, courseId) {
   }
   return rounds;
 }
+
+/* ==========================================================================
+   Ordenar (OrderEngine). Cada builder crea las rondas de un tipo de juego
+   a partir de data.config.order (textos y dificultad por curso viven en el JSON).
+   Para un tipo nuevo: añade su builder a ORDER_BUILDERS y usa config.order.kind.
+   ========================================================================== */
+
+function normalizeWord(word) {
+  return word.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
+function randomInt(min, max) {
+  return min + Math.floor(Math.random() * (max - min + 1));
+}
+
+function orderLevel(cfg, courseId) {
+  return (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+}
+
+function orderRound(cfg, direction, items, sortedIds, vars = {}) {
+  const fill = text => Object.keys(vars).reduce((acc, key) => acc.split(`{${key}}`).join(vars[key]), text || '');
+  const prompt = fill(cfg.prompts[direction]);
+  return {
+    prompt,
+    say: prompt,
+    ends: (cfg.ends && cfg.ends[direction]) || null,
+    items,
+    order: sortedIds,
+    explanation: fill(cfg.explain).split('{list}').join(sortedIds.map(id => items.find(i => i.id === id).label).join(' → '))
+  };
+}
+
+const ORDER_BUILDERS = {
+  numbers(data, cfg, level) {
+    const direction = level.directions[randomInt(0, level.directions.length - 1)];
+    const values = new Set();
+    while (values.size < level.count) values.add(randomInt(level.min, level.max));
+    const sorted = Array.from(values).sort((a, b) => (direction === 'asc' ? a - b : b - a));
+    const items = sorted.map(n => ({
+      id: String(n),
+      label: n.toLocaleString('es-ES'),
+      html: `<span class="order-num">${n.toLocaleString('es-ES')}</span>`,
+      aria: n.toLocaleString('es-ES')
+    }));
+    return orderRound(cfg, direction, items, sorted.map(String));
+  },
+
+  sizes(data, cfg, level, courseId) {
+    const direction = level.directions[randomInt(0, level.directions.length - 1)];
+    const pool = (data.objects || []).filter(o => isAvailableFor(o, courseId));
+    const object = pool[randomInt(0, pool.length - 1)];
+    const levels = Cole.shuffle(Array.from({ length: cfg.sizeLevels }, (_, i) => i + 1)).slice(0, level.count);
+    levels.sort((a, b) => (direction === 'asc' ? a - b : b - a));
+    const items = levels.map(size => ({
+      id: String(size),
+      label: `${object.label} ${size}`,
+      html: resolveTokens(`<span class="size-item size-${size}">${object.img}</span>`),
+      aria: `${object.label}, tamaño ${size} de ${cfg.sizeLevels}`
+    }));
+    return orderRound(cfg, direction, items, levels.map(String), { plural: object.plural });
+  },
+
+  words(data, cfg, level, courseId) {
+    const direction = level.directions ? level.directions[randomInt(0, level.directions.length - 1)] : 'asc';
+    const pool = (data.words || []).filter(w => isAvailableFor(w, courseId)).map(w => ({ ...w, key: normalizeWord(w.word) }));
+    const [minShared, maxShared] = level.shared || [0, 0];
+    let chosen = null;
+    for (let k = randomInt(minShared, maxShared); k >= 0 && !chosen; k--) {
+      if (k === 0) {
+        const letters = new Set();
+        const picked = Cole.shuffle(pool).filter(w => !letters.has(w.key[0]) && letters.add(w.key[0])).slice(0, level.count);
+        if (picked.length === level.count) chosen = picked;
+      } else {
+        const groups = {};
+        pool.filter(w => w.key.length > k).forEach(w => { (groups[w.key.slice(0, k)] = groups[w.key.slice(0, k)] || []).push(w); });
+        const fits = Object.values(groups).filter(g => g.length >= level.count);
+        if (fits.length) chosen = Cole.shuffle(fits[randomInt(0, fits.length - 1)]).slice(0, level.count);
+      }
+    }
+    const sorted = chosen.slice().sort((a, b) => (direction === 'asc' ? 1 : -1) * (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
+    const items = sorted.map(w => ({
+      id: w.key,
+      label: w.word,
+      html: `<span class="order-word">${w.word}</span>`,
+      aria: w.word
+    }));
+    return orderRound(cfg, direction, items, sorted.map(w => w.key));
+  }
+};
+
+function generateOrderRounds(data, count, courseId) {
+  const cfg = (data.config && data.config.order) || {};
+  const build = ORDER_BUILDERS[cfg.kind];
+  if (!build) throw new Error(`config.order.kind desconocido: ${cfg.kind}`);
+  const level = orderLevel(cfg, courseId);
+  if (!level) throw new Error(`config.order sin nivel para el curso ${courseId}`);
+  return Array.from({ length: count }, () => build(data, cfg, level, courseId));
+}

@@ -1,0 +1,1476 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "ordenar-alfabeto",
+  "config": {
+    "roundCount": 6,
+    "order": {
+      "kind": "words",
+      "prompts": {
+        "asc": "Ordena las palabras por orden alfabético",
+        "desc": "Ordena las palabras de la Z a la A"
+      },
+      "ends": {
+        "asc": [
+          "A",
+          "Z"
+        ],
+        "desc": [
+          "Z",
+          "A"
+        ]
+      },
+      "explain": "En el diccionario van así: {list}.",
+      "byCourse": {
+        "inf5": {
+          "count": 3,
+          "shared": [
+            0,
+            0
+          ],
+          "directions": [
+            "asc"
+          ]
+        },
+        "p1": {
+          "count": 3,
+          "shared": [
+            0,
+            0
+          ],
+          "directions": [
+            "asc"
+          ]
+        },
+        "p2": {
+          "count": 4,
+          "shared": [
+            0,
+            1
+          ],
+          "directions": [
+            "asc"
+          ]
+        },
+        "p3": {
+          "count": 4,
+          "shared": [
+            1,
+            2
+          ],
+          "directions": [
+            "asc"
+          ]
+        },
+        "p4": {
+          "count": 4,
+          "shared": [
+            2,
+            3
+          ],
+          "directions": [
+            "asc"
+          ]
+        },
+        "p5": {
+          "count": 4,
+          "shared": [
+            2,
+            4
+          ],
+          "directions": [
+            "asc",
+            "desc"
+          ]
+        },
+        "p6": {
+          "count": 4,
+          "shared": [
+            3,
+            4
+          ],
+          "directions": [
+            "asc",
+            "desc"
+          ]
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "word": "sol",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "luna",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "gato",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "perro",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mesa",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pan",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "casa",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "flor",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mano",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "nube",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "oso",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pato",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "rana",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "tren",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "uva",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "vaca",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "zapato",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "dado",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "foca",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "jarra",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "queso",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "silla",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "taza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "yoyo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "balón",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cama",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "dedo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "hoja",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "isla",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "lápiz",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mono",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "nariz",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "ojo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pelo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "red",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "sapo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "tigre",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "ala",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "boca",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "coche",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "fuego",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "goma",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "helado",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "libro",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "rosa",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "bolsa",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "camión",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cielo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pie",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "campo",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "carta",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "caballo",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "camino",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "camisa",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "patata",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "plato",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "papel",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pantalón",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mariposa",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "ventana",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "sombrero",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "tambor",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "hormiga",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "botella",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cebolla",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "ciruela",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pelota",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "sandía",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "tortuga",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "bandera",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "banco",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pastel",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pistola",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pájaro",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "bancal",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "banda",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "bandeja",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "banano",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "casco",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "casino",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "castillo",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "castor",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cascada",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "patio",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "patín",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "patinete",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "patrulla",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "camello",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "campana",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "campeón",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "campamento",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cartel",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cartero",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cartera",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cartón",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "carretera",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "carnaval",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "caracol",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cantar",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "canto",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cantante",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cantina",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cantidad",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pasta",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pastor",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pastilla",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "palabra",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "palacio",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "palanca",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "palma",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "palmera",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "plano",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "planeta",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "plancha",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "planta",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "plantar",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "grande",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "granja",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "granizo",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "grano",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "granero",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "libre",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "librería",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "librero",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "color",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "colores",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "colorín",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "colorado",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "monte",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "montón",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "montaje",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "portal",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "portada",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "portero",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "portátil",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "portón",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "martes",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "marco",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "marino",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mariquita",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    }
+  ]
+}

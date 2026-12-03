@@ -33,7 +33,43 @@ for (const dataId of targets) {
   if (/\p{Extended_Pictographic}/u.test(raw)) err('contiene emojis Unicode: usa tokens {img:cat/id}');
   for (const m of raw.matchAll(/\{img:([^}:]+)\}/g)) if (!fs.existsSync(path.join(ROOT, 'data/resources', m[1] + '.png'))) err(`imagen inexistente: ${m[1]}`);
   for (const m of raw.matchAll(/\{shape:([^:}]+):/g)) if (!SHAPES.includes(m[1])) err(`forma inválida: ${m[1]}`);
+  // Estándar (docs/ESTANDAR.md): los datos no llevan estilos, scripts ni etiquetas de imagen en bruto
+  if (/\sstyle=|<script|<img|\son[a-z]+=/i.test(raw)) err('estándar: HTML no permitido en datos (style=, <script>, <img>, on...=)');
+  if (game.dataSource && game.rounds && game.rounds.length) err('estándar: el .game.js no debe contener rondas (viven en el JSON)');
   const roundCount = (d.config && d.config.roundCount) || 6;
+  if (game.mode === 'order') {
+    const o = d.config && d.config.order;
+    const kinds = { numbers: null, sizes: 'objects', words: 'words' };
+    if (!o || !(o.kind in kinds)) err('config.order.kind inválido (numbers|sizes|words)');
+    else {
+      const need = o.kind === 'words' ? MIN_POOL : 12;
+      const poolName = kinds[o.kind];
+      const list = poolName ? d[poolName] : null;
+      if (poolName && (!Array.isArray(list) || list.length < need)) err(`${poolName}: mínimo ${need} elementos`);
+      if (!o.prompts || !o.prompts.asc || !o.explain) err('config.order necesita prompts.asc y explain');
+      const seen = new Set();
+      (list || []).forEach((x, i) => {
+        const key = x.word || x.id;
+        if (!key) err(`${poolName} #${i} sin word/id`);
+        if (seen.has(key)) err(`${poolName}: duplicado ${key}`); seen.add(key);
+        if (x.word && /ñ/i.test(x.word)) err(`palabra con ñ no soportada en el orden alfabético: ${x.word}`);
+        (x.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${key}: curso ${c} no pertenece al juego`); });
+      });
+      for (const c of game.courses) {
+        const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+        if (!lvl) { err(`sin nivel para ${c}`); continue; }
+        if (!(lvl.count >= 2)) err(`${c}: count inválido`);
+        const av = list ? list.filter(x => !x.courses || x.courses.includes(c)).length : null;
+        if (o.kind === 'numbers' && lvl.max - lvl.min + 1 < lvl.count) err(`${c}: rango menor que count`);
+        if (o.kind === 'sizes' && lvl.count > o.sizeLevels) err(`${c}: count mayor que sizeLevels`);
+        if (o.kind !== 'numbers' && av < (o.kind === 'words' ? lvl.count * 4 : 3)) err(`${c}: pocos elementos disponibles (${av})`);
+        info.push(`${c}:${lvl.count}`);
+      }
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   const pool = d.roundTemplates ? d.entities : d.rounds;
   if (!Array.isArray(pool)) { err('falta rounds[] o entities[]'); }
   else {

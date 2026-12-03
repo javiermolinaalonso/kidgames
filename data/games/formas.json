@@ -1378,7 +1378,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#FF6B6B\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#FF6B6B:}",
       "options": [
         {
           "label": "Amarillo"
@@ -1401,7 +1401,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#FF6B6B\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#FF6B6B:}",
       "options": [
         {
           "label": "Verde"
@@ -1427,7 +1427,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#3D8BFF\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#3D8BFF:}",
       "options": [
         {
           "label": "Naranja"
@@ -1450,7 +1450,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#3D8BFF\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#3D8BFF:}",
       "options": [
         {
           "label": "Rosa"
@@ -1476,7 +1476,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#FFC93C\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#FFC93C:}",
       "options": [
         {
           "label": "Rojo"
@@ -1499,7 +1499,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#FFC93C\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#FFC93C:}",
       "options": [
         {
           "label": "Rojo"
@@ -1525,7 +1525,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#18B99A\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#18B99A:}",
       "options": [
         {
           "label": "Verde",
@@ -1548,7 +1548,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#18B99A\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#18B99A:}",
       "options": [
         {
           "label": "Rojo"
@@ -1574,7 +1574,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#6C5CE7\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#6C5CE7:}",
       "options": [
         {
           "label": "Morado",
@@ -1596,7 +1596,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#6C5CE7\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#6C5CE7:}",
       "options": [
         {
           "label": "Amarillo"
@@ -1621,7 +1621,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#FFA62B\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#FFA62B:}",
       "options": [
         {
           "label": "Azul"
@@ -1643,7 +1643,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#FFA62B\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#FFA62B:}",
       "options": [
         {
           "label": "Azul"
@@ -1668,7 +1668,7 @@
     {
       "prompt": "¿De qué color es esto?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#E84A8A\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#E84A8A:}",
       "options": [
         {
           "label": "Amarillo"
@@ -1690,7 +1690,7 @@
     {
       "prompt": "¿De qué color es esta mancha?",
       "say": "Mira el color. ¿De qué color es?",
-      "visual": "<span class=\"swatch\" style=\"background:#E84A8A\" aria-hidden=\"true\"></span>",
+      "visual": "{swatch:#E84A8A:}",
       "options": [
         {
           "label": "Verde"

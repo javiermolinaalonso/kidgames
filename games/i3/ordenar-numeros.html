@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ordena los números · 3 años · ColeJuegos</title>
+  <meta name="description" content="Ordena números según su tamaño.">
+  <meta name="theme-color" content="#3D8BFF">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body class="page-game">
+  <a class="skip-link" href="#game-app">Saltar al juego</a>
+  <main id="game-app"></main>
+
+  <script src="../../js/data/paths.js" defer></script>
+  <script src="../../js/data/courses.js" defer></script>
+  <script src="../../js/data/areas.js" defer></script>
+  <script src="../../js/data/visuals.js" defer></script>
+  <script src="../../js/data/tokens.js" defer></script>
+  <script src="../../js/data/rounds.js" defer></script>
+  <script src="../../js/DataProvider.js" defer></script>
+  <script src="../../js/core.js" defer></script>
+  <script src="../../js/engines/GameEngine.js" defer></script>
+  <script src="../../js/engines/OrderEngine.js" defer></script>
+  <script src="../../js/games/GameRegistry.js" defer></script>
+  <script src="../../js/games/ordenar-numeros.game.js" defer></script>
+
+  <script defer>
+    document.addEventListener('DOMContentLoaded', () => {
+      GameRegistry.startGame('ordenar-numeros', 'inf3');
+    });
+  </script>
+</body>
+</html>

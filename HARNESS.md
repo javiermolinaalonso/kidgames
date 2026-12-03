@@ -54,6 +54,8 @@ a partir de lo que exista en `js/engines/` y `js/games/`. `npm test` falla si es
 | `npm run smoke` | Navegador real (Chrome, `CHROME_PATH` si no está en la ruta típica) |
 | `npm run new:engine -- <modo> <Nombre>` | Crea motor + test y ejecuta build |
 
+Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador y los tests lo comprueban).
+
 ## Reglas de Desarrollo
 
 ### Nuevo juego (con un motor existente)
@@ -92,6 +94,7 @@ a partir de lo que exista en `js/engines/` y `js/games/`. `npm test` falla si es
 | `sort` | SortEngine | Clasificar en contenedores |
 | `move` | MoveEngine | Pausas activas con temporizador |
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
+| `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
 
 ---
 

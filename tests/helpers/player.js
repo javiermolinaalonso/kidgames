@@ -39,6 +39,14 @@ function playStep(doc) {
     return { t: 'match' };
   }
 
+  // ordenar: se toca cualquier elemento libre; los fallos acaban colocando el correcto solo
+  if (q('.order-board')) {
+    const item = live('.order-item');
+    if (!item) return { t: 'wait' };
+    item.click();
+    return { t: 'order' };
+  }
+
   if (live('[data-bin]')) { live('[data-bin]').click(); return { t: 'sort' }; }
   if (live('[data-option]')) { live('[data-option]').click(); return { t: 'quiz' }; }
   return { t: 'wait' };

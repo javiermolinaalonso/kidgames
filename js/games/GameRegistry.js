@@ -120,6 +120,10 @@ const GameRegistry = {
       if (game.mode === 'match' && data.config && data.config.match) {
         game.rounds = generateMatchRounds(game.data, data.config.match.roundCount || 4, course.id);
       }
+      // Juegos de ordenar con rondas generadas por tipo (números, tamaños, palabras)
+      else if (game.mode === 'order' && data.config && data.config.order) {
+        game.rounds = generateOrderRounds(game.data, data.config.roundCount || 6, course.id);
+      }
       // Generar rondas dinamicamente si hay plantillas
       else if (data.roundTemplates && data.roundTemplates.length > 0) {
         const roundCount = (data.config && data.config.roundCount) || 10;

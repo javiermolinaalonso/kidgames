@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "ordenar-tamanos",
+  "config": {
+    "roundCount": 6,
+    "order": {
+      "kind": "sizes",
+      "sizeLevels": 6,
+      "prompts": {
+        "asc": "Ordena los {plural} del más pequeño al más grande",
+        "desc": "Ordena los {plural} del más grande al más pequeño"
+      },
+      "ends": {
+        "asc": [
+          "Pequeño",
+          "Grande"
+        ],
+        "desc": [
+          "Grande",
+          "Pequeño"
+        ]
+      },
+      "explain": "Del orden pedido, de uno a otro: {list}.",
+      "byCourse": {
+        "inf3": {
+          "count": 3,
+          "directions": [
+            "asc"
+          ]
+        },
+        "inf4": {
+          "count": 3,
+          "directions": [
+            "asc",
+            "desc"
+          ]
+        },
+        "inf5": {
+          "count": 4,
+          "directions": [
+            "asc",
+            "desc"
+          ]
+        },
+        "p1": {
+          "count": 5,
+          "directions": [
+            "asc",
+            "desc"
+          ]
+        },
+        "p2": {
+          "count": 6,
+          "directions": [
+            "asc",
+            "desc"
+          ]
+        }
+      }
+    }
+  },
+  "objects": [
+    {
+      "id": "pelota",
+      "label": "pelota",
+      "plural": "pelotas",
+      "img": "{img:objects/soccer_ball}"
+    },
+    {
+      "id": "globo",
+      "label": "globo",
+      "plural": "globos",
+      "img": "{img:objects/balloon}"
+    },
+    {
+      "id": "lapiz",
+      "label": "lápiz",
+      "plural": "lápices",
+      "img": "{img:school/pencil}"
+    },
+    {
+      "id": "vela",
+      "label": "vela",
+      "plural": "velas",
+      "img": "{img:objects/candle}"
+    },
+    {
+      "id": "arbol",
+      "label": "árbol",
+      "plural": "árboles",
+      "img": "{img:nature/tree}"
+    },
+    {
+      "id": "flor",
+      "label": "flor",
+      "plural": "flores",
+      "img": "{img:nature/flower}"
+    },
+    {
+      "id": "zanahoria",
+      "label": "zanahoria",
+      "plural": "zanahorias",
+      "img": "{img:food/carrot}"
+    },
+    {
+      "id": "manzana",
+      "label": "manzana",
+      "plural": "manzanas",
+      "img": "{img:food/apple}"
+    },
+    {
+      "id": "estrella",
+      "label": "estrella",
+      "plural": "estrellas",
+      "img": "{img:objects/star}"
+    },
+    {
+      "id": "cometa",
+      "label": "cometa",
+      "plural": "cometas",
+      "img": "{img:objects/kite}"
+    },
+    {
+      "id": "llave",
+      "label": "llave",
+      "plural": "llaves",
+      "img": "{img:objects/key}"
+    },
+    {
+      "id": "pez",
+      "label": "pez",
+      "plural": "peces",
+      "img": "{img:nature/fish}"
+    },
+    {
+      "id": "osito",
+      "label": "osito",
+      "plural": "ositos",
+      "img": "{img:objects/teddy_bear}"
+    },
+    {
+      "id": "cera",
+      "label": "cera",
+      "plural": "ceras",
+      "img": "{img:objects/crayon}"
+    },
+    {
+      "id": "regla",
+      "label": "regla",
+      "plural": "reglas",
+      "img": "{img:school/ruler}"
+    },
+    {
+      "id": "paraguas",
+      "label": "paraguas",
+      "plural": "paraguas",
+      "img": "{img:objects/umbrella}"
+    },
+    {
+      "id": "campana",
+      "label": "campana",
+      "plural": "campanas",
+      "img": "{img:objects/bell}"
+    },
+    {
+      "id": "libro",
+      "label": "libro",
+      "plural": "libros",
+      "img": "{img:objects/closed_book}"
+    },
+    {
+      "id": "barra_de_pan",
+      "label": "barra de pan",
+      "plural": "barras de pan",
+      "img": "{img:food/baguette}"
+    },
+    {
+      "id": "platano",
+      "label": "plátano",
+      "plural": "plátanos",
+      "img": "{img:food/banana}"
+    }
+  ]
+}
