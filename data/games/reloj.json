@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "reloj",
+  "config": {
+    "roundCount": 6,
+    "clock": {
+      "prompt": "¿Qué hora marca el reloj?",
+      "say": "¿Qué hora marca el reloj?",
+      "explain": "La aguja corta marca la hora y la larga los minutos. La larga señala el {n}: son {time}.",
+      "words": {
+        "hour": "Las {h}",
+        "hourOne": "La una",
+        "oclock": "en punto",
+        "half": "y media",
+        "quarter": "y cuarto",
+        "quarterTo": "menos cuarto",
+        "plus": "y {n}",
+        "minus": "menos {n}",
+        "numbers": {
+          "5": "cinco",
+          "10": "diez",
+          "20": "veinte",
+          "25": "veinticinco"
+        }
+      },
+      "byCourse": {
+        "p1": {
+          "minutes": [
+            0,
+            30
+          ],
+          "options": 3
+        },
+        "p2": {
+          "minutes": [
+            0,
+            15,
+            30,
+            45
+          ],
+          "options": 4
+        },
+        "p3": {
+          "minutes": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50,
+            55
+          ],
+          "options": 4
+        }
+      }
+    }
+  }
+}

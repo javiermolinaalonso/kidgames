@@ -2,7 +2,7 @@
    ColeJuegos · Tokens de datos JSON -> HTML
    Los JSON de juegos son datos puros; estos tokens se resuelven al cargarlos:
      {img:categoria/id}  {shape:tipo:#color}  {swatch:#color:Etiqueta}
-     {mix:#a:#b}         {pizza:total:tomadas}
+     {mix:#a:#b}         {pizza:total:tomadas}   {clock:hora:minutos}
    Para añadir un token nuevo: añádelo a DATA_TOKENS y a la expresión regular.
    ========================================================================== */
 
@@ -11,7 +11,8 @@ const DATA_TOKENS = {
   shape: (kind, color) => shapeSVG(kind, color),
   swatch: (color, label) => swatch(color, label),
   mix: (a, b) => mixHTML(a, b),
-  pizza: (total, shaded) => pizzaHTML(Number(total), Number(shaded))
+  pizza: (total, shaded) => pizzaHTML(Number(total), Number(shaded)),
+  clock: (hours, minutes) => clockHTML(Number(hours), Number(minutes))
 };
 
 const TOKEN_PATTERN = new RegExp(`\\{(${Object.keys(DATA_TOKENS).join('|')}):([^{}]*)\\}`, 'g');
