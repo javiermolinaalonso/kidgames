@@ -1,0 +1,215 @@
+/* ==========================================================================
+   JUGADOR
+   ========================================================================== */
+
+.page-game {
+  background-color: var(--cream);
+}
+
+.game-shell {
+  width: min(980px, calc(100% - 32px));
+  margin-inline: auto;
+  padding: 18px 0 58px;
+}
+
+.game-header {
+  position: sticky;
+  top: 10px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+  padding: 12px 16px;
+  border: 2.5px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255, 253, 248, .94);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.game-back {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform .15s ease;
+}
+
+.game-back:hover {
+  transform: translateX(-2px);
+}
+
+.game-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.game-heading h1 {
+  max-width: 100%;
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  line-height: 1.15;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.game-heading .game-area-pill {
+  position: static;
+  padding: .16rem .5rem;
+  border-width: 1.5px;
+  font-size: .64rem;
+}
+
+.game-course {
+  color: var(--ink-soft);
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.game-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.game-progress-wrap {
+  width: 142px;
+}
+
+.game-progress-label {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--ink-soft);
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.game-progress {
+  overflow: hidden;
+  height: 10px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--cream-deep);
+}
+
+.game-progress > span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: var(--c);
+  transition: width .4s cubic-bezier(.22, 1, .36, 1);
+}
+
+.stage {
+  min-height: 430px;
+}
+
+.stage-card {
+  position: relative;
+  padding: clamp(22px, 4.2vw, 44px);
+  border: 2.5px solid var(--line);
+  border-radius: 30px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  animation: card-in .35s both;
+}
+
+.stage-card .eyebrow {
+  background: var(--soft);
+  border-color: var(--c);
+}
+
+.round-kicker {
+  margin-bottom: 10px;
+  color: var(--ink-soft);
+  font-family: var(--font-display);
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.prompt-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.prompt {
+  flex: 1;
+  font-size: clamp(1.5rem, 3.6vw, 2.2rem);
+  line-height: 1.16;
+  outline: none;
+}
+
+.speak-btn {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  background: var(--soft);
+  font-size: 1.25rem;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform .15s ease;
+}
+
+.speak-btn:hover {
+  transform: scale(1.05) rotate(-4deg);
+}
+
+.speak-btn:active {
+  transform: translate(1px, 2px);
+  box-shadow: 1px 1px 0 rgba(40, 36, 61, .14);
+}
+
+.round-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 22px auto 0;
+}
+
+.big-emoji {
+  font-size: clamp(3.6rem, 8vw, 5.4rem);
+  line-height: 1;
+  filter: drop-shadow(0 8px 0 rgba(40, 36, 61, .08));
+}
+
+.word-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: .35rem .95rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--soft);
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.6vw, 1.5rem);
+  font-weight: 900;
+}
+

@@ -1,0 +1,49 @@
+/* ==========================================================================
+   ColeJuegos · Hoja de estilos
+   Un sistema visual cálido, redondeado y con mucho contraste para peques.
+   ========================================================================== */
+
+/* ---------- Tokens ---------- */
+:root {
+  --cream: #FFF7EA;
+  --cream-deep: #F6EBD7;
+  --paper: #FFFDF8;
+  --ink: #28243D;
+  --ink-soft: #665F7B;
+  --line: #28243D;
+
+  --sun: #FFC93C;
+  --coral: #FF6B6B;
+  --blue: #3D8BFF;
+  --green: #18B99A;
+  --violet: #6C5CE7;
+  --pink: #FF7FA8;
+  --orange: #FF8A3D;
+
+  --mint: #DFF8F1;
+  --sky: #E3F1FF;
+  --lilac: #ECE9FF;
+  --blush: #FFE4EE;
+  --butter: #FFF3CC;
+
+  --shadow: 6px 7px 0 rgba(40, 36, 61, .15);
+  --shadow-sm: 3px 4px 0 rgba(40, 36, 61, .14);
+  --shadow-lg: 10px 12px 0 rgba(40, 36, 61, .16);
+
+  --radius: 26px;
+  --radius-sm: 18px;
+  --radius-xs: 14px;
+
+  --font-display: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN",
+    "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+  --course: #3D8BFF;
+  --course-soft: #E3F1FF;
+  --c: #3D8BFF;
+  --soft: #E3F1FF;
+
+  color-scheme: light;
+}
+

@@ -1,0 +1,44 @@
+/* Feedback */
+.feedback {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  animation: fade-up .25s both;
+}
+
+.feedback p {
+  flex: 1;
+  min-width: 190px;
+  font-size: .93rem;
+  font-weight: 600;
+}
+
+.feedback-icon {
+  font-size: 1.65rem;
+  line-height: 1;
+}
+
+.feedback .btn {
+  margin-left: auto;
+}
+
+.feedback--ok {
+  border-color: #0F8A6E;
+  background: #E5FBF2;
+}
+
+.feedback--hint {
+  border-color: #C08A00;
+  background: #FFF6D9;
+}
+
+.feedback--reveal {
+  border-color: #D06A24;
+  background: #FFF0E2;
+}
+

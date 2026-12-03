@@ -43,6 +43,12 @@ async function main() {
   const build = sh('scripts/build.js', ['--check']);
   build.ok ? ok(build.out.replace('✓ ', '')) : bad(build.out);
 
+  const { CSS } = require('../scripts/lib/manifest');
+  const onDisk = walk(path.join(ROOT, 'css'), /\.css$/).map(f => path.relative(ROOT, f).split(path.sep).join('/'));
+  const orphans = onDisk.filter(f => !CSS.includes(f));
+  const missing = CSS.filter(f => !onDisk.includes(f));
+  orphans.length || missing.length ? bad(`CSS fuera del manifiesto: ${orphans.join(', ') || '-'}; en el manifiesto pero sin archivo: ${missing.join(', ') || '-'}`) : ok(`${CSS.length} hojas de estilo en el manifiesto`);
+
   stage('3. Datos');
   const data = sh('tests/validate-data.js', []);
   data.ok ? ok(`${(data.out.match(/✓/g) || []).length} juegos válidos`) : bad('\n' + data.out);

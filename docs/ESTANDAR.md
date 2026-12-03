@@ -8,7 +8,7 @@ Cada capa tiene un único sitio y no se mezcla con las demás.
 | **Metadatos** | `js/games/{id}.game.js` | id, título, curso, área, `mode`, `dataSource`, `roundCount`, `instructions`, ficha `curriculum`; `rounds: []` | Rondas o contenido de juego |
 | **Lógica** | `js/engines/{Nombre}Engine.js`, `js/data/*.js` | Motores (`registerEngine`), generadores de rondas, resolución de tokens | Contenido educativo concreto |
 | **HTML** | `games/<curso>/<id>.html`, bloques `build:scripts` | Generado por `npm run build` | Edición a mano |
-| **Estilo** | `css/styles.css` | Todo el aspecto, incluidas las clases de tamaño u orden | Estilos en línea en datos o JS |
+| **Estilo** | `css/**/*.css` (lista y orden en `scripts/lib/manifest.js`) | Todo el aspecto, incluidas las clases de tamaño u orden. El CSS de un motor va en `css/engines/<modo>.css` | Estilos en línea en datos o JS |
 
 ## Reglas
 

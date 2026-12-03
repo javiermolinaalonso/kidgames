@@ -1,0 +1,422 @@
+/* ==========================================================================
+   LUDOTECA
+   ========================================================================== */
+
+.lobby {
+  padding: clamp(22px, 4vw, 42px) 0 clamp(46px, 6vw, 76px);
+}
+
+.lobby-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.35fr .65fr;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(24px, 4vw, 42px);
+  border: 2.5px solid var(--line);
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, .8), transparent 34%),
+    linear-gradient(135deg, var(--course-soft), var(--paper) 72%);
+  box-shadow: var(--shadow);
+}
+
+.lobby-hero::after {
+  content: "";
+  position: absolute;
+  right: -70px;
+  bottom: -110px;
+  width: 290px;
+  height: 290px;
+  border: 2.5px dashed rgba(40, 36, 61, .16);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.lobby-hero__copy {
+  position: relative;
+  z-index: 1;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  margin-bottom: 14px;
+  color: var(--ink-soft);
+  font-size: .86rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.lobby-hero .eyebrow {
+  border-color: var(--course);
+  background: var(--paper);
+}
+
+.lobby-hero h1 {
+  margin-top: 12px;
+  font-size: clamp(2rem, 4.6vw, 3.35rem);
+}
+
+.lobby-hero p {
+  max-width: 36rem;
+  margin-top: 10px;
+  color: var(--ink-soft);
+}
+
+.lobby-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .35em;
+  padding: .38rem .78rem;
+  border: 2px solid rgba(40, 36, 61, .14);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-soft);
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.stat-pill strong {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: .95rem;
+  font-weight: 900;
+}
+
+.lobby-hero__art {
+  position: relative;
+  z-index: 1;
+  min-height: 210px;
+  display: grid;
+  place-items: center;
+}
+
+.lobby-hero__art .hero-blob {
+  position: absolute;
+  inset: 16px 12px;
+  border: 2.5px solid var(--line);
+  border-radius: 46% 54% 52% 48% / 50% 46% 54% 50%;
+  background: var(--course);
+  opacity: .16;
+  transform: rotate(6deg);
+}
+
+.lobby-mascot {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(5rem, 9vw, 7.4rem);
+  line-height: 1;
+  filter: drop-shadow(0 10px 0 rgba(40, 36, 61, .1));
+  animation: bob 4.8s ease-in-out infinite;
+}
+
+.float-chip {
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  font-size: 1.25rem;
+  animation: float-card 5s ease-in-out infinite;
+}
+
+.float-chip--1 { top: 4px; left: 4%; --rot: -8deg; }
+.float-chip--2 { top: 34%; right: 0; --rot: 7deg; animation-delay: .6s; }
+.float-chip--3 { bottom: 2px; left: 18%; --rot: -3deg; animation-delay: 1.1s; }
+
+/* Barra de filtros */
+.lobby-toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 34px 0 22px;
+}
+
+.lobby-toolbar__head h2 {
+  font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+}
+
+.lobby-toolbar__sub {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: .9rem;
+}
+
+.lobby-toolbar__sub strong {
+  color: var(--ink);
+}
+
+.lobby-toolbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.area-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  padding: .5rem .82rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: .8rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 2px 3px 0 rgba(40, 36, 61, .12);
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, color .15s ease;
+}
+
+.filter-chip:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 4px 0 rgba(40, 36, 61, .14);
+}
+
+.filter-chip:active {
+  transform: translate(1px, 2px);
+  box-shadow: 1px 1px 0 rgba(40, 36, 61, .12);
+}
+
+.filter-chip > span:last-child {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 .3em;
+  border-radius: 999px;
+  background: rgba(40, 36, 61, .08);
+  font-size: .68rem;
+  font-weight: 900;
+}
+
+.filter-chip.is-active {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.filter-chip.is-active > span:last-child {
+  background: var(--sun);
+  color: var(--ink);
+}
+
+.random-btn {
+  white-space: nowrap;
+}
+
+/* Tarjetas de juego */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+  gap: 22px;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  transition: transform .18s ease, box-shadow .18s ease;
+  animation: fade-up .45s both;
+  animation-delay: calc(var(--i, 0) * 45ms);
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.game-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 148px;
+  border-bottom: 2.5px solid var(--line);
+  background: var(--soft);
+  overflow: hidden;
+}
+
+.game-art__pattern {
+  position: absolute;
+  inset: 0;
+  color: var(--c);
+  opacity: .17;
+  background-image: radial-gradient(currentColor 1.6px, transparent 1.6px);
+  background-size: 19px 19px;
+  pointer-events: none;
+}
+
+.game-art__emoji {
+  position: relative;
+  z-index: 1;
+  font-size: 4.2rem;
+  line-height: 1;
+  transform: rotate(-5deg);
+  filter: drop-shadow(0 7px 0 rgba(40, 36, 61, .09));
+  transition: transform .2s ease;
+}
+
+.game-card:hover .game-art__emoji {
+  transform: rotate(3deg) scale(1.06);
+}
+
+.game-area-pill {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  padding: .25rem .6rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: .72rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.game-stars {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  padding: .22rem .45rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  box-shadow: 1px 2px 0 rgba(40, 36, 61, .1);
+}
+
+.game-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+}
+
+.game-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.game-card__top h3 {
+  font-size: 1.2rem;
+  line-height: 1.15;
+}
+
+.level {
+  display: inline-flex;
+  gap: 4px;
+  flex: 0 0 auto;
+  margin-top: 4px;
+}
+
+.level-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #E3DBC9;
+}
+
+.level-dot.is-on {
+  background: var(--c);
+}
+
+.game-card__body > p {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: .9rem;
+}
+
+.game-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 12px;
+  color: var(--ink-soft);
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.game-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.empty-state {
+  padding: 46px 24px;
+  border: 2.5px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  text-align: center;
+}
+
+.empty-state strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.empty-state p {
+  margin-top: 6px;
+  color: var(--ink-soft);
+}
+
+.lobby-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  padding: 18px 20px;
+  border: 2px dashed rgba(40, 36, 61, .24);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 253, 248, .7);
+  color: var(--ink-soft);
+  font-size: .84rem;
+}
+
+.lobby-foot strong {
+  color: var(--ink);
+}
+
