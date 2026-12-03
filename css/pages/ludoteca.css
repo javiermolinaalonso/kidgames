@@ -43,7 +43,8 @@
   display: inline-flex;
   align-items: center;
   gap: .45em;
-  margin-bottom: 14px;
+  min-height: 44px;
+  margin-bottom: 4px;
   color: var(--ink-soft);
   font-size: .86rem;
   font-weight: 800;

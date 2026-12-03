@@ -41,12 +41,42 @@ function write(file, content) {
 const cssTag = (src, prefix) => `  <link rel="stylesheet" href="${prefix}${src}">`;
 const tag = (src, prefix) => `  <script src="${prefix}${src}" defer></script>`;
 
+
+// --- compartir y móvil: Open Graph, iconos y manifiesto (la URL pública sale de "homepage" en package.json)
+const SITE = String(JSON.parse(read('package.json')).homepage || '').replace(/\/?$/, '/');
+const SHARE_PAGES = ['index.html', 'juegos.html', 'contenido.html'];
+const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+function withShareMeta(file, html) {
+  const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || 'ColeJuegos';
+  const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+  const url = SITE + (file === 'index.html' ? '' : file);
+  const lines = [
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="ColeJuegos">`,
+    `<meta property="og:locale" content="es_ES">`,
+    `<meta property="og:title" content="${title}">`,
+    `<meta property="og:description" content="${desc}">`,
+    `<meta property="og:url" content="${attr(url)}">`,
+    `<meta property="og:image" content="${attr(SITE)}img/og.png">`,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<link rel="canonical" href="${attr(url)}">`,
+    `<link rel="manifest" href="manifest.webmanifest">`,
+    `<link rel="apple-touch-icon" href="img/apple-touch-icon.png">`
+  ];
+  const block = `  <!-- build:meta -->\n${lines.map(l => '  ' + l).join('\n')}\n  <!-- /build:meta -->\n`;
+  if (html.includes('<!-- build:meta -->')) return html.replace(/ {2}<!-- build:meta -->[\s\S]*?<!-- \/build:meta -->\n/, block);
+  return html.replace(/ {2}<link rel="icon"/, block + '  <link rel="icon"');
+}
+
 // --- páginas raíz: reemplaza el bloque de <script src> existente
 for (const [file, scripts] of Object.entries(pages)) {
   let html = read(file);
   const styleBlock = `  <!-- build:styles -->\n${CSS.map(c => cssTag(c, '')).join('\n')}\n  <!-- /build:styles -->`;
   if (html.includes('<!-- build:styles -->')) html = html.replace(/ {2}<!-- build:styles -->[\s\S]*?<!-- \/build:styles -->/, styleBlock);
   else html = html.replace(/ {2}<link rel="stylesheet" href="css\/styles\.css">/, styleBlock);
+  if (SHARE_PAGES.includes(file)) html = withShareMeta(file, html);
   const block = `  <!-- build:scripts -->\n${scripts.map(s => tag(s, '')).join('\n')}\n  <!-- /build:scripts -->`;
   let out;
   if (html.includes('<!-- build:scripts -->')) out = html.replace(/ {2}<!-- build:scripts -->[\s\S]*?<!-- \/build:scripts -->/, block);
@@ -104,6 +134,46 @@ for (const dir of fs.readdirSync(path.join(ROOT, 'games'))) {
     if (!expected.has(rel)) { changed.push(`${rel} (sobra)`); if (!CHECK) fs.unlinkSync(path.join(ROOT, rel)); }
   }
 }
+
+
+// --- archivos del sitio: manifiesto PWA, 404, robots y sitemap
+write('manifest.webmanifest', JSON.stringify({
+  name: 'ColeJuegos', short_name: 'ColeJuegos', lang: 'es',
+  description: 'Juegos para aprender, curso a curso, en Infantil y Primaria.',
+  start_url: './', scope: './', display: 'standalone', orientation: 'any',
+  background_color: '#FFF7EA', theme_color: '#FFF7EA',
+  icons: [
+    { src: 'img/icon-192.png', sizes: '192x192', type: 'image/png' },
+    { src: 'img/icon-512.png', sizes: '512x512', type: 'image/png' },
+    { src: 'img/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+  ]
+}, null, 2) + '\n');
+write('404.html', `<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada · ColeJuegos</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; background: #FFF7EA; color: #28243D; font-family: system-ui, sans-serif; text-align: center; }
+    h1 { font-size: 1.8rem; margin: 12px 0; }
+    a { display: inline-block; margin-top: 16px; padding: 14px 24px; border: 3px solid #28243D; border-radius: 16px; background: #FFC93C; color: #28243D; font-weight: 800; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <div style="font-size:4rem" aria-hidden="true">🎒</div>
+    <h1>Esta página no existe</h1>
+    <p>Puede que el enlace esté mal escrito.</p>
+    <a href="${attr(SITE)}">Ir a ColeJuegos</a>
+  </main>
+</body>
+</html>
+`);
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+const sitemapUrls = [SITE, SITE + 'juegos.html', SITE + 'contenido.html', ...[...expected].sort().map(f => SITE + f)];
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(u => `  <url><loc>${attr(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 if (CHECK) {
   if (changed.length) { console.error(`✗ Desactualizado: ${changed.length} archivo(s). Ejecuta: npm run build\n  ` + changed.slice(0, 8).join('\n  ')); process.exit(1); }

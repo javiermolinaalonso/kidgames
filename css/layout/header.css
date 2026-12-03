@@ -53,6 +53,9 @@
 }
 
 .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-size: .9rem;
   font-weight: 700;
   text-decoration: none;

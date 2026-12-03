@@ -40,7 +40,7 @@ const VialGame = {
       'C. Desarrollo sostenible y ética ambiental: movilidad segura, saludable y sostenible.'
     ],
     clave: ['CC', 'CPSAA'],
-    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/educacion-valores/criterios-evaluacion-segundo-ciclo.html'
+    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/educacion-valores.html'
   },
   dataSource: 'vial',
   roundCount: 6,

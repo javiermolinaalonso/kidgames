@@ -40,7 +40,7 @@ const EmocionesGame = {
       'B. Herramientas para el bienestar y seguridad emocional: calma, afectos, confianza.'
     ],
     clave: ['CPSAA', 'CC'],
-    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/crecimiento/criterios-evaluacion-segundo-ciclo.html'
+    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/crecimiento-armonia/criterios-evaluacion-segundo-ciclo.html'
   },
   dataSource: 'emociones',
   roundCount: 6,
