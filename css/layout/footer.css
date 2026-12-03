@@ -1,0 +1,37 @@
+/* ---------- Pie ---------- */
+.site-footer {
+  padding: 28px 0 34px;
+  border-top: 2px solid rgba(40, 36, 61, .1);
+}
+
+.site-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 900;
+}
+
+.footer-brand span[aria-hidden] {
+  font-size: 1.2rem;
+}
+
+.footer-note {
+  max-width: 38rem;
+  color: var(--ink-soft);
+  font-size: .8rem;
+}
+
+.footer-note a {
+  font-weight: 700;
+  color: var(--violet);
+}
+

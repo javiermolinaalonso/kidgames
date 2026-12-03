@@ -1,0 +1,179 @@
+/* ==========================================================================
+   MODAL CURRICULAR
+   ========================================================================== */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 24, 45, .56);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  animation: fade-in .18s both;
+}
+
+.modal-dialog {
+  position: relative;
+  width: min(720px, 100%);
+  max-height: 88vh;
+  overflow: auto;
+  padding: clamp(22px, 4vw, 34px);
+  border: 2.5px solid var(--line);
+  border-radius: 28px;
+  background: var(--paper);
+  box-shadow: 10px 12px 0 rgba(0, 0, 0, .22);
+  animation: modal-in .22s cubic-bezier(.22, 1, .36, 1) both;
+  overscroll-behavior: contain;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  background: var(--cream);
+  font-size: 1rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.modal-close:hover {
+  background: var(--sun);
+}
+
+.modal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  padding: .3rem .75rem;
+  border: 2px solid var(--pill, var(--violet));
+  border-radius: 999px;
+  background: var(--pill-soft, var(--lilac));
+  font-family: var(--font-display);
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.modal-dialog h2 {
+  margin-top: 14px;
+  padding-right: 42px;
+  font-size: clamp(1.5rem, 3.4vw, 1.95rem);
+}
+
+.modal-lead {
+  margin-top: 4px;
+  color: var(--ink-soft);
+}
+
+.modal-dialog h3 {
+  margin: 22px 0 8px;
+  font-size: .78rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+
+.curriculum-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.curriculum-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border: 2px solid rgba(40, 36, 61, .14);
+  border-radius: var(--radius-xs);
+  background: #FFFBF2;
+}
+
+.curriculum-item--wide {
+  grid-column: 1 / -1;
+}
+
+.curriculum-item span {
+  color: var(--ink-soft);
+  font-size: .64rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.curriculum-item strong {
+  font-size: .88rem;
+  line-height: 1.3;
+}
+
+.curriculum-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.curriculum-list li {
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.curriculum-list li::marker {
+  color: var(--violet);
+}
+
+.clave-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.clave-badge {
+  padding: .22rem .62rem;
+  border: 2px solid var(--violet);
+  border-radius: 999px;
+  background: var(--lilac);
+  font-size: .76rem;
+  font-weight: 900;
+}
+
+.curriculum-note {
+  margin: 24px 0 20px;
+  padding: 14px 16px;
+  border: 2px solid #E6CE83;
+  border-radius: var(--radius-xs);
+  background: #FFF6D9;
+  font-size: .84rem;
+}
+
+.curriculum-note p + p {
+  margin-top: 8px;
+}
+
+.curriculum-source {
+  color: var(--ink-soft);
+}
+
+.curriculum-source a {
+  color: var(--violet);
+  font-weight: 800;
+}
+

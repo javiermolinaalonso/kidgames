@@ -1,0 +1,185 @@
+/* Opciones */
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.options--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 112px;
+  padding: 14px;
+  border: 2.5px solid var(--line);
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, border-color .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.option:hover:not(:disabled) {
+  transform: translate(-1px, -2px);
+  box-shadow: 4px 6px 0 rgba(40, 36, 61, .15);
+  background: #FFFCF4;
+}
+
+.option:active:not(:disabled) {
+  transform: translate(1px, 2px);
+  box-shadow: 1px 1px 0 rgba(40, 36, 61, .14);
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option .shape-svg {
+  width: 84px;
+  height: 84px;
+}
+
+.option-text {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 900;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.opt-emoji {
+  font-size: 2.55rem;
+  line-height: 1;
+}
+
+.emoji-img {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -.2em;
+  object-fit: contain;
+}
+
+.opt-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.opt-label {
+  font-size: .9rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  box-shadow: inset 0 -4px 0 rgba(40, 36, 61, .12);
+}
+
+.option .swatch {
+  width: 42px;
+  height: 42px;
+}
+
+.option.is-correct {
+  border-color: #0F8A6E;
+  background: #DFF8F1;
+  box-shadow: 0 0 0 4px rgba(24, 185, 154, .22), var(--shadow-sm);
+  animation: pop .32s ease;
+}
+
+.option.is-wrong {
+  border-color: #C63F3F;
+  background: #FFE7E7;
+  opacity: .72;
+  animation: shake .3s ease;
+}
+
+/* Pregunta de escucha */
+.listen-visual {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 22px;
+  border: 2.5px dashed var(--line);
+  border-radius: 22px;
+  background: var(--soft);
+}
+
+.listen-emoji {
+  font-size: 2.3rem;
+  line-height: 1;
+}
+
+.listen-word {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 900;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+/* Pizzas y mezclas */
+.pizza-wrap {
+  width: min(240px, 62vw);
+  margin-inline: auto;
+  filter: drop-shadow(0 8px 0 rgba(40, 36, 61, .1));
+}
+
+.pizza-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mix-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.mix-dot {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  box-shadow: inset 0 -5px 0 rgba(40, 36, 61, .12);
+}
+
+.mix-sign {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--ink-soft);
+}
+
+.mix-mystery {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2.5px dashed var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+

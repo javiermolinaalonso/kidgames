@@ -180,3 +180,10 @@ Antes de hacer commit, ejecutar:
 ---
 
 *Este documento es la guía autoritativa para agentes de IA que trabajen en ColeJuegos.*
+
+## CSS
+
+La hoja de estilos está dividida en `css/base`, `layout`, `pages`, `game`, `engines` y `motion`. El orden de carga
+(la cascada) está en `CSS_ORDERED` de `scripts/lib/manifest.js`; `npm run build` escribe los `<link>` de todas las páginas
+y `npm test` falla si hay un `.css` que no esté en el manifiesto. Un motor o tipo de juego nuevo añade su propio
+`css/engines/<modo>.css` (el scaffolder lo crea) y se carga solo, al final. Los `@media` generales siguen en `motion/responsive.css`.

@@ -1,0 +1,101 @@
+/* ---------- Clasificación ---------- */
+.waste-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 24px auto 0;
+  padding: 20px 42px;
+  border: 2.5px dashed var(--line);
+  border-radius: 24px;
+  background: #FFF6E2;
+  text-align: center;
+}
+
+.waste-emoji {
+  font-size: clamp(3.4rem, 8vw, 4.8rem);
+  line-height: 1;
+  filter: drop-shadow(0 7px 0 rgba(40, 36, 61, .08));
+}
+
+.waste-card strong {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.bins-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.bin {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 22px 10px 16px;
+  border: 2.5px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+.bin::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: var(--bin);
+}
+
+.bin:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 4px 6px 0 rgba(40, 36, 61, .15);
+}
+
+.bin:disabled {
+  cursor: default;
+}
+
+.bin-emoji {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+/* Formas SVG como icono de contenedor (las cestas del semáforo de alimentos) */
+.bin-emoji .shape-svg {
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+.bin-label {
+  font-family: var(--font-display);
+  font-size: .88rem;
+  font-weight: 900;
+}
+
+.bin.is-correct {
+  border-color: #0F8A6E;
+  background: #DFF8F1;
+  box-shadow: 0 0 0 4px rgba(24, 185, 154, .2), var(--shadow-sm);
+  animation: pop .32s ease;
+}
+
+.bin.is-wrong {
+  border-color: #C63F3F;
+  background: #FFE7E7;
+  opacity: .72;
+  animation: shake .3s ease;
+}
+

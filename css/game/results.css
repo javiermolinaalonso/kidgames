@@ -1,0 +1,80 @@
+/* ---------- Resultados ---------- */
+.results-card {
+  text-align: center;
+}
+
+.results-art {
+  margin-bottom: 6px;
+}
+
+.results-emoji {
+  display: inline-block;
+  font-size: clamp(4rem, 9vw, 5.6rem);
+  line-height: 1;
+  animation: bob 2.8s ease-in-out infinite;
+}
+
+.results-card h2 {
+  margin-top: 12px;
+  font-size: clamp(1.9rem, 4.4vw, 2.7rem);
+}
+
+.results-stars {
+  margin-top: 12px;
+}
+
+.results-message {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+  font-weight: 900;
+}
+
+.results-detail {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: .95rem;
+}
+
+.results-best {
+  display: inline-block;
+  margin: 18px 0 24px;
+  padding: .5rem 1rem;
+  border: 2px dashed rgba(40, 36, 61, .28);
+  border-radius: 999px;
+  background: #FFFBF2;
+  color: var(--ink-soft);
+  font-size: .82rem;
+}
+
+.results-best strong {
+  color: var(--ink);
+}
+
+.results-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ---------- Confeti ---------- */
+.confetti-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  overflow: hidden;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.confetti-piece {
+  position: absolute;
+  top: -18px;
+  width: 10px;
+  height: 15px;
+  border-radius: 2px;
+  animation: confetti-fall 2.6s linear forwards;
+}
+

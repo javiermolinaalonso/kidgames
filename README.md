@@ -40,7 +40,7 @@ Puedes hacer doble clic en `index.html`. La mayoría de funciones funcionan desd
 primaria/
 ├── index.html · juegos.html · juego.html · contenido.html   Páginas (listas de scripts generadas)
 ├── games/<curso>/<juego>.html   Una página por juego y curso (generadas: npm run build)
-├── css/styles.css               Sistema visual
+├── css/                         Sistema visual dividido: base/ layout/ pages/ game/ engines/ motion/
 ├── js/                          core, DataProvider, data/, engines/, games/ (ver HARNESS.md)
 ├── data/games/*.json            Contenido de cada juego
 ├── data/resources/              Imágenes y manifests

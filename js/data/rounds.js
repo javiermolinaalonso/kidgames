@@ -544,3 +544,182 @@ function generateOddRounds(data, count, courseId) {
   }
   return rounds;
 }
+
+/* ==========================================================================
+   Series numéricas (QuizEngine, config.sequence). Cada curso define en el JSON una
+   lista de patrones (byCourse[curso].patterns) con sus rangos; el generador crea la
+   serie, oculta el siguiente término o uno intermedio y ofrece 4 valores.
+   Para un tipo de serie nuevo: añade su función a SEQUENCE_KINDS y a SEQUENCE_PRIMES
+   si procede; sus textos van en config.sequence.explain.
+   ========================================================================== */
+
+const SEQUENCE_PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97];
+
+function pickOne(list) {
+  return list[randomInt(0, list.length - 1)];
+}
+
+function pickInRange(range) {
+  return randomInt(range[0], range[1]);
+}
+
+/**
+ * Cada tipo devuelve { terms, vars } o null si con esos parámetros no cabe.
+ * vars: valores para las plantillas de explicación.
+ */
+const SEQUENCE_KINDS = {
+  add(p, n) {
+    const step = pickOne(p.step);
+    const start = pickInRange(p.start);
+    return { terms: Array.from({ length: n }, (_, i) => start + i * step), vars: { step } };
+  },
+  sub(p, n) {
+    const step = pickOne(p.step);
+    const start = pickInRange(p.start);
+    return { terms: Array.from({ length: n }, (_, i) => start - i * step), vars: { step } };
+  },
+  parity(p, n) {
+    const parity = pickOne(p.parity || ['even', 'odd']);
+    let start = pickInRange(p.start);
+    if ((start % 2 === 0) !== (parity === 'even')) start += 1;
+    return { terms: Array.from({ length: n }, (_, i) => start + 2 * i), vars: { parity: parity === 'even' ? 'pares' : 'impares' } };
+  },
+  multiples(p, n) {
+    const factor = pickOne(p.factor);
+    const from = pickInRange(p.from || [1, 3]);
+    return { terms: Array.from({ length: n }, (_, i) => factor * (from + i)), vars: { factor } };
+  },
+  mul(p, n) {
+    const ratio = pickOne(p.ratio);
+    const start = pickInRange(p.start);
+    return { terms: Array.from({ length: n }, (_, i) => start * ratio ** i), vars: { ratio } };
+  },
+  div(p, n) {
+    const ratio = pickOne(p.ratio);
+    const unit = pickInRange(p.unit || [1, 5]);
+    return { terms: Array.from({ length: n }, (_, i) => unit * ratio ** (n - 1 - i)), vars: { ratio } };
+  },
+  growing(p, n) {
+    const first = pickOne(p.first);
+    const inc = pickOne(p.inc || [1]);
+    const terms = [pickInRange(p.start)];
+    const diffs = [];
+    for (let i = 0; i < n - 1; i++) {
+      const diff = first + i * inc;
+      diffs.push(diff);
+      terms.push(terms[i] + diff);
+    }
+    return { terms, vars: { diffs: diffs.join(', ') } };
+  },
+  alt(p, n) {
+    const [a, b] = pickOne(p.steps);
+    const terms = [pickInRange(p.start)];
+    for (let i = 0; i < n - 1; i++) terms.push(terms[i] + (i % 2 === 0 ? a : b));
+    return { terms, vars: { a: Math.abs(a), b: Math.abs(b), signA: a >= 0 ? 'plus' : 'minus', signB: b >= 0 ? 'plus' : 'minus' } };
+  },
+  squares(p, n) {
+    const from = pickInRange(p.from);
+    return { terms: Array.from({ length: n }, (_, i) => (from + i) ** 2), vars: {} };
+  },
+  cubes(p, n) {
+    const from = pickInRange(p.from);
+    return { terms: Array.from({ length: n }, (_, i) => (from + i) ** 3), vars: {} };
+  },
+  triangular(p, n) {
+    const from = pickInRange(p.from);
+    return { terms: Array.from({ length: n }, (_, i) => ((from + i) * (from + i + 1)) / 2), vars: {} };
+  },
+  fibonacci(p, n) {
+    const [a, b] = pickOne(p.seeds);
+    const terms = [a, b];
+    while (terms.length < n) terms.push(terms[terms.length - 1] + terms[terms.length - 2]);
+    return { terms, vars: {} };
+  },
+  primes(p, n) {
+    const index = pickInRange(p.index);
+    const terms = SEQUENCE_PRIMES.slice(index, index + n);
+    return terms.length === n ? { terms, vars: {} } : null;
+  }
+};
+
+/** Valores plausibles pero erróneos: primero los típicos del tipo de serie, luego genéricos. */
+function sequenceDistractors(kind, terms, hiddenIndex, min) {
+  const answer = terms[hiddenIndex];
+  const before = terms[hiddenIndex - 1];
+  const before2 = terms[hiddenIndex - 2];
+  const after = terms[hiddenIndex + 1];
+  const typical = [];
+  if (kind === 'parity') typical.push(answer + 1, answer - 1, answer + 3);
+  if (kind === 'primes') typical.push(before + 2, answer - 1, answer + 1, answer + 2 === answer ? 0 : answer + 4);
+  if (kind === 'mul' && before2 !== undefined) typical.push(before + (before - before2), answer + 1, answer * 2);
+  if (kind === 'div' && before2 !== undefined) typical.push(before - (before2 - before), answer - 1, answer + 1);
+  if (kind === 'fibonacci' && before !== undefined) typical.push(before * 2, answer + 1, answer - 1);
+  if (before !== undefined) typical.push(before);
+  if (after !== undefined) typical.push(after);
+  typical.push(answer + 1, answer - 1, answer + 2, answer - 2);
+  if (Math.abs(answer) >= 20) typical.push(answer + 10, answer - 10);
+  const valid = value => Number.isInteger(value) && value >= min && value !== answer;
+  const picked = [];
+  const take = value => { if (valid(value) && !picked.includes(value)) picked.push(value); };
+  const head = typical.slice(0, 3 + (kind === 'parity' || kind === 'primes' ? 1 : 0));
+  Cole.shuffle(head).forEach(take);
+  Cole.shuffle(typical).forEach(take);
+  for (let k = 1; picked.length < 3 && k < 50; k++) { take(answer + k); take(answer - k); }
+  return picked.slice(0, 3);
+}
+
+function formatSequenceNumber(value) {
+  return value.toLocaleString('es-ES');
+}
+
+function generateSequenceRounds(data, count, courseId) {
+  const cfg = data.config.sequence;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.sequence sin nivel para el curso ${courseId}`);
+  const rounds = [];
+  const seen = new Set();
+
+  for (let i = 0; i < count; i++) {
+    let built = null;
+    for (let attempt = 0; attempt < 200 && !built; attempt++) {
+      const pattern = pickOne(level.patterns);
+      const length = pattern.length || 5;
+      const made = SEQUENCE_KINDS[pattern.kind](pattern, length);
+      const max = pattern.max || level.max;
+      const min = pattern.min !== undefined ? pattern.min : 0;
+      if (!made || made.terms.some(t => t > max || t < min)) continue;
+      const hide = pickOne(pattern.hide || level.hide || ['next']);
+      const hiddenIndex = hide === 'next' ? length - 1 : randomInt(1, length - 2);
+      const key = `${pattern.kind}:${made.terms.join(',')}:${hiddenIndex}`;
+      if (seen.has(key) && attempt < 150) continue;
+      built = { pattern, made, hide, hiddenIndex, key, min };
+    }
+    if (!built) throw new Error(`config.sequence: no se pudo generar una serie para ${courseId}`);
+    seen.add(built.key);
+    const { pattern, made, hide, hiddenIndex, min } = built;
+    const answer = made.terms[hiddenIndex];
+    const distractors = sequenceDistractors(pattern.kind, made.terms, hiddenIndex, min);
+    const shown = made.terms.map((t, index) => (index === hiddenIndex ? null : t));
+    const listText = shown.map(t => (t === null ? cfg.words.blank : formatSequenceNumber(t))).join(', ');
+    const fullText = made.terms.map(formatSequenceNumber).join(', ');
+    const chips = shown.map(t => (t === null
+      ? '<span class="seq-n seq-n--blank">?</span>'
+      : `<span class="seq-n">${formatSequenceNumber(t)}</span>`)).join('<span class="seq-sep" aria-hidden="true">,</span>');
+    const prompt = cfg.prompts[hide];
+    const vars = { ...made.vars, answer: formatSequenceNumber(answer), full: fullText };
+    if (made.vars.signA) {
+      vars.rule1 = cfg.words[made.vars.signA].split('{n}').join(made.vars.a);
+      vars.rule2 = cfg.words[made.vars.signB].split('{n}').join(made.vars.b);
+    }
+    const explanation = Object.keys(vars).reduce((text, name) => text.split(`{${name}}`).join(vars[name]), cfg.explain[pattern.kind]);
+    rounds.push({
+      prompt,
+      say: `${listText}. ${prompt}`,
+      visual: `<div class="seq" role="img" aria-label="${listText}">${chips}</div>`,
+      options: Cole.shuffle([{ label: formatSequenceNumber(answer), correct: true }, ...distractors.map(value => ({ label: formatSequenceNumber(value) }))]),
+      explanation,
+      meta: { kind: pattern.kind, terms: made.terms, hiddenIndex, answer }
+    });
+  }
+  return rounds;
+}

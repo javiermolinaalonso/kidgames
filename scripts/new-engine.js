@@ -77,6 +77,8 @@ describe('${cls}', () => {
 });
 `);
 
+const cssFile = path.join(ROOT, 'css/engines', `${mode}.css`);
+if (!fs.existsSync(cssFile)) fs.writeFileSync(cssFile, `/* ==========================================================================\n   ColeJuegos · Estilos del motor "${mode}"\n   ========================================================================== */\n`);
 cp.spawnSync(process.execPath, [path.join(__dirname, 'build.js')], { stdio: 'inherit' });
 console.log(`
 Creado: js/engines/${cls}.js y tests/engines/${cls}.test.js
