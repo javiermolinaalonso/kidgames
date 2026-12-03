@@ -1,0 +1,54 @@
+/* ---------- Píldoras y estrellas ---------- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  width: fit-content;
+  padding: .32rem .8rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-family: var(--font-display);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.eyebrow--light {
+  border-color: rgba(255, 253, 248, .4);
+  background: rgba(255, 253, 248, .12);
+  color: var(--paper);
+}
+
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  line-height: 1;
+}
+
+.star {
+  color: #DED5C2;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.star.is-on {
+  color: var(--sun);
+  text-shadow: 0 1px 0 rgba(40, 36, 61, .18);
+}
+
+.stars--small .star {
+  font-size: .82rem;
+}
+
+.stars--large {
+  gap: 8px;
+}
+
+.stars--large .star {
+  font-size: 2.6rem;
+}
+

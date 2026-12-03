@@ -16,7 +16,7 @@ primero las `engine:existing` (de menor a mayor número) y al final las `engine:
 rama o PR abierta. Cada issue parte de `main` actualizado, tiene su propia rama y su propia PR (nunca se apilan ni
 se mezclan en una sola). Si una issue falla o queda bloqueada, comenta el motivo en ella, deja su rama sin PR si no
 pasa `npm test`, y **continúa con la siguiente**. Si varias PR tocan archivos compartidos (`js/data/rounds.js`,
-`css/styles.css`, `HARNESS.md`, `tests/helpers/player.js`), no las rebases entre sí: anótalo en el informe, porque
+`css/motion/responsive.css`, `HARNESS.md`, `tests/helpers/player.js`), no las rebases entre sí: anótalo en el informe, porque
 los conflictos se resolverán al fusionar.
 
 ---
@@ -63,7 +63,7 @@ y su motivo en la issue antes de implementar; solo pregunta al usuario si no hay
    - Motor existente: reutilízalo; si hace falta un builder nuevo de rondas, añádelo a `js/data/rounds.js`
      (`ORDER_BUILDERS`, `generateMatchRounds`…) y regístralo en `GameRegistry._startGameWithData` si procede.
    - Motor nuevo: `npm run new:engine -- <modo> <Nombre>`, implementa `renderRound()` con los ayudantes de
-     `GameEngine`, añade su rama en `tests/helpers/player.js` (`playStep`) y CSS en `css/styles.css`.
+     `GameEngine`, añade su rama en `tests/helpers/player.js` (`playStep`) y su CSS en `css/engines/<modo>.css` (lo crea el scaffolder; el build enlaza solo los archivos nuevos de esa carpeta).
 5. **Datos.** `data/games/<id>.json` según la issue y `docs/ESTANDAR.md`. Imágenes con
    `scripts/fetch-emoji.sh <categoría> <id> "<emoji>"` (reutiliza las existentes en `data/resources`).
    `node tests/validate-data.js <id>` hasta que pase.

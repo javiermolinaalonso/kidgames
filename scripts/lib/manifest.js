@@ -23,4 +23,36 @@ const sets = {
   list: [...DATA, 'js/core.js', REGISTRY, ...gameFiles]
 };
 
-module.exports = { ROOT, read, list, engines, gameFiles, DATA, GAME_DATA, REGISTRY, engineFile, sets };
+// CSS: orden de la cascada (el de la hoja original, dividida por secciones). Los motores nuevos
+// (css/engines/<modo>.css) no hace falta registrarlos: se añaden solos al final, por orden alfabético.
+const CSS_ORDERED = [
+  'css/base/tokens.css',
+  'css/base/base.css',
+  'css/base/buttons.css',
+  'css/base/pills.css',
+  'css/layout/header.css',
+  'css/pages/home.css',
+  'css/layout/footer.css',
+  'css/pages/ludoteca.css',
+  'css/game/player.css',
+  'css/game/quiz.css',
+  'css/game/feedback.css',
+  'css/engines/coins.css',
+  'css/engines/sort.css',
+  'css/engines/move.css',
+  'css/game/intro.css',
+  'css/game/results.css',
+  'css/game/modal.css',
+  'css/motion/animations.css',
+  'css/motion/responsive.css',
+  'css/motion/reduced-motion.css',
+  'css/pages/contenido.css',
+  'css/engines/visuals.css',
+  'css/engines/match.css',
+  'css/engines/order.css',
+  'css/engines/clock.css',
+  'css/engines/sequence.css'
+];
+const CSS = [...CSS_ORDERED, ...list('css/engines', /\.css$/).map(f => `css/engines/${f}`).filter(f => !CSS_ORDERED.includes(f))];
+
+module.exports = { CSS, CSS_ORDERED, ROOT, read, list, engines, gameFiles, DATA, GAME_DATA, REGISTRY, engineFile, sets };

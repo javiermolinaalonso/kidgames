@@ -10,7 +10,7 @@
  * Añadir un juego  = crear js/games/id.game.js   (se detecta solo).
  */
 const fs = require('fs'), vm = require('vm'), path = require('path');
-const { ROOT, read, engines, gameFiles, DATA, GAME_DATA, REGISTRY, engineFile, sets } = require('./lib/manifest');
+const { CSS, ROOT, read, engines, gameFiles, DATA, GAME_DATA, REGISTRY, engineFile, sets } = require('./lib/manifest');
 const CHECK = process.argv.includes('--check');
 
 const pages = {
@@ -38,11 +38,15 @@ function write(file, content) {
   if (!CHECK) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, content); }
 }
 
+const cssTag = (src, prefix) => `  <link rel="stylesheet" href="${prefix}${src}">`;
 const tag = (src, prefix) => `  <script src="${prefix}${src}" defer></script>`;
 
 // --- páginas raíz: reemplaza el bloque de <script src> existente
 for (const [file, scripts] of Object.entries(pages)) {
-  const html = read(file);
+  let html = read(file);
+  const styleBlock = `  <!-- build:styles -->\n${CSS.map(c => cssTag(c, '')).join('\n')}\n  <!-- /build:styles -->`;
+  if (html.includes('<!-- build:styles -->')) html = html.replace(/ {2}<!-- build:styles -->[\s\S]*?<!-- \/build:styles -->/, styleBlock);
+  else html = html.replace(/ {2}<link rel="stylesheet" href="css\/styles\.css">/, styleBlock);
   const block = `  <!-- build:scripts -->\n${scripts.map(s => tag(s, '')).join('\n')}\n  <!-- /build:scripts -->`;
   let out;
   if (html.includes('<!-- build:scripts -->')) out = html.replace(/ {2}<!-- build:scripts -->[\s\S]*?<!-- \/build:scripts -->/, block);
@@ -75,7 +79,7 @@ for (const game of Object.values(games)) {
   <meta name="description" content="${esc(game.learn)}">
   <meta name="theme-color" content="${area.color}">
   <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/styles.css">
+${CSS.map(c => cssTag(c, '../../')).join('\n')}
 </head>
 <body class="page-game">
   <a class="skip-link" href="#game-app">Saltar al juego</a>

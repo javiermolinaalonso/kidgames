@@ -1,0 +1,4 @@
+/* Reloj analógico (token {clock:h:m}) */
+.clock-visual { display: flex; justify-content: center; margin: 4px 0 12px; }
+.clock-svg { width: min(220px, 62vw); height: auto; }
+

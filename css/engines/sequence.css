@@ -1,0 +1,33 @@
+/* Series numéricas (visual del generador config.sequence) */
+.seq {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem .2rem;
+  margin: .5rem 0 1rem;
+}
+.seq-n {
+  min-width: 3rem;
+  padding: .45rem .7rem;
+  border: 3px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  font-size: clamp(1.3rem, 5vw, 2rem);
+  font-weight: 800;
+  text-align: center;
+}
+.seq-n--blank {
+  background: var(--butter);
+  border-style: dashed;
+  color: var(--ink-soft);
+}
+.seq-sep {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--ink-soft);
+}
+@media (max-width: 480px) {
+  .seq-n { min-width: 2.4rem; padding: .35rem .5rem; }
+}
