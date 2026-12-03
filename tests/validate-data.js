@@ -37,6 +37,23 @@ for (const dataId of targets) {
   if (/\sstyle=|<script|<img|\son[a-z]+=/i.test(raw)) err('estándar: HTML no permitido en datos (style=, <script>, <img>, on...=)');
   if (game.dataSource && game.rounds && game.rounds.length) err('estándar: el .game.js no debe contener rondas (viven en el JSON)');
   const roundCount = (d.config && d.config.roundCount) || 6;
+  if (game.mode === 'quiz' && d.config && d.config.clock) {
+    const o = d.config.clock, w = o.words || {};
+    for (const k of ['hour', 'hourOne', 'oclock', 'half', 'quarter', 'quarterTo', 'plus', 'minus']) if (!w[k]) err(`config.clock.words.${k} falta`);
+    for (const n of ['5', '10', '20', '25']) if (!(w.numbers || {})[n]) err(`config.clock.words.numbers.${n} falta`);
+    if (!o.prompt || !o.explain) err('config.clock necesita prompt y explain');
+    for (const c of game.courses) {
+      const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (![3, 4].includes(lvl.options)) err(`${c}: options debe ser 3 o 4`);
+      if (!Array.isArray(lvl.minutes) || !lvl.minutes.length || lvl.minutes.some(m => !Number.isInteger(m) || m < 0 || m > 55 || m % 5)) err(`${c}: minutes debe ser múltiplos de 5 entre 0 y 55`);
+      else if (lvl.minutes.length * 12 < roundCount * 2) err(`${c}: pocas horas posibles (${lvl.minutes.length * 12})`);
+      info.push(`${c}:${(lvl.minutes || []).length * 12}horas`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };
