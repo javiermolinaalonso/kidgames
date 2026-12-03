@@ -1,0 +1,645 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "comunidades",
+  "config": {
+    "roundCount": 4,
+    "match": {
+      "kind": "pairs",
+      "roundCount": 4,
+      "modes": {
+        "capital": {
+          "prompt": "Lleva cada comunidad a su capital",
+          "say": "Lleva cada comunidad autónoma a su capital"
+        },
+        "provincia": {
+          "prompt": "Lleva cada provincia a su comunidad",
+          "say": "Lleva cada provincia a su comunidad autónoma"
+        }
+      },
+      "byCourse": {
+        "p5": {
+          "items": 4,
+          "targets": 4,
+          "modes": [
+            "capital"
+          ]
+        },
+        "p6": {
+          "items": 5,
+          "targets": 6,
+          "modes": [
+            "capital",
+            "provincia"
+          ]
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "id": "cap_andalucia",
+      "mode": "capital",
+      "item": "Andalucía",
+      "target": "Sevilla",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_aragon",
+      "mode": "capital",
+      "item": "Aragón",
+      "target": "Zaragoza",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_cataluna",
+      "mode": "capital",
+      "item": "Cataluña",
+      "target": "Barcelona",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_comunidad_de_madrid",
+      "mode": "capital",
+      "item": "Comunidad de Madrid",
+      "target": "Madrid",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_galicia",
+      "mode": "capital",
+      "item": "Galicia",
+      "target": "Santiago de Compostela",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_pais_vasco",
+      "mode": "capital",
+      "item": "País Vasco",
+      "target": "Vitoria-Gasteiz",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_comunitat_valenciana",
+      "mode": "capital",
+      "item": "Comunitat Valenciana",
+      "target": "Valencia",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_region_de_murcia",
+      "mode": "capital",
+      "item": "Región de Murcia",
+      "target": "Murcia",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_comunidad_foral_de_navarra",
+      "mode": "capital",
+      "item": "Comunidad Foral de Navarra",
+      "target": "Pamplona",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_cantabria",
+      "mode": "capital",
+      "item": "Cantabria",
+      "target": "Santander",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_principado_de_asturias",
+      "mode": "capital",
+      "item": "Principado de Asturias",
+      "target": "Oviedo",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_illes_balears",
+      "mode": "capital",
+      "item": "Illes Balears",
+      "target": "Palma",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_castilla_y_leon",
+      "mode": "capital",
+      "item": "Castilla y León",
+      "target": "Valladolid",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_castilla_la_mancha",
+      "mode": "capital",
+      "item": "Castilla-La Mancha",
+      "target": "Toledo",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_extremadura",
+      "mode": "capital",
+      "item": "Extremadura",
+      "target": "Mérida",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "cap_la_rioja",
+      "mode": "capital",
+      "item": "La Rioja",
+      "target": "Logroño",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_almeria",
+      "mode": "provincia",
+      "item": "Almería",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_cadiz",
+      "mode": "provincia",
+      "item": "Cádiz",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_cordoba",
+      "mode": "provincia",
+      "item": "Córdoba",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_granada",
+      "mode": "provincia",
+      "item": "Granada",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_huelva",
+      "mode": "provincia",
+      "item": "Huelva",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_jaen",
+      "mode": "provincia",
+      "item": "Jaén",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_malaga",
+      "mode": "provincia",
+      "item": "Málaga",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_sevilla",
+      "mode": "provincia",
+      "item": "Sevilla",
+      "target": "Andalucía",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_huesca",
+      "mode": "provincia",
+      "item": "Huesca",
+      "target": "Aragón",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_teruel",
+      "mode": "provincia",
+      "item": "Teruel",
+      "target": "Aragón",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_zaragoza",
+      "mode": "provincia",
+      "item": "Zaragoza",
+      "target": "Aragón",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_asturias",
+      "mode": "provincia",
+      "item": "Asturias",
+      "target": "Principado de Asturias",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_illes_balears",
+      "mode": "provincia",
+      "item": "Illes Balears",
+      "target": "Illes Balears",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_las_palmas",
+      "mode": "provincia",
+      "item": "Las Palmas",
+      "target": "Canarias",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_santa_cruz_de_tenerife",
+      "mode": "provincia",
+      "item": "Santa Cruz de Tenerife",
+      "target": "Canarias",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_cantabria",
+      "mode": "provincia",
+      "item": "Cantabria",
+      "target": "Cantabria",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_avila",
+      "mode": "provincia",
+      "item": "Ávila",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_burgos",
+      "mode": "provincia",
+      "item": "Burgos",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_leon",
+      "mode": "provincia",
+      "item": "León",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_palencia",
+      "mode": "provincia",
+      "item": "Palencia",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_salamanca",
+      "mode": "provincia",
+      "item": "Salamanca",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_segovia",
+      "mode": "provincia",
+      "item": "Segovia",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_soria",
+      "mode": "provincia",
+      "item": "Soria",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_valladolid",
+      "mode": "provincia",
+      "item": "Valladolid",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_zamora",
+      "mode": "provincia",
+      "item": "Zamora",
+      "target": "Castilla y León",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_albacete",
+      "mode": "provincia",
+      "item": "Albacete",
+      "target": "Castilla-La Mancha",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_ciudad_real",
+      "mode": "provincia",
+      "item": "Ciudad Real",
+      "target": "Castilla-La Mancha",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_cuenca",
+      "mode": "provincia",
+      "item": "Cuenca",
+      "target": "Castilla-La Mancha",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_guadalajara",
+      "mode": "provincia",
+      "item": "Guadalajara",
+      "target": "Castilla-La Mancha",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_toledo",
+      "mode": "provincia",
+      "item": "Toledo",
+      "target": "Castilla-La Mancha",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_barcelona",
+      "mode": "provincia",
+      "item": "Barcelona",
+      "target": "Cataluña",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_girona",
+      "mode": "provincia",
+      "item": "Girona",
+      "target": "Cataluña",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_lleida",
+      "mode": "provincia",
+      "item": "Lleida",
+      "target": "Cataluña",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_tarragona",
+      "mode": "provincia",
+      "item": "Tarragona",
+      "target": "Cataluña",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_alicante",
+      "mode": "provincia",
+      "item": "Alicante",
+      "target": "Comunitat Valenciana",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_castellon",
+      "mode": "provincia",
+      "item": "Castellón",
+      "target": "Comunitat Valenciana",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_valencia",
+      "mode": "provincia",
+      "item": "Valencia",
+      "target": "Comunitat Valenciana",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_badajoz",
+      "mode": "provincia",
+      "item": "Badajoz",
+      "target": "Extremadura",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_caceres",
+      "mode": "provincia",
+      "item": "Cáceres",
+      "target": "Extremadura",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_a_coruna",
+      "mode": "provincia",
+      "item": "A Coruña",
+      "target": "Galicia",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_lugo",
+      "mode": "provincia",
+      "item": "Lugo",
+      "target": "Galicia",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_ourense",
+      "mode": "provincia",
+      "item": "Ourense",
+      "target": "Galicia",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_pontevedra",
+      "mode": "provincia",
+      "item": "Pontevedra",
+      "target": "Galicia",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_madrid",
+      "mode": "provincia",
+      "item": "Madrid",
+      "target": "Comunidad de Madrid",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_murcia",
+      "mode": "provincia",
+      "item": "Murcia",
+      "target": "Región de Murcia",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_navarra",
+      "mode": "provincia",
+      "item": "Navarra",
+      "target": "Comunidad Foral de Navarra",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_alava",
+      "mode": "provincia",
+      "item": "Álava",
+      "target": "País Vasco",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_guipuzcoa",
+      "mode": "provincia",
+      "item": "Guipúzcoa",
+      "target": "País Vasco",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_vizcaya",
+      "mode": "provincia",
+      "item": "Vizcaya",
+      "target": "País Vasco",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "prov_la_rioja",
+      "mode": "provincia",
+      "item": "La Rioja",
+      "target": "La Rioja",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}
