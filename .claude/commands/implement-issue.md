@@ -8,8 +8,16 @@ investiga el currículo LOMLOE, escribe datos, código y tests, verifica y abre 
 ```
 /implement-issue 3            # implementa la issue #3
 /implement-issue 3 5          # varias, una detrás de otra (una rama y una PR por issue)
-/implement-issue              # sin número: lista las issues abiertas con game-idea y pregunta cuál
+/implement-issue              # sin número: implementa TODAS las issues abiertas con game-idea
 ```
+
+Sin número se procesan todas las issues abiertas con la etiqueta `game-idea`, **sin preguntar**, una detrás de otra:
+primero las `engine:existing` (de menor a mayor número) y al final las `engine:new`. Se saltan las que ya tengan
+rama o PR abierta. Cada issue parte de `main` actualizado, tiene su propia rama y su propia PR (nunca se apilan ni
+se mezclan en una sola). Si una issue falla o queda bloqueada, comenta el motivo en ella, deja su rama sin PR si no
+pasa `npm test`, y **continúa con la siguiente**. Si varias PR tocan archivos compartidos (`js/data/rounds.js`,
+`css/styles.css`, `HARNESS.md`, `tests/helpers/player.js`), no las rebases entre sí: anótalo en el informe, porque
+los conflictos se resolverán al fusionar.
 
 ---
 
@@ -83,5 +91,5 @@ y su motivo en la issue antes de implementar; solo pregunta al usuario si no hay
 
 ## Informe final (máx. 120 palabras)
 
-Por issue: rama y PR, motor usado o creado, nº de elementos y reparto por curso, resultado de `npm test`/`smoke`,
+Una línea por issue (hechas, saltadas y fallidas, con el motivo): rama y PR, motor usado o creado, nº de elementos y reparto por curso, resultado de `npm test`/`smoke`,
 puntos del currículo no confirmados y decisiones que el usuario debería revisar.
