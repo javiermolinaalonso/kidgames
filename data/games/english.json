@@ -1,0 +1,1843 @@
+{
+  "version": "1.0",
+  "id": "english",
+  "colourOptions": [
+    {
+      "id": "red",
+      "label": "Red",
+      "es": "rojo",
+      "hex": "#FF5A5F"
+    },
+    {
+      "id": "blue",
+      "label": "Blue",
+      "es": "azul",
+      "hex": "#3D8BFF"
+    },
+    {
+      "id": "green",
+      "label": "Green",
+      "es": "verde",
+      "hex": "#18B99A"
+    },
+    {
+      "id": "yellow",
+      "label": "Yellow",
+      "es": "amarillo",
+      "hex": "#FFD23F"
+    },
+    {
+      "id": "orange",
+      "label": "Orange",
+      "es": "naranja",
+      "hex": "#FF8A3D"
+    },
+    {
+      "id": "purple",
+      "label": "Purple",
+      "es": "morado",
+      "hex": "#8E5BFF"
+    },
+    {
+      "id": "pink",
+      "label": "Pink",
+      "es": "rosa",
+      "hex": "#FF7FB0"
+    },
+    {
+      "id": "brown",
+      "label": "Brown",
+      "es": "marrón",
+      "hex": "#9B6B43"
+    },
+    {
+      "id": "black",
+      "label": "Black",
+      "es": "negro",
+      "hex": "#222222"
+    },
+    {
+      "id": "white",
+      "label": "White",
+      "es": "blanco",
+      "hex": "#FFFFFF"
+    },
+    {
+      "id": "grey",
+      "label": "Grey",
+      "es": "gris",
+      "hex": "#9AA0A6"
+    },
+    {
+      "id": "turquoise",
+      "label": "Turquoise",
+      "es": "turquesa",
+      "hex": "#2EC4C4"
+    },
+    {
+      "id": "gold",
+      "label": "Gold",
+      "es": "dorado",
+      "hex": "#D4A017"
+    },
+    {
+      "id": "silver",
+      "label": "Silver",
+      "es": "plateado",
+      "hex": "#C9CED6"
+    }
+  ],
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "colour": "red",
+      "es": "rojo",
+      "say": "Find the colour red.",
+      "explanation": "Red es rojo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "blue",
+      "es": "azul",
+      "say": "Find the colour blue.",
+      "explanation": "Blue es azul.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "green",
+      "es": "verde",
+      "say": "Find the colour green.",
+      "explanation": "Green es verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "yellow",
+      "es": "amarillo",
+      "say": "Find the colour yellow.",
+      "explanation": "Yellow es amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "orange",
+      "es": "naranja",
+      "say": "Find the colour orange.",
+      "explanation": "Orange es naranja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "purple",
+      "es": "morado",
+      "say": "Find the colour purple.",
+      "explanation": "Purple es morado.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "pink",
+      "es": "rosa",
+      "say": "Look for the colour pink.",
+      "explanation": "Pink es rosa.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "brown",
+      "es": "marrón",
+      "say": "Tap on brown.",
+      "explanation": "Brown es marrón.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "colour": "black",
+      "es": "negro",
+      "say": "Find the colour black.",
+      "explanation": "Black es negro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "colour": "white",
+      "es": "blanco",
+      "say": "Touch the colour white.",
+      "explanation": "White es blanco.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "colour": "grey",
+      "es": "gris",
+      "say": "Where is grey? Touch it.",
+      "explanation": "Grey es gris.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "colour": "turquoise",
+      "es": "turquesa",
+      "say": "Point to turquoise.",
+      "explanation": "Turquoise es turquesa.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "colour": "gold",
+      "es": "dorado",
+      "say": "Can you find gold?",
+      "explanation": "Gold es dorado.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "colour": "silver",
+      "es": "plateado",
+      "say": "Show me silver.",
+      "explanation": "Silver es plateado.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el plátano? Toca su nombre en inglés.",
+      "say": "What colour is the banana?",
+      "visual": "<span class=\"big-emoji\">{img:food/banana}</span>",
+      "options": [
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFD23F:Yellow}",
+          "aria": "Yellow",
+          "lang": "en",
+          "correct": true
+        }
+      ],
+      "explanation": "The banana is yellow: plátano es amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la fresa? Toca su nombre en inglés.",
+      "say": "What colour is the strawberry?",
+      "visual": "<span class=\"big-emoji\">{img:food/strawberry}</span>",
+      "options": [
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The strawberry is red: fresa es rojo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la manzana? Toca su nombre en inglés.",
+      "say": "What colour is the apple?",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The apple is red: manzana es rojo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el limón? Toca su nombre en inglés.",
+      "say": "What colour is the lemon?",
+      "visual": "<span class=\"big-emoji\">{img:food/lemon}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFD23F:Yellow}",
+          "aria": "Yellow",
+          "lang": "en",
+          "correct": true
+        }
+      ],
+      "explanation": "The lemon is yellow: limón es amarillo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el brócoli? Toca su nombre en inglés.",
+      "say": "What colour is the broccoli?",
+      "visual": "<span class=\"big-emoji\">{img:food/broccoli}</span>",
+      "options": [
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The broccoli is green: brócoli es verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color son los arándanos? Toca su nombre en inglés.",
+      "say": "What colour is the blueberries?",
+      "visual": "<span class=\"big-emoji\">{img:food/blueberries}</span>",
+      "options": [
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Blue}",
+          "aria": "Blue",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#9B6B43:Brown}",
+          "aria": "Brown",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The blueberries is blue: arándanos es azul.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la naranja? Toca su nombre en inglés.",
+      "say": "What colour is the orange?",
+      "visual": "<span class=\"big-emoji\">{img:food/orange}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The orange is orange: naranja es naranja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el sol? Toca su nombre en inglés.",
+      "say": "What colour is the sun?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "options": [
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFD23F:Yellow}",
+          "aria": "Yellow",
+          "lang": "en",
+          "correct": true
+        }
+      ],
+      "explanation": "The sun is yellow: sol es amarillo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es una hoja? Toca su nombre en inglés.",
+      "say": "What colour is the leaf?",
+      "visual": "<span class=\"big-emoji\">{img:nature/leaf}</span>",
+      "options": [
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The leaf is green: hoja es verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el corazón? Toca su nombre en inglés.",
+      "say": "What colour is the heart?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/heart}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The heart is red: corazón es rojo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el queso? Toca su nombre en inglés.",
+      "say": "What colour is the cheese?",
+      "visual": "<span class=\"big-emoji\">{img:food/cheese}</span>",
+      "options": [
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9B6B43:Brown}",
+          "aria": "Brown",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFD23F:Yellow}",
+          "aria": "Yellow",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The cheese is yellow: queso es amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la leche? Toca su nombre en inglés.",
+      "say": "What colour is the milk?",
+      "visual": "<span class=\"big-emoji\">{img:food/milk}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#D4A017:Gold}",
+          "aria": "Gold",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The milk is white: leche es blanco.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el flamenco? Toca su nombre en inglés.",
+      "say": "What colour is the flamingo?",
+      "visual": "<span class=\"big-emoji\">{img:nature/flamingo}</span>",
+      "options": [
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en",
+          "correct": true
+        }
+      ],
+      "explanation": "The flamingo is pink: flamenco es rosa.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el chocolate? Toca su nombre en inglés.",
+      "say": "What colour is the chocolate?",
+      "visual": "<span class=\"big-emoji\">{img:food/chocolate}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9B6B43:Brown}",
+          "aria": "Brown",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The chocolate is brown: chocolate es marrón.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la zanahoria? Toca su nombre en inglés.",
+      "say": "What colour is the carrot?",
+      "visual": "<span class=\"big-emoji\">{img:food/carrot}</span>",
+      "options": [
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Blue}",
+          "aria": "Blue",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The carrot is orange: zanahoria es naranja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el tomate? Toca su nombre en inglés.",
+      "say": "What colour is the tomato?",
+      "visual": "<span class=\"big-emoji\">{img:food/tomato}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The tomato is red: tomate es rojo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color son las uvas? Toca su nombre en inglés.",
+      "say": "What colour is the grapes?",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span>",
+      "options": [
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The grapes is purple: uvas es morado.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el cerdo? Toca su nombre en inglés.",
+      "say": "What colour is the pig?",
+      "visual": "<span class=\"big-emoji\">{img:animals/cerdo}</span>",
+      "options": [
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Blue}",
+          "aria": "Blue",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The pig is pink: cerdo es rosa.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la rana? Toca su nombre en inglés.",
+      "say": "What colour is the frog?",
+      "visual": "<span class=\"big-emoji\">{img:animals/rana}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The frog is green: rana es verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el elefante? Toca su nombre en inglés.",
+      "say": "What colour is the elephant?",
+      "visual": "<span class=\"big-emoji\">{img:animals/elefante}</span>",
+      "options": [
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The elephant is grey: elefante es gris.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el ratón? Toca su nombre en inglés.",
+      "say": "What colour is the mouse?",
+      "visual": "<span class=\"big-emoji\">{img:animals/raton}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The mouse is grey: ratón es gris.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es una nube? Toca su nombre en inglés.",
+      "say": "What colour is the cloud?",
+      "visual": "<span class=\"big-emoji\">{img:nature/cloud}</span>",
+      "options": [
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#D4A017:Gold}",
+          "aria": "Gold",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en",
+          "correct": true
+        }
+      ],
+      "explanation": "The cloud is white: nube es blanco.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el oso polar? Toca su nombre en inglés.",
+      "say": "What colour is the polar bear?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oso_polar}</span>",
+      "options": [
+        {
+          "html": "{swatch:#8E5BFF:Purple}",
+          "aria": "Purple",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#222222:Black}",
+          "aria": "Black",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Blue}",
+          "aria": "Blue",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The polar bear is white: oso polar es blanco.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la calabaza? Toca su nombre en inglés.",
+      "say": "What colour is the pumpkin?",
+      "visual": "<span class=\"big-emoji\">{img:food/pumpkin}</span>",
+      "options": [
+        {
+          "html": "{swatch:#18B99A:Green}",
+          "aria": "Green",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The pumpkin is orange: calabaza es naranja.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color son las cerezas? Toca su nombre en inglés.",
+      "say": "What colour is the cherries?",
+      "visual": "<span class=\"big-emoji\">{img:food/cherries}</span>",
+      "options": [
+        {
+          "html": "{swatch:#2EC4C4:Turquoise}",
+          "aria": "Turquoise",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The cherries is red: cerezas es rojo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la mariquita? Toca su nombre en inglés.",
+      "say": "What colour is the ladybird?",
+      "visual": "<span class=\"big-emoji\">{img:animals/mariquita}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#D4A017:Gold}",
+          "aria": "Gold",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9B6B43:Brown}",
+          "aria": "Brown",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The ladybird is red: mariquita es rojo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es la medalla de oro? Toca su nombre en inglés.",
+      "say": "What colour is the medal?",
+      "visual": "<span class=\"big-emoji\">{img:objects/gold_medal}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#D4A017:Gold}",
+          "aria": "Gold",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Pink}",
+          "aria": "Pink",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFFFFF:White}",
+          "aria": "White",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The medal is gold: medalla de oro es dorado.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es una moneda de oro? Toca su nombre en inglés.",
+      "say": "What colour is the coin?",
+      "visual": "<span class=\"big-emoji\">{img:objects/coin}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF5A5F:Red}",
+          "aria": "Red",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Blue}",
+          "aria": "Blue",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Grey}",
+          "aria": "Grey",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#D4A017:Gold}",
+          "aria": "Gold",
+          "lang": "en",
+          "correct": true
+        }
+      ],
+      "explanation": "The coin is gold: moneda es dorado.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el girasol? Toca su nombre en inglés.",
+      "say": "What colour is the sunflower?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sunflower}</span>",
+      "options": [
+        {
+          "html": "{swatch:#FF8A3D:Orange}",
+          "aria": "Orange",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#C9CED6:Silver}",
+          "aria": "Silver",
+          "lang": "en"
+        },
+        {
+          "html": "{swatch:#FFD23F:Yellow}",
+          "aria": "Yellow",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#3D8BFF:Blue}",
+          "aria": "Blue",
+          "lang": "en"
+        }
+      ],
+      "explanation": "The sunflower is yellow: girasol es amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «red»?",
+      "say": "Red. What colour is it in Spanish? ¿Qué significa red?",
+      "options": [
+        {
+          "label": "Negro"
+        },
+        {
+          "label": "Rojo",
+          "correct": true
+        },
+        {
+          "label": "Gris"
+        },
+        {
+          "label": "Dorado"
+        }
+      ],
+      "explanation": "Red significa rojo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «rojo» en inglés?",
+      "say": "How do you say rojo in English?",
+      "visual": "{swatch:#FF5A5F:Rojo}",
+      "options": [
+        {
+          "label": "Pink"
+        },
+        {
+          "label": "Orange"
+        },
+        {
+          "label": "Red",
+          "correct": true
+        },
+        {
+          "label": "Grey"
+        }
+      ],
+      "explanation": "Rojo se dice red en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «blue»?",
+      "say": "Blue. What colour is it in Spanish? ¿Qué significa blue?",
+      "options": [
+        {
+          "label": "Azul",
+          "correct": true
+        },
+        {
+          "label": "Blanco"
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "Blue significa azul.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «azul» en inglés?",
+      "say": "How do you say azul in English?",
+      "visual": "{swatch:#3D8BFF:Azul}",
+      "options": [
+        {
+          "label": "Turquoise"
+        },
+        {
+          "label": "Black"
+        },
+        {
+          "label": "Pink"
+        },
+        {
+          "label": "Blue",
+          "correct": true
+        }
+      ],
+      "explanation": "Azul se dice blue en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «green»?",
+      "say": "Green. What colour is it in Spanish? ¿Qué significa green?",
+      "options": [
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Verde",
+          "correct": true
+        },
+        {
+          "label": "Negro"
+        },
+        {
+          "label": "Marrón"
+        }
+      ],
+      "explanation": "Green significa verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «verde» en inglés?",
+      "say": "How do you say verde in English?",
+      "visual": "{swatch:#18B99A:Verde}",
+      "options": [
+        {
+          "label": "Yellow"
+        },
+        {
+          "label": "Orange"
+        },
+        {
+          "label": "Green",
+          "correct": true
+        },
+        {
+          "label": "Turquoise"
+        }
+      ],
+      "explanation": "Verde se dice green en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «yellow»?",
+      "say": "Yellow. What colour is it in Spanish? ¿Qué significa yellow?",
+      "options": [
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Plateado"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Amarillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Yellow significa amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «amarillo» en inglés?",
+      "say": "How do you say amarillo in English?",
+      "visual": "{swatch:#FFD23F:Amarillo}",
+      "options": [
+        {
+          "label": "Yellow",
+          "correct": true
+        },
+        {
+          "label": "Pink"
+        },
+        {
+          "label": "White"
+        },
+        {
+          "label": "Grey"
+        }
+      ],
+      "explanation": "Amarillo se dice yellow en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «orange»?",
+      "say": "Orange. What colour is it in Spanish? ¿Qué significa orange?",
+      "options": [
+        {
+          "label": "Dorado"
+        },
+        {
+          "label": "Naranja",
+          "correct": true
+        },
+        {
+          "label": "Gris"
+        },
+        {
+          "label": "Plateado"
+        }
+      ],
+      "explanation": "Orange significa naranja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «naranja» en inglés?",
+      "say": "How do you say naranja in English?",
+      "visual": "{swatch:#FF8A3D:Naranja}",
+      "options": [
+        {
+          "label": "Black"
+        },
+        {
+          "label": "Turquoise"
+        },
+        {
+          "label": "Brown"
+        },
+        {
+          "label": "Orange",
+          "correct": true
+        }
+      ],
+      "explanation": "Naranja se dice orange en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «purple»?",
+      "say": "Purple. What colour is it in Spanish? ¿Qué significa purple?",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Morado",
+          "correct": true
+        },
+        {
+          "label": "Dorado"
+        },
+        {
+          "label": "Rosa"
+        }
+      ],
+      "explanation": "Purple significa morado.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «morado» en inglés?",
+      "say": "How do you say morado in English?",
+      "visual": "{swatch:#8E5BFF:Morado}",
+      "options": [
+        {
+          "label": "Purple",
+          "correct": true
+        },
+        {
+          "label": "Silver"
+        },
+        {
+          "label": "Brown"
+        },
+        {
+          "label": "Green"
+        }
+      ],
+      "explanation": "Morado se dice purple en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «pink»?",
+      "say": "Pink. What colour is it in Spanish? ¿Qué significa pink?",
+      "options": [
+        {
+          "label": "Rosa",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Dorado"
+        }
+      ],
+      "explanation": "Pink significa rosa.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «rosa» en inglés?",
+      "say": "How do you say rosa in English?",
+      "visual": "{swatch:#FF7FB0:Rosa}",
+      "options": [
+        {
+          "label": "Pink",
+          "correct": true
+        },
+        {
+          "label": "Purple"
+        },
+        {
+          "label": "Gold"
+        },
+        {
+          "label": "White"
+        }
+      ],
+      "explanation": "Rosa se dice pink en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «brown»?",
+      "say": "Brown. What colour is it in Spanish? ¿Qué significa brown?",
+      "options": [
+        {
+          "label": "Marrón",
+          "correct": true
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Plateado"
+        }
+      ],
+      "explanation": "Brown significa marrón.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «marrón» en inglés?",
+      "say": "How do you say marrón in English?",
+      "visual": "{swatch:#9B6B43:Marrón}",
+      "options": [
+        {
+          "label": "Silver"
+        },
+        {
+          "label": "White"
+        },
+        {
+          "label": "Black"
+        },
+        {
+          "label": "Brown",
+          "correct": true
+        }
+      ],
+      "explanation": "Marrón se dice brown en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «black»?",
+      "say": "Black. What colour is it in Spanish? ¿Qué significa black?",
+      "options": [
+        {
+          "label": "Dorado"
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Plateado"
+        },
+        {
+          "label": "Negro",
+          "correct": true
+        }
+      ],
+      "explanation": "Black significa negro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «negro» en inglés?",
+      "say": "How do you say negro in English?",
+      "visual": "{swatch:#222222:Negro}",
+      "options": [
+        {
+          "label": "Black",
+          "correct": true
+        },
+        {
+          "label": "Turquoise"
+        },
+        {
+          "label": "Silver"
+        },
+        {
+          "label": "Red"
+        }
+      ],
+      "explanation": "Negro se dice black en inglés.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «white»?",
+      "say": "White. What colour is it in Spanish? ¿Qué significa white?",
+      "options": [
+        {
+          "label": "Gris"
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Blanco",
+          "correct": true
+        }
+      ],
+      "explanation": "White significa blanco.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «blanco» en inglés?",
+      "say": "How do you say blanco in English?",
+      "visual": "{swatch:#FFFFFF:Blanco}",
+      "options": [
+        {
+          "label": "Black"
+        },
+        {
+          "label": "Turquoise"
+        },
+        {
+          "label": "White",
+          "correct": true
+        },
+        {
+          "label": "Red"
+        }
+      ],
+      "explanation": "Blanco se dice white en inglés.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «grey»?",
+      "say": "Grey. What colour is it in Spanish? ¿Qué significa grey?",
+      "options": [
+        {
+          "label": "Gris",
+          "correct": true
+        },
+        {
+          "label": "Turquesa"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Naranja"
+        }
+      ],
+      "explanation": "Grey significa gris.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «gris» en inglés?",
+      "say": "How do you say gris in English?",
+      "visual": "{swatch:#9AA0A6:Gris}",
+      "options": [
+        {
+          "label": "Grey",
+          "correct": true
+        },
+        {
+          "label": "Pink"
+        },
+        {
+          "label": "Orange"
+        },
+        {
+          "label": "Red"
+        }
+      ],
+      "explanation": "Gris se dice grey en inglés.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «turquoise»?",
+      "say": "Turquoise. What colour is it in Spanish? ¿Qué significa turquoise?",
+      "options": [
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Turquesa",
+          "correct": true
+        },
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Rojo"
+        }
+      ],
+      "explanation": "Turquoise significa turquesa.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «turquesa» en inglés?",
+      "say": "How do you say turquesa in English?",
+      "visual": "{swatch:#2EC4C4:Turquesa}",
+      "options": [
+        {
+          "label": "Silver"
+        },
+        {
+          "label": "Turquoise",
+          "correct": true
+        },
+        {
+          "label": "Black"
+        },
+        {
+          "label": "Pink"
+        }
+      ],
+      "explanation": "Turquesa se dice turquoise en inglés.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «gold»?",
+      "say": "Gold. What colour is it in Spanish? ¿Qué significa gold?",
+      "options": [
+        {
+          "label": "Turquesa"
+        },
+        {
+          "label": "Blanco"
+        },
+        {
+          "label": "Dorado",
+          "correct": true
+        },
+        {
+          "label": "Verde"
+        }
+      ],
+      "explanation": "Gold significa dorado.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «dorado» en inglés?",
+      "say": "How do you say dorado in English?",
+      "visual": "{swatch:#D4A017:Dorado}",
+      "options": [
+        {
+          "label": "Turquoise"
+        },
+        {
+          "label": "Purple"
+        },
+        {
+          "label": "Gold",
+          "correct": true
+        },
+        {
+          "label": "Blue"
+        }
+      ],
+      "explanation": "Dorado se dice gold en inglés.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «silver»?",
+      "say": "Silver. What colour is it in Spanish? ¿Qué significa silver?",
+      "options": [
+        {
+          "label": "Blanco"
+        },
+        {
+          "label": "Plateado",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "Silver significa plateado.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice «plateado» en inglés?",
+      "say": "How do you say plateado in English?",
+      "visual": "{swatch:#C9CED6:Plateado}",
+      "options": [
+        {
+          "label": "Gold"
+        },
+        {
+          "label": "Silver",
+          "correct": true
+        },
+        {
+          "label": "White"
+        },
+        {
+          "label": "Purple"
+        }
+      ],
+      "explanation": "Plateado se dice silver en inglés.",
+      "courses": [
+        "p2"
+      ]
+    }
+  ]
+}

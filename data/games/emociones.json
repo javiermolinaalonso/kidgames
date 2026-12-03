@@ -1,0 +1,1353 @@
+{
+  "version": "1.0",
+  "id": "emociones",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "Mira esta cara. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Feliz",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Asustado"
+        }
+      ],
+      "explanation": "Esta cara sonríe porque está feliz y contenta.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/happy}</span>"
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "Mira esta cara. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Triste",
+          "correct": true
+        },
+        {
+          "label": "Feliz"
+        },
+        {
+          "label": "Sorprendido"
+        },
+        {
+          "label": "Enfadado"
+        }
+      ],
+      "explanation": "Esta cara tiene lágrimas porque está triste. Está bien llorar a veces.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>"
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "Mira esta cara. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Enfadado",
+          "correct": true
+        },
+        {
+          "label": "Feliz"
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Tranquilo"
+        }
+      ],
+      "explanation": "Esta cara está enfadada. Cuando nos enfadamos, podemos respirar hondo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/angry}</span>"
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "Mira esta cara. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Asustado",
+          "correct": true
+        },
+        {
+          "label": "Feliz"
+        },
+        {
+          "label": "Aburrido"
+        },
+        {
+          "label": "Enfadado"
+        }
+      ],
+      "explanation": "Esta cara tiene miedo. Pedir ayuda a un adulto nos hace sentir mejor.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/fearful}</span>"
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "Mira esta cara. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Sorprendido",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Dormido"
+        }
+      ],
+      "explanation": "Esta cara está sorprendida por algo inesperado.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/surprised}</span>"
+    },
+    {
+      "prompt": "Un niño pierde su juguete favorito. ¿Cómo se siente?",
+      "say": "Un niño ha perdido su juguete favorito. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Triste",
+          "correct": true
+        },
+        {
+          "label": "Feliz"
+        },
+        {
+          "label": "Sorprendido"
+        },
+        {
+          "label": "Tranquilo"
+        }
+      ],
+      "explanation": "Perder algo que nos gusta nos pone tristes. Podemos buscar ayuda."
+    },
+    {
+      "prompt": "Busca la cara contenta.",
+      "say": "Busca la cara contenta.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/happy}</span><span class=\"opt-label\">Contento</span>",
+          "aria": "Contento",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sad}</span><span class=\"opt-label\">Triste</span>",
+          "aria": "Triste"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/angry}</span><span class=\"opt-label\">Enfadado</span>",
+          "aria": "Enfadado"
+        }
+      ],
+      "explanation": "La cara contenta sonríe.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara triste.",
+      "say": "Busca la cara triste.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sad}</span><span class=\"opt-label\">Triste</span>",
+          "aria": "Triste",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/happy}</span><span class=\"opt-label\">Contento</span>",
+          "aria": "Contento"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/laugh}</span><span class=\"opt-label\">Riéndose</span>",
+          "aria": "Riéndose"
+        }
+      ],
+      "explanation": "La cara triste tiene la boca hacia abajo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara enfadada.",
+      "say": "Busca la cara enfadada.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/angry}</span><span class=\"opt-label\">Enfadado</span>",
+          "aria": "Enfadado",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/happy}</span><span class=\"opt-label\">Contento</span>",
+          "aria": "Contento"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/calm}</span><span class=\"opt-label\">Tranquilo</span>",
+          "aria": "Tranquilo"
+        }
+      ],
+      "explanation": "La cara enfadada tiene el ceño fruncido.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara asustada.",
+      "say": "Busca la cara asustada.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/fearful}</span><span class=\"opt-label\">Asustado</span>",
+          "aria": "Asustado",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/happy}</span><span class=\"opt-label\">Contento</span>",
+          "aria": "Contento"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/laugh}</span><span class=\"opt-label\">Riéndose</span>",
+          "aria": "Riéndose"
+        }
+      ],
+      "explanation": "La cara asustada tiene miedo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara sorprendida.",
+      "say": "Busca la cara sorprendida.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/surprised}</span><span class=\"opt-label\">Sorprendido</span>",
+          "aria": "Sorprendido",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sad}</span><span class=\"opt-label\">Triste</span>",
+          "aria": "Triste"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sleepy}</span><span class=\"opt-label\">Cansado</span>",
+          "aria": "Cansado"
+        }
+      ],
+      "explanation": "La cara sorprendida abre mucho la boca.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara que llora.",
+      "say": "Busca la cara que llora.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/crying}</span><span class=\"opt-label\">Llorando</span>",
+          "aria": "Llorando",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/laugh}</span><span class=\"opt-label\">Riéndose</span>",
+          "aria": "Riéndose"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/happy}</span><span class=\"opt-label\">Contento</span>",
+          "aria": "Contento"
+        }
+      ],
+      "explanation": "La cara que llora tiene lágrimas.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara que se ríe mucho.",
+      "say": "Busca la cara que se ríe mucho.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/laugh}</span><span class=\"opt-label\">Riéndose</span>",
+          "aria": "Riéndose",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sad}</span><span class=\"opt-label\">Triste</span>",
+          "aria": "Triste"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/angry}</span><span class=\"opt-label\">Enfadado</span>",
+          "aria": "Enfadado"
+        }
+      ],
+      "explanation": "Cuando algo nos hace gracia, nos reímos.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Busca la cara cansada.",
+      "say": "Busca la cara cansada.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sleepy}</span><span class=\"opt-label\">Cansado</span>",
+          "aria": "Cansado",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/surprised}</span><span class=\"opt-label\">Sorprendido</span>",
+          "aria": "Sorprendido"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/laugh}</span><span class=\"opt-label\">Riéndose</span>",
+          "aria": "Riéndose"
+        }
+      ],
+      "explanation": "Cuando estamos cansados, bostezamos.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hace esta cara?",
+      "say": "¿Qué hace esta cara?",
+      "options": [
+        {
+          "label": "Reírse",
+          "correct": true
+        },
+        {
+          "label": "Llorar"
+        },
+        {
+          "label": "Dormir"
+        }
+      ],
+      "explanation": "Se ríe porque algo le hace mucha gracia.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/laugh}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hace esta cara?",
+      "say": "¿Qué hace esta cara?",
+      "options": [
+        {
+          "label": "Llorar",
+          "correct": true
+        },
+        {
+          "label": "Reír"
+        },
+        {
+          "label": "Dormir"
+        }
+      ],
+      "explanation": "Llora porque está triste o le duele algo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo está esta cara?",
+      "say": "¿Cómo está esta cara?",
+      "options": [
+        {
+          "label": "Con sueño",
+          "correct": true
+        },
+        {
+          "label": "Enfadada"
+        },
+        {
+          "label": "Sorprendida"
+        }
+      ],
+      "explanation": "Bosteza porque tiene sueño.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sleepy}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo está esta cara?",
+      "say": "¿Cómo está esta cara?",
+      "options": [
+        {
+          "label": "Con sueño",
+          "correct": true
+        },
+        {
+          "label": "Contenta"
+        },
+        {
+          "label": "Asustada"
+        }
+      ],
+      "explanation": "Duerme porque tiene sueño.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sleeping}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo está esta cara cuando come algo rico?",
+      "say": "¿Cómo está esta cara cuando come algo rico?",
+      "options": [
+        {
+          "label": "Contenta",
+          "correct": true
+        },
+        {
+          "label": "Enfadada"
+        },
+        {
+          "label": "Triste"
+        }
+      ],
+      "explanation": "Si algo está rico, nos ponemos contentos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/yum}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo está esta cara?",
+      "say": "¿Cómo está esta cara?",
+      "options": [
+        {
+          "label": "Con cariño",
+          "correct": true
+        },
+        {
+          "label": "Enfadada"
+        },
+        {
+          "label": "Asustada"
+        }
+      ],
+      "explanation": "Los corazones muestran cariño.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/love}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "¿Cómo se siente esta cara?",
+      "options": [
+        {
+          "label": "Malito",
+          "correct": true
+        },
+        {
+          "label": "Contento"
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Sorprendido"
+        }
+      ],
+      "explanation": "Con fiebre o dolor de tripa nos sentimos mal.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sick}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "¿Cómo se siente esta cara?",
+      "options": [
+        {
+          "label": "Tranquilo",
+          "correct": true
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Asustado"
+        },
+        {
+          "label": "Triste"
+        }
+      ],
+      "explanation": "Tranquilo es estar calmado y en paz.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/calm}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "¿Cómo se siente esta cara?",
+      "options": [
+        {
+          "label": "Con vergüenza",
+          "correct": true
+        },
+        {
+          "label": "Muy contento"
+        },
+        {
+          "label": "Dormido"
+        },
+        {
+          "label": "Enfadado"
+        }
+      ],
+      "explanation": "Con vergüenza nos ponemos rojos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/shy}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hace esta cara?",
+      "say": "¿Qué hace esta cara?",
+      "options": [
+        {
+          "label": "Pensar",
+          "correct": true
+        },
+        {
+          "label": "Dormir"
+        },
+        {
+          "label": "Llorar"
+        },
+        {
+          "label": "Reírse"
+        }
+      ],
+      "explanation": "Pensamos con el cerebro cuando algo es difícil.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/thinking}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "¿Cómo se siente esta cara?",
+      "options": [
+        {
+          "label": "Con mucho miedo",
+          "correct": true
+        },
+        {
+          "label": "Contento"
+        },
+        {
+          "label": "Tranquilo"
+        },
+        {
+          "label": "Con sueño"
+        }
+      ],
+      "explanation": "Gritar con las manos en la cara es señal de miedo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/scream}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se siente esta cara?",
+      "say": "¿Cómo se siente esta cara?",
+      "options": [
+        {
+          "label": "Nervioso",
+          "correct": true
+        },
+        {
+          "label": "Tranquilo"
+        },
+        {
+          "label": "Con sueño"
+        },
+        {
+          "label": "Muy contento"
+        }
+      ],
+      "explanation": "Los dientes apretados son señal de nervios.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/grimace}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué le damos a un amigo que está triste?",
+      "say": "¿Qué le damos a un amigo que está triste?",
+      "options": [
+        {
+          "label": "Un abrazo",
+          "correct": true
+        },
+        {
+          "label": "Un grito"
+        },
+        {
+          "label": "Un empujón"
+        }
+      ],
+      "explanation": "Un abrazo consuela a quien está triste.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/hug}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Es tu cumpleaños y hay tarta. ¿Cómo te sientes?",
+      "say": "Es tu cumpleaños y hay tarta. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Contento",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Enfadado"
+        }
+      ],
+      "explanation": "Los cumpleaños nos alegran.",
+      "visual": "<span class=\"big-emoji\">{img:food/cake}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Se rompe tu juguete favorito. ¿Cómo te sientes?",
+      "say": "Se rompe tu juguete favorito. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Triste",
+          "correct": true
+        },
+        {
+          "label": "Contento"
+        },
+        {
+          "label": "Con sueño"
+        }
+      ],
+      "explanation": "Si se rompe algo que queremos, nos ponemos tristes.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Un niño te quita tu pelota sin pedirla. ¿Cómo te sientes?",
+      "say": "Un niño te quita tu pelota sin pedirla. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Enfadado",
+          "correct": true
+        },
+        {
+          "label": "Contento"
+        },
+        {
+          "label": "Tranquilo"
+        }
+      ],
+      "explanation": "Que nos quiten algo sin pedirlo nos enfada.",
+      "visual": "<span class=\"big-emoji\">{img:objects/soccer_ball}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Oyes un trueno muy fuerte. ¿Cómo te sientes?",
+      "say": "Oyes un trueno muy fuerte. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Asustado",
+          "correct": true
+        },
+        {
+          "label": "Aburrido"
+        },
+        {
+          "label": "Contento"
+        }
+      ],
+      "explanation": "Los ruidos fuertes dan miedo.",
+      "visual": "<span class=\"big-emoji\">{img:nature/cloud}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Abres un regalo y es lo que querías. ¿Cómo te sientes?",
+      "say": "Abres un regalo y es lo que querías. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Contento",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Enfadado"
+        }
+      ],
+      "explanation": "Recibir lo que deseamos alegra.",
+      "visual": "<span class=\"big-emoji\">{img:objects/gift}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Mamá te da un beso antes de dormir. ¿Cómo te sientes?",
+      "say": "Mamá te da un beso antes de dormir. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Querido",
+          "correct": true
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Asustado"
+        }
+      ],
+      "explanation": "Los besos y abrazos nos hacen sentir queridos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/heart}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tu amigo te invita a jugar. ¿Cómo te sientes?",
+      "say": "Tu amigo te invita a jugar. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Contento",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Asustado"
+        }
+      ],
+      "explanation": "Jugar con amigos nos alegra.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tienes una pesadilla con un monstruo. ¿Cómo te sientes?",
+      "say": "Tienes una pesadilla con un monstruo. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Asustado",
+          "correct": true
+        },
+        {
+          "label": "Contento"
+        },
+        {
+          "label": "Aburrido"
+        }
+      ],
+      "explanation": "Las pesadillas dan miedo, pero no son de verdad.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/fearful}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tu amigo está solo y triste. ¿Qué haces?",
+      "say": "Tu amigo está solo y triste. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Jugar con él",
+          "correct": true
+        },
+        {
+          "label": "Reírme de él"
+        },
+        {
+          "label": "Irme"
+        }
+      ],
+      "explanation": "Acompañar a un amigo triste le ayuda.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sad}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Estás muy enfadado. ¿Qué puedes hacer para calmarte?",
+      "say": "Estás muy enfadado. ¿Qué puedes hacer para calmarte?",
+      "options": [
+        {
+          "label": "Respirar hondo",
+          "correct": true
+        },
+        {
+          "label": "Pegar a alguien"
+        },
+        {
+          "label": "Romper un juguete"
+        }
+      ],
+      "explanation": "Respirar despacio nos ayuda a calmarnos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/angry}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Un niño se cae y llora. ¿Cómo se siente?",
+      "say": "Un niño se cae y llora. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Con dolor y triste",
+          "correct": true
+        },
+        {
+          "label": "Muy contento"
+        },
+        {
+          "label": "Con ganas de bailar"
+        }
+      ],
+      "explanation": "Cuando nos caemos nos duele y lloramos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay una sorpresa detrás de la puerta. ¿Cómo te sientes?",
+      "say": "Hay una sorpresa detrás de la puerta. ¿Cómo te sientes?",
+      "options": [
+        {
+          "label": "Sorprendido",
+          "correct": true
+        },
+        {
+          "label": "Aburrido"
+        },
+        {
+          "label": "Dormido"
+        }
+      ],
+      "explanation": "Lo que no esperamos nos sorprende.",
+      "visual": "<span class=\"big-emoji\">{img:objects/door}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tienes que hablar delante de la clase. ¿Cómo te puedes sentir?",
+      "say": "Tienes que hablar delante de la clase. ¿Cómo te puedes sentir?",
+      "options": [
+        {
+          "label": "Nervioso",
+          "correct": true
+        },
+        {
+          "label": "Dormido"
+        },
+        {
+          "label": "Enfadado con la silla"
+        }
+      ],
+      "explanation": "Es normal sentir nervios ante algo nuevo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tu amigo gana el juego y tú pierdes. ¿Qué puedes hacer?",
+      "say": "Tu amigo gana el juego y tú pierdes. ¿Qué puedes hacer?",
+      "options": [
+        {
+          "label": "Felicitarle",
+          "correct": true
+        },
+        {
+          "label": "Romper el juego"
+        },
+        {
+          "label": "Gritarle"
+        }
+      ],
+      "explanation": "Perder también forma parte del juego: felicitamos al que gana.",
+      "visual": "<span class=\"big-emoji\">{img:objects/puzzle}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Has dicho algo feo a tu amigo. ¿Cómo te sientes después?",
+      "say": "Has dicho algo feo a tu amigo. ¿Cómo te sientes después?",
+      "options": [
+        {
+          "label": "Mal por lo que dije",
+          "correct": true
+        },
+        {
+          "label": "Muy orgulloso"
+        },
+        {
+          "label": "Con ganas de reír"
+        }
+      ],
+      "explanation": "Cuando hacemos daño nos sentimos mal y podemos pedir perdón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Estás enfadado con tu hermano. ¿Qué es mejor?",
+      "say": "Estás enfadado con tu hermano. ¿Qué es mejor?",
+      "options": [
+        {
+          "label": "Decirle con palabras que estoy enfadado",
+          "correct": true
+        },
+        {
+          "label": "Gritarle"
+        },
+        {
+          "label": "Pegarle"
+        }
+      ],
+      "explanation": "Hablar con calma resuelve mejor los enfados.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Nos sentimos solos. ¿Qué podemos hacer?",
+      "say": "Nos sentimos solos. ¿Qué podemos hacer?",
+      "options": [
+        {
+          "label": "Pedir jugar a otros niños",
+          "correct": true
+        },
+        {
+          "label": "Esconder los juguetes"
+        },
+        {
+          "label": "Romper un dibujo"
+        }
+      ],
+      "explanation": "Pedir jugar ayuda a hacer amigos.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tienes miedo a la oscuridad. ¿Qué puedes hacer?",
+      "say": "Tienes miedo a la oscuridad. ¿Qué puedes hacer?",
+      "options": [
+        {
+          "label": "Decírselo a un adulto",
+          "correct": true
+        },
+        {
+          "label": "Quedarme callado"
+        },
+        {
+          "label": "Gritar sin decir nada"
+        }
+      ],
+      "explanation": "Contar lo que sentimos ayuda a que nos protejan.",
+      "visual": "<span class=\"big-emoji\">{img:objects/flashlight}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tu amigo ha dibujado muy bien y está contento. ¿Qué haces?",
+      "say": "Tu amigo ha dibujado muy bien y está contento. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le digo que me gusta",
+          "correct": true
+        },
+        {
+          "label": "Le digo que es feo"
+        },
+        {
+          "label": "No le miro"
+        }
+      ],
+      "explanation": "Alegrarnos por los demás nos hace buenos amigos.",
+      "visual": "<span class=\"big-emoji\">{img:objects/crayon}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas emociones es agradable?",
+      "say": "¿Cuál de estas emociones es agradable?",
+      "options": [
+        {
+          "label": "Alegría",
+          "correct": true
+        },
+        {
+          "label": "Miedo"
+        },
+        {
+          "label": "Enfado"
+        }
+      ],
+      "explanation": "La alegría es una emoción agradable.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué emoción sentimos cuando nos asustamos?",
+      "say": "¿Qué emoción sentimos cuando nos asustamos?",
+      "options": [
+        {
+          "label": "Miedo",
+          "correct": true
+        },
+        {
+          "label": "Alegría"
+        },
+        {
+          "label": "Sueño"
+        }
+      ],
+      "explanation": "El miedo aparece cuando algo nos asusta.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/fearful}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué emoción sentimos cuando perdemos algo que queremos?",
+      "say": "¿Qué emoción sentimos cuando perdemos algo que queremos?",
+      "options": [
+        {
+          "label": "Tristeza",
+          "correct": true
+        },
+        {
+          "label": "Alegría"
+        },
+        {
+          "label": "Sorpresa"
+        }
+      ],
+      "explanation": "La tristeza aparece al perder algo importante.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El perro duerme tranquilo en su cesta. ¿Cómo está?",
+      "say": "El perro duerme tranquilo en su cesta. ¿Cómo está?",
+      "options": [
+        {
+          "label": "Tranquilo",
+          "correct": true
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Asustado"
+        }
+      ],
+      "explanation": "Dormir tranquilo es estar en calma.",
+      "visual": "<span class=\"big-emoji\">{img:nature/dog}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño se ríe y salta. ¿Cómo está?",
+      "say": "El niño se ríe y salta. ¿Cómo está?",
+      "options": [
+        {
+          "label": "Muy contento",
+          "correct": true
+        },
+        {
+          "label": "Muy triste"
+        },
+        {
+          "label": "Enfadado"
+        }
+      ],
+      "explanation": "Reír y saltar es de estar contento.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/laugh}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña llora porque se ha perdido en el parque. ¿Cómo está?",
+      "say": "La niña llora porque se ha perdido en el parque. ¿Cómo está?",
+      "options": [
+        {
+          "label": "Asustada",
+          "correct": true
+        },
+        {
+          "label": "Contenta"
+        },
+        {
+          "label": "Aburrida"
+        }
+      ],
+      "explanation": "Perderse da miedo; hay que pedir ayuda a un adulto.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/worried}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño tiene mala cara y le duele la tripa. ¿Cómo está?",
+      "say": "El niño tiene mala cara y le duele la tripa. ¿Cómo está?",
+      "options": [
+        {
+          "label": "Malito",
+          "correct": true
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Muy contento"
+        }
+      ],
+      "explanation": "Cuando estamos enfermos nos sentimos mal.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Cuando alguien nos ayuda, ¿qué decimos?",
+      "say": "Cuando alguien nos ayuda, ¿qué decimos?",
+      "options": [
+        {
+          "label": "Gracias",
+          "correct": true
+        },
+        {
+          "label": "Adiós"
+        },
+        {
+          "label": "Hasta luego"
+        }
+      ],
+      "explanation": "Damos las gracias para mostrar que estamos agradecidos.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Si hacemos daño sin querer, ¿qué decimos?",
+      "say": "Si hacemos daño sin querer, ¿qué decimos?",
+      "options": [
+        {
+          "label": "Perdón",
+          "correct": true
+        },
+        {
+          "label": "Hola"
+        },
+        {
+          "label": "Gracias"
+        }
+      ],
+      "explanation": "Pedir perdón arregla las cosas.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Tu amigo está enfadado. ¿Qué haces?",
+      "say": "Tu amigo está enfadado. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Esperar a que se calme",
+          "correct": true
+        },
+        {
+          "label": "Enfadarme más"
+        },
+        {
+          "label": "Gritarle"
+        }
+      ],
+      "explanation": "Dar tiempo ayuda a calmarse.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/angry}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Alguien ha ganado un premio por esforzarse. ¿Cómo se siente?",
+      "say": "Alguien ha ganado un premio por esforzarse. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Orgulloso",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Asustado"
+        }
+      ],
+      "explanation": "Orgulloso es sentirse bien por algo que hemos logrado.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Alguien no tiene nada que hacer. ¿Cómo se siente?",
+      "say": "Alguien no tiene nada que hacer. ¿Cómo se siente?",
+      "options": [
+        {
+          "label": "Aburrido",
+          "correct": true
+        },
+        {
+          "label": "Asustado"
+        },
+        {
+          "label": "Sorprendido"
+        }
+      ],
+      "explanation": "Aburrido es no tener ganas ni nada que hacer.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Mamá llega tarde y no la vemos. ¿Cómo nos podemos sentir?",
+      "say": "Mamá llega tarde y no la vemos. ¿Cómo nos podemos sentir?",
+      "options": [
+        {
+          "label": "Preocupados",
+          "correct": true
+        },
+        {
+          "label": "Muy orgullosos"
+        },
+        {
+          "label": "Muy aburridos de repente"
+        }
+      ],
+      "explanation": "Preocupado es sentir inquietud porque algo puede ir mal.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/worried}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Todos juegan y yo estoy solo. ¿Cómo me siento?",
+      "say": "Todos juegan y yo estoy solo. ¿Cómo me siento?",
+      "options": [
+        {
+          "label": "Solo y triste",
+          "correct": true
+        },
+        {
+          "label": "Muy contento"
+        },
+        {
+          "label": "Con sueño"
+        }
+      ],
+      "explanation": "Estar solo cuando todos juegan nos pone tristes.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sad}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    }
+  ]
+}

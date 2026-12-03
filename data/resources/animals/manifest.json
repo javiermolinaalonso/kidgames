@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/animals/",
+  "format": "png",
+  "size": "128x128",
+  "fallback": "none",
+  "assets": {
+    "vaca": {
+      "emoji": "🐄",
+      "status": "ready"
+    },
+    "gato": {
+      "emoji": "🐱",
+      "status": "ready"
+    },
+    "perro": {
+      "emoji": "🐶",
+      "status": "ready"
+    },
+    "oveja": {
+      "emoji": "🐑",
+      "status": "ready"
+    },
+    "pato": {
+      "emoji": "🦆",
+      "status": "ready"
+    },
+    "gallo": {
+      "emoji": "🐓",
+      "status": "ready"
+    },
+    "cerdo": {
+      "emoji": "🐷",
+      "status": "ready"
+    },
+    "caballo": {
+      "emoji": "🐴",
+      "status": "ready"
+    },
+    "gallina": {
+      "emoji": "🐔",
+      "status": "ready"
+    },
+    "rana": {
+      "emoji": "🐸",
+      "status": "ready"
+    },
+    "buho": {
+      "emoji": "🦉",
+      "status": "ready"
+    },
+    "lobo": {
+      "emoji": "🐺",
+      "status": "ready"
+    },
+    "leon": {
+      "emoji": "🦁",
+      "status": "ready"
+    },
+    "elefante": {
+      "emoji": "🐘",
+      "status": "ready"
+    },
+    "mono": {
+      "emoji": "🐒",
+      "status": "ready"
+    },
+    "serpiente": {
+      "emoji": "🐍",
+      "status": "ready"
+    },
+    "abeja": {
+      "emoji": "🐝",
+      "status": "ready"
+    },
+    "grillo": {
+      "emoji": "🦗",
+      "status": "ready"
+    },
+    "pajaro": {
+      "emoji": "🐦",
+      "status": "ready"
+    },
+    "cuervo": {
+      "emoji": "🐦‍⬛",
+      "status": "ready"
+    },
+    "paloma": {
+      "emoji": "🕊️",
+      "status": "ready"
+    },
+    "pez": {
+      "emoji": "🐟",
+      "status": "ready"
+    },
+    "delfin": {
+      "emoji": "🐬",
+      "status": "ready"
+    },
+    "ballena": {
+      "emoji": "🐋",
+      "status": "ready"
+    },
+    "tiburon": {
+      "emoji": "🦈",
+      "status": "ready"
+    },
+    "pulpo": {
+      "emoji": "🐙",
+      "status": "ready"
+    },
+    "cangrejo": {
+      "emoji": "🦀",
+      "status": "ready"
+    },
+    "foca": {
+      "emoji": "🦭",
+      "status": "ready"
+    },
+    "pinguino": {
+      "emoji": "🐧",
+      "status": "ready"
+    },
+    "oso_polar": {
+      "emoji": "🐻‍❄️",
+      "status": "ready"
+    },
+    "camello": {
+      "emoji": "🐪",
+      "status": "ready"
+    },
+    "escorpion": {
+      "emoji": "🦂",
+      "status": "ready"
+    },
+    "jirafa": {
+      "emoji": "🦒",
+      "status": "ready"
+    },
+    "cebra": {
+      "emoji": "🦓",
+      "status": "ready"
+    },
+    "hipopotamo": {
+      "emoji": "🦛",
+      "status": "ready"
+    },
+    "rinoceronte": {
+      "emoji": "🦏",
+      "status": "ready"
+    },
+    "tigre": {
+      "emoji": "🐯",
+      "status": "ready"
+    },
+    "gorila": {
+      "emoji": "🦍",
+      "status": "ready"
+    },
+    "koala": {
+      "emoji": "🐨",
+      "status": "ready"
+    },
+    "panda": {
+      "emoji": "🐼",
+      "status": "ready"
+    },
+    "ardilla": {
+      "emoji": "🐿️",
+      "status": "ready"
+    },
+    "conejo": {
+      "emoji": "🐰",
+      "status": "ready"
+    },
+    "raton": {
+      "emoji": "🐭",
+      "status": "ready"
+    },
+    "tortuga": {
+      "emoji": "🐢",
+      "status": "ready"
+    },
+    "aguila": {
+      "emoji": "🦅",
+      "status": "ready"
+    },
+    "loro": {
+      "emoji": "🦜",
+      "status": "ready"
+    },
+    "oso": {
+      "emoji": "🐻",
+      "status": "ready"
+    },
+    "zorro": {
+      "emoji": "🦊",
+      "status": "ready"
+    },
+    "cabra": {
+      "emoji": "🐐",
+      "status": "ready"
+    },
+    "pavo": {
+      "emoji": "🦃",
+      "status": "ready"
+    },
+    "jabali": {
+      "emoji": "🐗",
+      "status": "ready"
+    },
+    "mosquito": {
+      "emoji": "🦟",
+      "status": "ready"
+    },
+    "ciervo": {
+      "emoji": "🦌",
+      "status": "ready"
+    },
+    "erizo": {
+      "emoji": "🦔",
+      "status": "ready"
+    },
+    "flamenco": {
+      "emoji": "🦩",
+      "status": "ready"
+    },
+    "nutria": {
+      "emoji": "🦦",
+      "status": "ready"
+    },
+    "bisonte": {
+      "emoji": "🦬",
+      "status": "ready"
+    },
+    "cocodrilo": {
+      "emoji": "🐊",
+      "status": "ready"
+    },
+    "canguro": {
+      "emoji": "🦘",
+      "status": "ready"
+    },
+    "pollito": {
+      "emoji": "🐤",
+      "status": "ready"
+    },
+    "mapache": {
+      "emoji": "🦝",
+      "status": "ready"
+    },
+    "murcielago": {
+      "emoji": "🦇",
+      "status": "ready"
+    },
+    "hamster": {
+      "emoji": "🐹",
+      "status": "ready"
+    },
+    "calamar": {
+      "emoji": "🦑",
+      "status": "ready"
+    },
+    "langosta": {
+      "emoji": "🦞",
+      "status": "ready"
+    },
+    "gamba": {
+      "emoji": "🦐",
+      "status": "ready"
+    },
+    "pez_globo": {
+      "emoji": "🐡",
+      "status": "ready"
+    },
+    "pez_tropical": {
+      "emoji": "🐠",
+      "status": "ready"
+    },
+    "cisne": {
+      "emoji": "🦢",
+      "status": "ready"
+    },
+    "orangutan": {
+      "emoji": "🦧",
+      "status": "ready"
+    },
+    "perezoso": {
+      "emoji": "🦥",
+      "status": "ready"
+    },
+    "anaconda": {
+      "emoji": "🐍",
+      "status": "ready"
+    },
+    "jaguar": {
+      "emoji": "🐆",
+      "status": "ready"
+    },
+    "pavo_real": {
+      "emoji": "🦚",
+      "status": "ready"
+    },
+    "tejon": {
+      "emoji": "🦡",
+      "status": "ready"
+    },
+    "bufalo": {
+      "emoji": "🐃",
+      "status": "ready"
+    },
+    "toro": {
+      "emoji": "🐂",
+      "status": "ready"
+    },
+    "hormiga": {
+      "emoji": "🐜",
+      "status": "ready"
+    },
+    "dinosaurio": {
+      "emoji": "🦖",
+      "status": "ready"
+    },
+    "caracol": {
+      "emoji": "🐌",
+      "status": "ready"
+    },
+    "arana": {
+      "emoji": "🕷️",
+      "status": "ready"
+    },
+    "mariquita": {
+      "emoji": "🐞",
+      "status": "ready"
+    },
+    "zorro_artico": {
+      "emoji": "🦊",
+      "status": "ready"
+    },
+    "buho_nival": {
+      "emoji": "🦉",
+      "status": "ready"
+    },
+    "lobo_artico": {
+      "emoji": "🐺",
+      "status": "ready"
+    },
+    "reno": {
+      "emoji": "🦌",
+      "status": "ready"
+    },
+    "fenec": {
+      "emoji": "🦊",
+      "status": "ready"
+    },
+    "vibora_cornuda": {
+      "emoji": "🐍",
+      "status": "ready"
+    },
+    "jerbo": {
+      "emoji": "🐀",
+      "status": "ready"
+    },
+    "diablo_espinoso": {
+      "emoji": "🦎",
+      "status": "ready"
+    },
+    "canario": {
+      "emoji": "🐤",
+      "status": "ready"
+    },
+    "rata": {
+      "emoji": "🐀",
+      "status": "ready"
+    },
+    "leopardo": {
+      "emoji": "🐆",
+      "status": "ready"
+    }
+  }
+}

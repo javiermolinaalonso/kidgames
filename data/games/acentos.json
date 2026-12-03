@@ -1,0 +1,921 @@
+{
+  "version": "1.0",
+  "id": "acentos",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "word": "canción",
+      "type": "Aguda",
+      "explanation": "Canción es aguda: la sílaba tónica es la última (can-CIÓN) y lleva tilde por terminar en -n.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "árbol",
+      "type": "Llana",
+      "explanation": "Árbol es llana: la sílaba tónica es la penúltima (ÁR-bol) y lleva tilde porque no termina en -n, -s o vocal.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "música",
+      "type": "Esdrújula",
+      "explanation": "Música es esdrújula: la sílaba tónica es la antepenúltima (MÚ-si-ca). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "café",
+      "type": "Aguda",
+      "explanation": "Café es aguda: la sílaba tónica es la última (ca-FÉ) y lleva tilde por terminar en vocal.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "lápiz",
+      "type": "Llana",
+      "explanation": "Lápiz es llana: la sílaba tónica es la penúltima (LÁ-piz) y lleva tilde porque termina en -z.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "teléfono",
+      "type": "Esdrújula",
+      "explanation": "Teléfono es esdrújula: la sílaba tónica es la antepenúltima (te-LÉ-fo-no).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "reloj",
+      "type": "Aguda",
+      "explanation": "Reloj es aguda: la sílaba tónica es la última (re-LOJ) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "papel",
+      "type": "Aguda",
+      "explanation": "Papel es aguda: la sílaba tónica es la última (pa-PEL) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "ciudad",
+      "type": "Aguda",
+      "explanation": "Ciudad es aguda: la sílaba tónica es la última (ciu-DAD) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "jamás",
+      "type": "Aguda",
+      "explanation": "Jamás es aguda: la sílaba tónica es la última (ja-MÁS) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "sofá",
+      "type": "Aguda",
+      "explanation": "Sofá es aguda: la sílaba tónica es la última (so-FÁ) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "camión",
+      "type": "Aguda",
+      "explanation": "Camión es aguda: la sílaba tónica es la última (ca-MIÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "balcón",
+      "type": "Aguda",
+      "explanation": "Balcón es aguda: la sílaba tónica es la última (bal-CÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "corazón",
+      "type": "Aguda",
+      "explanation": "Corazón es aguda: la sílaba tónica es la última (co-ra-ZÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mujer",
+      "type": "Aguda",
+      "explanation": "Mujer es aguda: la sílaba tónica es la última (mu-JER) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "feliz",
+      "type": "Aguda",
+      "explanation": "Feliz es aguda: la sílaba tónica es la última (fe-LIZ) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "animal",
+      "type": "Aguda",
+      "explanation": "Animal es aguda: la sílaba tónica es la última (a-ni-MAL) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "color",
+      "type": "Aguda",
+      "explanation": "Color es aguda: la sílaba tónica es la última (co-LOR) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "capitán",
+      "type": "Aguda",
+      "explanation": "Capitán es aguda: la sílaba tónica es la última (ca-pi-TÁN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "verdad",
+      "type": "Aguda",
+      "explanation": "Verdad es aguda: la sílaba tónica es la última (ver-DAD) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "pared",
+      "type": "Aguda",
+      "explanation": "Pared es aguda: la sílaba tónica es la última (pa-RED) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "maíz",
+      "type": "Aguda",
+      "explanation": "Maíz es aguda: la sílaba tónica es la última (ma-ÍZ). Lleva tilde para marcar que la i/u tónica y la vocal vecina van en sílabas distintas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "salud",
+      "type": "Aguda",
+      "explanation": "Salud es aguda: la sílaba tónica es la última (sa-LUD) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "bebé",
+      "type": "Aguda",
+      "explanation": "Bebé es aguda: la sílaba tónica es la última (be-BÉ) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "además",
+      "type": "Aguda",
+      "explanation": "Además es aguda: la sílaba tónica es la última (a-de-MÁS) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "atún",
+      "type": "Aguda",
+      "explanation": "Atún es aguda: la sílaba tónica es la última (a-TÚN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "jardín",
+      "type": "Aguda",
+      "explanation": "Jardín es aguda: la sílaba tónica es la última (jar-DÍN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "mamá",
+      "type": "Aguda",
+      "explanation": "Mamá es aguda: la sílaba tónica es la última (ma-MÁ) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "rubí",
+      "type": "Aguda",
+      "explanation": "Rubí es aguda: la sílaba tónica es la última (ru-BÍ) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "bambú",
+      "type": "Aguda",
+      "explanation": "Bambú es aguda: la sílaba tónica es la última (bam-BÚ) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "avión",
+      "type": "Aguda",
+      "explanation": "Avión es aguda: la sílaba tónica es la última (a-VIÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "botón",
+      "type": "Aguda",
+      "explanation": "Botón es aguda: la sílaba tónica es la última (bo-TÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "cantar",
+      "type": "Aguda",
+      "explanation": "Cantar es aguda: la sílaba tónica es la última (can-TAR) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "azul",
+      "type": "Aguda",
+      "explanation": "Azul es aguda: la sílaba tónica es la última (a-ZUL) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "caracol",
+      "type": "Aguda",
+      "explanation": "Caracol es aguda: la sílaba tónica es la última (ca-ra-COL) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "país",
+      "type": "Aguda",
+      "explanation": "País es aguda: la sílaba tónica es la última (pa-ÍS). Lleva tilde para marcar que la i/u tónica y la vocal vecina van en sílabas distintas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "melón",
+      "type": "Aguda",
+      "explanation": "Melón es aguda: la sílaba tónica es la última (me-LÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "lección",
+      "type": "Aguda",
+      "explanation": "Lección es aguda: la sílaba tónica es la última (lec-CIÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "peatón",
+      "type": "Aguda",
+      "explanation": "Peatón es aguda: la sílaba tónica es la última (pe-a-TÓN) y lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "hotel",
+      "type": "Aguda",
+      "explanation": "Hotel es aguda: la sílaba tónica es la última (ho-TEL) y no lleva tilde porque termina en consonante distinta de -n y -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "baúl",
+      "type": "Aguda",
+      "explanation": "Baúl es aguda: la sílaba tónica es la última (ba-ÚL). Lleva tilde para marcar que la i/u tónica y la vocal vecina van en sílabas distintas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "mesa",
+      "type": "Llana",
+      "explanation": "Mesa es llana: la sílaba tónica es la penúltima (ME-sa) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "libro",
+      "type": "Llana",
+      "explanation": "Libro es llana: la sílaba tónica es la penúltima (LI-bro) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "azúcar",
+      "type": "Llana",
+      "explanation": "Azúcar es llana: la sílaba tónica es la penúltima (a-ZÚ-car) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cárcel",
+      "type": "Llana",
+      "explanation": "Cárcel es llana: la sílaba tónica es la penúltima (CÁR-cel) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "fácil",
+      "type": "Llana",
+      "explanation": "Fácil es llana: la sílaba tónica es la penúltima (FÁ-cil) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "difícil",
+      "type": "Llana",
+      "explanation": "Difícil es llana: la sílaba tónica es la penúltima (di-FÍ-cil) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "carácter",
+      "type": "Llana",
+      "explanation": "Carácter es llana: la sílaba tónica es la penúltima (ca-RÁC-ter) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "ángel",
+      "type": "Llana",
+      "explanation": "Ángel es llana: la sílaba tónica es la penúltima (ÁN-gel) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "móvil",
+      "type": "Llana",
+      "explanation": "Móvil es llana: la sílaba tónica es la penúltima (MÓ-vil) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "césped",
+      "type": "Llana",
+      "explanation": "Césped es llana: la sílaba tónica es la penúltima (CÉS-ped) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "débil",
+      "type": "Llana",
+      "explanation": "Débil es llana: la sílaba tónica es la penúltima (DÉ-bil) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "fútbol",
+      "type": "Llana",
+      "explanation": "Fútbol es llana: la sílaba tónica es la penúltima (FÚT-bol) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "mármol",
+      "type": "Llana",
+      "explanation": "Mármol es llana: la sílaba tónica es la penúltima (MÁR-mol) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cráter",
+      "type": "Llana",
+      "explanation": "Cráter es llana: la sílaba tónica es la penúltima (CRÁ-ter) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "útil",
+      "type": "Llana",
+      "explanation": "Útil es llana: la sílaba tónica es la penúltima (Ú-til) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "cadáver",
+      "type": "Llana",
+      "explanation": "Cadáver es llana: la sílaba tónica es la penúltima (ca-DÁ-ver) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "álbum",
+      "type": "Llana",
+      "explanation": "Álbum es llana: la sílaba tónica es la penúltima (ÁL-bum) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "ágil",
+      "type": "Llana",
+      "explanation": "Ágil es llana: la sílaba tónica es la penúltima (Á-gil) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "frágil",
+      "type": "Llana",
+      "explanation": "Frágil es llana: la sílaba tónica es la penúltima (FRÁ-gil) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "cómic",
+      "type": "Llana",
+      "explanation": "Cómic es llana: la sílaba tónica es la penúltima (CÓ-mic) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "camino",
+      "type": "Llana",
+      "explanation": "Camino es llana: la sílaba tónica es la penúltima (ca-MI-no) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "cuaderno",
+      "type": "Llana",
+      "explanation": "Cuaderno es llana: la sílaba tónica es la penúltima (cua-DER-no) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "lunes",
+      "type": "Llana",
+      "explanation": "Lunes es llana: la sílaba tónica es la penúltima (LU-nes) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "examen",
+      "type": "Llana",
+      "explanation": "Examen es llana: la sílaba tónica es la penúltima (e-XA-men) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "joven",
+      "type": "Llana",
+      "explanation": "Joven es llana: la sílaba tónica es la penúltima (JO-ven) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "mochila",
+      "type": "Llana",
+      "explanation": "Mochila es llana: la sílaba tónica es la penúltima (mo-CHI-la) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "origen",
+      "type": "Llana",
+      "explanation": "Origen es llana: la sílaba tónica es la penúltima (o-RI-gen) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "zapato",
+      "type": "Llana",
+      "explanation": "Zapato es llana: la sílaba tónica es la penúltima (za-PA-to) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "huésped",
+      "type": "Llana",
+      "explanation": "Huésped es llana: la sílaba tónica es la penúltima (HUÉS-ped) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "revólver",
+      "type": "Llana",
+      "explanation": "Revólver es llana: la sílaba tónica es la penúltima (re-VÓL-ver) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "récord",
+      "type": "Llana",
+      "explanation": "Récord es llana: la sílaba tónica es la penúltima (RÉ-cord) y lleva tilde porque no termina en vocal, -n ni -s.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "martes",
+      "type": "Llana",
+      "explanation": "Martes es llana: la sílaba tónica es la penúltima (MAR-tes) y no lleva tilde porque termina en vocal, -n o -s.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "pájaro",
+      "type": "Esdrújula",
+      "explanation": "Pájaro es esdrújula: la sílaba tónica es la antepenúltima (PÁ-ja-ro). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "murciélago",
+      "type": "Esdrújula",
+      "explanation": "Murciélago es esdrújula: la sílaba tónica es la antepenúltima (mur-CIÉ-la-go). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "sábado",
+      "type": "Esdrújula",
+      "explanation": "Sábado es esdrújula: la sílaba tónica es la antepenúltima (SÁ-ba-do). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "médico",
+      "type": "Esdrújula",
+      "explanation": "Médico es esdrújula: la sílaba tónica es la antepenúltima (MÉ-di-co). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "plátano",
+      "type": "Esdrújula",
+      "explanation": "Plátano es esdrújula: la sílaba tónica es la antepenúltima (PLÁ-ta-no). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "cámara",
+      "type": "Esdrújula",
+      "explanation": "Cámara es esdrújula: la sílaba tónica es la antepenúltima (CÁ-ma-ra). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "lámpara",
+      "type": "Esdrújula",
+      "explanation": "Lámpara es esdrújula: la sílaba tónica es la antepenúltima (LÁM-pa-ra). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "número",
+      "type": "Esdrújula",
+      "explanation": "Número es esdrújula: la sílaba tónica es la antepenúltima (NÚ-me-ro). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "página",
+      "type": "Esdrújula",
+      "explanation": "Página es esdrújula: la sílaba tónica es la antepenúltima (PÁ-gi-na). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "éxito",
+      "type": "Esdrújula",
+      "explanation": "Éxito es esdrújula: la sílaba tónica es la antepenúltima (É-xi-to). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "círculo",
+      "type": "Esdrújula",
+      "explanation": "Círculo es esdrújula: la sílaba tónica es la antepenúltima (CÍR-cu-lo). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "triángulo",
+      "type": "Esdrújula",
+      "explanation": "Triángulo es esdrújula: la sílaba tónica es la antepenúltima (trián-gu-lo). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "rápido",
+      "type": "Esdrújula",
+      "explanation": "Rápido es esdrújula: la sílaba tónica es la antepenúltima (RÁ-pi-do). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "esdrújula",
+      "type": "Esdrújula",
+      "explanation": "Esdrújula es esdrújula: la sílaba tónica es la antepenúltima (es-DRÚ-ju-la). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "kilómetro",
+      "type": "Esdrújula",
+      "explanation": "Kilómetro es esdrújula: la sílaba tónica es la antepenúltima (ki-LÓ-me-tro). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "pétalo",
+      "type": "Esdrújula",
+      "explanation": "Pétalo es esdrújula: la sílaba tónica es la antepenúltima (PÉ-ta-lo). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "océano",
+      "type": "Esdrújula",
+      "explanation": "Océano es esdrújula: la sílaba tónica es la antepenúltima (o-CÉ-a-no). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "sílaba",
+      "type": "Esdrújula",
+      "explanation": "Sílaba es esdrújula: la sílaba tónica es la antepenúltima (SÍ-la-ba). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "brújula",
+      "type": "Esdrújula",
+      "explanation": "Brújula es esdrújula: la sílaba tónica es la antepenúltima (BRÚ-ju-la). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "máquina",
+      "type": "Esdrújula",
+      "explanation": "Máquina es esdrújula: la sílaba tónica es la antepenúltima (MÁ-qui-na). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "pálido",
+      "type": "Esdrújula",
+      "explanation": "Pálido es esdrújula: la sílaba tónica es la antepenúltima (PÁ-li-do). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "tráfico",
+      "type": "Esdrújula",
+      "explanation": "Tráfico es esdrújula: la sílaba tónica es la antepenúltima (TRÁ-fi-co). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "fantástico",
+      "type": "Esdrújula",
+      "explanation": "Fantástico es esdrújula: la sílaba tónica es la antepenúltima (fan-TÁS-ti-co). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "matemáticas",
+      "type": "Esdrújula",
+      "explanation": "Matemáticas es esdrújula: la sílaba tónica es la antepenúltima (ma-te-MÁ-ti-cas). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "gramática",
+      "type": "Esdrújula",
+      "explanation": "Gramática es esdrújula: la sílaba tónica es la antepenúltima (gra-MÁ-ti-ca). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "word": "último",
+      "type": "Esdrújula",
+      "explanation": "Último es esdrújula: la sílaba tónica es la antepenúltima (ÚL-ti-mo). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "cómodo",
+      "type": "Esdrújula",
+      "explanation": "Cómodo es esdrújula: la sílaba tónica es la antepenúltima (CÓ-mo-do). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "lágrima",
+      "type": "Esdrújula",
+      "explanation": "Lágrima es esdrújula: la sílaba tónica es la antepenúltima (LÁ-gri-ma). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "sábana",
+      "type": "Esdrújula",
+      "explanation": "Sábana es esdrújula: la sílaba tónica es la antepenúltima (SÁ-ba-na). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "pirámide",
+      "type": "Esdrújula",
+      "explanation": "Pirámide es esdrújula: la sílaba tónica es la antepenúltima (pi-RÁ-mi-de). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "bolígrafo",
+      "type": "Esdrújula",
+      "explanation": "Bolígrafo es esdrújula: la sílaba tónica es la antepenúltima (bo-LÍ-gra-fo). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "word": "ángeles",
+      "type": "Esdrújula",
+      "explanation": "Ángeles es esdrújula: la sílaba tónica es la antepenúltima (ÁN-ge-les). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "público",
+      "type": "Esdrújula",
+      "explanation": "Público es esdrújula: la sílaba tónica es la antepenúltima (PÚ-bli-co). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "tímido",
+      "type": "Esdrújula",
+      "explanation": "Tímido es esdrújula: la sílaba tónica es la antepenúltima (TÍ-mi-do). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "mágico",
+      "type": "Esdrújula",
+      "explanation": "Mágico es esdrújula: la sílaba tónica es la antepenúltima (MÁ-gi-co). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "word": "árboles",
+      "type": "Esdrújula",
+      "explanation": "Árboles es esdrújula: la sílaba tónica es la antepenúltima (ÁR-bo-les). Todas las esdrújulas llevan tilde.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    }
+  ]
+}

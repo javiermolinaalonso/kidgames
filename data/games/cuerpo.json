@@ -1,0 +1,1514 @@
+{
+  "version": "1.0",
+  "id": "cuerpo",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Qué órgano bombea la sangre por todo el cuerpo?",
+      "say": "¿Qué órgano bombea la sangre por todo el cuerpo?",
+      "options": [
+        {
+          "label": "El corazón",
+          "correct": true
+        },
+        {
+          "label": "El estómago"
+        },
+        {
+          "label": "Los pulmones"
+        },
+        {
+          "label": "El cerebro"
+        }
+      ],
+      "explanation": "El corazón bombea sangre constantemente para llevar oxígeno a todo el cuerpo."
+    },
+    {
+      "prompt": "¿Para qué sirven los pulmones?",
+      "say": "¿Para qué sirven los pulmones?",
+      "options": [
+        {
+          "label": "Para respirar",
+          "correct": true
+        },
+        {
+          "label": "Para digerir"
+        },
+        {
+          "label": "Para pensar"
+        },
+        {
+          "label": "Para caminar"
+        }
+      ],
+      "explanation": "Los pulmones nos permiten respirar: tomar oxígeno y expulsar dióxido de carbono."
+    },
+    {
+      "prompt": "¿Cuántos huesos tiene aproximadamente un adulto?",
+      "say": "¿Cuántos huesos tiene aproximadamente un adulto?",
+      "options": [
+        {
+          "label": "Unos 206",
+          "correct": true
+        },
+        {
+          "label": "Unos 50"
+        },
+        {
+          "label": "Unos 500"
+        },
+        {
+          "label": "Unos 100"
+        }
+      ],
+      "explanation": "El esqueleto adulto tiene unos 206 huesos que sostienen y protegen el cuerpo."
+    },
+    {
+      "prompt": "¿Qué órgano controla todo el cuerpo y nos permite pensar?",
+      "say": "¿Qué órgano controla todo el cuerpo y nos permite pensar?",
+      "options": [
+        {
+          "label": "El cerebro",
+          "correct": true
+        },
+        {
+          "label": "El corazón"
+        },
+        {
+          "label": "El hígado"
+        },
+        {
+          "label": "Los riñones"
+        }
+      ],
+      "explanation": "El cerebro controla nuestros movimientos, pensamientos y emociones."
+    },
+    {
+      "prompt": "¿Cuántas horas de sueño necesita un niño cada noche?",
+      "say": "¿Cuántas horas de sueño necesita un niño cada noche?",
+      "options": [
+        {
+          "label": "9 a 11 horas",
+          "correct": true
+        },
+        {
+          "label": "4 a 5 horas"
+        },
+        {
+          "label": "2 a 3 horas"
+        },
+        {
+          "label": "15 horas"
+        }
+      ],
+      "explanation": "Los niños necesitan dormir entre 9 y 11 horas para crecer sanos."
+    },
+    {
+      "prompt": "¿Qué debemos hacer para tener huesos fuertes?",
+      "say": "¿Qué debemos hacer para tener huesos fuertes?",
+      "options": [
+        {
+          "label": "Tomar calcio (leche, queso) y hacer ejercicio",
+          "correct": true
+        },
+        {
+          "label": "Comer muchos dulces"
+        },
+        {
+          "label": "Ver la televisión todo el día"
+        },
+        {
+          "label": "Beber refrescos"
+        }
+      ],
+      "explanation": "El calcio de lácteos y el ejercicio físico ayudan a tener huesos fuertes."
+    },
+    {
+      "prompt": "¿Con qué órgano vemos?",
+      "say": "¿Con qué órgano vemos?",
+      "options": [
+        {
+          "label": "Con los ojos",
+          "correct": true
+        },
+        {
+          "label": "Con los oídos"
+        },
+        {
+          "label": "Con la nariz"
+        },
+        {
+          "label": "Con la lengua"
+        }
+      ],
+      "explanation": "La vista es el sentido que usamos con los ojos.",
+      "visual": "<span class=\"big-emoji\">{img:people/eye}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Con qué órgano oímos los sonidos?",
+      "say": "¿Con qué órgano oímos los sonidos?",
+      "options": [
+        {
+          "label": "Con los oídos",
+          "correct": true
+        },
+        {
+          "label": "Con los ojos"
+        },
+        {
+          "label": "Con la lengua"
+        },
+        {
+          "label": "Con la nariz"
+        }
+      ],
+      "explanation": "El oído nos permite percibir los sonidos.",
+      "visual": "<span class=\"big-emoji\">{img:people/ear}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Con qué sentido distinguimos los olores?",
+      "say": "¿Con qué sentido distinguimos los olores?",
+      "options": [
+        {
+          "label": "Con el olfato",
+          "correct": true
+        },
+        {
+          "label": "Con el gusto"
+        },
+        {
+          "label": "Con la vista"
+        },
+        {
+          "label": "Con el oído"
+        }
+      ],
+      "explanation": "El olfato está en la nariz.",
+      "visual": "<span class=\"big-emoji\">{img:people/nose}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué órgano usamos para notar si un alimento es dulce o salado?",
+      "say": "¿Qué órgano usamos para notar si un alimento es dulce o salado?",
+      "options": [
+        {
+          "label": "La lengua",
+          "correct": true
+        },
+        {
+          "label": "La nariz"
+        },
+        {
+          "label": "La oreja"
+        },
+        {
+          "label": "El ojo"
+        }
+      ],
+      "explanation": "La lengua tiene papilas gustativas que detectan los sabores.",
+      "visual": "<span class=\"big-emoji\">{img:people/tongue}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué sentido nos permite notar si algo está frío, caliente o áspero?",
+      "say": "¿Qué sentido nos permite notar si algo está frío, caliente o áspero?",
+      "options": [
+        {
+          "label": "El tacto",
+          "correct": true
+        },
+        {
+          "label": "La vista"
+        },
+        {
+          "label": "El oído"
+        },
+        {
+          "label": "El gusto"
+        }
+      ],
+      "explanation": "El tacto funciona con la piel.",
+      "visual": "<span class=\"big-emoji\">{img:people/hand}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuáles son las tres partes principales del cuerpo humano?",
+      "say": "¿Cuáles son las tres partes principales del cuerpo humano?",
+      "options": [
+        {
+          "label": "Cabeza, tronco y extremidades",
+          "correct": true
+        },
+        {
+          "label": "Cabeza, pies y manos"
+        },
+        {
+          "label": "Tronco, brazos y ojos"
+        },
+        {
+          "label": "Cabeza, cuello y rodillas"
+        }
+      ],
+      "explanation": "El cuerpo se divide en cabeza, tronco y extremidades.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llaman los brazos y las piernas?",
+      "say": "¿Cómo se llaman los brazos y las piernas?",
+      "options": [
+        {
+          "label": "Extremidades",
+          "correct": true
+        },
+        {
+          "label": "Troncos"
+        },
+        {
+          "label": "Articulaciones"
+        },
+        {
+          "label": "Músculos"
+        }
+      ],
+      "explanation": "Las extremidades superiores son los brazos y las inferiores, las piernas.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué parte del cuerpo une la cabeza con el tronco?",
+      "say": "¿Qué parte del cuerpo une la cabeza con el tronco?",
+      "options": [
+        {
+          "label": "El cuello",
+          "correct": true
+        },
+        {
+          "label": "La cintura"
+        },
+        {
+          "label": "El hombro"
+        },
+        {
+          "label": "La rodilla"
+        }
+      ],
+      "explanation": "El cuello une la cabeza al tronco.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hueso protege el cerebro?",
+      "say": "¿Qué hueso protege el cerebro?",
+      "options": [
+        {
+          "label": "El cráneo",
+          "correct": true
+        },
+        {
+          "label": "La costilla"
+        },
+        {
+          "label": "El fémur"
+        },
+        {
+          "label": "La columna"
+        }
+      ],
+      "explanation": "El cráneo es la caja de huesos que protege el cerebro.",
+      "visual": "<span class=\"big-emoji\">{img:people/brain}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué huesos protegen el corazón y los pulmones?",
+      "say": "¿Qué huesos protegen el corazón y los pulmones?",
+      "options": [
+        {
+          "label": "Las costillas",
+          "correct": true
+        },
+        {
+          "label": "Los dedos"
+        },
+        {
+          "label": "Las rodillas"
+        },
+        {
+          "label": "Los pies"
+        }
+      ],
+      "explanation": "Las costillas forman la caja torácica.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Para qué sirve el esqueleto?",
+      "say": "¿Para qué sirve el esqueleto?",
+      "options": [
+        {
+          "label": "Para sostener el cuerpo y proteger órganos",
+          "correct": true
+        },
+        {
+          "label": "Para digerir la comida"
+        },
+        {
+          "label": "Para ver"
+        },
+        {
+          "label": "Para producir sudor"
+        }
+      ],
+      "explanation": "Los huesos dan forma al cuerpo y protegen órganos.",
+      "visual": "<span class=\"big-emoji\">{img:people/bone}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Para qué sirven los músculos?",
+      "say": "¿Para qué sirven los músculos?",
+      "options": [
+        {
+          "label": "Para mover el cuerpo",
+          "correct": true
+        },
+        {
+          "label": "Para oír"
+        },
+        {
+          "label": "Para digerir el agua"
+        },
+        {
+          "label": "Para oler"
+        }
+      ],
+      "explanation": "Los músculos se contraen y permiten el movimiento.",
+      "visual": "<span class=\"big-emoji\">{img:people/muscle}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama el lugar donde se unen dos huesos y permite doblar el cuerpo?",
+      "say": "¿Cómo se llama el lugar donde se unen dos huesos y permite doblar el cuerpo?",
+      "options": [
+        {
+          "label": "Articulación",
+          "correct": true
+        },
+        {
+          "label": "Músculo"
+        },
+        {
+          "label": "Piel"
+        },
+        {
+          "label": "Nervio"
+        }
+      ],
+      "explanation": "El codo y la rodilla son articulaciones.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas partes del cuerpo es una articulación?",
+      "say": "¿Cuál de estas partes del cuerpo es una articulación?",
+      "options": [
+        {
+          "label": "La rodilla",
+          "correct": true
+        },
+        {
+          "label": "La uña"
+        },
+        {
+          "label": "El pelo"
+        },
+        {
+          "label": "La lengua"
+        }
+      ],
+      "explanation": "La rodilla une el fémur con la tibia.",
+      "visual": "<span class=\"big-emoji\">{img:people/leg}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué órgano mezcla la comida con jugos para digerirla?",
+      "say": "¿Qué órgano mezcla la comida con jugos para digerirla?",
+      "options": [
+        {
+          "label": "El estómago",
+          "correct": true
+        },
+        {
+          "label": "Los pulmones"
+        },
+        {
+          "label": "El corazón"
+        },
+        {
+          "label": "El cerebro"
+        }
+      ],
+      "explanation": "En el estómago empieza la digestión de la comida.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Por dónde entra el aire cuando respiramos?",
+      "say": "¿Por dónde entra el aire cuando respiramos?",
+      "options": [
+        {
+          "label": "Por la nariz y la boca",
+          "correct": true
+        },
+        {
+          "label": "Por los oídos"
+        },
+        {
+          "label": "Por los ojos"
+        },
+        {
+          "label": "Por los dedos"
+        }
+      ],
+      "explanation": "El aire llega a los pulmones desde la nariz o la boca.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué gas del aire necesita nuestro cuerpo para vivir?",
+      "say": "¿Qué gas del aire necesita nuestro cuerpo para vivir?",
+      "options": [
+        {
+          "label": "El oxígeno",
+          "correct": true
+        },
+        {
+          "label": "El humo"
+        },
+        {
+          "label": "El polvo"
+        },
+        {
+          "label": "El vapor"
+        }
+      ],
+      "explanation": "Respiramos para obtener oxígeno.",
+      "visual": "<span class=\"big-emoji\">{img:people/lungs}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el órgano más grande del cuerpo?",
+      "say": "¿Cuál es el órgano más grande del cuerpo?",
+      "options": [
+        {
+          "label": "La piel",
+          "correct": true
+        },
+        {
+          "label": "El corazón"
+        },
+        {
+          "label": "El estómago"
+        },
+        {
+          "label": "El cerebro"
+        }
+      ],
+      "explanation": "La piel cubre todo el cuerpo.",
+      "visual": "<span class=\"big-emoji\">{img:people/hand}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hace el sudor?",
+      "say": "¿Qué hace el sudor?",
+      "options": [
+        {
+          "label": "Ayuda a enfriar el cuerpo",
+          "correct": true
+        },
+        {
+          "label": "Hace crecer los huesos"
+        },
+        {
+          "label": "Nos ayuda a ver"
+        },
+        {
+          "label": "Digiere la comida"
+        }
+      ],
+      "explanation": "El sudor se evapora y refresca la piel.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Antes de comer, ¿qué debemos hacer para evitar enfermedades?",
+      "say": "Antes de comer, ¿qué debemos hacer para evitar enfermedades?",
+      "options": [
+        {
+          "label": "Lavarnos las manos",
+          "correct": true
+        },
+        {
+          "label": "Correr"
+        },
+        {
+          "label": "Beber zumo"
+        },
+        {
+          "label": "Dormir"
+        }
+      ],
+      "explanation": "Las manos limpias evitan que entren gérmenes.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué bebida es mejor para estar hidratado?",
+      "say": "¿Qué bebida es mejor para estar hidratado?",
+      "options": [
+        {
+          "label": "El agua",
+          "correct": true
+        },
+        {
+          "label": "El refresco"
+        },
+        {
+          "label": "El zumo envasado con azúcar"
+        },
+        {
+          "label": "El batido de chocolate"
+        }
+      ],
+      "explanation": "El agua es la mejor bebida para hidratarse.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas veces al día conviene lavarse los dientes como mínimo?",
+      "say": "¿Cuántas veces al día conviene lavarse los dientes como mínimo?",
+      "options": [
+        {
+          "label": "Dos veces",
+          "correct": true
+        },
+        {
+          "label": "Una vez a la semana"
+        },
+        {
+          "label": "Una vez al mes"
+        },
+        {
+          "label": "Nunca"
+        }
+      ],
+      "explanation": "Hay que cepillarse al menos dos veces al día.",
+      "visual": "<span class=\"big-emoji\">{img:people/tooth}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Con qué órgano pensamos y recordamos?",
+      "say": "¿Con qué órgano pensamos y recordamos?",
+      "options": [
+        {
+          "label": "Con el cerebro",
+          "correct": true
+        },
+        {
+          "label": "Con el corazón"
+        },
+        {
+          "label": "Con el estómago"
+        },
+        {
+          "label": "Con el pulmón"
+        }
+      ],
+      "explanation": "El cerebro controla el pensamiento, la memoria y el movimiento.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué alimentos conviene comer cada día?",
+      "say": "¿Qué alimentos conviene comer cada día?",
+      "options": [
+        {
+          "label": "Frutas y verduras",
+          "correct": true
+        },
+        {
+          "label": "Solo dulces"
+        },
+        {
+          "label": "Solo bollería"
+        },
+        {
+          "label": "Solo refrescos"
+        }
+      ],
+      "explanation": "Las frutas y verduras aportan vitaminas y fibra.",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué órgano es este?",
+      "say": "¿Qué órgano es este?",
+      "options": [
+        {
+          "label": "El corazón",
+          "correct": true
+        },
+        {
+          "label": "Los pulmones"
+        },
+        {
+          "label": "El estómago"
+        }
+      ],
+      "explanation": "Es el corazón, que bombea la sangre.",
+      "visual": "<span class=\"big-emoji\">{img:people/heart_organ}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué órganos son estos?",
+      "say": "¿Qué órganos son estos?",
+      "options": [
+        {
+          "label": "Los pulmones",
+          "correct": true
+        },
+        {
+          "label": "Los riñones"
+        },
+        {
+          "label": "El corazón"
+        }
+      ],
+      "explanation": "Son los pulmones, donde entra el aire.",
+      "visual": "<span class=\"big-emoji\">{img:people/lungs}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos dientes de leche tiene un niño cuando le han salido todos?",
+      "say": "¿Cuántos dientes de leche tiene un niño cuando le han salido todos?",
+      "options": [
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "32"
+        },
+        {
+          "label": "50"
+        }
+      ],
+      "explanation": "Los dientes de leche son 20; luego se cambian por los permanentes.",
+      "visual": "<span class=\"big-emoji\">{img:people/tooth}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué parte del cuerpo notamos cuando nos late a la altura del pecho?",
+      "say": "¿Qué parte del cuerpo notamos cuando nos late a la altura del pecho?",
+      "options": [
+        {
+          "label": "El corazón",
+          "correct": true
+        },
+        {
+          "label": "El estómago"
+        },
+        {
+          "label": "El hígado"
+        },
+        {
+          "label": "El pulmón"
+        }
+      ],
+      "explanation": "Notamos el latido del corazón en el pecho.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué debemos hacer con el cuerpo para estar sanos?",
+      "say": "¿Qué debemos hacer con el cuerpo para estar sanos?",
+      "options": [
+        {
+          "label": "Ejercicio y comer bien",
+          "correct": true
+        },
+        {
+          "label": "Estar sentados todo el día"
+        },
+        {
+          "label": "Dormir poco"
+        },
+        {
+          "label": "Comer solo dulces"
+        }
+      ],
+      "explanation": "El ejercicio y una dieta variada cuidan la salud.",
+      "visual": "<span class=\"big-emoji\">{img:people/running}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué tubo une la boca con el estómago?",
+      "say": "¿Qué tubo une la boca con el estómago?",
+      "options": [
+        {
+          "label": "El esófago",
+          "correct": true
+        },
+        {
+          "label": "La tráquea"
+        },
+        {
+          "label": "El intestino"
+        },
+        {
+          "label": "La vejiga"
+        }
+      ],
+      "explanation": "El esófago lleva el alimento hasta el estómago.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Dónde pasan los nutrientes de los alimentos a la sangre?",
+      "say": "¿Dónde pasan los nutrientes de los alimentos a la sangre?",
+      "options": [
+        {
+          "label": "En el intestino delgado",
+          "correct": true
+        },
+        {
+          "label": "En el esófago"
+        },
+        {
+          "label": "En la vejiga"
+        },
+        {
+          "label": "En los pulmones"
+        }
+      ],
+      "explanation": "El intestino delgado absorbe los nutrientes.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué órganos filtran la sangre y producen la orina?",
+      "say": "¿Qué órganos filtran la sangre y producen la orina?",
+      "options": [
+        {
+          "label": "Los riñones",
+          "correct": true
+        },
+        {
+          "label": "Los pulmones"
+        },
+        {
+          "label": "El estómago"
+        },
+        {
+          "label": "El corazón"
+        }
+      ],
+      "explanation": "Los riñones limpian la sangre y forman la orina.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Dónde se guarda la orina hasta que salimos al baño?",
+      "say": "¿Dónde se guarda la orina hasta que salimos al baño?",
+      "options": [
+        {
+          "label": "En la vejiga",
+          "correct": true
+        },
+        {
+          "label": "En el estómago"
+        },
+        {
+          "label": "En el hígado"
+        },
+        {
+          "label": "En el corazón"
+        }
+      ],
+      "explanation": "La vejiga almacena la orina.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué tubo lleva el aire hasta los pulmones?",
+      "say": "¿Qué tubo lleva el aire hasta los pulmones?",
+      "options": [
+        {
+          "label": "La tráquea",
+          "correct": true
+        },
+        {
+          "label": "El esófago"
+        },
+        {
+          "label": "La vena"
+        },
+        {
+          "label": "El intestino"
+        }
+      ],
+      "explanation": "La tráquea conduce el aire hacia los pulmones.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué músculo, situado bajo los pulmones, ayuda a respirar?",
+      "say": "¿Qué músculo, situado bajo los pulmones, ayuda a respirar?",
+      "options": [
+        {
+          "label": "El diafragma",
+          "correct": true
+        },
+        {
+          "label": "El corazón"
+        },
+        {
+          "label": "El bíceps"
+        },
+        {
+          "label": "La lengua"
+        }
+      ],
+      "explanation": "El diafragma sube y baja al respirar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué gas expulsamos al espirar?",
+      "say": "¿Qué gas expulsamos al espirar?",
+      "options": [
+        {
+          "label": "Dióxido de carbono",
+          "correct": true
+        },
+        {
+          "label": "Oxígeno puro"
+        },
+        {
+          "label": "Helio"
+        },
+        {
+          "label": "Nitrógeno solo"
+        }
+      ],
+      "explanation": "En la espiración expulsamos dióxido de carbono.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llaman los tubos por los que circula la sangre?",
+      "say": "¿Cómo se llaman los tubos por los que circula la sangre?",
+      "options": [
+        {
+          "label": "Vasos sanguíneos",
+          "correct": true
+        },
+        {
+          "label": "Tendones"
+        },
+        {
+          "label": "Nervios"
+        },
+        {
+          "label": "Bronquios"
+        }
+      ],
+      "explanation": "Las arterias, las venas y los capilares son vasos sanguíneos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué células de la sangre transportan el oxígeno?",
+      "say": "¿Qué células de la sangre transportan el oxígeno?",
+      "options": [
+        {
+          "label": "Los glóbulos rojos",
+          "correct": true
+        },
+        {
+          "label": "Los glóbulos blancos"
+        },
+        {
+          "label": "Las plaquetas"
+        },
+        {
+          "label": "Las hormonas"
+        }
+      ],
+      "explanation": "Los glóbulos rojos llevan el oxígeno por el cuerpo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué células de la sangre nos defienden de las infecciones?",
+      "say": "¿Qué células de la sangre nos defienden de las infecciones?",
+      "options": [
+        {
+          "label": "Los glóbulos blancos",
+          "correct": true
+        },
+        {
+          "label": "Los glóbulos rojos"
+        },
+        {
+          "label": "Las uñas"
+        },
+        {
+          "label": "Los músculos"
+        }
+      ],
+      "explanation": "Los glóbulos blancos forman parte de las defensas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué envían mensajes entre el cerebro y el resto del cuerpo?",
+      "say": "¿Qué envían mensajes entre el cerebro y el resto del cuerpo?",
+      "options": [
+        {
+          "label": "Los nervios",
+          "correct": true
+        },
+        {
+          "label": "Los huesos"
+        },
+        {
+          "label": "Las uñas"
+        },
+        {
+          "label": "Los pulmones"
+        }
+      ],
+      "explanation": "Los nervios llevan órdenes y sensaciones.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué parte del esqueleto protege la médula espinal?",
+      "say": "¿Qué parte del esqueleto protege la médula espinal?",
+      "options": [
+        {
+          "label": "La columna vertebral",
+          "correct": true
+        },
+        {
+          "label": "El cráneo"
+        },
+        {
+          "label": "El esternón"
+        },
+        {
+          "label": "La pelvis"
+        }
+      ],
+      "explanation": "Las vértebras rodean la médula espinal.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el hueso más largo del cuerpo?",
+      "say": "¿Cuál es el hueso más largo del cuerpo?",
+      "options": [
+        {
+          "label": "El fémur",
+          "correct": true
+        },
+        {
+          "label": "El húmero"
+        },
+        {
+          "label": "La costilla"
+        },
+        {
+          "label": "El cúbito"
+        }
+      ],
+      "explanation": "El fémur está en el muslo.",
+      "visual": "<span class=\"big-emoji\">{img:people/leg}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos huesos está en el brazo?",
+      "say": "¿Cuál de estos huesos está en el brazo?",
+      "options": [
+        {
+          "label": "El húmero",
+          "correct": true
+        },
+        {
+          "label": "El fémur"
+        },
+        {
+          "label": "La tibia"
+        },
+        {
+          "label": "El peroné"
+        }
+      ],
+      "explanation": "El húmero va del hombro al codo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Con qué se unen los músculos a los huesos?",
+      "say": "¿Con qué se unen los músculos a los huesos?",
+      "options": [
+        {
+          "label": "Con tendones",
+          "correct": true
+        },
+        {
+          "label": "Con venas"
+        },
+        {
+          "label": "Con uñas"
+        },
+        {
+          "label": "Con pelos"
+        }
+      ],
+      "explanation": "Los tendones unen músculos y huesos.",
+      "visual": "<span class=\"big-emoji\">{img:people/muscle}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué parte del ojo deja pasar la luz?",
+      "say": "¿Qué parte del ojo deja pasar la luz?",
+      "options": [
+        {
+          "label": "La pupila",
+          "correct": true
+        },
+        {
+          "label": "La uña"
+        },
+        {
+          "label": "El tímpano"
+        },
+        {
+          "label": "La lengua"
+        }
+      ],
+      "explanation": "La pupila es el agujero negro del centro del ojo.",
+      "visual": "<span class=\"big-emoji\">{img:people/eye}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué parte del oído vibra con el sonido?",
+      "say": "¿Qué parte del oído vibra con el sonido?",
+      "options": [
+        {
+          "label": "El tímpano",
+          "correct": true
+        },
+        {
+          "label": "La pupila"
+        },
+        {
+          "label": "El esófago"
+        },
+        {
+          "label": "La tráquea"
+        }
+      ],
+      "explanation": "El tímpano vibra y envía el sonido al cerebro.",
+      "visual": "<span class=\"big-emoji\">{img:people/ear}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos es un sabor básico?",
+      "say": "¿Cuál de estos es un sabor básico?",
+      "options": [
+        {
+          "label": "Dulce",
+          "correct": true
+        },
+        {
+          "label": "Rugoso"
+        },
+        {
+          "label": "Frío"
+        },
+        {
+          "label": "Blando"
+        }
+      ],
+      "explanation": "Los sabores básicos son dulce, salado, ácido y amargo.",
+      "visual": "<span class=\"big-emoji\">{img:people/tongue}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué nutrientes ayudan a construir y reparar los músculos?",
+      "say": "¿Qué nutrientes ayudan a construir y reparar los músculos?",
+      "options": [
+        {
+          "label": "Las proteínas",
+          "correct": true
+        },
+        {
+          "label": "Los dulces"
+        },
+        {
+          "label": "El azúcar"
+        },
+        {
+          "label": "La sal"
+        }
+      ],
+      "explanation": "Las proteínas están en carne, pescado, huevos y legumbres.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué nutrientes nos dan energía rápida, como el pan o el arroz?",
+      "say": "¿Qué nutrientes nos dan energía rápida, como el pan o el arroz?",
+      "options": [
+        {
+          "label": "Los hidratos de carbono",
+          "correct": true
+        },
+        {
+          "label": "Las proteínas"
+        },
+        {
+          "label": "El agua"
+        },
+        {
+          "label": "Los minerales"
+        }
+      ],
+      "explanation": "Los hidratos de carbono son la principal fuente de energía.",
+      "visual": "<span class=\"big-emoji\">{img:food/bread}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué alimentos debemos tomar con menos frecuencia?",
+      "say": "¿Qué alimentos debemos tomar con menos frecuencia?",
+      "options": [
+        {
+          "label": "Dulces y bollería",
+          "correct": true
+        },
+        {
+          "label": "Verduras"
+        },
+        {
+          "label": "Frutas"
+        },
+        {
+          "label": "Legumbres"
+        }
+      ],
+      "explanation": "Los dulces y la bollería se toman solo de vez en cuando.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto ejercicio recomienda la OMS a los niños cada día?",
+      "say": "¿Cuánto ejercicio recomienda la OMS a los niños cada día?",
+      "options": [
+        {
+          "label": "Al menos 60 minutos",
+          "correct": true
+        },
+        {
+          "label": "5 minutos"
+        },
+        {
+          "label": "Ninguno"
+        },
+        {
+          "label": "Una vez al mes"
+        }
+      ],
+      "explanation": "Los niños deben mover el cuerpo al menos una hora al día.",
+      "visual": "<span class=\"big-emoji\">{img:people/running}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se debe llevar la mochila?",
+      "say": "¿Cómo se debe llevar la mochila?",
+      "options": [
+        {
+          "label": "En los dos hombros y pegada a la espalda",
+          "correct": true
+        },
+        {
+          "label": "Colgada de un solo hombro"
+        },
+        {
+          "label": "Muy baja y suelta"
+        },
+        {
+          "label": "Con todo el peso de lado"
+        }
+      ],
+      "explanation": "Una buena postura protege la espalda.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué parte del diente es la que vemos en la boca?",
+      "say": "¿Qué parte del diente es la que vemos en la boca?",
+      "options": [
+        {
+          "label": "La corona",
+          "correct": true
+        },
+        {
+          "label": "La raíz"
+        },
+        {
+          "label": "La encía"
+        },
+        {
+          "label": "El hueso"
+        }
+      ],
+      "explanation": "La corona cubre el diente; la raíz está dentro de la encía.",
+      "visual": "<span class=\"big-emoji\">{img:people/tooth}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué sustancia protege la piel de los rayos del sol?",
+      "say": "¿Qué sustancia protege la piel de los rayos del sol?",
+      "options": [
+        {
+          "label": "La crema solar",
+          "correct": true
+        },
+        {
+          "label": "El jabón"
+        },
+        {
+          "label": "El agua fría"
+        },
+        {
+          "label": "La sal"
+        }
+      ],
+      "explanation": "Debemos usar crema solar para no quemarnos.",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la función principal del corazón?",
+      "say": "¿Cuál es la función principal del corazón?",
+      "options": [
+        {
+          "label": "Impulsar la sangre por los vasos",
+          "correct": true
+        },
+        {
+          "label": "Digerir los alimentos"
+        },
+        {
+          "label": "Filtrar el aire"
+        },
+        {
+          "label": "Producir saliva"
+        }
+      ],
+      "explanation": "Es una bomba muscular que mueve la sangre.",
+      "visual": "<span class=\"big-emoji\">{img:people/heart_organ}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué ocurre en los pulmones?",
+      "say": "¿Qué ocurre en los pulmones?",
+      "options": [
+        {
+          "label": "Pasa oxígeno del aire a la sangre",
+          "correct": true
+        },
+        {
+          "label": "Se digiere la comida"
+        },
+        {
+          "label": "Se produce la orina"
+        },
+        {
+          "label": "Se piensa"
+        }
+      ],
+      "explanation": "En los alvéolos el oxígeno pasa a la sangre.",
+      "visual": "<span class=\"big-emoji\">{img:people/lungs}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos es un órgano del aparato digestivo?",
+      "say": "¿Cuál de estos es un órgano del aparato digestivo?",
+      "options": [
+        {
+          "label": "El estómago",
+          "correct": true
+        },
+        {
+          "label": "El corazón"
+        },
+        {
+          "label": "El pulmón"
+        },
+        {
+          "label": "El cerebro"
+        }
+      ],
+      "explanation": "Boca, esófago, estómago e intestinos forman el aparato digestivo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos es un órgano del aparato respiratorio?",
+      "say": "¿Cuál de estos es un órgano del aparato respiratorio?",
+      "options": [
+        {
+          "label": "Los pulmones",
+          "correct": true
+        },
+        {
+          "label": "El estómago"
+        },
+        {
+          "label": "Los riñones"
+        },
+        {
+          "label": "El intestino"
+        }
+      ],
+      "explanation": "Los pulmones y la tráquea forman parte del aparato respiratorio.",
+      "courses": [
+        "p4"
+      ]
+    }
+  ]
+}

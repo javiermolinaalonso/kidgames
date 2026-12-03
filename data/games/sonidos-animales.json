@@ -1,0 +1,471 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "sonidos-animales",
+  "resourceManifest": "data/resources/animals/manifest.json",
+  "config": {
+    "roundCount": 6,
+    "distractorCount": 3
+  },
+  "entities": [
+    {
+      "id": "vaca",
+      "label": "Vaca",
+      "sound": "muuu",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "gato",
+      "label": "Gato",
+      "sound": "miau",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "perro",
+      "label": "Perro",
+      "sound": "guau",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "oveja",
+      "label": "Oveja",
+      "sound": "bee",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "pato",
+      "label": "Pato",
+      "sound": "cuac",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "gallo",
+      "label": "Gallo",
+      "sound": "kikiriki",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "cerdo",
+      "label": "Cerdo",
+      "sound": "oink",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "caballo",
+      "label": "Caballo",
+      "sound": "hiiii",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "gallina",
+      "label": "Gallina",
+      "sound": "coc coc",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "rana",
+      "label": "Rana",
+      "sound": "croac",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "buho",
+      "label": "Búho",
+      "sound": "uu uu",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "lobo",
+      "label": "Lobo",
+      "sound": "auuu",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "leon",
+      "label": "León",
+      "sound": "roar",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "elefante",
+      "label": "Elefante",
+      "sound": "pruuu",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "mono",
+      "label": "Mono",
+      "sound": "uuh uuh",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "serpiente",
+      "label": "Serpiente",
+      "sound": "sss",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "abeja",
+      "label": "Abeja",
+      "sound": "bzz",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "grillo",
+      "label": "Grillo",
+      "sound": "cri cri",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "pajaro",
+      "label": "Pájaro",
+      "sound": "pio pio",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "cuervo",
+      "label": "Cuervo",
+      "sound": "cra cra",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "paloma",
+      "label": "Paloma",
+      "sound": "rru rru",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "cabra",
+      "label": "Cabra",
+      "sound": "mee mee",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "pavo",
+      "label": "Pavo",
+      "sound": "gluglú",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "loro",
+      "label": "Loro",
+      "sound": "hola hola",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "foca",
+      "label": "Foca",
+      "sound": "ar ar",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "delfin",
+      "label": "Delfín",
+      "sound": "clic clic",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "raton",
+      "label": "Ratón",
+      "sound": "squic squic",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "jabali",
+      "label": "Jabalí",
+      "sound": "gruñ gruñ",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "oso",
+      "label": "Oso",
+      "sound": "grrr",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "tigre",
+      "label": "Tigre",
+      "sound": "grrau",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "mosquito",
+      "label": "Mosquito",
+      "sound": "ziii",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "ciervo",
+      "label": "Ciervo",
+      "sound": "oaaa",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "ardilla",
+      "label": "Ardilla",
+      "sound": "chit chit",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "erizo",
+      "label": "Erizo",
+      "sound": "puf puf",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "flamenco",
+      "label": "Flamenco",
+      "sound": "ga ga",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "pinguino",
+      "label": "Pingüino",
+      "sound": "ia ia",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "hipopotamo",
+      "label": "Hipopótamo",
+      "sound": "jo jo jo",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "ballena",
+      "label": "Ballena",
+      "sound": "uooo",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "nutria",
+      "label": "Nutria",
+      "sound": "chii chii",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "camello",
+      "label": "Camello",
+      "sound": "grruu",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "bisonte",
+      "label": "Bisonte",
+      "sound": "grunf grunf",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "mapache",
+      "label": "Mapache",
+      "sound": "chrr chrr",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "zorro",
+      "label": "Zorro",
+      "sound": "jii jii",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "murcielago",
+      "label": "Murciélago",
+      "sound": "iiip iiip",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "rinoceronte",
+      "label": "Rinoceronte",
+      "sound": "fuf fuf",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "hamster",
+      "label": "Hámster",
+      "sound": "iic iic",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "canario",
+      "label": "Canario",
+      "sound": "tiu tiu",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "id": "rata",
+      "label": "Rata",
+      "sound": "ñic ñic",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "leopardo",
+      "label": "Leopardo",
+      "sound": "rrrau",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "pavo_real",
+      "label": "Pavo real",
+      "sound": "pi-ú pi-ú",
+      "courses": [
+        "inf5"
+      ]
+    }
+  ],
+  "roundTemplates": [
+    {
+      "id": "guess_sound",
+      "prompt": "¿Quien dice «{sound}»?",
+      "say": "¿Quien dice {sound}?",
+      "explanation": "{article} {label} dice {sound}."
+    }
+  ]
+}

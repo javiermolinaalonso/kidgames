@@ -1,0 +1,2081 @@
+{
+  "version": "1.0",
+  "id": "ritmo",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Qué figura dura más tiempo?",
+      "say": "¿Qué figura musical dura más tiempo?",
+      "options": [
+        {
+          "label": "𝅝 Redonda (4 tiempos)",
+          "correct": true
+        },
+        {
+          "label": "𝅗𝅥 Blanca (2 tiempos)"
+        },
+        {
+          "label": "♩ Negra (1 tiempo)"
+        },
+        {
+          "label": "♪ Corchea (1/2 tiempo)"
+        }
+      ],
+      "explanation": "La redonda dura 4 tiempos, es la figura más larga.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos dura una negra ♩?",
+      "say": "¿Cuántos tiempos dura una negra?",
+      "options": [
+        {
+          "label": "1 tiempo",
+          "correct": true
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "4 tiempos"
+        },
+        {
+          "label": "Medio tiempo"
+        }
+      ],
+      "explanation": "La negra dura 1 tiempo. Es la figura básica del pulso.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas negras caben en una blanca?",
+      "say": "¿Cuántas negras caben en el tiempo de una blanca?",
+      "options": [
+        {
+          "label": "2 negras",
+          "correct": true
+        },
+        {
+          "label": "1 negra"
+        },
+        {
+          "label": "4 negras"
+        },
+        {
+          "label": "3 negras"
+        }
+      ],
+      "explanation": "La blanca dura 2 tiempos, así que caben 2 negras.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué usamos para marcar los silencios?",
+      "say": "¿Qué símbolo usamos en música para marcar los silencios?",
+      "options": [
+        {
+          "label": "Figuras de silencio",
+          "correct": true
+        },
+        {
+          "label": "Notas muy bajitas"
+        },
+        {
+          "label": "Nada, seguimos tocando"
+        }
+      ],
+      "explanation": "Cada figura tiene su silencio equivalente que dura lo mismo sin sonido.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué instrumento usamos para mantener el ritmo?",
+      "say": "¿Qué instrumento nos ayuda a mantener el ritmo constante?",
+      "options": [
+        {
+          "label": "Metrónomo",
+          "correct": true
+        },
+        {
+          "label": "Flauta"
+        },
+        {
+          "label": "Piano"
+        },
+        {
+          "label": "Guitarra"
+        }
+      ],
+      "explanation": "El metrónomo marca el pulso con un sonido regular para seguir el ritmo.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Si aplaudimos \"ta-ta-ta-ta\", ¿cuántos tiempos son?",
+      "say": "Si aplaudimos ta, ta, ta, ta, ¿cuántos tiempos hemos marcado?",
+      "options": [
+        {
+          "label": "4 tiempos",
+          "correct": true
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "8 tiempos"
+        }
+      ],
+      "explanation": "Cada \"ta\" es un tiempo. Cuatro aplausos son 4 tiempos.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama la figura ♩?",
+      "say": "¿Cómo se llama la figura negra?",
+      "options": [
+        {
+          "label": "Corchea"
+        },
+        {
+          "label": "Redonda"
+        },
+        {
+          "label": "Blanca"
+        },
+        {
+          "label": "Negra",
+          "correct": true
+        }
+      ],
+      "explanation": "La figura ♩ es la negra y dura 1 tiempo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama la figura ♪?",
+      "say": "¿Cómo se llama la figura corchea?",
+      "options": [
+        {
+          "label": "Redonda"
+        },
+        {
+          "label": "Corchea",
+          "correct": true
+        },
+        {
+          "label": "Blanca"
+        },
+        {
+          "label": "Negra"
+        }
+      ],
+      "explanation": "La figura ♪ es la corchea y dura medio tiempo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos dura una blanca?",
+      "say": "¿Cuántos tiempos dura una blanca?",
+      "options": [
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "Medio tiempo"
+        },
+        {
+          "label": "2 tiempos",
+          "correct": true
+        },
+        {
+          "label": "4 tiempos"
+        }
+      ],
+      "explanation": "La blanca dura 2 tiempos, como dos negras.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos dura una redonda?",
+      "say": "¿Cuántos tiempos dura una redonda?",
+      "options": [
+        {
+          "label": "3 tiempos"
+        },
+        {
+          "label": "4 tiempos",
+          "correct": true
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        }
+      ],
+      "explanation": "La redonda dura 4 tiempos y es la figura más larga.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura una corchea ♪?",
+      "say": "¿Cuánto dura una corchea corchea?",
+      "options": [
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "4 tiempos"
+        },
+        {
+          "label": "Medio tiempo",
+          "correct": true
+        }
+      ],
+      "explanation": "Dos corcheas duran lo mismo que una negra: cada una, medio tiempo.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas corcheas caben en una negra?",
+      "say": "¿Cuántas corcheas caben en una negra?",
+      "options": [
+        {
+          "label": "4 corcheas"
+        },
+        {
+          "label": "3 corcheas"
+        },
+        {
+          "label": "2 corcheas",
+          "correct": true
+        },
+        {
+          "label": "1 corchea"
+        }
+      ],
+      "explanation": "Una negra dura 1 tiempo y cada corchea medio: caben 2.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas negras caben en una redonda?",
+      "say": "¿Cuántas negras caben en una redonda?",
+      "options": [
+        {
+          "label": "8 negras"
+        },
+        {
+          "label": "4 negras",
+          "correct": true
+        },
+        {
+          "label": "3 negras"
+        },
+        {
+          "label": "2 negras"
+        }
+      ],
+      "explanation": "La redonda dura 4 tiempos y cada negra 1: caben 4.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué figura dura menos?",
+      "say": "¿Qué figura dura menos?",
+      "options": [
+        {
+          "label": "Negra"
+        },
+        {
+          "label": "Redonda"
+        },
+        {
+          "label": "Blanca"
+        },
+        {
+          "label": "Corchea",
+          "correct": true
+        }
+      ],
+      "explanation": "La corchea dura solo medio tiempo: es la más corta de estas.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué es el pulso en la música?",
+      "say": "¿Qué es el pulso en la música?",
+      "options": [
+        {
+          "label": "La melodía de la canción"
+        },
+        {
+          "label": "El nombre del instrumento"
+        },
+        {
+          "label": "El volumen de la música"
+        },
+        {
+          "label": "El latido regular que se mantiene siempre igual",
+          "correct": true
+        }
+      ],
+      "explanation": "El pulso es como el latido del corazón de la música: constante y regular.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos instrumentos es de percusión?",
+      "say": "¿Cuál de estos instrumentos es de percusión?",
+      "options": [
+        {
+          "label": "Trompeta"
+        },
+        {
+          "label": "Flauta"
+        },
+        {
+          "label": "Tambor",
+          "correct": true
+        },
+        {
+          "label": "Violín"
+        }
+      ],
+      "explanation": "El tambor se toca golpeándolo: es de percusión.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos instrumentos es de viento?",
+      "say": "¿Cuál de estos instrumentos es de viento?",
+      "options": [
+        {
+          "label": "Flauta",
+          "correct": true
+        },
+        {
+          "label": "Violín"
+        },
+        {
+          "label": "Xilófono"
+        },
+        {
+          "label": "Tambor"
+        }
+      ],
+      "explanation": "La flauta suena al soplar: es un instrumento de viento.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos instrumentos es de cuerda?",
+      "say": "¿Cuál de estos instrumentos es de cuerda?",
+      "options": [
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Guitarra",
+          "correct": true
+        },
+        {
+          "label": "Pandero"
+        },
+        {
+          "label": "Flauta"
+        }
+      ],
+      "explanation": "La guitarra suena al tocar sus cuerdas.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué instrumento tiene teclas blancas y negras?",
+      "say": "¿Qué instrumento tiene teclas blancas y negras?",
+      "options": [
+        {
+          "label": "Guitarra"
+        },
+        {
+          "label": "Tambor"
+        },
+        {
+          "label": "Flauta"
+        },
+        {
+          "label": "Piano",
+          "correct": true
+        }
+      ],
+      "explanation": "El piano tiene teclado con teclas blancas y negras.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué instrumento escolar tiene láminas de madera o metal que se golpean con baquetas?",
+      "say": "¿Qué instrumento escolar tiene láminas de madera o metal que se golpean con baquetas?",
+      "options": [
+        {
+          "label": "Flauta dulce"
+        },
+        {
+          "label": "Guitarra"
+        },
+        {
+          "label": "Pandero"
+        },
+        {
+          "label": "Xilófono",
+          "correct": true
+        }
+      ],
+      "explanation": "El xilófono se toca golpeando sus láminas con baquetas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «piano» (p) en música?",
+      "say": "¿Qué significa «piano» (p) en música?",
+      "options": [
+        {
+          "label": "Fuerte"
+        },
+        {
+          "label": "Rápido"
+        },
+        {
+          "label": "Lento"
+        },
+        {
+          "label": "Suave",
+          "correct": true
+        }
+      ],
+      "explanation": "Piano indica que se toca o canta suave.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «forte» (f)?",
+      "say": "¿Qué significa «forte» (f)?",
+      "options": [
+        {
+          "label": "Suave"
+        },
+        {
+          "label": "Lento"
+        },
+        {
+          "label": "Rápido"
+        },
+        {
+          "label": "Fuerte",
+          "correct": true
+        }
+      ],
+      "explanation": "Forte indica que se toca o canta fuerte.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas notas musicales hay?",
+      "say": "¿Cuántas notas musicales hay?",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Las notas son siete: do, re, mi, fa, sol, la, si.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el orden correcto de las notas musicales?",
+      "say": "¿Cuál es el orden correcto de las notas musicales?",
+      "options": [
+        {
+          "label": "Do, re, mi, fa, sol, la, si",
+          "correct": true
+        },
+        {
+          "label": "Do, mi, re, fa, la, sol, si"
+        },
+        {
+          "label": "Si, la, sol, mi, fa, re, do"
+        },
+        {
+          "label": "Re, do, mi, fa, sol, si, la"
+        }
+      ],
+      "explanation": "Do, re, mi, fa, sol, la, si, y vuelta a empezar.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas líneas tiene el pentagrama?",
+      "say": "¿Cuántas líneas tiene el pentagrama?",
+      "options": [
+        {
+          "label": "5 líneas",
+          "correct": true
+        },
+        {
+          "label": "7 líneas"
+        },
+        {
+          "label": "4 líneas"
+        },
+        {
+          "label": "3 líneas"
+        }
+      ],
+      "explanation": "Pentagrama significa cinco líneas, donde se escriben las notas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Si decimos «ta», ¿qué figura estamos tocando?",
+      "say": "Si decimos «ta», ¿qué figura estamos tocando?",
+      "options": [
+        {
+          "label": "Una corchea"
+        },
+        {
+          "label": "Una redonda"
+        },
+        {
+          "label": "Un silencio"
+        },
+        {
+          "label": "Una negra",
+          "correct": true
+        }
+      ],
+      "explanation": "«Ta» se usa para leer una negra, de 1 tiempo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Si decimos «ti-ti», ¿qué figuras estamos tocando?",
+      "say": "Si decimos «ti-ti», ¿qué figuras estamos tocando?",
+      "options": [
+        {
+          "label": "Una blanca"
+        },
+        {
+          "label": "Una redonda"
+        },
+        {
+          "label": "Dos negras"
+        },
+        {
+          "label": "Dos corcheas",
+          "correct": true
+        }
+      ],
+      "explanation": "«Ti-ti» son dos corcheas que juntas duran 1 tiempo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "El ritmo «ta-a» equivale a...",
+      "say": "El ritmo «ta-a» equivale a...",
+      "options": [
+        {
+          "label": "Una negra"
+        },
+        {
+          "label": "Una redonda"
+        },
+        {
+          "label": "Una corchea"
+        },
+        {
+          "label": "Una blanca",
+          "correct": true
+        }
+      ],
+      "explanation": "«Ta-a» dura 2 tiempos, como una blanca.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "El ritmo «ta-a-a-a» equivale a...",
+      "say": "El ritmo «ta-a-a-a» equivale a...",
+      "options": [
+        {
+          "label": "Una blanca"
+        },
+        {
+          "label": "Una redonda",
+          "correct": true
+        },
+        {
+          "label": "Dos corcheas"
+        },
+        {
+          "label": "Una negra"
+        }
+      ],
+      "explanation": "«Ta-a-a-a» dura 4 tiempos: una redonda.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué es un silencio en música?",
+      "say": "¿Qué es un silencio en música?",
+      "options": [
+        {
+          "label": "Una nota muy fuerte"
+        },
+        {
+          "label": "Un error del músico"
+        },
+        {
+          "label": "Un momento sin sonido que también se cuenta",
+          "correct": true
+        },
+        {
+          "label": "Una nota muy aguda"
+        }
+      ],
+      "explanation": "Los silencios duran un tiempo determinado, igual que las notas, pero sin sonido.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Si tocamos negra, negra, blanca, ¿cuántos tiempos suman?",
+      "say": "Si tocamos negra, negra, blanca, ¿cuántos tiempos suman?",
+      "options": [
+        {
+          "label": "4 tiempos",
+          "correct": true
+        },
+        {
+          "label": "5 tiempos"
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "3 tiempos"
+        }
+      ],
+      "explanation": "1 + 1 + 2 = 4 tiempos.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Con qué se toca normalmente el triángulo?",
+      "say": "¿Con qué se toca normalmente el triángulo?",
+      "options": [
+        {
+          "label": "Con una varilla metálica",
+          "correct": true
+        },
+        {
+          "label": "Soplando"
+        },
+        {
+          "label": "Con las teclas"
+        },
+        {
+          "label": "Con un arco"
+        }
+      ],
+      "explanation": "El triángulo se golpea con una varilla de metal.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Si aplaudes dos corcheas y una negra, ¿cuántos tiempos suman?",
+      "say": "Si aplaudes dos corcheas y una negra, ¿cuántos tiempos suman?",
+      "options": [
+        {
+          "label": "4 tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "3 tiempos"
+        },
+        {
+          "label": "2 tiempos",
+          "correct": true
+        }
+      ],
+      "explanation": "Medio + medio + 1 = 2 tiempos.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos dura un silencio de negra?",
+      "say": "¿Cuántos tiempos dura un silencio de negra?",
+      "options": [
+        {
+          "label": "4 tiempos"
+        },
+        {
+          "label": "1 tiempo",
+          "correct": true
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "Medio tiempo"
+        }
+      ],
+      "explanation": "El silencio de negra dura lo mismo que la negra: 1 tiempo.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos dura un silencio de blanca?",
+      "say": "¿Cuántos tiempos dura un silencio de blanca?",
+      "options": [
+        {
+          "label": "Medio tiempo"
+        },
+        {
+          "label": "2 tiempos",
+          "correct": true
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "4 tiempos"
+        }
+      ],
+      "explanation": "El silencio de blanca dura 2 tiempos.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos dura un silencio de redonda?",
+      "say": "¿Cuántos tiempos dura un silencio de redonda?",
+      "options": [
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "3 tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "4 tiempos",
+          "correct": true
+        }
+      ],
+      "explanation": "El silencio de redonda dura 4 tiempos: todo un compás de 4/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura un silencio de corchea?",
+      "say": "¿Cuánto dura un silencio de corchea?",
+      "options": [
+        {
+          "label": "4 tiempos"
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "Medio tiempo",
+          "correct": true
+        }
+      ],
+      "explanation": "Dura lo mismo que una corchea: medio tiempo.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En un compás 4/4, ¿qué indica el número de arriba?",
+      "say": "En un compás 4/4, ¿qué indica el número de arriba?",
+      "options": [
+        {
+          "label": "La velocidad de la música"
+        },
+        {
+          "label": "El número de instrumentos"
+        },
+        {
+          "label": "El volumen"
+        },
+        {
+          "label": "Los tiempos que hay en cada compás",
+          "correct": true
+        }
+      ],
+      "explanation": "El 4 de arriba indica que cada compás tiene 4 tiempos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos tiene un compás de 3/4?",
+      "say": "¿Cuántos tiempos tiene un compás de 3/4?",
+      "options": [
+        {
+          "label": "6 tiempos"
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "3 tiempos",
+          "correct": true
+        },
+        {
+          "label": "4 tiempos"
+        }
+      ],
+      "explanation": "El 3 de arriba indica 3 tiempos por compás.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas negras caben en un compás de 2/4?",
+      "say": "¿Cuántas negras caben en un compás de 2/4?",
+      "options": [
+        {
+          "label": "1 negra"
+        },
+        {
+          "label": "4 negras"
+        },
+        {
+          "label": "3 negras"
+        },
+        {
+          "label": "2 negras",
+          "correct": true
+        }
+      ],
+      "explanation": "El 2/4 tiene 2 tiempos y cada negra dura 1.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué baile suele escribirse en compás de 3/4?",
+      "say": "¿Qué baile suele escribirse en compás de 3/4?",
+      "options": [
+        {
+          "label": "El tambor de guerra"
+        },
+        {
+          "label": "La marcha militar"
+        },
+        {
+          "label": "El vals",
+          "correct": true
+        },
+        {
+          "label": "El pasodoble de cuatro pasos"
+        }
+      ],
+      "explanation": "El vals tiene tres tiempos: fuerte-débil-débil.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama la línea vertical que separa un compás de otro?",
+      "say": "¿Cómo se llama la línea vertical que separa un compás de otro?",
+      "options": [
+        {
+          "label": "Ligadura"
+        },
+        {
+          "label": "Barra de compás",
+          "correct": true
+        },
+        {
+          "label": "Clave"
+        },
+        {
+          "label": "Pentagrama"
+        }
+      ],
+      "explanation": "Las barras de compás dividen la música en compases.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En un compás de 4/4 hay una blanca y una negra. ¿Qué falta para completarlo?",
+      "say": "En un compás de 4/4 hay una blanca y una negra. ¿Qué falta para completarlo?",
+      "options": [
+        {
+          "label": "Una blanca"
+        },
+        {
+          "label": "Una negra",
+          "correct": true
+        },
+        {
+          "label": "Una redonda"
+        },
+        {
+          "label": "Una corchea"
+        }
+      ],
+      "explanation": "2 + 1 = 3 tiempos, falta 1: una negra.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En un compás de 3/4 hay una negra. ¿Qué figura lo completa?",
+      "say": "En un compás de 3/4 hay una negra. ¿Qué figura lo completa?",
+      "options": [
+        {
+          "label": "Una blanca",
+          "correct": true
+        },
+        {
+          "label": "Una negra"
+        },
+        {
+          "label": "Una redonda"
+        },
+        {
+          "label": "Una corchea"
+        }
+      ],
+      "explanation": "1 + 2 = 3 tiempos: falta una blanca.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En un compás de 2/4 hay corchea, corchea y negra. ¿Está completo?",
+      "say": "En un compás de 2/4 hay corchea, corchea y negra. ¿Está completo?",
+      "options": [
+        {
+          "label": "Sí, suma 3 tiempos"
+        },
+        {
+          "label": "No, falta un tiempo"
+        },
+        {
+          "label": "Sí, suma 2 tiempos",
+          "correct": true
+        },
+        {
+          "label": "No, sobra un tiempo"
+        }
+      ],
+      "explanation": "Medio + medio + 1 = 2 tiempos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En un compás de 4/4, ¿cuántas corcheas caben?",
+      "say": "En un compás de 4/4, ¿cuántas corcheas caben?",
+      "options": [
+        {
+          "label": "6 corcheas"
+        },
+        {
+          "label": "8 corcheas",
+          "correct": true
+        },
+        {
+          "label": "2 corcheas"
+        },
+        {
+          "label": "4 corcheas"
+        }
+      ],
+      "explanation": "4 tiempos × 2 corcheas por tiempo = 8.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas corcheas caben en una blanca?",
+      "say": "¿Cuántas corcheas caben en una blanca?",
+      "options": [
+        {
+          "label": "4 corcheas",
+          "correct": true
+        },
+        {
+          "label": "2 corcheas"
+        },
+        {
+          "label": "8 corcheas"
+        },
+        {
+          "label": "1 corchea"
+        }
+      ],
+      "explanation": "La blanca dura 2 tiempos: 2 × 2 = 4 corcheas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas corcheas caben en una redonda?",
+      "say": "¿Cuántas corcheas caben en una redonda?",
+      "options": [
+        {
+          "label": "8 corcheas",
+          "correct": true
+        },
+        {
+          "label": "2 corcheas"
+        },
+        {
+          "label": "16 corcheas"
+        },
+        {
+          "label": "4 corcheas"
+        }
+      ],
+      "explanation": "La redonda dura 4 tiempos: 4 × 2 = 8 corcheas.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «mezzoforte» (mf)?",
+      "say": "¿Qué significa «mezzoforte» (mf)?",
+      "options": [
+        {
+          "label": "Muy suave"
+        },
+        {
+          "label": "Medio fuerte",
+          "correct": true
+        },
+        {
+          "label": "Muy fuerte"
+        },
+        {
+          "label": "Cada vez más lento"
+        }
+      ],
+      "explanation": "Mezzoforte es una intensidad intermedia: medio fuerte.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «pianissimo» (pp)?",
+      "say": "¿Qué significa «pianissimo» (pp)?",
+      "options": [
+        {
+          "label": "Medio fuerte"
+        },
+        {
+          "label": "Rápido"
+        },
+        {
+          "label": "Muy fuerte"
+        },
+        {
+          "label": "Muy suave",
+          "correct": true
+        }
+      ],
+      "explanation": "Pianissimo se toca muy suave.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «fortissimo» (ff)?",
+      "say": "¿Qué significa «fortissimo» (ff)?",
+      "options": [
+        {
+          "label": "Muy suave"
+        },
+        {
+          "label": "Medio suave"
+        },
+        {
+          "label": "Más lento"
+        },
+        {
+          "label": "Muy fuerte",
+          "correct": true
+        }
+      ],
+      "explanation": "Fortissimo se toca muy fuerte.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué indica «crescendo»?",
+      "say": "¿Qué indica «crescendo»?",
+      "options": [
+        {
+          "label": "Bajar poco a poco el volumen"
+        },
+        {
+          "label": "Subir poco a poco el volumen",
+          "correct": true
+        },
+        {
+          "label": "Ir más lento"
+        },
+        {
+          "label": "Parar la música"
+        }
+      ],
+      "explanation": "Crescendo: cada vez más fuerte.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué indica «diminuendo»?",
+      "say": "¿Qué indica «diminuendo»?",
+      "options": [
+        {
+          "label": "Repetir desde el principio"
+        },
+        {
+          "label": "Ir más rápido"
+        },
+        {
+          "label": "Subir poco a poco el volumen"
+        },
+        {
+          "label": "Bajar poco a poco el volumen",
+          "correct": true
+        }
+      ],
+      "explanation": "Diminuendo: cada vez más suave.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «allegro»?",
+      "say": "¿Qué significa «allegro»?",
+      "options": [
+        {
+          "label": "Suave"
+        },
+        {
+          "label": "Rápido y alegre",
+          "correct": true
+        },
+        {
+          "label": "Fuerte"
+        },
+        {
+          "label": "Muy lento"
+        }
+      ],
+      "explanation": "Allegro es un movimiento rápido.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «adagio»?",
+      "say": "¿Qué significa «adagio»?",
+      "options": [
+        {
+          "label": "Lento",
+          "correct": true
+        },
+        {
+          "label": "Rápido"
+        },
+        {
+          "label": "Fuerte"
+        },
+        {
+          "label": "Alegre"
+        }
+      ],
+      "explanation": "Adagio indica que la música va lenta y tranquila.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa «andante»?",
+      "say": "¿Qué significa «andante»?",
+      "options": [
+        {
+          "label": "A paso tranquilo, como andando",
+          "correct": true
+        },
+        {
+          "label": "Muy fuerte"
+        },
+        {
+          "label": "Sin sonido"
+        },
+        {
+          "label": "Muy rápido"
+        }
+      ],
+      "explanation": "Andante viene de «andar»: un ritmo moderado, como caminar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos instrumentos es de viento metal?",
+      "say": "¿Cuál de estos instrumentos es de viento metal?",
+      "options": [
+        {
+          "label": "Xilófono"
+        },
+        {
+          "label": "Violín"
+        },
+        {
+          "label": "Trompeta",
+          "correct": true
+        },
+        {
+          "label": "Clarinete"
+        }
+      ],
+      "explanation": "La trompeta es de viento metal.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿A qué familia pertenece el violín?",
+      "say": "¿A qué familia pertenece el violín?",
+      "options": [
+        {
+          "label": "Percusión"
+        },
+        {
+          "label": "Viento"
+        },
+        {
+          "label": "Cuerda frotada",
+          "correct": true
+        },
+        {
+          "label": "Teclado"
+        }
+      ],
+      "explanation": "El violín suena al frotar sus cuerdas con un arco.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿A qué familia pertenece el xilófono?",
+      "say": "¿A qué familia pertenece el xilófono?",
+      "options": [
+        {
+          "label": "Cuerda"
+        },
+        {
+          "label": "Viento"
+        },
+        {
+          "label": "Voz"
+        },
+        {
+          "label": "Percusión",
+          "correct": true
+        }
+      ],
+      "explanation": "El xilófono se toca golpeando las láminas con baquetas.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué símbolo se coloca al comienzo del pentagrama para dar nombre a las notas?",
+      "say": "¿Qué símbolo se coloca al comienzo del pentagrama para dar nombre a las notas?",
+      "options": [
+        {
+          "label": "Puntillo"
+        },
+        {
+          "label": "Compás"
+        },
+        {
+          "label": "Barra"
+        },
+        {
+          "label": "Clave",
+          "correct": true
+        }
+      ],
+      "explanation": "La clave (de sol, de fa...) indica el nombre de las notas.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué diferencia hay entre pulso y ritmo?",
+      "say": "¿Qué diferencia hay entre pulso y ritmo?",
+      "options": [
+        {
+          "label": "Son exactamente lo mismo"
+        },
+        {
+          "label": "El pulso solo existe en el piano"
+        },
+        {
+          "label": "El ritmo siempre es más lento"
+        },
+        {
+          "label": "El pulso es regular; el ritmo combina duraciones distintas",
+          "correct": true
+        }
+      ],
+      "explanation": "El pulso es constante y el ritmo mezcla figuras largas y cortas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos suma el ritmo «ta, ta, ti-ti, ta»?",
+      "say": "¿Cuántos tiempos suma el ritmo «ta, ta, ti-ti, ta»?",
+      "options": [
+        {
+          "label": "6 tiempos"
+        },
+        {
+          "label": "4 tiempos",
+          "correct": true
+        },
+        {
+          "label": "3 tiempos"
+        },
+        {
+          "label": "5 tiempos"
+        }
+      ],
+      "explanation": "1 + 1 + (medio + medio) + 1 = 4 tiempos.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Ordena de mayor a menor duración: ¿cuál es el orden correcto?",
+      "say": "Ordena de mayor a menor duración: ¿cuál es el orden correcto?",
+      "options": [
+        {
+          "label": "Blanca, redonda, corchea, negra"
+        },
+        {
+          "label": "Corchea, negra, blanca, redonda"
+        },
+        {
+          "label": "Negra, redonda, blanca, corchea"
+        },
+        {
+          "label": "Redonda, blanca, negra, corchea",
+          "correct": true
+        }
+      ],
+      "explanation": "Redonda 4, blanca 2, negra 1, corchea 1/2.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué aparato sirve para marcar un pulso constante al estudiar música?",
+      "say": "¿Qué aparato sirve para marcar un pulso constante al estudiar música?",
+      "options": [
+        {
+          "label": "Metrónomo",
+          "correct": true
+        },
+        {
+          "label": "Diapasón de la voz"
+        },
+        {
+          "label": "Pentagrama"
+        },
+        {
+          "label": "Afinador de guitarra"
+        }
+      ],
+      "explanation": "El metrónomo hace un «clic» regular que marca el pulso.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué instrumento típico del flamenco suena al entrechocar dos piezas de madera con los dedos?",
+      "say": "¿Qué instrumento típico del flamenco suena al entrechocar dos piezas de madera con los dedos?",
+      "options": [
+        {
+          "label": "Arpa"
+        },
+        {
+          "label": "Violonchelo"
+        },
+        {
+          "label": "Tuba"
+        },
+        {
+          "label": "Castañuelas",
+          "correct": true
+        }
+      ],
+      "explanation": "Las castañuelas son de percusión y se hacen sonar chocando sus dos mitades.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hace un puntillo colocado detrás de una figura?",
+      "say": "¿Qué hace un puntillo colocado detrás de una figura?",
+      "options": [
+        {
+          "label": "La duplica"
+        },
+        {
+          "label": "Le quita la mitad"
+        },
+        {
+          "label": "La convierte en silencio"
+        },
+        {
+          "label": "Le añade la mitad de su duración",
+          "correct": true
+        }
+      ],
+      "explanation": "Una negra con puntillo dura 1 + medio = 1 tiempo y medio.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura una negra con puntillo?",
+      "say": "¿Cuánto dura una negra con puntillo?",
+      "options": [
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "3 tiempos"
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "1 tiempo y medio",
+          "correct": true
+        }
+      ],
+      "explanation": "Negra (1) + mitad (medio) = 1 tiempo y medio.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura una blanca con puntillo?",
+      "say": "¿Cuánto dura una blanca con puntillo?",
+      "options": [
+        {
+          "label": "3 tiempos",
+          "correct": true
+        },
+        {
+          "label": "2 tiempos y medio"
+        },
+        {
+          "label": "2 tiempos"
+        },
+        {
+          "label": "4 tiempos"
+        }
+      ],
+      "explanation": "Blanca (2) + mitad (1) = 3 tiempos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura una negra ligada a otra negra?",
+      "say": "¿Cuánto dura una negra ligada a otra negra?",
+      "options": [
+        {
+          "label": "Medio tiempo"
+        },
+        {
+          "label": "3 tiempos"
+        },
+        {
+          "label": "2 tiempos",
+          "correct": true
+        },
+        {
+          "label": "1 tiempo"
+        }
+      ],
+      "explanation": "La ligadura suma las duraciones: 1 + 1 = 2 tiempos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura una blanca ligada a una negra?",
+      "say": "¿Cuánto dura una blanca ligada a una negra?",
+      "options": [
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "4 tiempos"
+        },
+        {
+          "label": "3 tiempos",
+          "correct": true
+        },
+        {
+          "label": "2 tiempos"
+        }
+      ],
+      "explanation": "2 + 1 = 3 tiempos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas semicorcheas caben en una negra?",
+      "say": "¿Cuántas semicorcheas caben en una negra?",
+      "options": [
+        {
+          "label": "4 semicorcheas",
+          "correct": true
+        },
+        {
+          "label": "3 semicorcheas"
+        },
+        {
+          "label": "8 semicorcheas"
+        },
+        {
+          "label": "2 semicorcheas"
+        }
+      ],
+      "explanation": "Cada semicorchea dura un cuarto de tiempo: 4 caben en una negra.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto dura una semicorchea?",
+      "say": "¿Cuánto dura una semicorchea?",
+      "options": [
+        {
+          "label": "Medio tiempo"
+        },
+        {
+          "label": "Dos tiempos"
+        },
+        {
+          "label": "1 tiempo"
+        },
+        {
+          "label": "Un cuarto de tiempo",
+          "correct": true
+        }
+      ],
+      "explanation": "Dos semicorcheas hacen una corchea, así que dura la mitad de media: un cuarto.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas semicorcheas caben en una corchea?",
+      "say": "¿Cuántas semicorcheas caben en una corchea?",
+      "options": [
+        {
+          "label": "2 semicorcheas",
+          "correct": true
+        },
+        {
+          "label": "4 semicorcheas"
+        },
+        {
+          "label": "1 semicorchea"
+        },
+        {
+          "label": "8 semicorcheas"
+        }
+      ],
+      "explanation": "La corchea dura medio tiempo y la semicorchea un cuarto: caben 2.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En el compás 4/4, ¿qué indica el 4 de abajo?",
+      "say": "En el compás 4/4, ¿qué indica el 4 de abajo?",
+      "options": [
+        {
+          "label": "Que dura 4 segundos"
+        },
+        {
+          "label": "Que la música es muy fuerte"
+        },
+        {
+          "label": "Que la unidad de tiempo es la negra",
+          "correct": true
+        },
+        {
+          "label": "Que hay 4 instrumentos"
+        }
+      ],
+      "explanation": "El 4 de abajo representa la negra, que vale 1 tiempo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En 4/4 hay una blanca con puntillo. ¿Qué figura completa el compás?",
+      "say": "En 4/4 hay una blanca con puntillo. ¿Qué figura completa el compás?",
+      "options": [
+        {
+          "label": "Una negra",
+          "correct": true
+        },
+        {
+          "label": "Una blanca"
+        },
+        {
+          "label": "Una corchea"
+        },
+        {
+          "label": "Una redonda"
+        }
+      ],
+      "explanation": "3 + 1 = 4 tiempos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos tiempos suman una negra con puntillo y una corchea?",
+      "say": "¿Cuántos tiempos suman una negra con puntillo y una corchea?",
+      "options": [
+        {
+          "label": "2 tiempos",
+          "correct": true
+        },
+        {
+          "label": "1 tiempo y medio"
+        },
+        {
+          "label": "2 tiempos y medio"
+        },
+        {
+          "label": "3 tiempos"
+        }
+      ],
+      "explanation": "1 y medio + medio = 2 tiempos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué es el tempo?",
+      "say": "¿Qué es el tempo?",
+      "options": [
+        {
+          "label": "El volumen"
+        },
+        {
+          "label": "La velocidad de la música",
+          "correct": true
+        },
+        {
+          "label": "La altura del sonido"
+        },
+        {
+          "label": "El timbre del instrumento"
+        }
+      ],
+      "explanation": "El tempo indica si la música va rápida o lenta.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué es una anacrusa?",
+      "say": "¿Qué es una anacrusa?",
+      "options": [
+        {
+          "label": "Un cambio de volumen"
+        },
+        {
+          "label": "Un silencio de redonda"
+        },
+        {
+          "label": "Las notas que van antes del primer tiempo fuerte",
+          "correct": true
+        },
+        {
+          "label": "El final de la canción"
+        }
+      ],
+      "explanation": "La anacrusa es un comienzo previo al primer compás completo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué indican los dos puntos junto a una doble barra (signo de repetición)?",
+      "say": "¿Qué indican los dos puntos junto a una doble barra (signo de repetición)?",
+      "options": [
+        {
+          "label": "Que se acaba la música"
+        },
+        {
+          "label": "Que hay silencio"
+        },
+        {
+          "label": "Que hay que tocar más fuerte"
+        },
+        {
+          "label": "Que hay que repetir esa parte",
+          "correct": true
+        }
+      ],
+      "explanation": "El signo de repetición indica que se vuelve a tocar un fragmento.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué tiempo del compás de 4/4 suele estar el acento más fuerte?",
+      "say": "¿En qué tiempo del compás de 4/4 suele estar el acento más fuerte?",
+      "options": [
+        {
+          "label": "En el cuarto"
+        },
+        {
+          "label": "En el primero",
+          "correct": true
+        },
+        {
+          "label": "En el tercero"
+        },
+        {
+          "label": "En el segundo"
+        }
+      ],
+      "explanation": "El primer tiempo del compás es el más fuerte.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿A qué familia pertenece el clarinete?",
+      "say": "¿A qué familia pertenece el clarinete?",
+      "options": [
+        {
+          "label": "Viento metal"
+        },
+        {
+          "label": "Viento madera",
+          "correct": true
+        },
+        {
+          "label": "Percusión"
+        },
+        {
+          "label": "Cuerda"
+        }
+      ],
+      "explanation": "El clarinete es de viento madera.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿A qué familia pertenece el trombón?",
+      "say": "¿A qué familia pertenece el trombón?",
+      "options": [
+        {
+          "label": "Viento madera"
+        },
+        {
+          "label": "Percusión"
+        },
+        {
+          "label": "Cuerda frotada"
+        },
+        {
+          "label": "Viento metal",
+          "correct": true
+        }
+      ],
+      "explanation": "El trombón es de viento metal.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿A qué familia pertenece el arpa?",
+      "say": "¿A qué familia pertenece el arpa?",
+      "options": [
+        {
+          "label": "Cuerda frotada"
+        },
+        {
+          "label": "Cuerda pulsada",
+          "correct": true
+        },
+        {
+          "label": "Percusión"
+        },
+        {
+          "label": "Viento"
+        }
+      ],
+      "explanation": "El arpa suena al pulsar sus cuerdas con los dedos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un compás de 2/4 y uno de 3/4 se diferencian en...",
+      "say": "Un compás de 2/4 y uno de 3/4 se diferencian en...",
+      "options": [
+        {
+          "label": "El instrumento"
+        },
+        {
+          "label": "El tipo de clave"
+        },
+        {
+          "label": "El volumen"
+        },
+        {
+          "label": "El número de tiempos de cada compás",
+          "correct": true
+        }
+      ],
+      "explanation": "2/4 tiene dos tiempos y 3/4, tres.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué mide la altura del sonido?",
+      "say": "¿Qué mide la altura del sonido?",
+      "options": [
+        {
+          "label": "Qué instrumento suena"
+        },
+        {
+          "label": "Si es fuerte o suave"
+        },
+        {
+          "label": "Si es grave o agudo",
+          "correct": true
+        },
+        {
+          "label": "Si es largo o corto"
+        }
+      ],
+      "explanation": "La altura distingue sonidos graves y agudos; la intensidad, fuertes y suaves.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué cualidad del sonido permite distinguir un piano de una flauta que tocan la misma nota?",
+      "say": "¿Qué cualidad del sonido permite distinguir un piano de una flauta que tocan la misma nota?",
+      "options": [
+        {
+          "label": "La duración"
+        },
+        {
+          "label": "El timbre",
+          "correct": true
+        },
+        {
+          "label": "La intensidad"
+        },
+        {
+          "label": "La altura"
+        }
+      ],
+      "explanation": "El timbre es el «color» propio de cada instrumento o voz.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué cualidad del sonido distingue entre largo y corto?",
+      "say": "¿Qué cualidad del sonido distingue entre largo y corto?",
+      "options": [
+        {
+          "label": "La intensidad"
+        },
+        {
+          "label": "La altura"
+        },
+        {
+          "label": "El timbre"
+        },
+        {
+          "label": "La duración",
+          "correct": true
+        }
+      ],
+      "explanation": "La duración es el tiempo que suena un sonido: blanca larga, corchea corta.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué cualidad del sonido distingue entre fuerte y suave?",
+      "say": "¿Qué cualidad del sonido distingue entre fuerte y suave?",
+      "options": [
+        {
+          "label": "La intensidad",
+          "correct": true
+        },
+        {
+          "label": "La duración"
+        },
+        {
+          "label": "El timbre"
+        },
+        {
+          "label": "La altura"
+        }
+      ],
+      "explanation": "La intensidad es el volumen: piano suave, forte fuerte.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    }
+  ]
+}

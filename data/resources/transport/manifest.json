@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/transport/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "bus": {
+      "emoji": "🚌",
+      "status": "ready"
+    },
+    "bicycle": {
+      "emoji": "🚲",
+      "status": "ready"
+    },
+    "plane": {
+      "emoji": "✈️",
+      "status": "ready"
+    },
+    "train": {
+      "emoji": "🚆",
+      "status": "ready"
+    },
+    "boat": {
+      "emoji": "⛵",
+      "status": "ready"
+    },
+    "motorbike": {
+      "emoji": "🏍️",
+      "status": "ready"
+    },
+    "taxi": {
+      "emoji": "🚕",
+      "status": "ready"
+    },
+    "helicopter": {
+      "emoji": "🚁",
+      "status": "ready"
+    },
+    "tractor": {
+      "emoji": "🚜",
+      "status": "ready"
+    },
+    "ship": {
+      "emoji": "🚢",
+      "status": "ready"
+    },
+    "van": {
+      "emoji": "🚐",
+      "status": "ready"
+    }
+  }
+}

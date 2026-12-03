@@ -1,0 +1,1968 @@
+{
+  "version": "1.0",
+  "id": "tablas",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "2 × 3 =?",
+      "say": "¿Cuánto es dos por tres?",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "2 × 3 = 6. Dos grupos de tres son seis.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 2 =?",
+      "say": "¿Cuánto es cinco por dos?",
+      "options": [
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "5 × 2 = 10. Cinco grupos de dos son diez.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "3 × 4 =?",
+      "say": "¿Cuánto es tres por cuatro?",
+      "options": [
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "3 × 4 = 12. Tres grupos de cuatro son doce.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "4 × 5 =?",
+      "say": "¿Cuánto es cuatro por cinco?",
+      "options": [
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "25"
+        },
+        {
+          "label": "18"
+        }
+      ],
+      "explanation": "4 × 5 = 20. Cuatro grupos de cinco son veinte.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "6 × 3 =?",
+      "say": "¿Cuánto es seis por tres?",
+      "options": [
+        {
+          "label": "18",
+          "correct": true
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "21"
+        },
+        {
+          "label": "12"
+        }
+      ],
+      "explanation": "6 × 3 = 18. Seis grupos de tres son dieciocho.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "7 × 2 =?",
+      "say": "¿Cuánto es siete por dos?",
+      "options": [
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "16"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "7 × 2 = 14. Siete grupos de dos son catorce.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "2 × 1 =?",
+      "say": "¿Cuánto es dos por uno?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "2 × 1 = 2. 2 grupos de 1 son 2.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "2 × 4 =?",
+      "say": "¿Cuánto es dos por cuatro?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "2 × 4 = 8. 2 grupos de 4 son 8.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "2 × 5 =?",
+      "say": "¿Cuánto es dos por cinco?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "2 × 5 = 10. 2 grupos de 5 son 10.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "2 × 6 =?",
+      "say": "¿Cuánto es dos por seis?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "18"
+        }
+      ],
+      "explanation": "2 × 6 = 12. 2 grupos de 6 son 12.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "2 × 9 =?",
+      "say": "¿Cuánto es dos por nueve?",
+      "options": [
+        {
+          "label": "18",
+          "correct": true
+        },
+        {
+          "label": "17"
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "19"
+        }
+      ],
+      "explanation": "2 × 9 = 18. 2 grupos de 9 son 18.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 1 =?",
+      "say": "¿Cuánto es cinco por uno?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "5 × 1 = 5. 5 grupos de 1 son 5.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 3 =?",
+      "say": "¿Cuánto es cinco por tres?",
+      "options": [
+        {
+          "label": "17"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "5 × 3 = 15. 5 grupos de 3 son 15.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 6 =?",
+      "say": "¿Cuánto es cinco por seis?",
+      "options": [
+        {
+          "label": "36"
+        },
+        {
+          "label": "29"
+        },
+        {
+          "label": "30",
+          "correct": true
+        },
+        {
+          "label": "32"
+        }
+      ],
+      "explanation": "5 × 6 = 30. 5 grupos de 6 son 30.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 7 =?",
+      "say": "¿Cuánto es cinco por siete?",
+      "options": [
+        {
+          "label": "33"
+        },
+        {
+          "label": "40"
+        },
+        {
+          "label": "30"
+        },
+        {
+          "label": "35",
+          "correct": true
+        }
+      ],
+      "explanation": "5 × 7 = 35. 5 grupos de 7 son 35.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 9 =?",
+      "say": "¿Cuánto es cinco por nueve?",
+      "options": [
+        {
+          "label": "50"
+        },
+        {
+          "label": "54"
+        },
+        {
+          "label": "35"
+        },
+        {
+          "label": "45",
+          "correct": true
+        }
+      ],
+      "explanation": "5 × 9 = 45. 5 grupos de 9 son 45.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "5 × 10 =?",
+      "say": "¿Cuánto es cinco por diez?",
+      "options": [
+        {
+          "label": "50",
+          "correct": true
+        },
+        {
+          "label": "52"
+        },
+        {
+          "label": "60"
+        },
+        {
+          "label": "40"
+        }
+      ],
+      "explanation": "5 × 10 = 50. 5 grupos de 10 son 50.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "10 × 2 =?",
+      "say": "¿Cuánto es diez por dos?",
+      "options": [
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "12"
+        }
+      ],
+      "explanation": "10 × 2 = 20. 10 grupos de 2 son 20.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "10 × 3 =?",
+      "say": "¿Cuánto es diez por tres?",
+      "options": [
+        {
+          "label": "40"
+        },
+        {
+          "label": "31"
+        },
+        {
+          "label": "13"
+        },
+        {
+          "label": "30",
+          "correct": true
+        }
+      ],
+      "explanation": "10 × 3 = 30. 10 grupos de 3 son 30.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "10 × 4 =?",
+      "say": "¿Cuánto es diez por cuatro?",
+      "options": [
+        {
+          "label": "50"
+        },
+        {
+          "label": "36"
+        },
+        {
+          "label": "40",
+          "correct": true
+        },
+        {
+          "label": "41"
+        }
+      ],
+      "explanation": "10 × 4 = 40. 10 grupos de 4 son 40.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "10 × 7 =?",
+      "say": "¿Cuánto es diez por siete?",
+      "options": [
+        {
+          "label": "68"
+        },
+        {
+          "label": "77"
+        },
+        {
+          "label": "60"
+        },
+        {
+          "label": "70",
+          "correct": true
+        }
+      ],
+      "explanation": "10 × 7 = 70. 10 grupos de 7 son 70.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "10 × 8 =?",
+      "say": "¿Cuánto es diez por ocho?",
+      "options": [
+        {
+          "label": "80",
+          "correct": true
+        },
+        {
+          "label": "90"
+        },
+        {
+          "label": "82"
+        },
+        {
+          "label": "72"
+        }
+      ],
+      "explanation": "10 × 8 = 80. 10 grupos de 8 son 80.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "3 × 2 =?",
+      "say": "¿Cuánto es tres por dos?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "3 × 2 = 6. 3 grupos de 2 son 6.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "3 × 3 =?",
+      "say": "¿Cuánto es tres por tres?",
+      "options": [
+        {
+          "label": "11"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "3 × 3 = 9. 3 grupos de 3 son 9.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "3 × 5 =?",
+      "say": "¿Cuánto es tres por cinco?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "3 × 5 = 15. 3 grupos de 5 son 15.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "3 × 6 =?",
+      "say": "¿Cuánto es tres por seis?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "19"
+        },
+        {
+          "label": "16"
+        },
+        {
+          "label": "18",
+          "correct": true
+        }
+      ],
+      "explanation": "3 × 6 = 18. 3 grupos de 6 son 18.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × 4 =?",
+      "say": "¿Cuánto es cuatro por cuatro?",
+      "options": [
+        {
+          "label": "20"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "16",
+          "correct": true
+        }
+      ],
+      "explanation": "4 × 4 = 16. 4 grupos de 4 son 16.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × 6 =?",
+      "say": "¿Cuánto es cuatro por seis?",
+      "options": [
+        {
+          "label": "24",
+          "correct": true
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "4 × 6 = 24. 4 grupos de 6 son 24.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × 10 =?",
+      "say": "¿Cuánto es cuatro por diez?",
+      "options": [
+        {
+          "label": "14"
+        },
+        {
+          "label": "39"
+        },
+        {
+          "label": "40",
+          "correct": true
+        },
+        {
+          "label": "36"
+        }
+      ],
+      "explanation": "4 × 10 = 40. 4 grupos de 10 son 40.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "3 × 7 =?",
+      "say": "¿Cuánto es tres por siete?",
+      "options": [
+        {
+          "label": "14"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "21",
+          "correct": true
+        },
+        {
+          "label": "22"
+        }
+      ],
+      "explanation": "3 × 7 = 21. 3 grupos de 7 son 21.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × 7 =?",
+      "say": "¿Cuánto es cuatro por siete?",
+      "options": [
+        {
+          "label": "21"
+        },
+        {
+          "label": "35"
+        },
+        {
+          "label": "30"
+        },
+        {
+          "label": "28",
+          "correct": true
+        }
+      ],
+      "explanation": "4 × 7 = 28. 4 grupos de 7 son 28.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × 8 =?",
+      "say": "¿Cuánto es cuatro por ocho?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "32",
+          "correct": true
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "12"
+        }
+      ],
+      "explanation": "4 × 8 = 32. 4 grupos de 8 son 32.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "6 × 7 =?",
+      "say": "¿Cuánto es seis por siete?",
+      "options": [
+        {
+          "label": "44"
+        },
+        {
+          "label": "42",
+          "correct": true
+        },
+        {
+          "label": "32"
+        },
+        {
+          "label": "48"
+        }
+      ],
+      "explanation": "6 × 7 = 42. 6 grupos de 7 son 42.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "6 × 8 =?",
+      "say": "¿Cuánto es seis por ocho?",
+      "options": [
+        {
+          "label": "54"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "48",
+          "correct": true
+        },
+        {
+          "label": "38"
+        }
+      ],
+      "explanation": "6 × 8 = 48. 6 grupos de 8 son 48.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "6 × 9 =?",
+      "say": "¿Cuánto es seis por nueve?",
+      "options": [
+        {
+          "label": "45"
+        },
+        {
+          "label": "63"
+        },
+        {
+          "label": "54",
+          "correct": true
+        },
+        {
+          "label": "60"
+        }
+      ],
+      "explanation": "6 × 9 = 54. 6 grupos de 9 son 54.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "2 × 7 =?",
+      "say": "¿Cuánto es dos por siete?",
+      "options": [
+        {
+          "label": "12"
+        },
+        {
+          "label": "16"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "14",
+          "correct": true
+        }
+      ],
+      "explanation": "2 × 7 = 14. 2 grupos de 7 son 14.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "2 × 8 =?",
+      "say": "¿Cuánto es dos por ocho?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "16",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "2 × 8 = 16. 2 grupos de 8 son 16.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "3 × 8 =?",
+      "say": "¿Cuánto es tres por ocho?",
+      "options": [
+        {
+          "label": "24",
+          "correct": true
+        },
+        {
+          "label": "34"
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "3 × 8 = 24. 3 grupos de 8 son 24.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "? × 8 = 40",
+      "say": "¿Qué número multiplicado por 8 da 40?",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "32"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "5 × 8 = 40, así que falta el 5.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × ? = 24",
+      "say": "¿Por qué número hay que multiplicar 4 para obtener 24?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6",
+          "correct": true
+        }
+      ],
+      "explanation": "4 × 6 = 24, así que falta el 6.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "? × 6 = 30",
+      "say": "¿Qué número multiplicado por 6 da 30?",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "5 × 6 = 30, así que falta el 5.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × ? = 28",
+      "say": "¿Por qué número hay que multiplicar 4 para obtener 28?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "7",
+          "correct": true
+        }
+      ],
+      "explanation": "4 × 7 = 28, así que falta el 7.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "? × 2 = 6",
+      "say": "¿Qué número multiplicado por 2 da 6?",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "3 × 2 = 6, así que falta el 3.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "4 × ? = 12",
+      "say": "¿Por qué número hay que multiplicar 4 para obtener 12?",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "4 × 3 = 12, así que falta el 3.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "10 ÷ 2 =?",
+      "say": "¿Cuánto es 10 dividido entre 2?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "10 ÷ 2 = 5, porque 2 × 5 = 10.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "20 ÷ 5 =?",
+      "say": "¿Cuánto es 20 dividido entre 5?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "20 ÷ 5 = 4, porque 5 × 4 = 20.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "20 ÷ 4 =?",
+      "say": "¿Cuánto es 20 dividido entre 4?",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "20 ÷ 4 = 5, porque 4 × 5 = 20.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "18 ÷ 3 =?",
+      "say": "¿Cuánto es 18 dividido entre 3?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "18 ÷ 3 = 6, porque 3 × 6 = 18.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "24 ÷ 3 =?",
+      "say": "¿Cuánto es 24 dividido entre 3?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "21"
+        }
+      ],
+      "explanation": "24 ÷ 3 = 8, porque 3 × 8 = 24.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "6 × 6 =?",
+      "say": "¿Cuánto es seis por seis?",
+      "options": [
+        {
+          "label": "42"
+        },
+        {
+          "label": "34"
+        },
+        {
+          "label": "26"
+        },
+        {
+          "label": "36",
+          "correct": true
+        }
+      ],
+      "explanation": "6 × 6 = 36. 6 grupos de 6 son 36.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "7 × 7 =?",
+      "say": "¿Cuánto es siete por siete?",
+      "options": [
+        {
+          "label": "42"
+        },
+        {
+          "label": "49",
+          "correct": true
+        },
+        {
+          "label": "47"
+        },
+        {
+          "label": "50"
+        }
+      ],
+      "explanation": "7 × 7 = 49. 7 grupos de 7 son 49.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "7 × 8 =?",
+      "say": "¿Cuánto es siete por ocho?",
+      "options": [
+        {
+          "label": "57"
+        },
+        {
+          "label": "56",
+          "correct": true
+        },
+        {
+          "label": "66"
+        },
+        {
+          "label": "49"
+        }
+      ],
+      "explanation": "7 × 8 = 56. 7 grupos de 8 son 56.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "8 × 8 =?",
+      "say": "¿Cuánto es ocho por ocho?",
+      "options": [
+        {
+          "label": "74"
+        },
+        {
+          "label": "64",
+          "correct": true
+        },
+        {
+          "label": "56"
+        },
+        {
+          "label": "65"
+        }
+      ],
+      "explanation": "8 × 8 = 64. 8 grupos de 8 son 64.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "8 × 9 =?",
+      "say": "¿Cuánto es ocho por nueve?",
+      "options": [
+        {
+          "label": "73"
+        },
+        {
+          "label": "81"
+        },
+        {
+          "label": "72",
+          "correct": true
+        },
+        {
+          "label": "62"
+        }
+      ],
+      "explanation": "8 × 9 = 72. 8 grupos de 9 son 72.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "9 × 9 =?",
+      "say": "¿Cuánto es nueve por nueve?",
+      "options": [
+        {
+          "label": "91"
+        },
+        {
+          "label": "72"
+        },
+        {
+          "label": "83"
+        },
+        {
+          "label": "81",
+          "correct": true
+        }
+      ],
+      "explanation": "9 × 9 = 81. 9 grupos de 9 son 81.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "7 × 4 =?",
+      "say": "¿Cuánto es siete por cuatro?",
+      "options": [
+        {
+          "label": "32"
+        },
+        {
+          "label": "28",
+          "correct": true
+        },
+        {
+          "label": "38"
+        },
+        {
+          "label": "11"
+        }
+      ],
+      "explanation": "7 × 4 = 28. 7 grupos de 4 son 28.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "9 × 7 =?",
+      "say": "¿Cuánto es nueve por siete?",
+      "options": [
+        {
+          "label": "70"
+        },
+        {
+          "label": "73"
+        },
+        {
+          "label": "63",
+          "correct": true
+        },
+        {
+          "label": "16"
+        }
+      ],
+      "explanation": "9 × 7 = 63. 9 grupos de 7 son 63.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "7 × 3 =?",
+      "say": "¿Cuánto es siete por tres?",
+      "options": [
+        {
+          "label": "21",
+          "correct": true
+        },
+        {
+          "label": "19"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "24"
+        }
+      ],
+      "explanation": "7 × 3 = 21. 7 grupos de 3 son 21.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "? × 5 = 40",
+      "say": "¿Qué número multiplicado por 5 da 40?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "27"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "8 × 5 = 40, así que falta el 8.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "6 × ? = 18",
+      "say": "¿Por qué número hay que multiplicar 6 para obtener 18?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "6 × 3 = 18, así que falta el 3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "6 × ? = 48",
+      "say": "¿Por qué número hay que multiplicar 6 para obtener 48?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "8",
+          "correct": true
+        }
+      ],
+      "explanation": "6 × 8 = 48, así que falta el 8.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "? × 9 = 72",
+      "say": "¿Qué número multiplicado por 9 da 72?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "63"
+        }
+      ],
+      "explanation": "8 × 9 = 72, así que falta el 8.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "8 × ? = 24",
+      "say": "¿Por qué número hay que multiplicar 8 para obtener 24?",
+      "options": [
+        {
+          "label": "11"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "16"
+        }
+      ],
+      "explanation": "8 × 3 = 24, así que falta el 3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "? × 3 = 24",
+      "say": "¿Qué número multiplicado por 3 da 24?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "21"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8",
+          "correct": true
+        }
+      ],
+      "explanation": "8 × 3 = 24, así que falta el 8.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "6 × ? = 42",
+      "say": "¿Por qué número hay que multiplicar 6 para obtener 42?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "6 × 7 = 42, así que falta el 7.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "21 ÷ 7 =?",
+      "say": "¿Cuánto es 21 dividido entre 7?",
+      "options": [
+        {
+          "label": "21"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "21 ÷ 7 = 3, porque 7 × 3 = 21.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "18 ÷ 6 =?",
+      "say": "¿Cuánto es 18 dividido entre 6?",
+      "options": [
+        {
+          "label": "18"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "18 ÷ 6 = 3, porque 6 × 3 = 18.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "54 ÷ 6 =?",
+      "say": "¿Cuánto es 54 dividido entre 6?",
+      "options": [
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "54"
+        },
+        {
+          "label": "11"
+        }
+      ],
+      "explanation": "54 ÷ 6 = 9, porque 6 × 9 = 54.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "40 ÷ 8 =?",
+      "say": "¿Cuánto es 40 dividido entre 8?",
+      "options": [
+        {
+          "label": "40"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "40 ÷ 8 = 5, porque 8 × 5 = 40.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "30 ÷ 6 =?",
+      "say": "¿Cuánto es 30 dividido entre 6?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "30"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "30 ÷ 6 = 5, porque 6 × 5 = 30.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "42 ÷ 6 =?",
+      "say": "¿Cuánto es 42 dividido entre 6?",
+      "options": [
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "42"
+        }
+      ],
+      "explanation": "42 ÷ 6 = 7, porque 6 × 7 = 42.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "48 ÷ 6 =?",
+      "say": "¿Cuánto es 48 dividido entre 6?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "42"
+        },
+        {
+          "label": "48"
+        }
+      ],
+      "explanation": "48 ÷ 6 = 8, porque 6 × 8 = 48.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El doble de 6 =?",
+      "say": "¿Cuál es el doble de 6?",
+      "options": [
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "18"
+        }
+      ],
+      "explanation": "El doble de 6 es 6 × 2 = 12.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "El doble de 7 =?",
+      "say": "¿Cuál es el doble de 7?",
+      "options": [
+        {
+          "label": "16"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "49"
+        },
+        {
+          "label": "14",
+          "correct": true
+        }
+      ],
+      "explanation": "El doble de 7 es 7 × 2 = 14.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "El doble de 8 =?",
+      "say": "¿Cuál es el doble de 8?",
+      "options": [
+        {
+          "label": "64"
+        },
+        {
+          "label": "16",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "El doble de 8 es 8 × 2 = 16.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "El doble de 9 =?",
+      "say": "¿Cuál es el doble de 9?",
+      "options": [
+        {
+          "label": "11"
+        },
+        {
+          "label": "18",
+          "correct": true
+        },
+        {
+          "label": "27"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "El doble de 9 es 9 × 2 = 18.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "El doble de 12 =?",
+      "say": "¿Cuál es el doble de 12?",
+      "options": [
+        {
+          "label": "26"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "24",
+          "correct": true
+        }
+      ],
+      "explanation": "El doble de 12 es 12 × 2 = 24.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El doble de 15 =?",
+      "say": "¿Cuál es el doble de 15?",
+      "options": [
+        {
+          "label": "30",
+          "correct": true
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "45"
+        },
+        {
+          "label": "17"
+        }
+      ],
+      "explanation": "El doble de 15 es 15 × 2 = 30.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El triple de 3 =?",
+      "say": "¿Cuál es el triple de 3?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "El triple de 3 es 3 × 3 = 9.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El triple de 4 =?",
+      "say": "¿Cuál es el triple de 4?",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "13"
+        }
+      ],
+      "explanation": "El triple de 4 es 4 × 3 = 12.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El triple de 5 =?",
+      "say": "¿Cuál es el triple de 5?",
+      "options": [
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "El triple de 5 es 5 × 3 = 15.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El triple de 6 =?",
+      "say": "¿Cuál es el triple de 6?",
+      "options": [
+        {
+          "label": "19"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "17"
+        },
+        {
+          "label": "18",
+          "correct": true
+        }
+      ],
+      "explanation": "El triple de 6 es 6 × 3 = 18.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El triple de 7 =?",
+      "say": "¿Cuál es el triple de 7?",
+      "options": [
+        {
+          "label": "22"
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "21",
+          "correct": true
+        }
+      ],
+      "explanation": "El triple de 7 es 7 × 3 = 21.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El triple de 8 =?",
+      "say": "¿Cuál es el triple de 8?",
+      "options": [
+        {
+          "label": "27"
+        },
+        {
+          "label": "24",
+          "correct": true
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "16"
+        }
+      ],
+      "explanation": "El triple de 8 es 8 × 3 = 24.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    }
+  ]
+}

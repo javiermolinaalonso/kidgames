@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/family/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "baby": {
+      "emoji": "👶",
+      "status": "ready"
+    },
+    "girl": {
+      "emoji": "👧",
+      "status": "ready"
+    },
+    "grandmother": {
+      "emoji": "👵",
+      "status": "ready"
+    },
+    "grandfather": {
+      "emoji": "👴",
+      "status": "ready"
+    }
+  }
+}

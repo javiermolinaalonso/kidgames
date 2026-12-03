@@ -1,0 +1,107 @@
+#!/usr/bin/env node
+// Uso: node tests/validate-data.js [gameId ...]   (sin argumentos: todos los juegos)
+const fs = require('fs'), vm = require('vm'), path = require('path');
+const ROOT = path.join(__dirname, '..');
+const MIN_POOL = 50;
+const ACCENT = ['Aguda', 'Llana', 'Esdrújula'];
+const SHAPES = ['circle', 'square', 'triangle', 'star'];
+
+const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const courseCtx = {}; vm.createContext(courseCtx);
+vm.runInContext(read('js/data/courses.js') + ';this.C = typeof COURSES !== "undefined" ? COURSES : null', courseCtx);
+const COURSE_IDS = courseCtx.C.map(c => c.id);
+
+const games = {};
+for (const f of fs.readdirSync(path.join(ROOT, 'js/games')).filter(f => f.endsWith('.game.js'))) {
+  vm.runInNewContext(read('js/games/' + f), { GameRegistry: { add: g => { games[g.id] = g; } } });
+}
+const dataIds = fs.readdirSync(path.join(ROOT, 'data/games')).map(f => f.replace('.json', ''));
+const wanted = process.argv.slice(2);
+const targets = (wanted.length ? wanted : Object.values(games).map(g => g.dataSource || g.id)).filter(id => dataIds.includes(id) || wanted.length);
+
+let totalErrors = 0;
+for (const dataId of targets) {
+  const errors = [], info = [];
+  const err = m => errors.push(m);
+  const game = Object.values(games).find(g => (g.dataSource || g.id) === dataId);
+  const file = `data/games/${dataId}.json`;
+  let d;
+  try { d = JSON.parse(read(file)); } catch (e) { console.log(`✗ ${dataId}: JSON inválido (${e.message})`); totalErrors++; continue; }
+  if (!game) { console.log(`✗ ${dataId}: ningún juego usa este dataSource`); totalErrors++; continue; }
+  if (d.id !== dataId) err(`id "${d.id}" != "${dataId}"`);
+  const raw = JSON.stringify(d);
+  if (/\p{Extended_Pictographic}/u.test(raw)) err('contiene emojis Unicode: usa tokens {img:cat/id}');
+  for (const m of raw.matchAll(/\{img:([^}:]+)\}/g)) if (!fs.existsSync(path.join(ROOT, 'data/resources', m[1] + '.png'))) err(`imagen inexistente: ${m[1]}`);
+  for (const m of raw.matchAll(/\{shape:([^:}]+):/g)) if (!SHAPES.includes(m[1])) err(`forma inválida: ${m[1]}`);
+  const roundCount = (d.config && d.config.roundCount) || 6;
+  const pool = d.roundTemplates ? d.entities : d.rounds;
+  if (!Array.isArray(pool)) { err('falta rounds[] o entities[]'); }
+  else {
+    if (pool.length < MIN_POOL) err(`solo ${pool.length} elementos (mínimo ${MIN_POOL})`);
+    const seen = new Set(), ids = new Set();
+    pool.forEach((r, i) => {
+      const tag = `#${i}`;
+      if (r.courses) {
+        if (!Array.isArray(r.courses) || !r.courses.length) err(`${tag} courses vacío`);
+        else r.courses.forEach(c => { if (!COURSE_IDS.includes(c)) err(`${tag} curso desconocido ${c}`); else if (!game.courses.includes(c)) err(`${tag} curso ${c} no pertenece al juego (${game.courses})`); });
+      }
+      if (d.roundTemplates) {
+        if (!r.id || !r.label) err(`${tag} entidad sin id/label`);
+        if (ids.has(r.id)) err(`id duplicado ${r.id}`); ids.add(r.id);
+        for (const rf of new Set(d.roundTemplates.map(t => t.requireField).filter(Boolean))) if (!r[rf]) err(`${tag} (${r.id}) sin campo ${rf}`);
+        if (r.habitat && d.habitats && !d.habitats.some(h => h.id === r.habitat)) err(`${tag} habitat inválido ${r.habitat}`);
+        return;
+      }
+      if (!r.explanation) err(`${tag} sin explanation`);
+      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html)]);
+      if (seen.has(sig)) err(`${tag} ronda duplicada`); seen.add(sig);
+      if (game.mode === 'quiz') {
+        if (typeof r.syllables === 'number') { if (!r.word || r.syllables < 1 || r.syllables > 4) err(`${tag} sílabas fuera de 1-4`); }
+        else if (r.type) { if (!r.word || !ACCENT.includes(r.type)) err(`${tag} acentos inválido`); }
+        else if (r.colour) {
+          if (!(d.colourOptions || []).some(c => c.id === r.colour)) err(`${tag} colour desconocido ${r.colour}`);
+          if (!r.say) err(`${tag} sin say`);
+        } else {
+          if (!r.prompt || !r.say) err(`${tag} sin prompt/say`);
+          const o = r.options;
+          if (!Array.isArray(o) || o.length < 2 || o.length > 4) err(`${tag} options debe tener 2-4`);
+          else {
+            if (o.filter(x => x.correct).length !== 1) err(`${tag} debe haber exactamente 1 correcta`);
+            const labels = o.map(x => x.label || x.aria || x.html);
+            if (new Set(labels).size !== labels.length) err(`${tag} opciones repetidas`);
+            if (o.some(x => !x.label && !x.html)) err(`${tag} opción sin label/html`);
+          }
+        }
+      } else if (game.mode === 'sort') {
+        if (!r.item || !r.name || !(d.bins || []).some(b => b.id === r.bin)) err(`${tag} sort inválido`);
+      } else if (game.mode === 'coins') {
+        if (!r.item || !r.article || !r.emoji || !r.say || !Number.isInteger(r.price) || r.price < 1 || r.price > 20) err(`${tag} coins inválido (precio entero 1-20)`);
+      } else if (game.mode === 'move') {
+        if (!r.title || !r.detail || !r.emoji || !(r.seconds > 0)) err(`${tag} move inválido`);
+      }
+    });
+    for (const c of game.courses) {
+      const n = pool.filter(r => !r.courses || r.courses.includes(c)).length;
+      info.push(`${c}:${n}`);
+      if (n < roundCount * 2) err(`curso ${c}: solo ${n} elementos disponibles (mínimo ${roundCount * 2})`);
+    }
+    info.unshift(`total:${pool.length}`);
+  }
+  for (const mg of Object.values(games).filter(g => g.mode === 'match' && g.dataSource === dataId)) {
+    const m = d.config && d.config.match;
+    if (!m) { err(`${mg.id}: falta config.match`); continue; }
+    for (const c of mg.courses) {
+      const lvl = (m.byCourse && m.byCourse[c]) || m.default;
+      if (!lvl) { err(`${mg.id}: sin nivel para ${c}`); continue; }
+      const eligible = d.entities.filter(e => e.habitat && (!e.courses || e.courses.includes(c)));
+      const habs = new Set(eligible.map(e => e.habitat)).size;
+      if (lvl.items > habs) err(`${mg.id}/${c}: ${lvl.items} elementos pero solo ${habs} hábitats con animales`);
+      if (lvl.targets < lvl.items || lvl.targets > d.habitats.length) err(`${mg.id}/${c}: targets inválido`);
+      info.push(`${mg.id}/${c}:${lvl.items}→${lvl.targets}`);
+    }
+  }
+  if (game.mode === 'sort' && (!d.bins || d.bins.length < 2)) err('faltan bins');
+  if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); if (errors.length > 12) console.log(`    ... y ${errors.length - 12} más`); }
+  else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+}
+process.exit(totalErrors ? 1 : 0);

@@ -1,0 +1,2930 @@
+{
+  "version": "1.0",
+  "id": "coordenadas",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿En qué coordenada está la estrella?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la estrella?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:objects/star}</span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "B1",
+          "correct": true
+        },
+        {
+          "label": "A1"
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "C1"
+        }
+      ],
+      "explanation": "La estrella está en la columna B, fila 1: coordenada B1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el corazón?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el corazón?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span>{img:symbols/heart}</span></div></div>",
+      "options": [
+        {
+          "label": "C2",
+          "correct": true
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "C1"
+        },
+        {
+          "label": "A2"
+        }
+      ],
+      "explanation": "El corazón está en la columna C, fila 2: coordenada C2.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Estás en A1. Si te mueves 2 a la derecha, ¿dónde llegas?",
+      "say": "Estás en A uno. Si te mueves dos casillas a la derecha, ¿dónde llegas?",
+      "options": [
+        {
+          "label": "C1",
+          "correct": true
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "C2"
+        }
+      ],
+      "explanation": "Desde A1, dos pasos a la derecha: A → B → C. Llegas a C1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Estás en B2. Si subes 1, ¿dónde llegas?",
+      "say": "Estás en B dos. Si subes una casilla, ¿dónde llegas?",
+      "options": [
+        {
+          "label": "B1",
+          "correct": true
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "A2"
+        },
+        {
+          "label": "C2"
+        }
+      ],
+      "explanation": "Desde B2, subir una fila significa ir a B1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada A2?",
+      "say": "¿Qué objeto hay en la coordenada A dos?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/tree}</span><span></span><span>{img:places/house}</span></div><div class=\"grid-row\"><span>2</span><span>{img:places/car}</span><span>{img:nature/dog}</span><span></span></div></div>",
+      "options": [
+        {
+          "correct": true,
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        }
+      ],
+      "explanation": "En la columna A, fila 2, hay un coche.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Para ir de A1 a C2, ¿qué camino es más corto?",
+      "say": "Para ir de A uno a C dos, ¿qué camino es más corto?",
+      "options": [
+        {
+          "label": "2 derecha + 1 abajo",
+          "correct": true
+        },
+        {
+          "label": "3 derecha + 2 abajo"
+        },
+        {
+          "label": "1 derecha + 2 abajo"
+        },
+        {
+          "label": "1 abajo + 1 derecha"
+        }
+      ],
+      "explanation": "De A1 a C2: 2 pasos a la derecha (A→B→C) y 1 paso abajo (1→2).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la manzana?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la manzana?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span>{img:food/apple}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:food/banana}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D1",
+          "correct": true
+        },
+        {
+          "label": "D2"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "C1"
+        }
+      ],
+      "explanation": "La manzana está en la columna D, fila 1: coordenada D1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el plátano?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el plátano?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:food/banana}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "A2"
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "B1",
+          "correct": true
+        },
+        {
+          "label": "C2"
+        }
+      ],
+      "explanation": "El plátano está en la columna B, fila 1: coordenada B1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la pelota?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la pelota?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span>{img:objects/soccer_ball}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "C2",
+          "correct": true
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "B2"
+        }
+      ],
+      "explanation": "La pelota está en la columna C, fila 2: coordenada C2.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el pez?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el pez?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/fish}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "A2"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "C1"
+        },
+        {
+          "label": "A3",
+          "correct": true
+        }
+      ],
+      "explanation": "El pez está en la columna A, fila 3: coordenada A3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la casa?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la casa?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span>{img:places/house}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "B1"
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "A1",
+          "correct": true
+        },
+        {
+          "label": "A2"
+        }
+      ],
+      "explanation": "La casa está en la columna A, fila 1: coordenada A1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la casa?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la casa?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:places/house}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "B1"
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "C2"
+        },
+        {
+          "label": "C1",
+          "correct": true
+        }
+      ],
+      "explanation": "La casa está en la columna C, fila 1: coordenada C1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el árbol?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el árbol?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/tree}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "B1"
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "A2",
+          "correct": true
+        },
+        {
+          "label": "A1"
+        }
+      ],
+      "explanation": "El árbol está en la columna A, fila 2: coordenada A2.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la estrella?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la estrella?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:objects/star}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span>{img:nature/moon_crescent}</span></div></div>",
+      "options": [
+        {
+          "label": "A1"
+        },
+        {
+          "label": "C1"
+        },
+        {
+          "label": "B1",
+          "correct": true
+        },
+        {
+          "label": "A2"
+        }
+      ],
+      "explanation": "La estrella está en la columna B, fila 1: coordenada B1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la pelota?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la pelota?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span>{img:objects/soccer_ball}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "C2"
+        },
+        {
+          "label": "A2"
+        },
+        {
+          "label": "B3",
+          "correct": true
+        },
+        {
+          "label": "C3"
+        }
+      ],
+      "explanation": "La pelota está en la columna B, fila 3: coordenada B3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la casa?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la casa?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:places/house}</span><span>{img:nature/dog}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "C2"
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "B2",
+          "correct": true
+        },
+        {
+          "label": "A2"
+        }
+      ],
+      "explanation": "La casa está en la columna B, fila 2: coordenada B2.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el plátano?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el plátano?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/fish}</span><span></span><span>{img:symbols/heart}</span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:nature/flower}</span><span>{img:food/banana}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D4"
+        },
+        {
+          "label": "C3"
+        },
+        {
+          "label": "C4"
+        },
+        {
+          "label": "D3",
+          "correct": true
+        }
+      ],
+      "explanation": "El plátano está en la columna D, fila 3: coordenada D3.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el sol?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el sol?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/sun}</span><span>{img:nature/moon_crescent}</span><span>{img:nature/fish}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:objects/soccer_ball}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "B1"
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "A2",
+          "correct": true
+        },
+        {
+          "label": "A1"
+        }
+      ],
+      "explanation": "El sol está en la columna A, fila 2: coordenada A2.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el conejo?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el conejo?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/flower}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span>{img:objects/star}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:nature/butterfly}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span>{img:nature/rabbit}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D4"
+        },
+        {
+          "label": "C3"
+        },
+        {
+          "label": "B4"
+        },
+        {
+          "label": "C4",
+          "correct": true
+        }
+      ],
+      "explanation": "El conejo está en la columna C, fila 4: coordenada C4.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el conejo?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el conejo?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:nature/tree}</span><span>{img:objects/soccer_ball}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span>{img:nature/rabbit}</span><span></span><span></span><span>{img:objects/star}</span></div></div>",
+      "options": [
+        {
+          "label": "D1"
+        },
+        {
+          "label": "B4"
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "A4",
+          "correct": true
+        }
+      ],
+      "explanation": "El conejo está en la columna A, fila 4: coordenada A4.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el coche?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el coche?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:nature/moon_crescent}</span><span>{img:objects/soccer_ball}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span>{img:places/car}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:nature/cat}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "E1"
+        },
+        {
+          "label": "D2"
+        },
+        {
+          "label": "E3"
+        },
+        {
+          "label": "E2",
+          "correct": true
+        }
+      ],
+      "explanation": "El coche está en la columna E, fila 2: coordenada E2.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el coche?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el coche?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:nature/rabbit}</span><span>{img:places/house}</span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/fish}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span>{img:places/car}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "E4"
+        },
+        {
+          "label": "D3"
+        },
+        {
+          "label": "C4"
+        },
+        {
+          "label": "D4",
+          "correct": true
+        }
+      ],
+      "explanation": "El coche está en la columna D, fila 4: coordenada D4.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el pez?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el pez?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/dog}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/fish}</span><span></span><span>{img:places/house}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:nature/moon_crescent}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "B3"
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "C3"
+        },
+        {
+          "label": "B2",
+          "correct": true
+        }
+      ],
+      "explanation": "El pez está en la columna B, fila 2: coordenada B2.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el plátano?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el plátano?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:objects/star}</span><span></span></div><div class=\"grid-row\"><span>4</span><span>{img:food/banana}</span><span></span><span></span><span>{img:nature/sun}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D1"
+        },
+        {
+          "label": "A4",
+          "correct": true
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "B4"
+        }
+      ],
+      "explanation": "El plátano está en la columna A, fila 4: coordenada A4.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el conejo?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el conejo?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/cat}</span><span></span><span>{img:objects/star}</span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/rabbit}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "A1"
+        },
+        {
+          "label": "C3"
+        },
+        {
+          "label": "B2",
+          "correct": true
+        },
+        {
+          "label": "C2"
+        }
+      ],
+      "explanation": "El conejo está en la columna B, fila 2: coordenada B2.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la manzana?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la manzana?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/tree}</span><span></span><span></span><span></span><span>{img:food/apple}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span>{img:nature/butterfly}</span></div><div class=\"grid-row\"><span>5</span><span></span><span>{img:places/car}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "C5"
+        },
+        {
+          "label": "E4"
+        },
+        {
+          "label": "E3",
+          "correct": true
+        },
+        {
+          "label": "D2"
+        }
+      ],
+      "explanation": "La manzana está en la columna E, fila 3: coordenada E3.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la flor?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la flor?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:nature/rabbit}</span><span></span><span></span><span>{img:symbols/heart}</span></div><div class=\"grid-row\"><span>2</span><span>{img:places/house}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span>{img:objects/star}</span><span>{img:nature/flower}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D5",
+          "correct": true
+        },
+        {
+          "label": "E5"
+        },
+        {
+          "label": "C5"
+        },
+        {
+          "label": "D4"
+        }
+      ],
+      "explanation": "La flor está en la columna D, fila 5: coordenada D5.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el pez?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el pez?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/flower}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:objects/star}</span><span></span><span></span><span>{img:nature/butterfly}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:food/apple}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span>{img:nature/fish}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "A5"
+        },
+        {
+          "label": "B5",
+          "correct": true
+        },
+        {
+          "label": "C5"
+        },
+        {
+          "label": "E2"
+        }
+      ],
+      "explanation": "El pez está en la columna B, fila 5: coordenada B5.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el perro?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el perro?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span>{img:nature/fish}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span>{img:nature/butterfly}</span><span></span><span></span><span></span><span></span><span>{img:nature/dog}</span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span>{img:objects/soccer_ball}</span><span></span><span>{img:nature/tree}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "F3"
+        },
+        {
+          "label": "D6"
+        },
+        {
+          "label": "F5"
+        },
+        {
+          "label": "F4",
+          "correct": true
+        }
+      ],
+      "explanation": "El perro está en la columna F, fila 4: coordenada F4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la mariposa?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la mariposa?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span>{img:nature/dog}</span></div><div class=\"grid-row\"><span>2</span><span>{img:objects/soccer_ball}</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/moon_crescent}</span><span></span><span></span><span></span><span></span><span>{img:nature/butterfly}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span>{img:nature/fish}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "E2"
+        },
+        {
+          "label": "C6"
+        },
+        {
+          "label": "F3",
+          "correct": true
+        },
+        {
+          "label": "F4"
+        }
+      ],
+      "explanation": "La mariposa está en la columna F, fila 3: coordenada F3.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el corazón?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el corazón?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span>{img:nature/fish}</span><span></span><span>{img:symbols/heart}</span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span>{img:food/banana}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span>{img:objects/soccer_ball}</span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span>{img:nature/dog}</span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "A6"
+        },
+        {
+          "label": "E1"
+        },
+        {
+          "label": "G1"
+        },
+        {
+          "label": "F1",
+          "correct": true
+        }
+      ],
+      "explanation": "El corazón está en la columna F, fila 1: coordenada F1.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el gato?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el gato?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/cat}</span><span></span><span></span><span></span><span></span><span>{img:nature/sun}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span>{img:nature/moon_crescent}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span>{img:objects/star}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span>{img:nature/tree}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "A2"
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "A1",
+          "correct": true
+        }
+      ],
+      "explanation": "El gato está en la columna A, fila 1: coordenada A1.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el plátano?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el plátano?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span>{img:nature/butterfly}</span><span>{img:food/apple}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:places/car}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span>{img:food/banana}</span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span>{img:objects/soccer_ball}</span></div></div>",
+      "options": [
+        {
+          "label": "E4"
+        },
+        {
+          "label": "F5",
+          "correct": true
+        },
+        {
+          "label": "F6"
+        },
+        {
+          "label": "E6"
+        }
+      ],
+      "explanation": "El plátano está en la columna F, fila 5: coordenada F5.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el sol?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el sol?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span>{img:nature/rabbit}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span>{img:objects/soccer_ball}</span><span>{img:food/banana}</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span>{img:nature/sun}</span><span></span></div></div>",
+      "options": [
+        {
+          "label": "F5"
+        },
+        {
+          "label": "E5"
+        },
+        {
+          "label": "F6",
+          "correct": true
+        },
+        {
+          "label": "G6"
+        }
+      ],
+      "explanation": "El sol está en la columna F, fila 6: coordenada F6.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está la casa?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está la casa?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/dog}</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:food/apple}</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span>{img:places/house}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span>{img:nature/rabbit}</span><span></span><span></span><span>{img:places/car}</span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D5"
+        },
+        {
+          "label": "D4"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "C4",
+          "correct": true
+        }
+      ],
+      "explanation": "La casa está en la columna C, fila 4: coordenada C4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué coordenada está el árbol?",
+      "say": "Mira la cuadrícula. ¿En qué coordenada está el árbol?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span>{img:nature/tree}</span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/flower}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span>{img:food/apple}</span></div><div class=\"grid-row\"><span>5</span><span>{img:nature/dog}</span><span>{img:places/car}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "label": "D2",
+          "correct": true
+        },
+        {
+          "label": "D3"
+        },
+        {
+          "label": "E3"
+        },
+        {
+          "label": "B4"
+        }
+      ],
+      "explanation": "El árbol está en la columna D, fila 2: coordenada D2.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada D3?",
+      "say": "¿Qué objeto hay en la coordenada D 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/cat}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:objects/star}</span><span></span><span>{img:nature/tree}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:nature/butterfly}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        }
+      ],
+      "explanation": "En la columna D, fila 3, hay una mariposa.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B2?",
+      "say": "¿Qué objeto hay en la coordenada B 2?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/dog}</span><span></span><span>{img:places/car}</span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:objects/soccer_ball}</span><span>{img:nature/fish}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        }
+      ],
+      "explanation": "En la columna B, fila 2, hay un pez.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada C4?",
+      "say": "¿Qué objeto hay en la coordenada C 4?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:places/house}</span><span></span><span>{img:nature/sun}</span></div><div class=\"grid-row\"><span>3</span><span>{img:food/apple}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span>{img:objects/soccer_ball}</span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Un sol</span>",
+          "aria": "Un sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        }
+      ],
+      "explanation": "En la columna C, fila 4, hay una pelota.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B3?",
+      "say": "¿Qué objeto hay en la coordenada B 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/butterfly}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/cat}</span><span>{img:symbols/heart}</span><span>{img:nature/dog}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        }
+      ],
+      "explanation": "En la columna B, fila 3, hay un corazón.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada A1?",
+      "say": "¿Qué objeto hay en la coordenada A 1?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span>{img:places/house}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:symbols/heart}</span><span>{img:objects/star}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:nature/tree}</span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna A, fila 1, hay una casa.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B3?",
+      "say": "¿Qué objeto hay en la coordenada B 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/tree}</span><span></span><span>{img:places/car}</span></div><div class=\"grid-row\"><span>3</span><span>{img:objects/star}</span><span>{img:objects/soccer_ball}</span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna B, fila 3, hay una pelota.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada C3?",
+      "say": "¿Qué objeto hay en la coordenada C 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/butterfly}</span><span></span><span></span><span>{img:nature/cat}</span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/flower}</span><span></span><span>{img:nature/fish}</span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna C, fila 3, hay un pez.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada A3?",
+      "say": "¿Qué objeto hay en la coordenada A 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/fish}</span><span>{img:places/car}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/cat}</span><span>{img:nature/butterfly}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche"
+        }
+      ],
+      "explanation": "En la columna A, fila 3, hay un gato.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada C4?",
+      "say": "¿Qué objeto hay en la coordenada C 4?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:nature/moon_crescent}</span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/butterfly}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:nature/cat}</span><span>{img:symbols/heart}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        }
+      ],
+      "explanation": "En la columna C, fila 4, hay un corazón.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada A1?",
+      "say": "¿Qué objeto hay en la coordenada A 1?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span>{img:objects/soccer_ball}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span>{img:food/apple}</span><span></span><span>{img:food/banana}</span></div><div class=\"grid-row\"><span>4</span><span>{img:nature/rabbit}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rabbit}</span><span class=\"opt-label\">Un conejo</span>",
+          "aria": "Un conejo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano"
+        }
+      ],
+      "explanation": "En la columna A, fila 1, hay una pelota.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada C1?",
+      "say": "¿Qué objeto hay en la coordenada C 1?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:food/banana}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span>{img:nature/flower}</span><span></span><span>{img:objects/soccer_ball}</span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:nature/tree}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        }
+      ],
+      "explanation": "En la columna C, fila 1, hay un plátano.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B1?",
+      "say": "¿Qué objeto hay en la coordenada B 1?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:food/banana}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:places/car}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:symbols/heart}</span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span>{img:nature/tree}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna B, fila 1, hay un plátano.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B5?",
+      "say": "¿Qué objeto hay en la coordenada B 5?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span>{img:places/house}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span>{img:nature/dog}</span><span>{img:nature/cat}</span><span>{img:nature/butterfly}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        }
+      ],
+      "explanation": "En la columna B, fila 5, hay un gato.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B1?",
+      "say": "¿Qué objeto hay en la coordenada B 1?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:food/banana}</span><span>{img:symbols/heart}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:places/house}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span>{img:nature/tree}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna B, fila 1, hay un plátano.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada C4?",
+      "say": "¿Qué objeto hay en la coordenada C 4?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:nature/dog}</span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/moon_crescent}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span>{img:objects/star}</span><span></span><span>{img:nature/rabbit}</span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rabbit}</span><span class=\"opt-label\">Un conejo</span>",
+          "aria": "Un conejo",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna C, fila 4, hay un conejo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada A4?",
+      "say": "¿Qué objeto hay en la coordenada A 4?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span>{img:places/house}</span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/tree}</span><span></span><span>{img:nature/flower}</span><span></span></div><div class=\"grid-row\"><span>4</span><span>{img:objects/star}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna A, fila 4, hay una estrella.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada E3?",
+      "say": "¿Qué objeto hay en la coordenada E 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span>{img:nature/tree}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span>{img:nature/moon_crescent}</span><span></span><span></span><span>{img:nature/sun}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span>{img:nature/dog}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Un sol</span>",
+          "aria": "Un sol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        }
+      ],
+      "explanation": "En la columna E, fila 3, hay un sol.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B3?",
+      "say": "¿Qué objeto hay en la coordenada B 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:nature/rabbit}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span>{img:nature/cat}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span>{img:food/apple}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span>{img:places/house}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rabbit}</span><span class=\"opt-label\">Un conejo</span>",
+          "aria": "Un conejo"
+        }
+      ],
+      "explanation": "En la columna B, fila 3, hay una manzana.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada D2?",
+      "say": "¿Qué objeto hay en la coordenada D 2?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/sun}</span><span></span><span></span><span></span><span>{img:nature/tree}</span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/butterfly}</span><span></span><span>{img:nature/cat}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Un sol</span>",
+          "aria": "Un sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        }
+      ],
+      "explanation": "En la columna D, fila 2, hay un gato.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada B4?",
+      "say": "¿Qué objeto hay en la coordenada B 4?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:food/apple}</span><span></span><span></span><span></span><span>{img:nature/moon_crescent}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:food/banana}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span>{img:nature/butterfly}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        }
+      ],
+      "explanation": "En la columna B, fila 4, hay un plátano.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada E5?",
+      "say": "¿Qué objeto hay en la coordenada E 5?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span>{img:objects/star}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span>{img:nature/rabbit}</span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span>{img:symbols/heart}</span><span>{img:nature/dog}</span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rabbit}</span><span class=\"opt-label\">Un conejo</span>",
+          "aria": "Un conejo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        }
+      ],
+      "explanation": "En la columna E, fila 5, hay un corazón.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada E2?",
+      "say": "¿Qué objeto hay en la coordenada E 2?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span>{img:nature/fish}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span>{img:objects/soccer_ball}</span><span></span><span>{img:nature/cat}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span>{img:nature/dog}</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/dog}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez"
+        }
+      ],
+      "explanation": "En la columna E, fila 2, hay un gato.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada D1?",
+      "say": "¿Qué objeto hay en la coordenada D 1?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span>{img:places/car}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:nature/butterfly}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span>{img:nature/cat}</span><span>{img:food/apple}</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        }
+      ],
+      "explanation": "En la columna D, fila 1, hay un coche.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada F6?",
+      "say": "¿Qué objeto hay en la coordenada F 6?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span>{img:places/house}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span>{img:objects/soccer_ball}</span><span></span><span></span><span>{img:food/banana}</span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>6</span><span></span><span></span><span></span><span></span><span></span><span>{img:symbols/heart}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano"
+        }
+      ],
+      "explanation": "En la columna F, fila 6, hay un corazón.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada D3?",
+      "say": "¿Qué objeto hay en la coordenada D 3?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/flower}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:nature/butterfly}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:nature/moon_crescent}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span>{img:objects/soccer_ball}</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        }
+      ],
+      "explanation": "En la columna D, fila 3, hay una mariposa.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada E2?",
+      "say": "¿Qué objeto hay en la coordenada E 2?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span>{img:nature/cat}</span><span>{img:nature/flower}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:nature/tree}</span><span>{img:symbols/heart}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cat}</span><span class=\"opt-label\">Un gato</span>",
+          "aria": "Un gato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor",
+          "correct": true
+        }
+      ],
+      "explanation": "En la columna E, fila 2, hay una flor.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay en la coordenada D4?",
+      "say": "¿Qué objeto hay en la coordenada D 4?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span>{img:food/banana}</span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span>{img:objects/star}</span><span></span><span></span><span></span><span>{img:nature/flower}</span><span>{img:nature/butterfly}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor"
+        }
+      ],
+      "explanation": "En la columna D, fila 4, hay un plátano.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 4 filas (1-4), estás en D3. Te mueves 2 casillas hacia arriba. ¿Dónde llegas?",
+      "say": "Estás en D 3. Te mueves 2 casillas hacia arriba. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "D1",
+          "correct": true
+        },
+        {
+          "label": "C1"
+        },
+        {
+          "label": "D2"
+        },
+        {
+          "label": "A4"
+        }
+      ],
+      "explanation": "Desde D3: 2 casillas hacia arriba → D1. Llegas a D1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 4 filas (1-4), estás en D3. Te mueves 2 casillas a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en D 3. Te mueves 2 casillas a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "B4"
+        },
+        {
+          "label": "C2"
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "B3",
+          "correct": true
+        }
+      ],
+      "explanation": "Desde D3: 2 casillas a la izquierda → B3. Llegas a B3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 3 columnas (A-C) y 3 filas (1-3), estás en B3. Te mueves 1 casilla a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en B 3. Te mueves 1 casilla a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C1"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "C3"
+        },
+        {
+          "label": "A3",
+          "correct": true
+        }
+      ],
+      "explanation": "Desde B3: 1 casilla a la izquierda → A3. Llegas a A3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 4 filas (1-4), estás en B4. Te mueves 3 casillas hacia arriba. ¿Dónde llegas?",
+      "say": "Estás en B 4. Te mueves 3 casillas hacia arriba. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "A1"
+        },
+        {
+          "label": "C1"
+        },
+        {
+          "label": "B1",
+          "correct": true
+        },
+        {
+          "label": "B2"
+        }
+      ],
+      "explanation": "Desde B4: 3 casillas hacia arriba → B1. Llegas a B1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 3 columnas (A-C) y 3 filas (1-3), estás en C3. Te mueves 1 casilla a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en C 3. Te mueves 1 casilla a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C2"
+        },
+        {
+          "label": "C3"
+        },
+        {
+          "label": "B3",
+          "correct": true
+        },
+        {
+          "label": "B2"
+        }
+      ],
+      "explanation": "Desde C3: 1 casilla a la izquierda → B3. Llegas a B3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 3 filas (1-3), estás en A2. Te mueves 1 casilla hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en A 2. Te mueves 1 casilla hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "A3",
+          "correct": true
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "C1"
+        },
+        {
+          "label": "A1"
+        }
+      ],
+      "explanation": "Desde A2: 1 casilla hacia abajo → A3. Llegas a A3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 3 columnas (A-C) y 3 filas (1-3), estás en C3. Te mueves 2 casillas a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en C 3. Te mueves 2 casillas a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "B3"
+        },
+        {
+          "label": "A2"
+        },
+        {
+          "label": "A3",
+          "correct": true
+        },
+        {
+          "label": "C1"
+        }
+      ],
+      "explanation": "Desde C3: 2 casillas a la izquierda → A3. Llegas a A3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 3 filas (1-3), estás en C3. Te mueves 2 casillas a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en C 3. Te mueves 2 casillas a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "B3"
+        },
+        {
+          "label": "A2"
+        },
+        {
+          "label": "A3",
+          "correct": true
+        },
+        {
+          "label": "C1"
+        }
+      ],
+      "explanation": "Desde C3: 2 casillas a la izquierda → A3. Llegas a A3.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 4 filas (1-4), estás en D3. Te mueves 1 casilla a la derecha y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en D 3. Te mueves 1 casilla a la derecha y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C4"
+        },
+        {
+          "label": "D4"
+        },
+        {
+          "label": "E4",
+          "correct": true
+        },
+        {
+          "label": "E3"
+        }
+      ],
+      "explanation": "Desde D3: 1 casilla a la derecha → E3; 1 casilla hacia abajo → E4. Llegas a E4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en C2. Te mueves 1 casilla a la derecha y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en C 2. Te mueves 1 casilla a la derecha y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "D4",
+          "correct": true
+        },
+        {
+          "label": "B4"
+        },
+        {
+          "label": "D5"
+        },
+        {
+          "label": "E4"
+        }
+      ],
+      "explanation": "Desde C2: 1 casilla a la derecha → D2; 2 casillas hacia abajo → D4. Llegas a D4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 4 filas (1-4), estás en B1. Te mueves 1 casilla a la izquierda y 3 casillas hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en B 1. Te mueves 1 casilla a la izquierda y 3 casillas hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "A3"
+        },
+        {
+          "label": "A4",
+          "correct": true
+        },
+        {
+          "label": "B4"
+        },
+        {
+          "label": "D1"
+        }
+      ],
+      "explanation": "Desde B1: 1 casilla a la izquierda → A1; 3 casillas hacia abajo → A4. Llegas a A4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 4 filas (1-4), estás en B2. Te mueves 1 casilla a la derecha y 2 casillas a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en B 2. Te mueves 1 casilla a la derecha y 2 casillas a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "B2"
+        },
+        {
+          "label": "A3"
+        },
+        {
+          "label": "A1"
+        },
+        {
+          "label": "A2",
+          "correct": true
+        }
+      ],
+      "explanation": "Desde B2: 1 casilla a la derecha → C2; 2 casillas a la izquierda → A2. Llegas a A2.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en C2. Te mueves 2 casillas a la izquierda y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en C 2. Te mueves 2 casillas a la izquierda y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "E4"
+        },
+        {
+          "label": "B4"
+        },
+        {
+          "label": "A4",
+          "correct": true
+        },
+        {
+          "label": "A3"
+        }
+      ],
+      "explanation": "Desde C2: 2 casillas a la izquierda → A2; 2 casillas hacia abajo → A4. Llegas a A4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en C4. Te mueves 2 casillas a la izquierda y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en C 4. Te mueves 2 casillas a la izquierda y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "A3"
+        },
+        {
+          "label": "A5",
+          "correct": true
+        },
+        {
+          "label": "E1"
+        },
+        {
+          "label": "B5"
+        }
+      ],
+      "explanation": "Desde C4: 2 casillas a la izquierda → A4; 1 casilla hacia abajo → A5. Llegas a A5.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 4 filas (1-4), estás en A2. Te mueves 3 casillas a la derecha y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en A 2. Te mueves 3 casillas a la derecha y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C4"
+        },
+        {
+          "label": "D4",
+          "correct": true
+        },
+        {
+          "label": "D3"
+        },
+        {
+          "label": "E4"
+        }
+      ],
+      "explanation": "Desde A2: 3 casillas a la derecha → D2; 2 casillas hacia abajo → D4. Llegas a D4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 4 columnas (A-D) y 4 filas (1-4), estás en A1. Te mueves 3 casillas a la derecha y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en A 1. Te mueves 3 casillas a la derecha y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "D2",
+          "correct": true
+        },
+        {
+          "label": "D3"
+        },
+        {
+          "label": "B4"
+        },
+        {
+          "label": "D1"
+        }
+      ],
+      "explanation": "Desde A1: 3 casillas a la derecha → D1; 1 casilla hacia abajo → D2. Llegas a D2.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en B2. Te mueves 2 casillas a la derecha, 2 casillas hacia abajo y 1 casilla a la derecha. ¿Dónde llegas?",
+      "say": "Estás en B 2. Te mueves 2 casillas a la derecha, 2 casillas hacia abajo y 1 casilla a la derecha. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "D5"
+        },
+        {
+          "label": "D4"
+        },
+        {
+          "label": "E4",
+          "correct": true
+        },
+        {
+          "label": "E3"
+        }
+      ],
+      "explanation": "Desde B2: 2 casillas a la derecha → D2; 2 casillas hacia abajo → D4; 1 casilla a la derecha → E4. Llegas a E4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 6 columnas (A-F) y 5 filas (1-5), estás en A4. Te mueves 1 casilla hacia arriba, 3 casillas a la derecha y 1 casilla a la izquierda. ¿Dónde llegas?",
+      "say": "Estás en A 4. Te mueves 1 casilla hacia arriba, 3 casillas a la derecha y 1 casilla a la izquierda. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C2"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "C3",
+          "correct": true
+        },
+        {
+          "label": "E3"
+        }
+      ],
+      "explanation": "Desde A4: 1 casilla hacia arriba → A3; 3 casillas a la derecha → D3; 1 casilla a la izquierda → C3. Llegas a C3.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en A2. Te mueves 3 casillas a la derecha, 3 casillas a la izquierda y 3 casillas a la derecha. ¿Dónde llegas?",
+      "say": "Estás en A 2. Te mueves 3 casillas a la derecha, 3 casillas a la izquierda y 3 casillas a la derecha. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "E2"
+        },
+        {
+          "label": "D2",
+          "correct": true
+        },
+        {
+          "label": "D1"
+        },
+        {
+          "label": "C2"
+        }
+      ],
+      "explanation": "Desde A2: 3 casillas a la derecha → D2; 3 casillas a la izquierda → A2; 3 casillas a la derecha → D2. Llegas a D2.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 6 columnas (A-F) y 6 filas (1-6), estás en D6. Te mueves 3 casillas a la izquierda, 1 casilla a la derecha y 2 casillas hacia arriba. ¿Dónde llegas?",
+      "say": "Estás en D 6. Te mueves 3 casillas a la izquierda, 1 casilla a la derecha y 2 casillas hacia arriba. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "B3"
+        },
+        {
+          "label": "A4"
+        },
+        {
+          "label": "B4",
+          "correct": true
+        },
+        {
+          "label": "C4"
+        }
+      ],
+      "explanation": "Desde D6: 3 casillas a la izquierda → A6; 1 casilla a la derecha → B6; 2 casillas hacia arriba → B4. Llegas a B4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en D2. Te mueves 2 casillas a la izquierda, 2 casillas a la derecha y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en D 2. Te mueves 2 casillas a la izquierda, 2 casillas a la derecha y 2 casillas hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C4"
+        },
+        {
+          "label": "D3"
+        },
+        {
+          "label": "D4",
+          "correct": true
+        },
+        {
+          "label": "E4"
+        }
+      ],
+      "explanation": "Desde D2: 2 casillas a la izquierda → B2; 2 casillas a la derecha → D2; 2 casillas hacia abajo → D4. Llegas a D4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 5 columnas (A-E) y 5 filas (1-5), estás en D4. Te mueves 1 casilla hacia arriba, 2 casillas a la izquierda y 2 casillas a la derecha. ¿Dónde llegas?",
+      "say": "Estás en D 4. Te mueves 1 casilla hacia arriba, 2 casillas a la izquierda y 2 casillas a la derecha. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "D2"
+        },
+        {
+          "label": "D4"
+        },
+        {
+          "label": "D3",
+          "correct": true
+        },
+        {
+          "label": "D5"
+        }
+      ],
+      "explanation": "Desde D4: 1 casilla hacia arriba → D3; 2 casillas a la izquierda → B3; 2 casillas a la derecha → D3. Llegas a D3.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 6 columnas (A-F) y 5 filas (1-5), estás en C4. Te mueves 2 casillas a la izquierda, 2 casillas a la derecha y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "say": "Estás en C 4. Te mueves 2 casillas a la izquierda, 2 casillas a la derecha y 1 casilla hacia abajo. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C5",
+          "correct": true
+        },
+        {
+          "label": "D5"
+        },
+        {
+          "label": "E3"
+        },
+        {
+          "label": "C3"
+        }
+      ],
+      "explanation": "Desde C4: 2 casillas a la izquierda → A4; 2 casillas a la derecha → C4; 1 casilla hacia abajo → C5. Llegas a C5.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una cuadrícula de 6 columnas (A-F) y 6 filas (1-6), estás en A4. Te mueves 1 casilla hacia arriba, 1 casilla hacia abajo y 2 casillas a la derecha. ¿Dónde llegas?",
+      "say": "Estás en A 4. Te mueves 1 casilla hacia arriba, 1 casilla hacia abajo y 2 casillas a la derecha. ¿Dónde llegas?",
+      "options": [
+        {
+          "label": "C2"
+        },
+        {
+          "label": "D4"
+        },
+        {
+          "label": "C4",
+          "correct": true
+        },
+        {
+          "label": "B4"
+        }
+      ],
+      "explanation": "Desde A4: 1 casilla hacia arriba → A3; 1 casilla hacia abajo → A4; 2 casillas a la derecha → C4. Llegas a C4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Para ir de A1 a B3, ¿qué camino es el más corto?",
+      "say": "Para ir de A 1 a B 3, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "1 derecha + 2 arriba"
+        },
+        {
+          "label": "2 derecha + 3 abajo"
+        },
+        {
+          "label": "1 derecha + 2 abajo",
+          "correct": true
+        },
+        {
+          "label": "2 derecha + 1 abajo"
+        }
+      ],
+      "explanation": "De A1 a B3: 1 paso a la derecha (columnas) y 2 pasos hacia abajo (filas).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Para ir de A4 a C1, ¿qué camino es el más corto?",
+      "say": "Para ir de A 4 a C 1, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "2 derecha + 3 arriba",
+          "correct": true
+        },
+        {
+          "label": "3 derecha + 3 arriba"
+        },
+        {
+          "label": "2 derecha + 4 arriba"
+        },
+        {
+          "label": "2 derecha + 3 abajo"
+        }
+      ],
+      "explanation": "De A4 a C1: 2 pasos a la derecha (columnas) y 3 pasos hacia arriba (filas).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Para ir de A1 a D3, ¿qué camino es el más corto?",
+      "say": "Para ir de A 1 a D 3, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "4 derecha + 3 abajo"
+        },
+        {
+          "label": "2 derecha + 3 abajo"
+        },
+        {
+          "label": "3 derecha + 2 abajo",
+          "correct": true
+        },
+        {
+          "label": "3 derecha + 2 arriba"
+        }
+      ],
+      "explanation": "De A1 a D3: 3 pasos a la derecha (columnas) y 2 pasos hacia abajo (filas).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Para ir de B3 a A1, ¿qué camino es el más corto?",
+      "say": "Para ir de B 3 a A 1, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "2 izquierda + 3 arriba"
+        },
+        {
+          "label": "1 izquierda + 2 abajo"
+        },
+        {
+          "label": "1 izquierda + 2 arriba",
+          "correct": true
+        },
+        {
+          "label": "1 derecha + 2 arriba"
+        }
+      ],
+      "explanation": "De B3 a A1: 1 paso a la izquierda (columnas) y 2 pasos hacia arriba (filas).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Para ir de B2 a D1, ¿qué camino es el más corto?",
+      "say": "Para ir de B 2 a D 1, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "2 derecha + 1 abajo"
+        },
+        {
+          "label": "2 derecha + 2 arriba"
+        },
+        {
+          "label": "3 derecha + 2 arriba"
+        },
+        {
+          "label": "2 derecha + 1 arriba",
+          "correct": true
+        }
+      ],
+      "explanation": "De B2 a D1: 2 pasos a la derecha (columnas) y 1 paso hacia arriba (filas).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Para ir de F5 a E2, ¿qué camino es el más corto?",
+      "say": "Para ir de F 5 a E 2, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "1 izquierda + 4 arriba"
+        },
+        {
+          "label": "1 izquierda + 3 arriba",
+          "correct": true
+        },
+        {
+          "label": "3 izquierda + 1 arriba"
+        },
+        {
+          "label": "2 izquierda + 4 arriba"
+        }
+      ],
+      "explanation": "De F5 a E2: 1 paso a la izquierda (columnas) y 3 pasos hacia arriba (filas).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Para ir de B3 a E1, ¿qué camino es el más corto?",
+      "say": "Para ir de B 3 a E 1, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "3 derecha + 3 arriba"
+        },
+        {
+          "label": "4 derecha + 3 arriba"
+        },
+        {
+          "label": "3 derecha + 2 arriba",
+          "correct": true
+        },
+        {
+          "label": "3 izquierda + 2 arriba"
+        }
+      ],
+      "explanation": "De B3 a E1: 3 pasos a la derecha (columnas) y 2 pasos hacia arriba (filas).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Para ir de F1 a D4, ¿qué camino es el más corto?",
+      "say": "Para ir de F 1 a D 4, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "2 izquierda + 3 arriba"
+        },
+        {
+          "label": "3 izquierda + 4 abajo"
+        },
+        {
+          "label": "3 izquierda + 3 abajo"
+        },
+        {
+          "label": "2 izquierda + 3 abajo",
+          "correct": true
+        }
+      ],
+      "explanation": "De F1 a D4: 2 pasos a la izquierda (columnas) y 3 pasos hacia abajo (filas).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Para ir de D2 a A3, ¿qué camino es el más corto?",
+      "say": "Para ir de D 2 a A 3, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "3 derecha + 1 abajo"
+        },
+        {
+          "label": "3 izquierda + 1 arriba"
+        },
+        {
+          "label": "4 izquierda + 1 abajo"
+        },
+        {
+          "label": "3 izquierda + 1 abajo",
+          "correct": true
+        }
+      ],
+      "explanation": "De D2 a A3: 3 pasos a la izquierda (columnas) y 1 paso hacia abajo (filas).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Para ir de C4 a A5, ¿qué camino es el más corto?",
+      "say": "Para ir de C 4 a A 5, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "2 izquierda + 2 abajo"
+        },
+        {
+          "label": "2 izquierda + 1 abajo",
+          "correct": true
+        },
+        {
+          "label": "2 izquierda + 1 arriba"
+        },
+        {
+          "label": "3 izquierda + 2 abajo"
+        }
+      ],
+      "explanation": "De C4 a A5: 2 pasos a la izquierda (columnas) y 1 paso hacia abajo (filas).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Para ir de E2 a C1, ¿qué camino es el más corto?",
+      "say": "Para ir de E 2 a C 1, ¿qué camino es el más corto?",
+      "options": [
+        {
+          "label": "2 izquierda + 2 arriba"
+        },
+        {
+          "label": "2 izquierda + 1 abajo"
+        },
+        {
+          "label": "2 izquierda + 1 arriba",
+          "correct": true
+        },
+        {
+          "label": "1 izquierda + 2 arriba"
+        }
+      ],
+      "explanation": "De E2 a C1: 2 pasos a la izquierda (columnas) y 1 paso hacia arriba (filas).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de B6 a F3?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de B 6 a F 3?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Columnas: 4. Filas: 3. En total 4 + 3 = 7 casillas.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de A5 a F5?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de A 5 a F 5?",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Columnas: 5. Filas: 0. En total 5 + 0 = 5 casillas.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de D4 a C3?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de D 4 a C 3?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Columnas: 1. Filas: 1. En total 1 + 1 = 2 casillas.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de A6 a F5?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de A 6 a F 5?",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Columnas: 5. Filas: 1. En total 5 + 1 = 6 casillas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de E1 a F2?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de E 1 a F 2?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Columnas: 1. Filas: 1. En total 1 + 1 = 2 casillas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de F2 a F6?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de F 2 a F 6?",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Columnas: 0. Filas: 4. En total 0 + 4 = 4 casillas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de E6 a A4?",
+      "say": "Moviéndote solo hacia los lados o arriba y abajo, ¿cuántas casillas hay que recorrer como mínimo de E 6 a A 4?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6",
+          "correct": true
+        }
+      ],
+      "explanation": "Columnas: 4. Filas: 2. En total 4 + 2 = 6 casillas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas coordenadas está en la columna C?",
+      "say": "¿Cuál de estas coordenadas está en la columna C?",
+      "options": [
+        {
+          "label": "A2"
+        },
+        {
+          "label": "B3"
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "C1",
+          "correct": true
+        }
+      ],
+      "explanation": "La columna C es la que lleva la letra C: C1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas coordenadas está en la fila 1?",
+      "say": "¿Cuál de estas coordenadas está en la fila 1?",
+      "options": [
+        {
+          "label": "A3"
+        },
+        {
+          "label": "B1",
+          "correct": true
+        },
+        {
+          "label": "B2"
+        },
+        {
+          "label": "C3"
+        }
+      ],
+      "explanation": "La fila 1 es la que lleva el número 1: B1.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas coordenadas está en la columna D?",
+      "say": "¿Cuál de estas coordenadas está en la columna D?",
+      "options": [
+        {
+          "label": "C1"
+        },
+        {
+          "label": "D2",
+          "correct": true
+        },
+        {
+          "label": "B1"
+        },
+        {
+          "label": "A2"
+        }
+      ],
+      "explanation": "La columna D es la que lleva la letra D: D2.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha del perro?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha del perro?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span>{img:nature/sun}</span><span></span><span></span><span>{img:nature/butterfly}</span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span>{img:nature/dog}</span><span>{img:nature/flower}</span><span>{img:food/apple}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Un sol</span>",
+          "aria": "Un sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor",
+          "correct": true
+        }
+      ],
+      "explanation": "El perro está en C5. A su derecha, en D5, hay una flor.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha del corazón?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha del corazón?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span>{img:places/house}</span><span>{img:objects/star}</span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:objects/soccer_ball}</span><span>{img:symbols/heart}</span><span>{img:nature/moon_crescent}</span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">Una casa</span>",
+          "aria": "Una casa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        }
+      ],
+      "explanation": "El corazón está en C4. A su derecha, en D4, hay una luna.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha del gato?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha del gato?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span>{img:nature/rabbit}</span><span></span><span>{img:nature/fish}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:nature/cat}</span><span>{img:nature/tree}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span>{img:symbols/heart}</span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rabbit}</span><span class=\"opt-label\">Un conejo</span>",
+          "aria": "Un conejo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Un corazón</span>",
+          "aria": "Un corazón"
+        }
+      ],
+      "explanation": "El gato está en B2. A su derecha, en C2, hay un árbol.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha del perro?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha del perro?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/butterfly}</span><span>{img:food/banana}</span><span>{img:nature/dog}</span><span>{img:objects/star}</span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span>{img:places/car}</span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Un coche</span>",
+          "aria": "Un coche"
+        }
+      ],
+      "explanation": "El perro está en C3. A su derecha, en D3, hay una estrella.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha del perro?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha del perro?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span>{img:objects/star}</span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span>{img:nature/dog}</span><span>{img:nature/rabbit}</span><span>{img:food/banana}</span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span>{img:nature/butterfly}</span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rabbit}</span><span class=\"opt-label\">Un conejo</span>",
+          "aria": "Un conejo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        }
+      ],
+      "explanation": "El perro está en B4. A su derecha, en C4, hay un conejo.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha de la casa?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha de la casa?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:objects/soccer_ball}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:food/apple}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span>{img:nature/moon_crescent}</span><span></span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span>{img:places/house}</span><span>{img:nature/flower}</span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Una luna</span>",
+          "aria": "Una luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor",
+          "correct": true
+        }
+      ],
+      "explanation": "La casa está en C4. A su derecha, en D4, hay una flor.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha del coche?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha del coche?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div><div class=\"grid-row\"><span>1</span><span></span><span>{img:nature/sun}</span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:objects/star}</span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span>{img:nature/butterfly}</span><span>{img:places/car}</span><span>{img:nature/fish}</span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Un sol</span>",
+          "aria": "Un sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        }
+      ],
+      "explanation": "El coche está en B3. A su derecha, en C3, hay un pez.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué hay justo a la derecha de la luna?",
+      "say": "Mira la cuadrícula. ¿Qué hay justo a la derecha de la luna?",
+      "visual": "<div class=\"grid-visual\"><div class=\"grid-row\"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><div class=\"grid-row\"><span>1</span><span></span><span></span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>2</span><span></span><span>{img:food/apple}</span><span></span><span></span><span></span></div><div class=\"grid-row\"><span>3</span><span></span><span></span><span></span><span>{img:nature/fish}</span><span></span></div><div class=\"grid-row\"><span>4</span><span></span><span></span><span></span><span>{img:objects/star}</span><span></span></div><div class=\"grid-row\"><span>5</span><span></span><span>{img:nature/moon_crescent}</span><span>{img:nature/butterfly}</span><span></span><span></span></div></div>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Una estrella</span>",
+          "aria": "Una estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Una mariposa</span>",
+          "aria": "Una mariposa",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        }
+      ],
+      "explanation": "La luna está en B5. A su derecha, en C5, hay una mariposa.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    }
+  ]
+}

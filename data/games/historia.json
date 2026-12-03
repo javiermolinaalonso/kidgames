@@ -1,0 +1,1685 @@
+{
+  "version": "1.0",
+  "id": "historia",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Qué etapa de la historia fue primero?",
+      "say": "¿Qué etapa de la historia fue primero?",
+      "options": [
+        {
+          "label": "Prehistoria",
+          "correct": true
+        },
+        {
+          "label": "Edad Media"
+        },
+        {
+          "label": "Edad Antigua"
+        },
+        {
+          "label": "Edad Moderna"
+        }
+      ],
+      "explanation": "La Prehistoria es la primera etapa, antes de la escritura."
+    },
+    {
+      "prompt": "¿En qué época vivieron los romanos?",
+      "say": "¿En qué época de la historia vivieron los romanos?",
+      "options": [
+        {
+          "label": "Edad Antigua",
+          "correct": true
+        },
+        {
+          "label": "Prehistoria"
+        },
+        {
+          "label": "Edad Contemporánea"
+        },
+        {
+          "label": "Edad Media"
+        }
+      ],
+      "explanation": "Los romanos vivieron en la Edad Antigua, hace más de 2000 años."
+    },
+    {
+      "prompt": "¿Qué invento marcó el inicio de la Edad Contemporánea?",
+      "say": "¿Qué invento importante marcó el inicio de la Edad Contemporánea?",
+      "options": [
+        {
+          "label": "La máquina de vapor",
+          "correct": true
+        },
+        {
+          "label": "La rueda"
+        },
+        {
+          "label": "El fuego"
+        },
+        {
+          "label": "La imprenta"
+        }
+      ],
+      "explanation": "La Revolución Industrial y la máquina de vapor iniciaron la Edad Contemporánea."
+    },
+    {
+      "prompt": "¿En qué época se construyeron los castillos medievales?",
+      "say": "¿En qué época se construyeron los castillos medievales?",
+      "options": [
+        {
+          "label": "Edad Media",
+          "correct": true
+        },
+        {
+          "label": "Prehistoria"
+        },
+        {
+          "label": "Edad Antigua"
+        },
+        {
+          "label": "Edad Contemporánea"
+        }
+      ],
+      "explanation": "Los castillos se construyeron en la Edad Media, hace unos 1000 años."
+    },
+    {
+      "prompt": "¿Qué usaban los humanos prehistóricos para hacer herramientas?",
+      "say": "¿Qué usaban los humanos prehistóricos para hacer sus herramientas?",
+      "options": [
+        {
+          "label": "Piedras y huesos",
+          "correct": true
+        },
+        {
+          "label": "Plástico"
+        },
+        {
+          "label": "Hierro"
+        },
+        {
+          "label": "Papel"
+        }
+      ],
+      "explanation": "En la Prehistoria se usaban piedras, huesos y madera para hacer herramientas."
+    },
+    {
+      "prompt": "¿Qué inventó Gutenberg que cambió el mundo?",
+      "say": "¿Qué inventó Gutenberg en el siglo quince?",
+      "options": [
+        {
+          "label": "La imprenta",
+          "correct": true
+        },
+        {
+          "label": "El teléfono"
+        },
+        {
+          "label": "La televisión"
+        },
+        {
+          "label": "El ordenador"
+        }
+      ],
+      "explanation": "Gutenberg inventó la imprenta, permitiendo imprimir libros en serie."
+    },
+    {
+      "prompt": "¿Qué hecho marca el final de la Prehistoria y el comienzo de la Historia?",
+      "say": "¿Qué hecho marca el final de la Prehistoria y el comienzo de la Historia?",
+      "options": [
+        {
+          "label": "La invención de la escritura",
+          "correct": true
+        },
+        {
+          "label": "El descubrimiento del fuego"
+        },
+        {
+          "label": "El invento de la imprenta"
+        },
+        {
+          "label": "La llegada a América"
+        }
+      ],
+      "explanation": "La Historia empieza con la escritura, hace unos 5.000 años.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué descubrimiento del Paleolítico permitió cocinar y calentarse?",
+      "say": "¿Qué descubrimiento del Paleolítico permitió cocinar y calentarse?",
+      "options": [
+        {
+          "label": "El fuego",
+          "correct": true
+        },
+        {
+          "label": "La rueda"
+        },
+        {
+          "label": "La imprenta"
+        },
+        {
+          "label": "La pólvora"
+        }
+      ],
+      "explanation": "Con el fuego los humanos se calentaban, cocinaban y se protegían.",
+      "visual": "<span class=\"big-emoji\">{img:nature/fire}</span>",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué cambió en el Neolítico?",
+      "say": "¿Qué cambió en el Neolítico?",
+      "options": [
+        {
+          "label": "Empezaron la agricultura y la ganadería",
+          "correct": true
+        },
+        {
+          "label": "Se inventó la imprenta"
+        },
+        {
+          "label": "Se construyeron castillos"
+        },
+        {
+          "label": "Se descubrió América"
+        }
+      ],
+      "explanation": "En el Neolítico los humanos se hicieron sedentarios.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo vivían los humanos del Paleolítico?",
+      "say": "¿Cómo vivían los humanos del Paleolítico?",
+      "options": [
+        {
+          "label": "Eran nómadas y cazaban y recolectaban",
+          "correct": true
+        },
+        {
+          "label": "Vivían en grandes ciudades"
+        },
+        {
+          "label": "Cultivaban grandes campos"
+        },
+        {
+          "label": "Navegaban por el Atlántico"
+        }
+      ],
+      "explanation": "Se desplazaban siguiendo a los animales y los frutos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Dónde están las famosas pinturas rupestres de Altamira?",
+      "say": "¿Dónde están las famosas pinturas rupestres de Altamira?",
+      "options": [
+        {
+          "label": "En Cantabria",
+          "correct": true
+        },
+        {
+          "label": "En Andalucía"
+        },
+        {
+          "label": "En Galicia"
+        },
+        {
+          "label": "En Cataluña"
+        }
+      ],
+      "explanation": "La cueva de Altamira está en Santillana del Mar, Cantabria.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué pintaban los humanos prehistóricos en las cuevas?",
+      "say": "¿Qué pintaban los humanos prehistóricos en las cuevas?",
+      "options": [
+        {
+          "label": "Animales y escenas de caza",
+          "correct": true
+        },
+        {
+          "label": "Aviones"
+        },
+        {
+          "label": "Castillos"
+        },
+        {
+          "label": "Coches"
+        }
+      ],
+      "explanation": "Las pinturas rupestres representan sobre todo animales.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué etapa prehistórica viene después del Neolítico?",
+      "say": "¿Qué etapa prehistórica viene después del Neolítico?",
+      "options": [
+        {
+          "label": "La Edad de los Metales",
+          "correct": true
+        },
+        {
+          "label": "El Paleolítico"
+        },
+        {
+          "label": "La Edad Media"
+        },
+        {
+          "label": "La Edad Moderna"
+        }
+      ],
+      "explanation": "Tras el Neolítico se empezó a trabajar el cobre, el bronce y el hierro.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué río fue esencial para la civilización del Antiguo Egipto?",
+      "say": "¿Qué río fue esencial para la civilización del Antiguo Egipto?",
+      "options": [
+        {
+          "label": "El Nilo",
+          "correct": true
+        },
+        {
+          "label": "El Tajo"
+        },
+        {
+          "label": "El Danubio"
+        },
+        {
+          "label": "El Sena"
+        }
+      ],
+      "explanation": "Las crecidas del Nilo fertilizaban las tierras.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llamaba el gobernante del Antiguo Egipto?",
+      "say": "¿Cómo se llamaba el gobernante del Antiguo Egipto?",
+      "options": [
+        {
+          "label": "Faraón",
+          "correct": true
+        },
+        {
+          "label": "Emperador"
+        },
+        {
+          "label": "Cónsul"
+        },
+        {
+          "label": "Sultán"
+        }
+      ],
+      "explanation": "El faraón era rey y se le consideraba un dios.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Para qué se construyeron las pirámides de Egipto?",
+      "say": "¿Para qué se construyeron las pirámides de Egipto?",
+      "options": [
+        {
+          "label": "Como tumbas de los faraones",
+          "correct": true
+        },
+        {
+          "label": "Como castillos"
+        },
+        {
+          "label": "Como mercados"
+        },
+        {
+          "label": "Como escuelas"
+        }
+      ],
+      "explanation": "Las pirámides eran sepulcros de los faraones.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama la escritura del Antiguo Egipto?",
+      "say": "¿Cómo se llama la escritura del Antiguo Egipto?",
+      "options": [
+        {
+          "label": "Jeroglífica",
+          "correct": true
+        },
+        {
+          "label": "Cuneiforme"
+        },
+        {
+          "label": "Latina"
+        },
+        {
+          "label": "Árabe"
+        }
+      ],
+      "explanation": "Los jeroglíficos eran dibujos y signos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué ciudad griega nació la democracia?",
+      "say": "¿En qué ciudad griega nació la democracia?",
+      "options": [
+        {
+          "label": "En Atenas",
+          "correct": true
+        },
+        {
+          "label": "En Esparta"
+        },
+        {
+          "label": "En Roma"
+        },
+        {
+          "label": "En Córdoba"
+        }
+      ],
+      "explanation": "En Atenas los ciudadanos votaban en la asamblea.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué famosa competición nació en la antigua Grecia?",
+      "say": "¿Qué famosa competición nació en la antigua Grecia?",
+      "options": [
+        {
+          "label": "Los Juegos Olímpicos",
+          "correct": true
+        },
+        {
+          "label": "La Copa del Mundo"
+        },
+        {
+          "label": "El Tour de Francia"
+        },
+        {
+          "label": "Los Juegos Paralímpicos"
+        }
+      ],
+      "explanation": "Los Juegos Olímpicos antiguos se celebraban en Olimpia.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué templo famoso se levanta sobre la Acrópolis de Atenas?",
+      "say": "¿Qué templo famoso se levanta sobre la Acrópolis de Atenas?",
+      "options": [
+        {
+          "label": "El Partenón",
+          "correct": true
+        },
+        {
+          "label": "El Coliseo"
+        },
+        {
+          "label": "La Alhambra"
+        },
+        {
+          "label": "La Sagrada Familia"
+        }
+      ],
+      "explanation": "El Partenón estaba dedicado a la diosa Atenea.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué lengua hablaban los romanos?",
+      "say": "¿Qué lengua hablaban los romanos?",
+      "options": [
+        {
+          "label": "El latín",
+          "correct": true
+        },
+        {
+          "label": "El griego"
+        },
+        {
+          "label": "El árabe"
+        },
+        {
+          "label": "El inglés"
+        }
+      ],
+      "explanation": "El latín es el origen del español.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué construían los romanos para llevar agua a las ciudades?",
+      "say": "¿Qué construían los romanos para llevar agua a las ciudades?",
+      "options": [
+        {
+          "label": "Acueductos",
+          "correct": true
+        },
+        {
+          "label": "Castillos"
+        },
+        {
+          "label": "Pirámides"
+        },
+        {
+          "label": "Molinos de viento"
+        }
+      ],
+      "explanation": "El acueducto de Segovia es un ejemplo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llamaba la provincia romana que ocupaba la península ibérica?",
+      "say": "¿Cómo se llamaba la provincia romana que ocupaba la península ibérica?",
+      "options": [
+        {
+          "label": "Hispania",
+          "correct": true
+        },
+        {
+          "label": "Galia"
+        },
+        {
+          "label": "Britania"
+        },
+        {
+          "label": "Egipto"
+        }
+      ],
+      "explanation": "Hispania fue conquistada por Roma.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está el famoso acueducto romano de Segovia?",
+      "say": "¿Dónde está el famoso acueducto romano de Segovia?",
+      "options": [
+        {
+          "label": "En Castilla y León",
+          "correct": true
+        },
+        {
+          "label": "En Cantabria"
+        },
+        {
+          "label": "En Murcia"
+        },
+        {
+          "label": "En Aragón"
+        }
+      ],
+      "explanation": "Segovia es una ciudad de Castilla y León.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué famoso anfiteatro romano se encuentra en Roma?",
+      "say": "¿Qué famoso anfiteatro romano se encuentra en Roma?",
+      "options": [
+        {
+          "label": "El Coliseo",
+          "correct": true
+        },
+        {
+          "label": "El Partenón"
+        },
+        {
+          "label": "La Alhambra"
+        },
+        {
+          "label": "La Giralda"
+        }
+      ],
+      "explanation": "En el Coliseo se celebraban espectáculos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el año del fin del Imperio romano de Occidente y de la Edad Antigua?",
+      "say": "¿Cuál es el año del fin del Imperio romano de Occidente y de la Edad Antigua?",
+      "options": [
+        {
+          "label": "476 d. C.",
+          "correct": true
+        },
+        {
+          "label": "1492"
+        },
+        {
+          "label": "1789"
+        },
+        {
+          "label": "711"
+        }
+      ],
+      "explanation": "En el año 476 cayó el último emperador de Occidente.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué eran las calzadas romanas?",
+      "say": "¿Qué eran las calzadas romanas?",
+      "options": [
+        {
+          "label": "Caminos pavimentados",
+          "correct": true
+        },
+        {
+          "label": "Casas de campo"
+        },
+        {
+          "label": "Acueductos"
+        },
+        {
+          "label": "Teatros"
+        }
+      ],
+      "explanation": "Las calzadas unían las ciudades del Imperio.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué año se toma como inicio de la Edad Media?",
+      "say": "¿Qué año se toma como inicio de la Edad Media?",
+      "options": [
+        {
+          "label": "476 d. C.",
+          "correct": true
+        },
+        {
+          "label": "1492"
+        },
+        {
+          "label": "711"
+        },
+        {
+          "label": "1789"
+        }
+      ],
+      "explanation": "La caída de Roma de Occidente abre la Edad Media.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué pueblo llegó a la península ibérica en el año 711?",
+      "say": "¿Qué pueblo llegó a la península ibérica en el año 711?",
+      "options": [
+        {
+          "label": "Los musulmanes",
+          "correct": true
+        },
+        {
+          "label": "Los romanos"
+        },
+        {
+          "label": "Los vikingos"
+        },
+        {
+          "label": "Los fenicios"
+        }
+      ],
+      "explanation": "Cruzaron el estrecho de Gibraltar en 711.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llamó el territorio musulmán de la península ibérica?",
+      "say": "¿Cómo se llamó el territorio musulmán de la península ibérica?",
+      "options": [
+        {
+          "label": "Al-Ándalus",
+          "correct": true
+        },
+        {
+          "label": "Hispania"
+        },
+        {
+          "label": "Castilla"
+        },
+        {
+          "label": "Navarra"
+        }
+      ],
+      "explanation": "Al-Ándalus llegó a ocupar casi toda la península.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué ciudad fue la capital del Califato de Córdoba?",
+      "say": "¿Qué ciudad fue la capital del Califato de Córdoba?",
+      "options": [
+        {
+          "label": "Córdoba",
+          "correct": true
+        },
+        {
+          "label": "Granada"
+        },
+        {
+          "label": "Sevilla"
+        },
+        {
+          "label": "Toledo"
+        }
+      ],
+      "explanation": "Abderramán III proclamó el califato en Córdoba.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palacio de Granada construyeron los nazaríes?",
+      "say": "¿Qué palacio de Granada construyeron los nazaríes?",
+      "options": [
+        {
+          "label": "La Alhambra",
+          "correct": true
+        },
+        {
+          "label": "La Mezquita de Córdoba"
+        },
+        {
+          "label": "El Escorial"
+        },
+        {
+          "label": "La Giralda"
+        }
+      ],
+      "explanation": "La Alhambra fue la residencia de los reyes nazaríes.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llamó el largo proceso en el que los reinos cristianos avanzaron hacia el sur?",
+      "say": "¿Cómo se llamó el largo proceso en el que los reinos cristianos avanzaron hacia el sur?",
+      "options": [
+        {
+          "label": "La Reconquista",
+          "correct": true
+        },
+        {
+          "label": "La Revolución"
+        },
+        {
+          "label": "La Ilustración"
+        },
+        {
+          "label": "La Transición"
+        }
+      ],
+      "explanation": "Duró desde el siglo VIII hasta 1492.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué nombre recibía el señor que poseía tierras en el feudalismo?",
+      "say": "¿Qué nombre recibía el señor que poseía tierras en el feudalismo?",
+      "options": [
+        {
+          "label": "Señor feudal",
+          "correct": true
+        },
+        {
+          "label": "Faraón"
+        },
+        {
+          "label": "Cónsul"
+        },
+        {
+          "label": "Presidente"
+        }
+      ],
+      "explanation": "Los campesinos trabajaban sus tierras a cambio de protección.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Dónde vivía el señor feudal?",
+      "say": "¿Dónde vivía el señor feudal?",
+      "options": [
+        {
+          "label": "En un castillo",
+          "correct": true
+        },
+        {
+          "label": "En una pirámide"
+        },
+        {
+          "label": "En un anfiteatro"
+        },
+        {
+          "label": "En una cueva"
+        }
+      ],
+      "explanation": "Los castillos servían de vivienda y defensa.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué estilo artístico medieval usa arcos de medio punto y muros gruesos?",
+      "say": "¿Qué estilo artístico medieval usa arcos de medio punto y muros gruesos?",
+      "options": [
+        {
+          "label": "Románico",
+          "correct": true
+        },
+        {
+          "label": "Gótico"
+        },
+        {
+          "label": "Barroco"
+        },
+        {
+          "label": "Renacentista"
+        }
+      ],
+      "explanation": "El románico es anterior al gótico.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué estilo medieval tiene arcos apuntados y grandes vidrieras?",
+      "say": "¿Qué estilo medieval tiene arcos apuntados y grandes vidrieras?",
+      "options": [
+        {
+          "label": "Gótico",
+          "correct": true
+        },
+        {
+          "label": "Románico"
+        },
+        {
+          "label": "Neoclásico"
+        },
+        {
+          "label": "Barroco"
+        }
+      ],
+      "explanation": "Las catedrales góticas son altas y luminosas.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué epidemia mató a mucha gente en Europa en 1348?",
+      "say": "¿Qué epidemia mató a mucha gente en Europa en 1348?",
+      "options": [
+        {
+          "label": "La peste negra",
+          "correct": true
+        },
+        {
+          "label": "El sarampión"
+        },
+        {
+          "label": "La gripe de 1918"
+        },
+        {
+          "label": "La viruela"
+        }
+      ],
+      "explanation": "La peste negra redujo la población europea.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué ruta de peregrinación medieval llega a Santiago de Compostela?",
+      "say": "¿Qué ruta de peregrinación medieval llega a Santiago de Compostela?",
+      "options": [
+        {
+          "label": "El Camino de Santiago",
+          "correct": true
+        },
+        {
+          "label": "La Ruta de la Seda"
+        },
+        {
+          "label": "La Vía Augusta"
+        },
+        {
+          "label": "La Cañada Real"
+        }
+      ],
+      "explanation": "Miles de peregrinos hacen el Camino.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Quién fue Pelayo?",
+      "say": "¿Quién fue Pelayo?",
+      "options": [
+        {
+          "label": "El caudillo de la batalla de Covadonga",
+          "correct": true
+        },
+        {
+          "label": "El primer faraón"
+        },
+        {
+          "label": "Un emperador romano"
+        },
+        {
+          "label": "El último rey nazarí"
+        }
+      ],
+      "explanation": "Se le asocia al inicio de la Reconquista (722).",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué obra medieval cuenta las hazañas de un caballero castellano?",
+      "say": "¿Qué obra medieval cuenta las hazañas de un caballero castellano?",
+      "options": [
+        {
+          "label": "El Cantar de Mio Cid",
+          "correct": true
+        },
+        {
+          "label": "El Quijote"
+        },
+        {
+          "label": "La Odisea"
+        },
+        {
+          "label": "La Celestina"
+        }
+      ],
+      "explanation": "El Cantar de Mio Cid es un poema épico del siglo XII.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué ciudad fue conocida por convivir cristianos, judíos y musulmanes en la Edad Media?",
+      "say": "¿Qué ciudad fue conocida por convivir cristianos, judíos y musulmanes en la Edad Media?",
+      "options": [
+        {
+          "label": "Toledo",
+          "correct": true
+        },
+        {
+          "label": "Barcelona"
+        },
+        {
+          "label": "Valencia"
+        },
+        {
+          "label": "Madrid"
+        }
+      ],
+      "explanation": "Toledo fue importante para la cultura de las tres religiones.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas etapas de la Historia es la más antigua?",
+      "say": "¿Cuál de estas etapas de la Historia es la más antigua?",
+      "options": [
+        {
+          "label": "Prehistoria",
+          "correct": true
+        },
+        {
+          "label": "Edad Media"
+        },
+        {
+          "label": "Edad Antigua"
+        },
+        {
+          "label": "Edad Moderna"
+        }
+      ],
+      "explanation": "El orden es Prehistoria, Antigua, Media, Moderna y Contemporánea.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué año llegó Colón a América?",
+      "say": "¿En qué año llegó Colón a América?",
+      "options": [
+        {
+          "label": "1492",
+          "correct": true
+        },
+        {
+          "label": "1389"
+        },
+        {
+          "label": "1588"
+        },
+        {
+          "label": "1789"
+        }
+      ],
+      "explanation": "Colón llegó en 1492, año que marca el inicio de la Edad Moderna.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas fue una de las tres carabelas de Colón?",
+      "say": "¿Cuál de estas fue una de las tres carabelas de Colón?",
+      "options": [
+        {
+          "label": "La Pinta",
+          "correct": true
+        },
+        {
+          "label": "La Victoria"
+        },
+        {
+          "label": "La Trinidad"
+        },
+        {
+          "label": "La Santa Cruz"
+        }
+      ],
+      "explanation": "Eran la Pinta, la Niña y la Santa María.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué reyes unieron Castilla y Aragón?",
+      "say": "¿Qué reyes unieron Castilla y Aragón?",
+      "options": [
+        {
+          "label": "Isabel y Fernando",
+          "correct": true
+        },
+        {
+          "label": "Carlos y Felipe"
+        },
+        {
+          "label": "Alfonso y Urraca"
+        },
+        {
+          "label": "Pelayo y Rodrigo"
+        }
+      ],
+      "explanation": "Los Reyes Católicos unieron sus coronas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué ciudad conquistaron los Reyes Católicos en 1492?",
+      "say": "¿Qué ciudad conquistaron los Reyes Católicos en 1492?",
+      "options": [
+        {
+          "label": "Granada",
+          "correct": true
+        },
+        {
+          "label": "Córdoba"
+        },
+        {
+          "label": "Toledo"
+        },
+        {
+          "label": "Sevilla"
+        }
+      ],
+      "explanation": "Con Granada acabó la Reconquista.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Quién realizó la primera vuelta al mundo, tras la muerte de Magallanes?",
+      "say": "¿Quién realizó la primera vuelta al mundo, tras la muerte de Magallanes?",
+      "options": [
+        {
+          "label": "Juan Sebastián Elcano",
+          "correct": true
+        },
+        {
+          "label": "Cristóbal Colón"
+        },
+        {
+          "label": "Hernán Cortés"
+        },
+        {
+          "label": "Vasco da Gama"
+        }
+      ],
+      "explanation": "Elcano completó la expedición en 1522.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué invento de Gutenberg se extendió en el siglo XV?",
+      "say": "¿Qué invento de Gutenberg se extendió en el siglo XV?",
+      "options": [
+        {
+          "label": "La imprenta de tipos móviles",
+          "correct": true
+        },
+        {
+          "label": "El telescopio"
+        },
+        {
+          "label": "La máquina de vapor"
+        },
+        {
+          "label": "El teléfono"
+        }
+      ],
+      "explanation": "La imprenta permitió imprimir libros con rapidez.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué movimiento cultural nació en Italia y renovó el arte en el siglo XV?",
+      "say": "¿Qué movimiento cultural nació en Italia y renovó el arte en el siglo XV?",
+      "options": [
+        {
+          "label": "El Renacimiento",
+          "correct": true
+        },
+        {
+          "label": "El Románico"
+        },
+        {
+          "label": "La Reconquista"
+        },
+        {
+          "label": "El Feudalismo"
+        }
+      ],
+      "explanation": "Leonardo y Miguel Ángel son artistas del Renacimiento.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Quién escribió Don Quijote de la Mancha?",
+      "say": "¿Quién escribió Don Quijote de la Mancha?",
+      "options": [
+        {
+          "label": "Miguel de Cervantes",
+          "correct": true
+        },
+        {
+          "label": "Gustavo Adolfo Bécquer"
+        },
+        {
+          "label": "Lope de Vega"
+        },
+        {
+          "label": "Federico García Lorca"
+        }
+      ],
+      "explanation": "La primera parte se publicó en 1605.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama la época de esplendor cultural español de los siglos XVI y XVII?",
+      "say": "¿Cómo se llama la época de esplendor cultural español de los siglos XVI y XVII?",
+      "options": [
+        {
+          "label": "El Siglo de Oro",
+          "correct": true
+        },
+        {
+          "label": "La Transición"
+        },
+        {
+          "label": "La Ilustración"
+        },
+        {
+          "label": "El Feudalismo"
+        }
+      ],
+      "explanation": "En el Siglo de Oro vivieron Cervantes, Lope de Vega y Velázquez.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Quién pintó Las Meninas?",
+      "say": "¿Quién pintó Las Meninas?",
+      "options": [
+        {
+          "label": "Diego Velázquez",
+          "correct": true
+        },
+        {
+          "label": "Francisco de Goya"
+        },
+        {
+          "label": "Pablo Picasso"
+        },
+        {
+          "label": "Salvador Dalí"
+        }
+      ],
+      "explanation": "Velázquez fue pintor del rey Felipe IV.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué hecho marca el inicio de la Edad Contemporánea?",
+      "say": "¿Qué hecho marca el inicio de la Edad Contemporánea?",
+      "options": [
+        {
+          "label": "La Revolución Francesa de 1789",
+          "correct": true
+        },
+        {
+          "label": "La caída de Roma"
+        },
+        {
+          "label": "El descubrimiento de América"
+        },
+        {
+          "label": "La peste negra"
+        }
+      ],
+      "explanation": "En 1789 empezó la Revolución Francesa.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué invento impulsó la Revolución Industrial?",
+      "say": "¿Qué invento impulsó la Revolución Industrial?",
+      "options": [
+        {
+          "label": "La máquina de vapor",
+          "correct": true
+        },
+        {
+          "label": "El arado"
+        },
+        {
+          "label": "La brújula"
+        },
+        {
+          "label": "La pólvora"
+        }
+      ],
+      "explanation": "Las máquinas de vapor movían fábricas y trenes.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué ocurrió en España entre 1808 y 1814?",
+      "say": "¿Qué ocurrió en España entre 1808 y 1814?",
+      "options": [
+        {
+          "label": "La Guerra de la Independencia",
+          "correct": true
+        },
+        {
+          "label": "La Guerra Civil"
+        },
+        {
+          "label": "La Reconquista"
+        },
+        {
+          "label": "La Guerra de Granada"
+        }
+      ],
+      "explanation": "Los españoles lucharon contra la ocupación napoleónica.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué ciudad se aprobó la Constitución de 1812?",
+      "say": "¿En qué ciudad se aprobó la Constitución de 1812?",
+      "options": [
+        {
+          "label": "En Cádiz",
+          "correct": true
+        },
+        {
+          "label": "En Madrid"
+        },
+        {
+          "label": "En Valencia"
+        },
+        {
+          "label": "En Bilbao"
+        }
+      ],
+      "explanation": "La Constitución de 1812 se conoce como La Pepa.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué años tuvo lugar la Guerra Civil española?",
+      "say": "¿En qué años tuvo lugar la Guerra Civil española?",
+      "options": [
+        {
+          "label": "1936-1939",
+          "correct": true
+        },
+        {
+          "label": "1914-1918"
+        },
+        {
+          "label": "1808-1814"
+        },
+        {
+          "label": "1975-1978"
+        }
+      ],
+      "explanation": "La guerra empezó en julio de 1936 y acabó en 1939.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué año se aprobó la actual Constitución española?",
+      "say": "¿En qué año se aprobó la actual Constitución española?",
+      "options": [
+        {
+          "label": "1978",
+          "correct": true
+        },
+        {
+          "label": "1812"
+        },
+        {
+          "label": "1931"
+        },
+        {
+          "label": "1992"
+        }
+      ],
+      "explanation": "Fue aprobada en referéndum el 6 de diciembre de 1978.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué año ingresó España en la Comunidad Económica Europea (hoy Unión Europea)?",
+      "say": "¿En qué año ingresó España en la Comunidad Económica Europea (hoy Unión Europea)?",
+      "options": [
+        {
+          "label": "1986",
+          "correct": true
+        },
+        {
+          "label": "1978"
+        },
+        {
+          "label": "1992"
+        },
+        {
+          "label": "2002"
+        }
+      ],
+      "explanation": "España ingresó en 1986.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué moneda empezó a usarse en efectivo en España en 2002?",
+      "say": "¿Qué moneda empezó a usarse en efectivo en España en 2002?",
+      "options": [
+        {
+          "label": "El euro",
+          "correct": true
+        },
+        {
+          "label": "La peseta"
+        },
+        {
+          "label": "El dólar"
+        },
+        {
+          "label": "La libra"
+        }
+      ],
+      "explanation": "Los billetes y monedas de euro llegaron en enero de 2002.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuándo se celebró en España la Expo de Sevilla y los Juegos de Barcelona?",
+      "say": "¿Cuándo se celebró en España la Expo de Sevilla y los Juegos de Barcelona?",
+      "options": [
+        {
+          "label": "En 1992",
+          "correct": true
+        },
+        {
+          "label": "En 1978"
+        },
+        {
+          "label": "En 2002"
+        },
+        {
+          "label": "En 1950"
+        }
+      ],
+      "explanation": "En 1992 España acogió ambos eventos.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué conflicto mundial ocurrió entre 1914 y 1918?",
+      "say": "¿Qué conflicto mundial ocurrió entre 1914 y 1918?",
+      "options": [
+        {
+          "label": "La Primera Guerra Mundial",
+          "correct": true
+        },
+        {
+          "label": "La Segunda Guerra Mundial"
+        },
+        {
+          "label": "La Guerra Fría"
+        },
+        {
+          "label": "La Guerra de Independencia"
+        }
+      ],
+      "explanation": "Fue el primer gran conflicto con muchos países.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué conflicto mundial duró de 1939 a 1945?",
+      "say": "¿Qué conflicto mundial duró de 1939 a 1945?",
+      "options": [
+        {
+          "label": "La Segunda Guerra Mundial",
+          "correct": true
+        },
+        {
+          "label": "La Primera Guerra Mundial"
+        },
+        {
+          "label": "La Guerra Civil española"
+        },
+        {
+          "label": "La Revolución Francesa"
+        }
+      ],
+      "explanation": "Terminó en 1945.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué año se proclamó la Declaración Universal de Derechos Humanos?",
+      "say": "¿En qué año se proclamó la Declaración Universal de Derechos Humanos?",
+      "options": [
+        {
+          "label": "1948",
+          "correct": true
+        },
+        {
+          "label": "1789"
+        },
+        {
+          "label": "1978"
+        },
+        {
+          "label": "1914"
+        }
+      ],
+      "explanation": "La ONU la aprobó en 1948.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué muro cayó en 1989 simbolizando el fin de la división de Alemania?",
+      "say": "¿Qué muro cayó en 1989 simbolizando el fin de la división de Alemania?",
+      "options": [
+        {
+          "label": "El Muro de Berlín",
+          "correct": true
+        },
+        {
+          "label": "La Muralla China"
+        },
+        {
+          "label": "El Muro de Adriano"
+        },
+        {
+          "label": "La Muralla de Ávila"
+        }
+      ],
+      "explanation": "Su caída permitió la reunificación alemana.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Quién pintó el Guernica?",
+      "say": "¿Quién pintó el Guernica?",
+      "options": [
+        {
+          "label": "Pablo Picasso",
+          "correct": true
+        },
+        {
+          "label": "Diego Velázquez"
+        },
+        {
+          "label": "Joan Miró"
+        },
+        {
+          "label": "Francisco de Goya"
+        }
+      ],
+      "explanation": "Picasso lo pintó en 1937.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma de gobierno tiene España actualmente?",
+      "say": "¿Qué forma de gobierno tiene España actualmente?",
+      "options": [
+        {
+          "label": "Monarquía parlamentaria",
+          "correct": true
+        },
+        {
+          "label": "República presidencialista"
+        },
+        {
+          "label": "Imperio"
+        },
+        {
+          "label": "Dictadura"
+        }
+      ],
+      "explanation": "Según la Constitución de 1978, el rey es el jefe del Estado.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué rey gobernó España entre 1556 y 1598?",
+      "say": "¿Qué rey gobernó España entre 1556 y 1598?",
+      "options": [
+        {
+          "label": "Felipe II",
+          "correct": true
+        },
+        {
+          "label": "Felipe VI"
+        },
+        {
+          "label": "Carlos IV"
+        },
+        {
+          "label": "Alfonso X"
+        }
+      ],
+      "explanation": "Felipe II gobernó un imperio inmenso.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué fue la Inquisición?",
+      "say": "¿Qué fue la Inquisición?",
+      "options": [
+        {
+          "label": "Un tribunal religioso de la Edad Moderna",
+          "correct": true
+        },
+        {
+          "label": "Una universidad"
+        },
+        {
+          "label": "Un ejército romano"
+        },
+        {
+          "label": "Un gremio de artesanos"
+        }
+      ],
+      "explanation": "Los Reyes Católicos establecieron la Inquisición en 1478.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué continente fue 'descubierto' por los europeos en 1492?",
+      "say": "¿Qué continente fue 'descubierto' por los europeos en 1492?",
+      "options": [
+        {
+          "label": "América",
+          "correct": true
+        },
+        {
+          "label": "África"
+        },
+        {
+          "label": "Oceanía"
+        },
+        {
+          "label": "Asia"
+        }
+      ],
+      "explanation": "Colón llegó a unas islas de las Antillas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿En qué siglo vivió Leonardo da Vinci?",
+      "say": "¿En qué siglo vivió Leonardo da Vinci?",
+      "options": [
+        {
+          "label": "XV-XVI",
+          "correct": true
+        },
+        {
+          "label": "IX"
+        },
+        {
+          "label": "XVIII"
+        },
+        {
+          "label": "XX"
+        }
+      ],
+      "explanation": "Leonardo vivió entre 1452 y 1519.",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3004 @@
+{
+  "version": "1.0",
+  "id": "problemas",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "María tiene 8 caramelos y le dan 5 más. ¿Cuántos tiene ahora?",
+      "say": "María tiene ocho caramelos y le dan cinco más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "13",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "8 + 5 = 13. María ahora tiene 13 caramelos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Pedro tiene 15 cromos y regala 7. ¿Cuántos le quedan?",
+      "say": "Pedro tiene quince cromos y regala siete. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "15 - 7 = 8. A Pedro le quedan 8 cromos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un helado cuesta 3 €. Pagas con 5 €. ¿Cuánto te devuelven?",
+      "say": "Un helado cuesta tres euros. Si pagas con cinco euros, ¿cuánto te devuelven?",
+      "options": [
+        {
+          "label": "2 €",
+          "correct": true
+        },
+        {
+          "label": "3 €"
+        },
+        {
+          "label": "8 €"
+        },
+        {
+          "label": "1 €"
+        }
+      ],
+      "explanation": "5 - 3 = 2. Te devuelven 2 euros de cambio.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En clase hay 12 niños y 14 niñas. ¿Cuántos alumnos hay en total?",
+      "say": "En clase hay doce niños y catorce niñas. ¿Cuántos alumnos hay en total?",
+      "options": [
+        {
+          "label": "26",
+          "correct": true
+        },
+        {
+          "label": "24"
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "12 + 14 = 26. En total hay 26 alumnos en clase.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Tienes 20 € y compras un libro de 8 €. ¿Cuánto te queda?",
+      "say": "Tienes veinte euros y compras un libro de ocho euros. ¿Cuánto te queda?",
+      "options": [
+        {
+          "label": "12 €",
+          "correct": true
+        },
+        {
+          "label": "28 €"
+        },
+        {
+          "label": "10 €"
+        },
+        {
+          "label": "8 €"
+        }
+      ],
+      "explanation": "20 - 8 = 12. Te quedan 12 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Cada caja tiene 6 galletas. ¿Cuántas galletas hay en 4 cajas?",
+      "say": "Cada caja tiene seis galletas. ¿Cuántas galletas hay en cuatro cajas?",
+      "options": [
+        {
+          "label": "24",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "20"
+        }
+      ],
+      "explanation": "6 × 4 = 24. En 4 cajas hay 24 galletas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Carlos tiene 22 pegatinas y le dan 16 más. ¿Cuántas tiene ahora?",
+      "say": "Carlos tiene 22 pegatinas y le dan 16 más. ¿Cuántas tiene ahora?",
+      "options": [
+        {
+          "label": "28"
+        },
+        {
+          "label": "37"
+        },
+        {
+          "label": "138"
+        },
+        {
+          "label": "38",
+          "correct": true
+        }
+      ],
+      "explanation": "22 + 16 = 38. Carlos ahora tiene 38 pegatinas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Álvaro tiene 32 canicas y le dan 14 más. ¿Cuántas tiene ahora?",
+      "say": "Álvaro tiene 32 canicas y le dan 14 más. ¿Cuántas tiene ahora?",
+      "options": [
+        {
+          "label": "46",
+          "correct": true
+        },
+        {
+          "label": "56"
+        },
+        {
+          "label": "36"
+        },
+        {
+          "label": "146"
+        }
+      ],
+      "explanation": "32 + 14 = 46. Álvaro ahora tiene 46 canicas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Sara tiene 30 cromos y le dan 8 más. ¿Cuántos tiene ahora?",
+      "say": "Sara tiene 30 cromos y le dan 8 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "38",
+          "correct": true
+        },
+        {
+          "label": "37"
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "28"
+        }
+      ],
+      "explanation": "30 + 8 = 38. Sara ahora tiene 38 cromos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Ana tiene 24 globos y le dan 5 más. ¿Cuántos tiene ahora?",
+      "say": "Ana tiene 24 globos y le dan 5 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "39"
+        },
+        {
+          "label": "29",
+          "correct": true
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "129"
+        }
+      ],
+      "explanation": "24 + 5 = 29. Ana ahora tiene 29 globos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hugo tiene 36 lápices y le dan 25 más. ¿Cuántos tiene ahora?",
+      "say": "Hugo tiene 36 lápices y le dan 25 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "161"
+        },
+        {
+          "label": "61",
+          "correct": true
+        },
+        {
+          "label": "71"
+        },
+        {
+          "label": "11"
+        }
+      ],
+      "explanation": "36 + 25 = 61. Hugo ahora tiene 61 lápices.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Javier tiene 16 flores y regala 12. ¿Cuántas le quedan?",
+      "say": "Javier tiene 16 flores y regala 12. ¿Cuántas le quedan?",
+      "options": [
+        {
+          "label": "12"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "16 - 12 = 4. A Javier le quedan 4 flores.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Laura tiene 17 pegatinas y regala 14. ¿Cuántas le quedan?",
+      "say": "Laura tiene 17 pegatinas y regala 14. ¿Cuántas le quedan?",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "13"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "17 - 14 = 3. A Laura le quedan 3 pegatinas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Carlos tiene 28 galletas y regala 18. ¿Cuántas le quedan?",
+      "say": "Carlos tiene 28 galletas y regala 18. ¿Cuántas le quedan?",
+      "options": [
+        {
+          "label": "46"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "20"
+        }
+      ],
+      "explanation": "28 - 18 = 10. A Carlos le quedan 10 galletas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Sara tiene 22 canicas y regala 6. ¿Cuántas le quedan?",
+      "say": "Sara tiene 22 canicas y regala 6. ¿Cuántas le quedan?",
+      "options": [
+        {
+          "label": "15"
+        },
+        {
+          "label": "16",
+          "correct": true
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "22 - 6 = 16. A Sara le quedan 16 canicas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Pablo tiene 42 cromos y regala 15. ¿Cuántos le quedan?",
+      "say": "Pablo tiene 42 cromos y regala 15. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "15"
+        },
+        {
+          "label": "57"
+        },
+        {
+          "label": "27",
+          "correct": true
+        },
+        {
+          "label": "17"
+        }
+      ],
+      "explanation": "42 - 15 = 27. A Pablo le quedan 27 cromos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un pastel cuesta 3 €. Pagas con 10 €. ¿Cuánto te devuelven?",
+      "say": "Un pastel cuesta 3 euros. Pagas con 10 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "7 €",
+          "correct": true
+        },
+        {
+          "label": "3 €"
+        },
+        {
+          "label": "13 €"
+        },
+        {
+          "label": "6 €"
+        }
+      ],
+      "explanation": "10 - 3 = 7. Te devuelven 7 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Una pelota cuesta 5 €. Pagas con 10 €. ¿Cuánto te devuelven?",
+      "say": "Una pelota cuesta 5 euros. Pagas con 10 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "6 €"
+        },
+        {
+          "label": "15 €"
+        },
+        {
+          "label": "5 €",
+          "correct": true
+        },
+        {
+          "label": "4 €"
+        }
+      ],
+      "explanation": "10 - 5 = 5. Te devuelven 5 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un balón cuesta 3 €. Pagas con 10 €. ¿Cuánto te devuelven?",
+      "say": "Un balón cuesta 3 euros. Pagas con 10 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "6 €"
+        },
+        {
+          "label": "17 €"
+        },
+        {
+          "label": "7 €",
+          "correct": true
+        },
+        {
+          "label": "13 €"
+        }
+      ],
+      "explanation": "10 - 3 = 7. Te devuelven 7 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un juguete cuesta 6 €. Pagas con 20 €. ¿Cuánto te devuelven?",
+      "say": "Un juguete cuesta 6 euros. Pagas con 20 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "6 €"
+        },
+        {
+          "label": "14 €",
+          "correct": true
+        },
+        {
+          "label": "13 €"
+        },
+        {
+          "label": "4 €"
+        }
+      ],
+      "explanation": "20 - 6 = 14. Te devuelven 14 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Carlos tiene 36 cromos y Elena tiene 34. ¿Cuántos más tiene Carlos?",
+      "say": "Carlos tiene 36 cromos y Elena tiene 34. ¿Cuántos más tiene Carlos que Elena?",
+      "options": [
+        {
+          "label": "70"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "36 - 34 = 2. Carlos tiene 2 más que Elena.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Pedro tiene 32 caramelos y Marta tiene 15. ¿Cuántos más tiene Pedro?",
+      "say": "Pedro tiene 32 caramelos y Marta tiene 15. ¿Cuántos más tiene Pedro que Marta?",
+      "options": [
+        {
+          "label": "16"
+        },
+        {
+          "label": "17",
+          "correct": true
+        },
+        {
+          "label": "27"
+        },
+        {
+          "label": "18"
+        }
+      ],
+      "explanation": "32 - 15 = 17. Pedro tiene 17 más que Marta.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Lucía tiene 20 globos y Pedro tiene 18. ¿Cuántos más tiene Lucía?",
+      "say": "Lucía tiene 20 globos y Pedro tiene 18. ¿Cuántos más tiene Lucía que Pedro?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "20 - 18 = 2. Lucía tiene 2 más que Pedro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Pablo tiene 115 canicas y le dan 201 más. ¿Cuántas tiene ahora?",
+      "say": "Pablo tiene 115 canicas y le dan 201 más. ¿Cuántas tiene ahora?",
+      "options": [
+        {
+          "label": "326"
+        },
+        {
+          "label": "316",
+          "correct": true
+        },
+        {
+          "label": "315"
+        },
+        {
+          "label": "317"
+        }
+      ],
+      "explanation": "115 + 201 = 316. Pablo ahora tiene 316 canicas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Ana tiene 90 galletas y le dan 244 más. ¿Cuántas tiene ahora?",
+      "say": "Ana tiene 90 galletas y le dan 244 más. ¿Cuántas tiene ahora?",
+      "options": [
+        {
+          "label": "333"
+        },
+        {
+          "label": "335"
+        },
+        {
+          "label": "334",
+          "correct": true
+        },
+        {
+          "label": "154"
+        }
+      ],
+      "explanation": "90 + 244 = 334. Ana ahora tiene 334 galletas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Marta tiene 231 pegatinas y le dan 116 más. ¿Cuántas tiene ahora?",
+      "say": "Marta tiene 231 pegatinas y le dan 116 más. ¿Cuántas tiene ahora?",
+      "options": [
+        {
+          "label": "337"
+        },
+        {
+          "label": "346"
+        },
+        {
+          "label": "447"
+        },
+        {
+          "label": "347",
+          "correct": true
+        }
+      ],
+      "explanation": "231 + 116 = 347. Marta ahora tiene 347 pegatinas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Carlos tiene 291 globos y le dan 134 más. ¿Cuántos tiene ahora?",
+      "say": "Carlos tiene 291 globos y le dan 134 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "157"
+        },
+        {
+          "label": "426"
+        },
+        {
+          "label": "525"
+        },
+        {
+          "label": "425",
+          "correct": true
+        }
+      ],
+      "explanation": "291 + 134 = 425. Carlos ahora tiene 425 globos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Sara tiene 166 caramelos y le dan 203 más. ¿Cuántos tiene ahora?",
+      "say": "Sara tiene 166 caramelos y le dan 203 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "370"
+        },
+        {
+          "label": "469"
+        },
+        {
+          "label": "37"
+        },
+        {
+          "label": "369",
+          "correct": true
+        }
+      ],
+      "explanation": "166 + 203 = 369. Sara ahora tiene 369 caramelos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Sara tiene 263 cuentos y regala 49. ¿Cuántos le quedan?",
+      "say": "Sara tiene 263 cuentos y regala 49. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "312"
+        },
+        {
+          "label": "213"
+        },
+        {
+          "label": "49"
+        },
+        {
+          "label": "214",
+          "correct": true
+        }
+      ],
+      "explanation": "263 - 49 = 214. A Sara le quedan 214 cuentos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Marta tiene 215 bolígrafos y regala 88. ¿Cuántos le quedan?",
+      "say": "Marta tiene 215 bolígrafos y regala 88. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "127",
+          "correct": true
+        },
+        {
+          "label": "126"
+        },
+        {
+          "label": "128"
+        },
+        {
+          "label": "303"
+        }
+      ],
+      "explanation": "215 - 88 = 127. A Marta le quedan 127 bolígrafos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Javier tiene 294 lápices y regala 218. ¿Cuántos le quedan?",
+      "say": "Javier tiene 294 lápices y regala 218. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "77"
+        },
+        {
+          "label": "66"
+        },
+        {
+          "label": "76",
+          "correct": true
+        },
+        {
+          "label": "75"
+        }
+      ],
+      "explanation": "294 - 218 = 76. A Javier le quedan 76 lápices.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Ana tiene 236 libros y regala 136. ¿Cuántos le quedan?",
+      "say": "Ana tiene 236 libros y regala 136. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "100",
+          "correct": true
+        },
+        {
+          "label": "136"
+        },
+        {
+          "label": "110"
+        },
+        {
+          "label": "90"
+        }
+      ],
+      "explanation": "236 - 136 = 100. A Ana le quedan 100 libros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Javier tiene 185 bolígrafos y regala 57. ¿Cuántos le quedan?",
+      "say": "Javier tiene 185 bolígrafos y regala 57. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "57"
+        },
+        {
+          "label": "129"
+        },
+        {
+          "label": "128",
+          "correct": true
+        },
+        {
+          "label": "138"
+        }
+      ],
+      "explanation": "185 - 57 = 128. A Javier le quedan 128 bolígrafos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una camiseta cuesta 37 €. Pagas con 50 €. ¿Cuánto te devuelven?",
+      "say": "Una camiseta cuesta 37 euros. Pagas con 50 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "13 €",
+          "correct": true
+        },
+        {
+          "label": "12 €"
+        },
+        {
+          "label": "87 €"
+        },
+        {
+          "label": "14 €"
+        }
+      ],
+      "explanation": "50 - 37 = 13. Te devuelven 13 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un zumo cuesta 29 €. Pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Un zumo cuesta 29 euros. Pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "72 €"
+        },
+        {
+          "label": "71 €",
+          "correct": true
+        },
+        {
+          "label": "129 €"
+        },
+        {
+          "label": "29 €"
+        }
+      ],
+      "explanation": "100 - 29 = 71. Te devuelven 71 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un balón cuesta 29 €. Pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Un balón cuesta 29 euros. Pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "29 €"
+        },
+        {
+          "label": "70 €"
+        },
+        {
+          "label": "71 €",
+          "correct": true
+        },
+        {
+          "label": "72 €"
+        }
+      ],
+      "explanation": "100 - 29 = 71. Te devuelven 71 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pelota cuesta 42 €. Pagas con 50 €. ¿Cuánto te devuelven?",
+      "say": "Una pelota cuesta 42 euros. Pagas con 50 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "7 €"
+        },
+        {
+          "label": "18 €"
+        },
+        {
+          "label": "92 €"
+        },
+        {
+          "label": "8 €",
+          "correct": true
+        }
+      ],
+      "explanation": "50 - 42 = 8. Te devuelven 8 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Ana tiene 211 libros y Sara tiene 50. ¿Cuántos más tiene Ana?",
+      "say": "Ana tiene 211 libros y Sara tiene 50. ¿Cuántos más tiene Ana que Sara?",
+      "options": [
+        {
+          "label": "50"
+        },
+        {
+          "label": "160"
+        },
+        {
+          "label": "162"
+        },
+        {
+          "label": "161",
+          "correct": true
+        }
+      ],
+      "explanation": "211 - 50 = 161. Ana tiene 161 más que Sara.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Javier tiene 118 globos y Hugo tiene 104. ¿Cuántos más tiene Javier?",
+      "say": "Javier tiene 118 globos y Hugo tiene 104. ¿Cuántos más tiene Javier que Hugo?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "104"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "14",
+          "correct": true
+        }
+      ],
+      "explanation": "118 - 104 = 14. Javier tiene 14 más que Hugo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Ana tiene 258 cromos y Elena tiene 62. ¿Cuántos más tiene Ana?",
+      "say": "Ana tiene 258 cromos y Elena tiene 62. ¿Cuántos más tiene Ana que Elena?",
+      "options": [
+        {
+          "label": "197"
+        },
+        {
+          "label": "206"
+        },
+        {
+          "label": "320"
+        },
+        {
+          "label": "196",
+          "correct": true
+        }
+      ],
+      "explanation": "258 - 62 = 196. Ana tiene 196 más que Elena.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Elena tiene 149 lápices y le dan 284 más. ¿Cuántos tiene ahora?",
+      "say": "Elena tiene 149 lápices y le dan 284 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "434"
+        },
+        {
+          "label": "433",
+          "correct": true
+        },
+        {
+          "label": "432"
+        },
+        {
+          "label": "423"
+        }
+      ],
+      "explanation": "149 + 284 = 433. Elena ahora tiene 433 lápices.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Daniel tiene 595 huevos y le dan 880 más. ¿Cuántos tiene ahora?",
+      "say": "Daniel tiene 595 huevos y le dan 880 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "285"
+        },
+        {
+          "label": "1465"
+        },
+        {
+          "label": "1475",
+          "correct": true
+        },
+        {
+          "label": "1575"
+        }
+      ],
+      "explanation": "595 + 880 = 1475. Daniel ahora tiene 1475 huevos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Elena tiene 456 cuentos y le dan 581 más. ¿Cuántos tiene ahora?",
+      "say": "Elena tiene 456 cuentos y le dan 581 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "1036"
+        },
+        {
+          "label": "1137"
+        },
+        {
+          "label": "1037",
+          "correct": true
+        },
+        {
+          "label": "1038"
+        }
+      ],
+      "explanation": "456 + 581 = 1037. Elena ahora tiene 1037 cuentos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Pedro tiene 354 lápices y le dan 304 más. ¿Cuántos tiene ahora?",
+      "say": "Pedro tiene 354 lápices y le dan 304 más. ¿Cuántos tiene ahora?",
+      "options": [
+        {
+          "label": "50"
+        },
+        {
+          "label": "657"
+        },
+        {
+          "label": "648"
+        },
+        {
+          "label": "658",
+          "correct": true
+        }
+      ],
+      "explanation": "354 + 304 = 658. Pedro ahora tiene 658 lápices.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Marta tiene 757 galletas y le dan 372 más. ¿Cuántas tiene ahora?",
+      "say": "Marta tiene 757 galletas y le dan 372 más. ¿Cuántas tiene ahora?",
+      "options": [
+        {
+          "label": "1130"
+        },
+        {
+          "label": "1129",
+          "correct": true
+        },
+        {
+          "label": "385"
+        },
+        {
+          "label": "1128"
+        }
+      ],
+      "explanation": "757 + 372 = 1129. Marta ahora tiene 1129 galletas.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Carlos tiene 700 lápices y regala 597. ¿Cuántos le quedan?",
+      "say": "Carlos tiene 700 lápices y regala 597. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "1297"
+        },
+        {
+          "label": "103",
+          "correct": true
+        },
+        {
+          "label": "93"
+        },
+        {
+          "label": "104"
+        }
+      ],
+      "explanation": "700 - 597 = 103. A Carlos le quedan 103 lápices.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Marta tiene 289 globos y regala 174. ¿Cuántos le quedan?",
+      "say": "Marta tiene 289 globos y regala 174. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "115",
+          "correct": true
+        },
+        {
+          "label": "463"
+        },
+        {
+          "label": "174"
+        },
+        {
+          "label": "125"
+        }
+      ],
+      "explanation": "289 - 174 = 115. A Marta le quedan 115 globos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Pedro tiene 657 flores y regala 341. ¿Cuántas le quedan?",
+      "say": "Pedro tiene 657 flores y regala 341. ¿Cuántas le quedan?",
+      "options": [
+        {
+          "label": "306"
+        },
+        {
+          "label": "316",
+          "correct": true
+        },
+        {
+          "label": "315"
+        },
+        {
+          "label": "341"
+        }
+      ],
+      "explanation": "657 - 341 = 316. A Pedro le quedan 316 flores.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Pedro tiene 532 lápices y regala 457. ¿Cuántos le quedan?",
+      "say": "Pedro tiene 532 lápices y regala 457. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "989"
+        },
+        {
+          "label": "75",
+          "correct": true
+        },
+        {
+          "label": "74"
+        },
+        {
+          "label": "457"
+        }
+      ],
+      "explanation": "532 - 457 = 75. A Pedro le quedan 75 lápices.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Álvaro tiene 852 bolígrafos y regala 713. ¿Cuántos le quedan?",
+      "say": "Álvaro tiene 852 bolígrafos y regala 713. ¿Cuántos le quedan?",
+      "options": [
+        {
+          "label": "139",
+          "correct": true
+        },
+        {
+          "label": "713"
+        },
+        {
+          "label": "138"
+        },
+        {
+          "label": "129"
+        }
+      ],
+      "explanation": "852 - 713 = 139. A Álvaro le quedan 139 bolígrafos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un balón cuesta 44 €. Pagas con 200 €. ¿Cuánto te devuelven?",
+      "say": "Un balón cuesta 44 euros. Pagas con 200 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "44 €"
+        },
+        {
+          "label": "157 €"
+        },
+        {
+          "label": "156 €",
+          "correct": true
+        },
+        {
+          "label": "244 €"
+        }
+      ],
+      "explanation": "200 - 44 = 156. Te devuelven 156 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un balón cuesta 60 €. Pagas con 200 €. ¿Cuánto te devuelven?",
+      "say": "Un balón cuesta 60 euros. Pagas con 200 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "140 €",
+          "correct": true
+        },
+        {
+          "label": "150 €"
+        },
+        {
+          "label": "60 €"
+        },
+        {
+          "label": "130 €"
+        }
+      ],
+      "explanation": "200 - 60 = 140. Te devuelven 140 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un pastel cuesta 92 €. Pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Un pastel cuesta 92 euros. Pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "192 €"
+        },
+        {
+          "label": "92 €"
+        },
+        {
+          "label": "7 €"
+        },
+        {
+          "label": "8 €",
+          "correct": true
+        }
+      ],
+      "explanation": "100 - 92 = 8. Te devuelven 8 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un juguete cuesta 90 €. Pagas con 200 €. ¿Cuánto te devuelven?",
+      "say": "Un juguete cuesta 90 euros. Pagas con 200 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "109 €"
+        },
+        {
+          "label": "110 €",
+          "correct": true
+        },
+        {
+          "label": "290 €"
+        },
+        {
+          "label": "120 €"
+        }
+      ],
+      "explanation": "200 - 90 = 110. Te devuelven 110 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Laura tiene 858 bolígrafos y Elena tiene 449. ¿Cuántos más tiene Laura?",
+      "say": "Laura tiene 858 bolígrafos y Elena tiene 449. ¿Cuántos más tiene Laura que Elena?",
+      "options": [
+        {
+          "label": "408"
+        },
+        {
+          "label": "1307"
+        },
+        {
+          "label": "409",
+          "correct": true
+        },
+        {
+          "label": "449"
+        }
+      ],
+      "explanation": "858 - 449 = 409. Laura tiene 409 más que Elena.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "María tiene 653 cuentos y Ana tiene 456. ¿Cuántos más tiene María?",
+      "say": "María tiene 653 cuentos y Ana tiene 456. ¿Cuántos más tiene María que Ana?",
+      "options": [
+        {
+          "label": "1109"
+        },
+        {
+          "label": "187"
+        },
+        {
+          "label": "197",
+          "correct": true
+        },
+        {
+          "label": "207"
+        }
+      ],
+      "explanation": "653 - 456 = 197. María tiene 197 más que Ana.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Pablo tiene 642 galletas y Ana tiene 512. ¿Cuántas más tiene Pablo?",
+      "say": "Pablo tiene 642 galletas y Ana tiene 512. ¿Cuántas más tiene Pablo que Ana?",
+      "options": [
+        {
+          "label": "130",
+          "correct": true
+        },
+        {
+          "label": "1154"
+        },
+        {
+          "label": "140"
+        },
+        {
+          "label": "120"
+        }
+      ],
+      "explanation": "642 - 512 = 130. Pablo tiene 130 más que Ana.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una granja hay 25 gallinas y 39 conejos. ¿Cuántos animales hay en total?",
+      "say": "En una granja hay 25 gallinas y 39 conejos. ¿Cuántos animales hay en total?",
+      "options": [
+        {
+          "label": "64",
+          "correct": true
+        },
+        {
+          "label": "54"
+        },
+        {
+          "label": "74"
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "25 + 39 = 64. En total hay 64.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En el aparcamiento hay 8 coches y 39 motos. ¿Cuántos vehículos hay en total?",
+      "say": "En el aparcamiento hay 8 coches y 39 motos. ¿Cuántos vehículos hay en total?",
+      "options": [
+        {
+          "label": "47",
+          "correct": true
+        },
+        {
+          "label": "46"
+        },
+        {
+          "label": "48"
+        },
+        {
+          "label": "57"
+        }
+      ],
+      "explanation": "8 + 39 = 47. En total hay 47.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En el colegio hay 162 niños y 140 niñas. ¿Cuántos alumnos hay en total?",
+      "say": "En el colegio hay 162 niños y 140 niñas. ¿Cuántos alumnos hay en total?",
+      "options": [
+        {
+          "label": "302",
+          "correct": true
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "303"
+        },
+        {
+          "label": "301"
+        }
+      ],
+      "explanation": "162 + 140 = 302. En total hay 302.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En el aparcamiento hay 96 coches y 215 motos. ¿Cuántos vehículos hay en total?",
+      "say": "En el aparcamiento hay 96 coches y 215 motos. ¿Cuántos vehículos hay en total?",
+      "options": [
+        {
+          "label": "312"
+        },
+        {
+          "label": "119"
+        },
+        {
+          "label": "311",
+          "correct": true
+        },
+        {
+          "label": "301"
+        }
+      ],
+      "explanation": "96 + 215 = 311. En total hay 311.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una bolsa hay 338 canicas rojas y 503 canicas azules. ¿Cuántas canicas hay en total?",
+      "say": "En una bolsa hay 338 canicas rojas y 503 canicas azules. ¿Cuántas canicas hay en total?",
+      "options": [
+        {
+          "label": "840"
+        },
+        {
+          "label": "165"
+        },
+        {
+          "label": "831"
+        },
+        {
+          "label": "841",
+          "correct": true
+        }
+      ],
+      "explanation": "338 + 503 = 841. En total hay 841.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una bolsa hay 753 canicas rojas y 562 canicas azules. ¿Cuántas canicas hay en total?",
+      "say": "En una bolsa hay 753 canicas rojas y 562 canicas azules. ¿Cuántas canicas hay en total?",
+      "options": [
+        {
+          "label": "191"
+        },
+        {
+          "label": "1305"
+        },
+        {
+          "label": "1325"
+        },
+        {
+          "label": "1315",
+          "correct": true
+        }
+      ],
+      "explanation": "753 + 562 = 1315. En total hay 1315.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Cada cesta tiene 5 huevos. ¿Cuántos huevos hay en 4 cestas?",
+      "say": "Cada cesta tiene 5 huevos. ¿Cuántos huevos hay en 4 cestas?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "30"
+        },
+        {
+          "label": "20",
+          "correct": true
+        }
+      ],
+      "explanation": "5 × 4 = 20. En 4 cestas hay 20 huevos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Cada bandeja tiene 2 caramelos. ¿Cuántos caramelos hay en 4 bandejas?",
+      "say": "Cada bandeja tiene 2 caramelos. ¿Cuántos caramelos hay en 4 bandejas?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "2 × 4 = 8. En 4 bandejas hay 8 caramelos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Cada bandeja tiene 6 globos. ¿Cuántos globos hay en 2 bandejas?",
+      "say": "Cada bandeja tiene 6 globos. ¿Cuántos globos hay en 2 bandejas?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "12",
+          "correct": true
+        }
+      ],
+      "explanation": "6 × 2 = 12. En 2 bandejas hay 12 globos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Cada bolsa tiene 5 canicas. ¿Cuántas canicas hay en 5 bolsas?",
+      "say": "Cada bolsa tiene 5 canicas. ¿Cuántas canicas hay en 5 bolsas?",
+      "options": [
+        {
+          "label": "30"
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "25",
+          "correct": true
+        },
+        {
+          "label": "15"
+        }
+      ],
+      "explanation": "5 × 5 = 25. En 5 bolsas hay 25 canicas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Cada estuche tiene 4 galletas. ¿Cuántas galletas hay en 5 estuches?",
+      "say": "Cada estuche tiene 4 galletas. ¿Cuántas galletas hay en 5 estuches?",
+      "options": [
+        {
+          "label": "24"
+        },
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "25"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "4 × 5 = 20. En 5 estuches hay 20 galletas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Cada bandeja tiene 6 huevos. ¿Cuántos huevos hay en 6 bandejas?",
+      "say": "Cada bandeja tiene 6 huevos. ¿Cuántos huevos hay en 6 bandejas?",
+      "options": [
+        {
+          "label": "26"
+        },
+        {
+          "label": "42"
+        },
+        {
+          "label": "36",
+          "correct": true
+        },
+        {
+          "label": "30"
+        }
+      ],
+      "explanation": "6 × 6 = 36. En 6 bandejas hay 36 huevos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Cada bandeja tiene 4 bolígrafos. ¿Cuántos bolígrafos hay en 6 bandejas?",
+      "say": "Cada bandeja tiene 4 bolígrafos. ¿Cuántos bolígrafos hay en 6 bandejas?",
+      "options": [
+        {
+          "label": "14"
+        },
+        {
+          "label": "24",
+          "correct": true
+        },
+        {
+          "label": "34"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "4 × 6 = 24. En 6 bandejas hay 24 bolígrafos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Cada bolsa tiene 7 huevos. ¿Cuántos huevos hay en 9 bolsas?",
+      "say": "Cada bolsa tiene 7 huevos. ¿Cuántos huevos hay en 9 bolsas?",
+      "options": [
+        {
+          "label": "73"
+        },
+        {
+          "label": "56"
+        },
+        {
+          "label": "53"
+        },
+        {
+          "label": "63",
+          "correct": true
+        }
+      ],
+      "explanation": "7 × 9 = 63. En 9 bolsas hay 63 huevos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Cada bandeja tiene 33 pegatinas. ¿Cuántas pegatinas hay en 5 bandejas?",
+      "say": "Cada bandeja tiene 33 pegatinas. ¿Cuántas pegatinas hay en 5 bandejas?",
+      "options": [
+        {
+          "label": "38"
+        },
+        {
+          "label": "155"
+        },
+        {
+          "label": "170"
+        },
+        {
+          "label": "165",
+          "correct": true
+        }
+      ],
+      "explanation": "33 × 5 = 165. En 5 bandejas hay 165 pegatinas.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Cada bolsa tiene 14 pegatinas. ¿Cuántas pegatinas hay en 4 bolsas?",
+      "say": "Cada bolsa tiene 14 pegatinas. ¿Cuántas pegatinas hay en 4 bolsas?",
+      "options": [
+        {
+          "label": "18"
+        },
+        {
+          "label": "42"
+        },
+        {
+          "label": "52"
+        },
+        {
+          "label": "56",
+          "correct": true
+        }
+      ],
+      "explanation": "14 × 4 = 56. En 4 bolsas hay 56 pegatinas.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Cada bolsa tiene 39 cuentos. ¿Cuántos cuentos hay en 7 bolsas?",
+      "say": "Cada bolsa tiene 39 cuentos. ¿Cuántos cuentos hay en 7 bolsas?",
+      "options": [
+        {
+          "label": "312"
+        },
+        {
+          "label": "273",
+          "correct": true
+        },
+        {
+          "label": "283"
+        },
+        {
+          "label": "234"
+        }
+      ],
+      "explanation": "39 × 7 = 273. En 7 bolsas hay 273 cuentos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Cada estuche tiene 24 flores. ¿Cuántas flores hay en 3 estuches?",
+      "say": "Cada estuche tiene 24 flores. ¿Cuántas flores hay en 3 estuches?",
+      "options": [
+        {
+          "label": "72",
+          "correct": true
+        },
+        {
+          "label": "48"
+        },
+        {
+          "label": "69"
+        },
+        {
+          "label": "27"
+        }
+      ],
+      "explanation": "24 × 3 = 72. En 3 estuches hay 72 flores.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 3 €. ¿Cuánto cuestan 4 cuadernos?",
+      "say": "Un cuaderno cuesta 3 euros. ¿Cuánto cuestan 4 cuadernos?",
+      "options": [
+        {
+          "label": "15 €"
+        },
+        {
+          "label": "7 €"
+        },
+        {
+          "label": "12 €",
+          "correct": true
+        },
+        {
+          "label": "22 €"
+        }
+      ],
+      "explanation": "3 × 4 = 12. 4 cuadernos cuestan 12 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 4 €. ¿Cuánto cuestan 4 cuadernos?",
+      "say": "Un cuaderno cuesta 4 euros. ¿Cuánto cuestan 4 cuadernos?",
+      "options": [
+        {
+          "label": "16 €",
+          "correct": true
+        },
+        {
+          "label": "6 €"
+        },
+        {
+          "label": "20 €"
+        },
+        {
+          "label": "26 €"
+        }
+      ],
+      "explanation": "4 × 4 = 16. 4 cuadernos cuestan 16 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 5 €. ¿Cuánto cuestan 3 cuadernos?",
+      "say": "Un cuaderno cuesta 5 euros. ¿Cuánto cuestan 3 cuadernos?",
+      "options": [
+        {
+          "label": "20 €"
+        },
+        {
+          "label": "18 €"
+        },
+        {
+          "label": "8 €"
+        },
+        {
+          "label": "15 €",
+          "correct": true
+        }
+      ],
+      "explanation": "5 × 3 = 15. 3 cuadernos cuestan 15 euros.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 8 €. ¿Cuánto cuestan 7 cuadernos?",
+      "say": "Un cuaderno cuesta 8 euros. ¿Cuánto cuestan 7 cuadernos?",
+      "options": [
+        {
+          "label": "48 €"
+        },
+        {
+          "label": "56 €",
+          "correct": true
+        },
+        {
+          "label": "46 €"
+        },
+        {
+          "label": "63 €"
+        }
+      ],
+      "explanation": "8 × 7 = 56. 7 cuadernos cuestan 56 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 6 €. ¿Cuánto cuestan 7 cuadernos?",
+      "say": "Un cuaderno cuesta 6 euros. ¿Cuánto cuestan 7 cuadernos?",
+      "options": [
+        {
+          "label": "52 €"
+        },
+        {
+          "label": "49 €"
+        },
+        {
+          "label": "42 €",
+          "correct": true
+        },
+        {
+          "label": "48 €"
+        }
+      ],
+      "explanation": "6 × 7 = 42. 7 cuadernos cuestan 42 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 9 €. ¿Cuánto cuestan 6 cuadernos?",
+      "say": "Un cuaderno cuesta 9 euros. ¿Cuánto cuestan 6 cuadernos?",
+      "options": [
+        {
+          "label": "54 €",
+          "correct": true
+        },
+        {
+          "label": "15 €"
+        },
+        {
+          "label": "64 €"
+        },
+        {
+          "label": "60 €"
+        }
+      ],
+      "explanation": "9 × 6 = 54. 6 cuadernos cuestan 54 euros.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 18 €. ¿Cuánto cuestan 6 cuadernos?",
+      "say": "Un cuaderno cuesta 18 euros. ¿Cuánto cuestan 6 cuadernos?",
+      "options": [
+        {
+          "label": "98 €"
+        },
+        {
+          "label": "114 €"
+        },
+        {
+          "label": "126 €"
+        },
+        {
+          "label": "108 €",
+          "correct": true
+        }
+      ],
+      "explanation": "18 × 6 = 108. 6 cuadernos cuestan 108 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 6 €. ¿Cuánto cuestan 6 cuadernos?",
+      "say": "Un cuaderno cuesta 6 euros. ¿Cuánto cuestan 6 cuadernos?",
+      "options": [
+        {
+          "label": "26 €"
+        },
+        {
+          "label": "42 €"
+        },
+        {
+          "label": "36 €",
+          "correct": true
+        },
+        {
+          "label": "46 €"
+        }
+      ],
+      "explanation": "6 × 6 = 36. 6 cuadernos cuestan 36 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cuaderno cuesta 17 €. ¿Cuánto cuestan 5 cuadernos?",
+      "say": "Un cuaderno cuesta 17 euros. ¿Cuánto cuestan 5 cuadernos?",
+      "options": [
+        {
+          "label": "85 €",
+          "correct": true
+        },
+        {
+          "label": "68 €"
+        },
+        {
+          "label": "75 €"
+        },
+        {
+          "label": "90 €"
+        }
+      ],
+      "explanation": "17 × 5 = 85. 5 cuadernos cuestan 85 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Hugo reparte 20 globos entre 4 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Hugo reparte 20 globos entre 4 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "24"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "20 ÷ 4 = 5. Cada amigo recibe 5 globos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Álvaro reparte 16 cromos entre 2 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Álvaro reparte 16 cromos entre 2 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "16 ÷ 2 = 8. Cada amigo recibe 8 cromos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Lucía reparte 15 cromos entre 3 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Lucía reparte 15 cromos entre 3 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "15 ÷ 3 = 5. Cada amigo recibe 5 cromos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Pablo reparte 12 bolígrafos entre 3 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Pablo reparte 12 bolígrafos entre 3 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "12 ÷ 3 = 4. Cada amigo recibe 4 bolígrafos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Hugo reparte 44 cuentos entre 4 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Hugo reparte 44 cuentos entre 4 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "11",
+          "correct": true
+        },
+        {
+          "label": "13"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "12"
+        }
+      ],
+      "explanation": "44 ÷ 4 = 11. Cada amigo recibe 11 cuentos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Álvaro reparte 54 libros entre 6 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Álvaro reparte 54 libros entre 6 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "48"
+        },
+        {
+          "label": "18"
+        }
+      ],
+      "explanation": "54 ÷ 6 = 9. Cada amigo recibe 9 libros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Daniel reparte 88 cromos entre 8 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Daniel reparte 88 cromos entre 8 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "11",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "13"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "88 ÷ 8 = 11. Cada amigo recibe 11 cromos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Daniel reparte 60 bolígrafos entre 6 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "say": "Daniel reparte 60 bolígrafos entre 6 amigos por igual. ¿Cuántos recibe cada amigo?",
+      "options": [
+        {
+          "label": "20"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "10",
+          "correct": true
+        }
+      ],
+      "explanation": "60 ÷ 6 = 10. Cada amigo recibe 10 bolígrafos.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Carlos tiene 40 canicas, compra 19 más y luego regala 13. ¿Cuántas tiene al final?",
+      "say": "Carlos tiene 40 canicas, compra 19 más y luego regala 13. ¿Cuántas tiene al final?",
+      "options": [
+        {
+          "label": "45"
+        },
+        {
+          "label": "56"
+        },
+        {
+          "label": "46",
+          "correct": true
+        },
+        {
+          "label": "36"
+        }
+      ],
+      "explanation": "Primero 40 + 19 = 59. Después 59 - 13 = 46.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Lucía tiene 23 pegatinas, compra 8 más y luego regala 14. ¿Cuántas tiene al final?",
+      "say": "Lucía tiene 23 pegatinas, compra 8 más y luego regala 14. ¿Cuántas tiene al final?",
+      "options": [
+        {
+          "label": "17",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "27"
+        }
+      ],
+      "explanation": "Primero 23 + 8 = 31. Después 31 - 14 = 17.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Hugo tiene 18 lápices, compra 8 más y luego regala 7. ¿Cuántos tiene al final?",
+      "say": "Hugo tiene 18 lápices, compra 8 más y luego regala 7. ¿Cuántos tiene al final?",
+      "options": [
+        {
+          "label": "19",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "Primero 18 + 8 = 26. Después 26 - 7 = 19.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Javier tiene 24 pegatinas, compra 12 más y luego regala 14. ¿Cuántas tiene al final?",
+      "say": "Javier tiene 24 pegatinas, compra 12 más y luego regala 14. ¿Cuántas tiene al final?",
+      "options": [
+        {
+          "label": "21"
+        },
+        {
+          "label": "36"
+        },
+        {
+          "label": "22",
+          "correct": true
+        },
+        {
+          "label": "38"
+        }
+      ],
+      "explanation": "Primero 24 + 12 = 36. Después 36 - 14 = 22.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Compras 6 bocadillos a 10 € cada uno y pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Compras 6 bocadillos a 10 euros cada uno y pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "40 €",
+          "correct": true
+        },
+        {
+          "label": "39 €"
+        },
+        {
+          "label": "50 €"
+        },
+        {
+          "label": "90 €"
+        }
+      ],
+      "explanation": "Primero 6 × 10 = 60. Después 100 - 60 = 40. Te devuelven 40 euros.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Compras 5 bocadillos a 3 € cada uno y pagas con 50 €. ¿Cuánto te devuelven?",
+      "say": "Compras 5 bocadillos a 3 euros cada uno y pagas con 50 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "45 €"
+        },
+        {
+          "label": "35 €",
+          "correct": true
+        },
+        {
+          "label": "25 €"
+        },
+        {
+          "label": "47 €"
+        }
+      ],
+      "explanation": "Primero 5 × 3 = 15. Después 50 - 15 = 35. Te devuelven 35 euros.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Compras 3 bocadillos a 7 € cada uno y pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Compras 3 bocadillos a 7 euros cada uno y pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "93 €"
+        },
+        {
+          "label": "79 €",
+          "correct": true
+        },
+        {
+          "label": "69 €"
+        },
+        {
+          "label": "78 €"
+        }
+      ],
+      "explanation": "Primero 3 × 7 = 21. Después 100 - 21 = 79. Te devuelven 79 euros.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Compras 2 bocadillos a 10 € cada uno y pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Compras 2 bocadillos a 10 euros cada uno y pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "120 €"
+        },
+        {
+          "label": "70 €"
+        },
+        {
+          "label": "80 €",
+          "correct": true
+        },
+        {
+          "label": "79 €"
+        }
+      ],
+      "explanation": "Primero 2 × 10 = 20. Después 100 - 20 = 80. Te devuelven 80 euros.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Compras 5 bocadillos a 9 € cada uno y pagas con 100 €. ¿Cuánto te devuelven?",
+      "say": "Compras 5 bocadillos a 9 euros cada uno y pagas con 100 euros. ¿Cuánto te devuelven?",
+      "options": [
+        {
+          "label": "56 €"
+        },
+        {
+          "label": "65 €"
+        },
+        {
+          "label": "45 €"
+        },
+        {
+          "label": "55 €",
+          "correct": true
+        }
+      ],
+      "explanation": "Primero 5 × 9 = 45. Después 100 - 45 = 55. Te devuelven 55 euros.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cine cobra 35 € por entrada. Una familia compra 4 entradas y paga con 200 €. ¿Cuánto le devuelven?",
+      "say": "Un cine cobra 35 euros por entrada. Una familia compra 4 entradas y paga con 200 euros. ¿Cuánto le devuelven?",
+      "options": [
+        {
+          "label": "140 €"
+        },
+        {
+          "label": "70 €"
+        },
+        {
+          "label": "60 €",
+          "correct": true
+        },
+        {
+          "label": "59 €"
+        }
+      ],
+      "explanation": "4 × 35 = 140 euros cuestan las entradas. Después 200 - 140 = 60. Le devuelven 60 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cine cobra 34 € por entrada. Una familia compra 6 entradas y paga con 500 €. ¿Cuánto le devuelven?",
+      "say": "Un cine cobra 34 euros por entrada. Una familia compra 6 entradas y paga con 500 euros. ¿Cuánto le devuelven?",
+      "options": [
+        {
+          "label": "296 €",
+          "correct": true
+        },
+        {
+          "label": "204 €"
+        },
+        {
+          "label": "704 €"
+        },
+        {
+          "label": "297 €"
+        }
+      ],
+      "explanation": "6 × 34 = 204 euros cuestan las entradas. Después 500 - 204 = 296. Le devuelven 296 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cine cobra 21 € por entrada. Una familia compra 9 entradas y paga con 200 €. ¿Cuánto le devuelven?",
+      "say": "Un cine cobra 21 euros por entrada. Una familia compra 9 entradas y paga con 200 euros. ¿Cuánto le devuelven?",
+      "options": [
+        {
+          "label": "21 €"
+        },
+        {
+          "label": "179 €"
+        },
+        {
+          "label": "11 €",
+          "correct": true
+        },
+        {
+          "label": "10 €"
+        }
+      ],
+      "explanation": "9 × 21 = 189 euros cuestan las entradas. Después 200 - 189 = 11. Le devuelven 11 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cine cobra 13 € por entrada. Una familia compra 3 entradas y paga con 500 €. ¿Cuánto le devuelven?",
+      "say": "Un cine cobra 13 euros por entrada. Una familia compra 3 entradas y paga con 500 euros. ¿Cuánto le devuelven?",
+      "options": [
+        {
+          "label": "461 €",
+          "correct": true
+        },
+        {
+          "label": "539 €"
+        },
+        {
+          "label": "460 €"
+        },
+        {
+          "label": "487 €"
+        }
+      ],
+      "explanation": "3 × 13 = 39 euros cuestan las entradas. Después 500 - 39 = 461. Le devuelven 461 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un cine cobra 32 € por entrada. Una familia compra 4 entradas y paga con 200 €. ¿Cuánto le devuelven?",
+      "say": "Un cine cobra 32 euros por entrada. Una familia compra 4 entradas y paga con 200 euros. ¿Cuánto le devuelven?",
+      "options": [
+        {
+          "label": "82 €"
+        },
+        {
+          "label": "62 €"
+        },
+        {
+          "label": "328 €"
+        },
+        {
+          "label": "72 €",
+          "correct": true
+        }
+      ],
+      "explanation": "4 × 32 = 128 euros cuestan las entradas. Después 200 - 128 = 72. Le devuelven 72 euros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 24 globos. Se usa la mitad. ¿Cuántos globos se usan?",
+      "say": "En una caja hay 24 globos. Se usa la mitad. ¿Cuántos se usan?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "12",
+          "correct": true
+        }
+      ],
+      "explanation": "La mitad de 24 es 24 ÷ 2 = 12.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 36 flores. Se usa la mitad. ¿Cuántas flores se usan?",
+      "say": "En una caja hay 36 flores. Se usa la mitad. ¿Cuántas se usan?",
+      "options": [
+        {
+          "label": "17"
+        },
+        {
+          "label": "28"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "18",
+          "correct": true
+        }
+      ],
+      "explanation": "La mitad de 36 es 36 ÷ 2 = 18.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 50 bolígrafos. Se usa la mitad. ¿Cuántos bolígrafos se usan?",
+      "say": "En una caja hay 50 bolígrafos. Se usa la mitad. ¿Cuántos se usan?",
+      "options": [
+        {
+          "label": "25",
+          "correct": true
+        },
+        {
+          "label": "35"
+        },
+        {
+          "label": "12.5"
+        },
+        {
+          "label": "26"
+        }
+      ],
+      "explanation": "La mitad de 50 es 50 ÷ 2 = 25.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 18 bolígrafos. Se usa la mitad. ¿Cuántos bolígrafos se usan?",
+      "say": "En una caja hay 18 bolígrafos. Se usa la mitad. ¿Cuántos se usan?",
+      "options": [
+        {
+          "label": "16"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "36"
+        }
+      ],
+      "explanation": "La mitad de 18 es 18 ÷ 2 = 9.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 64 caramelos. Se usa la mitad. ¿Cuántos caramelos se usan?",
+      "say": "En una caja hay 64 caramelos. Se usa la mitad. ¿Cuántos se usan?",
+      "options": [
+        {
+          "label": "32",
+          "correct": true
+        },
+        {
+          "label": "31"
+        },
+        {
+          "label": "62"
+        },
+        {
+          "label": "128"
+        }
+      ],
+      "explanation": "La mitad de 64 es 64 ÷ 2 = 32.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 90 galletas. Se usa la mitad. ¿Cuántas galletas se usan?",
+      "say": "En una caja hay 90 galletas. Se usa la mitad. ¿Cuántas se usan?",
+      "options": [
+        {
+          "label": "55"
+        },
+        {
+          "label": "44"
+        },
+        {
+          "label": "45",
+          "correct": true
+        },
+        {
+          "label": "46"
+        }
+      ],
+      "explanation": "La mitad de 90 es 90 ÷ 2 = 45.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 120 canicas. Se usa la mitad. ¿Cuántas canicas se usan?",
+      "say": "En una caja hay 120 canicas. Se usa la mitad. ¿Cuántas se usan?",
+      "options": [
+        {
+          "label": "60",
+          "correct": true
+        },
+        {
+          "label": "61"
+        },
+        {
+          "label": "59"
+        },
+        {
+          "label": "70"
+        }
+      ],
+      "explanation": "La mitad de 120 es 120 ÷ 2 = 60.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 250 canicas. Se usa la mitad. ¿Cuántas canicas se usan?",
+      "say": "En una caja hay 250 canicas. Se usa la mitad. ¿Cuántas se usan?",
+      "options": [
+        {
+          "label": "126"
+        },
+        {
+          "label": "500"
+        },
+        {
+          "label": "125",
+          "correct": true
+        },
+        {
+          "label": "124"
+        }
+      ],
+      "explanation": "La mitad de 250 es 250 ÷ 2 = 125.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 480 lápices. Se usa la mitad. ¿Cuántos lápices se usan?",
+      "say": "En una caja hay 480 lápices. Se usa la mitad. ¿Cuántos se usan?",
+      "options": [
+        {
+          "label": "250"
+        },
+        {
+          "label": "478"
+        },
+        {
+          "label": "120"
+        },
+        {
+          "label": "240",
+          "correct": true
+        }
+      ],
+      "explanation": "La mitad de 480 es 480 ÷ 2 = 240.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "En una caja hay 360 libros. Se usa la mitad. ¿Cuántos libros se usan?",
+      "say": "En una caja hay 360 libros. Se usa la mitad. ¿Cuántos se usan?",
+      "options": [
+        {
+          "label": "181"
+        },
+        {
+          "label": "180",
+          "correct": true
+        },
+        {
+          "label": "720"
+        },
+        {
+          "label": "190"
+        }
+      ],
+      "explanation": "La mitad de 360 es 360 ÷ 2 = 180.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un tren lleva 40 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "say": "Un tren lleva 40 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "options": [
+        {
+          "label": "36"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "13"
+        }
+      ],
+      "explanation": "Una cuarta parte de 40 es 40 ÷ 4 = 10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un tren lleva 80 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "say": "Un tren lleva 80 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "options": [
+        {
+          "label": "320"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "30"
+        }
+      ],
+      "explanation": "Una cuarta parte de 80 es 80 ÷ 4 = 20.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Un tren lleva 200 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "say": "Un tren lleva 200 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "options": [
+        {
+          "label": "800"
+        },
+        {
+          "label": "50",
+          "correct": true
+        },
+        {
+          "label": "66"
+        },
+        {
+          "label": "196"
+        }
+      ],
+      "explanation": "Una cuarta parte de 200 es 200 ÷ 4 = 50.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un tren lleva 320 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "say": "Un tren lleva 320 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "options": [
+        {
+          "label": "80",
+          "correct": true
+        },
+        {
+          "label": "90"
+        },
+        {
+          "label": "75"
+        },
+        {
+          "label": "1280"
+        }
+      ],
+      "explanation": "Una cuarta parte de 320 es 320 ÷ 4 = 80.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un tren lleva 600 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "say": "Un tren lleva 600 viajeros y una cuarta parte baja en la primera estación. ¿Cuántos viajeros bajan?",
+      "options": [
+        {
+          "label": "150",
+          "correct": true
+        },
+        {
+          "label": "145"
+        },
+        {
+          "label": "160"
+        },
+        {
+          "label": "2400"
+        }
+      ],
+      "explanation": "Una cuarta parte de 600 es 600 ÷ 4 = 150.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un museo recibió 2770 visitantes el sábado y 533 el domingo. ¿Cuántos visitantes recibió el fin de semana?",
+      "say": "Un museo recibió 2770 visitantes el sábado y 533 el domingo. ¿Cuántos visitantes recibió el fin de semana?",
+      "options": [
+        {
+          "label": "3313"
+        },
+        {
+          "label": "2237"
+        },
+        {
+          "label": "3303",
+          "correct": true
+        },
+        {
+          "label": "3403"
+        }
+      ],
+      "explanation": "2770 + 533 = 3303 visitantes.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un museo recibió 2408 visitantes el sábado y 505 el domingo. ¿Cuántos visitantes recibió el fin de semana?",
+      "say": "Un museo recibió 2408 visitantes el sábado y 505 el domingo. ¿Cuántos visitantes recibió el fin de semana?",
+      "options": [
+        {
+          "label": "3013"
+        },
+        {
+          "label": "2813"
+        },
+        {
+          "label": "2913",
+          "correct": true
+        },
+        {
+          "label": "1903"
+        }
+      ],
+      "explanation": "2408 + 505 = 2913 visitantes.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un museo recibió 2418 visitantes el sábado y 1037 el domingo. ¿Cuántos visitantes recibió el fin de semana?",
+      "say": "Un museo recibió 2418 visitantes el sábado y 1037 el domingo. ¿Cuántos visitantes recibió el fin de semana?",
+      "options": [
+        {
+          "label": "3455",
+          "correct": true
+        },
+        {
+          "label": "3355"
+        },
+        {
+          "label": "3465"
+        },
+        {
+          "label": "3445"
+        }
+      ],
+      "explanation": "2418 + 1037 = 3455 visitantes.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Una biblioteca tiene 7253 libros y presta 1610. ¿Cuántos libros quedan en las estanterías?",
+      "say": "Una biblioteca tiene 7253 libros y presta 1610. ¿Cuántos libros quedan en las estanterías?",
+      "options": [
+        {
+          "label": "5543"
+        },
+        {
+          "label": "5743"
+        },
+        {
+          "label": "5633"
+        },
+        {
+          "label": "5643",
+          "correct": true
+        }
+      ],
+      "explanation": "7253 - 1610 = 5643 libros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Una biblioteca tiene 6729 libros y presta 606. ¿Cuántos libros quedan en las estanterías?",
+      "say": "Una biblioteca tiene 6729 libros y presta 606. ¿Cuántos libros quedan en las estanterías?",
+      "options": [
+        {
+          "label": "6113"
+        },
+        {
+          "label": "7335"
+        },
+        {
+          "label": "6123",
+          "correct": true
+        },
+        {
+          "label": "6023"
+        }
+      ],
+      "explanation": "6729 - 606 = 6123 libros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Una biblioteca tiene 5913 libros y presta 1331. ¿Cuántos libros quedan en las estanterías?",
+      "say": "Una biblioteca tiene 5913 libros y presta 1331. ¿Cuántos libros quedan en las estanterías?",
+      "options": [
+        {
+          "label": "4582",
+          "correct": true
+        },
+        {
+          "label": "4572"
+        },
+        {
+          "label": "7244"
+        },
+        {
+          "label": "4592"
+        }
+      ],
+      "explanation": "5913 - 1331 = 4582 libros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un ciclista recorre 59 km cada día durante 7 días. ¿Cuántos kilómetros recorre en total?",
+      "say": "Un ciclista recorre 59 kilómetros cada día durante 7 días. ¿Cuántos kilómetros recorre en total?",
+      "options": [
+        {
+          "label": "66"
+        },
+        {
+          "label": "413",
+          "correct": true
+        },
+        {
+          "label": "423"
+        },
+        {
+          "label": "403"
+        }
+      ],
+      "explanation": "59 × 7 = 413 kilómetros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un ciclista recorre 46 km cada día durante 3 días. ¿Cuántos kilómetros recorre en total?",
+      "say": "Un ciclista recorre 46 kilómetros cada día durante 3 días. ¿Cuántos kilómetros recorre en total?",
+      "options": [
+        {
+          "label": "128"
+        },
+        {
+          "label": "138",
+          "correct": true
+        },
+        {
+          "label": "92"
+        },
+        {
+          "label": "184"
+        }
+      ],
+      "explanation": "46 × 3 = 138 kilómetros.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "Un ciclista recorre 47 km cada día durante 7 días. ¿Cuántos kilómetros recorre en total?",
+      "say": "Un ciclista recorre 47 kilómetros cada día durante 7 días. ¿Cuántos kilómetros recorre en total?",
+      "options": [
+        {
+          "label": "282"
+        },
+        {
+          "label": "339"
+        },
+        {
+          "label": "329",
+          "correct": true
+        },
+        {
+          "label": "376"
+        }
+      ],
+      "explanation": "47 × 7 = 329 kilómetros.",
+      "courses": [
+        "p5"
+      ]
+    }
+  ]
+}

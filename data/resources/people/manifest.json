@@ -1,0 +1,165 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/people/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "boy": {
+      "emoji": "👦",
+      "status": "ready"
+    },
+    "hand": {
+      "emoji": "✋",
+      "status": "ready"
+    },
+    "man": {
+      "emoji": "👨",
+      "status": "ready"
+    },
+    "running": {
+      "emoji": "🏃",
+      "status": "ready"
+    },
+    "woman": {
+      "emoji": "👩",
+      "status": "ready"
+    },
+    "baby": {
+      "emoji": "👶",
+      "status": "ready"
+    },
+    "child": {
+      "emoji": "🧒",
+      "status": "ready"
+    },
+    "old_man": {
+      "emoji": "👴",
+      "status": "ready"
+    },
+    "old_woman": {
+      "emoji": "👵",
+      "status": "ready"
+    },
+    "police": {
+      "emoji": "👮",
+      "status": "ready"
+    },
+    "firefighter": {
+      "emoji": "🧑‍🚒",
+      "status": "ready"
+    },
+    "family": {
+      "emoji": "👪",
+      "status": "ready"
+    },
+    "pedestrian": {
+      "emoji": "🚶",
+      "status": "ready"
+    },
+    "walking": {
+      "emoji": "🚶",
+      "status": "ready"
+    },
+    "ear": {
+      "emoji": "👂",
+      "status": "ready"
+    },
+    "eye": {
+      "emoji": "👁️",
+      "status": "ready"
+    },
+    "nose": {
+      "emoji": "👃",
+      "status": "ready"
+    },
+    "mouth": {
+      "emoji": "👄",
+      "status": "ready"
+    },
+    "tongue": {
+      "emoji": "👅",
+      "status": "ready"
+    },
+    "foot": {
+      "emoji": "🦶",
+      "status": "ready"
+    },
+    "leg": {
+      "emoji": "🦵",
+      "status": "ready"
+    },
+    "brain": {
+      "emoji": "🧠",
+      "status": "ready"
+    },
+    "tooth": {
+      "emoji": "🦷",
+      "status": "ready"
+    },
+    "bone": {
+      "emoji": "🦴",
+      "status": "ready"
+    },
+    "heart_organ": {
+      "emoji": "🫀",
+      "status": "ready"
+    },
+    "lungs": {
+      "emoji": "🫁",
+      "status": "ready"
+    },
+    "muscle": {
+      "emoji": "💪",
+      "status": "ready"
+    },
+    "footprints": {
+      "emoji": "👣",
+      "status": "ready"
+    },
+    "crown_king": {
+      "emoji": "🤴",
+      "status": "ready"
+    },
+    "knight": {
+      "emoji": "⚔️",
+      "status": "ready"
+    },
+    "dancer": {
+      "emoji": "💃",
+      "status": "ready"
+    },
+    "yoga": {
+      "emoji": "🧘",
+      "status": "ready"
+    },
+    "cartwheel": {
+      "emoji": "🤸",
+      "status": "ready"
+    },
+    "swimmer": {
+      "emoji": "🏊",
+      "status": "ready"
+    },
+    "clap": {
+      "emoji": "👏",
+      "status": "ready"
+    },
+    "climber": {
+      "emoji": "🧗",
+      "status": "ready"
+    },
+    "ninja": {
+      "emoji": "🥷",
+      "status": "ready"
+    },
+    "superhero": {
+      "emoji": "🦸",
+      "status": "ready"
+    },
+    "clown": {
+      "emoji": "🤡",
+      "status": "ready"
+    }
+  }
+}

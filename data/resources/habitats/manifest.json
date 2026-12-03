@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/habitats/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "wave": {
+      "emoji": "🌊",
+      "status": "ready"
+    },
+    "ice": {
+      "emoji": "🧊",
+      "status": "ready"
+    },
+    "desert": {
+      "emoji": "🏜️",
+      "status": "ready"
+    },
+    "grass": {
+      "emoji": "🌿",
+      "status": "ready"
+    },
+    "palm": {
+      "emoji": "🌴",
+      "status": "ready"
+    },
+    "pine": {
+      "emoji": "🌲",
+      "status": "ready"
+    },
+    "tractor": {
+      "emoji": "🚜",
+      "status": "ready"
+    }
+  }
+}

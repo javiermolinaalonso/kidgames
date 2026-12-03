@@ -1,0 +1,182 @@
+# 🎒 ColeJuegos
+
+**Juegos para aprender, curso a curso.**
+
+Mockup de una aplicación web de juegos educativos para alumnado de **Educación Infantil (3, 4 y 5 años)** y **Educación Primaria (1º a 6º)**. La selección de juegos y las fichas curriculares están alineadas con el currículo **LOMLOE** publicado por el Ministerio de Educación, Formación Profesional y Deportes en [Educagob](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html).
+
+El objetivo de esta primera fase es validar la experiencia: menús por curso, filtros por área, fichas de currículo y varios juegos jugables de ejemplo.
+
+---
+
+## Cómo abrirlo
+
+No hay instalación, build ni dependencias externas. Es HTML, CSS y JavaScript "vanilla".
+
+### Opción recomendada: servidor local
+
+Desde la carpeta del proyecto:
+
+```bash
+python3 -m http.server 8000
+```
+
+Después abre:
+
+```text
+http://localhost:8000
+```
+
+También puedes usar cualquier otro servidor estático, por ejemplo `npx serve .`.
+
+### Opción rápida: abrir el archivo
+
+Puedes hacer doble clic en `index.html`. La mayoría de funciones funcionan desde `file://`, pero algunos navegadores restringen `localStorage` o la síntesis de voz en ese contexto. Para probar el progreso y el audio con garantías, usa el servidor local.
+
+---
+
+## Estructura
+
+```text
+primaria/
+├── index.html          Portada: presentación y selector de curso
+├── juegos.html         Ludoteca del curso: filtros, tarjetas y ficha curricular
+├── juego.html          Reproductor de un juego
+├── contenido.html      Catálogo público para familias (disponibles y próximos)
+├── css/
+│   └── styles.css      Sistema visual completo y diseño responsive
+├── js/
+│   ├── data.js         Cursos, áreas, juegos, rondas y fichas LOMLOE
+│   ├── core.js         Progreso, voz, sonidos, modal, confeti y utilidades
+│   ├── app.js          Portada y ludoteca
+│   ├── contenido.js    Render del catálogo público y versión imprimible
+│   └── game.js         Motor de los cuatro tipos de juego
+└── README.md
+```
+
+Los scripts se cargan en este orden: `data.js` → `core.js` → `app.js`, `game.js` o `contenido.js`.
+
+---
+
+## Cursos y juegos
+
+| Juego | Cursos | Área | Motor | Qué trabaja |
+| --- | --- | --- | --- | --- |
+| 🔺 **Formas y colores** | Infantil 3, 4 y 5 años | Descubrimiento del entorno | Quiz | Formas, colores y atributos de objetos |
+| 🐄 **¿Quién hace muuu?** | Infantil 3, 4 y 5 años | Descubrimiento del entorno | Quiz | Animales, sonidos y seres vivos |
+| ♻️ **Patrulla del reciclaje** | Infantil 4 y 5 años | Descubrimiento del entorno | Clasificar | Residuos, contenedores y sostenibilidad |
+| 🔤 **¿Con qué empieza?** | Infantil 5 años | Comunicación y representación | Quiz | Conciencia fonológica y letras iniciales |
+| 🪙 **La compra de Lucas** | 1º y 2º de Primaria | Matemáticas | Monedas | Sistema monetario del euro (monedas y billete de 5 €) |
+| 👏 **Detective de sílabas** | 1º y 2º de Primaria | Lengua castellana | Quiz | Conteo de sílabas y conciencia fonológica |
+| 🎨 **Listen & Find: Colours** | 1º y 2º de Primaria | Lengua extranjera (Inglés) | Quiz | Colores en inglés y comprensión auditiva |
+| 🖌️ **El taller de colores** | 1º y 2º de Primaria | Educación Artística | Quiz | Mezclas de color y lenguaje visual |
+| 🌍 **¿Dónde vivo?** | 3º y 4º de Primaria | Conocimiento del Medio | Quiz | Ecosistemas y adaptación de los animales |
+| 🍕 **Pizza de fracciones** | 3º y 4º de Primaria | Matemáticas | Quiz | Fracciones propias y representación gráfica |
+| 🎯 **Cazador de acentos** | 5º y 6º de Primaria | Lengua castellana | Quiz | Palabras agudas, llanas y esdrújulas |
+| 🤝 **Ponte en su lugar** | 5º y 6º de Primaria | Valores cívicos y éticos | Quiz | Empatía, convivencia, igualdad y cuidado del entorno |
+| 🤸 **Pausa activa: ¡Muévete!** | 1º a 6º de Primaria | Educación Física | Movimiento | Actividad física, equilibrio, coordinación y vuelta a la calma |
+
+### Motores de juego
+
+- **Quiz**: pregunta con opciones, feedback inmediato, segundo intento y revelación de la respuesta correcta.
+- **Monedas**: elige monedas de 1 € y 2 € o el billete de 5 € hasta pagar el precio exacto.
+- **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
+- **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
+
+Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.
+
+### Catálogo público para familias (`contenido.html`)
+
+La sección **Contenido** está pensada para que las familias vean de un vistazo qué ofrece la aplicación:
+
+- Los **13 juegos disponibles**, agrupados por Infantil y Primaria, con cursos, duración, número de retos y una explicación breve de qué trabaja cada uno.
+- La **cobertura por curso**, con enlace directo a la ludoteca de cada nivel.
+- Las **15 propuestas en preparación**, marcadas como ideas o en diseño y claramente separadas de lo que ya se puede jugar.
+- Acceso a la **ficha curricular** de cada juego desde la propia tarjeta.
+- Botón **Imprimir o guardar en PDF**, con una versión de impresión limpia sin menús ni botones.
+
+Los datos de las propuestas viven en `UPCOMING_GAMES`, dentro de `js/data.js`. No son juegos jugables ni un compromiso de entrega: sirven para comunicar la hoja de ruta del mockup.
+
+---
+
+## Currículo LOMLOE
+
+Cada juego incluye una **ficha curricular** accesible desde el botón **ⓘ** de la tarjeta o desde la cabecera del juego. La ficha muestra:
+
+- Etapa y ciclo.
+- Área.
+- Competencias específicas.
+- Criterios de evaluación.
+- Saberes básicos.
+- Competencias clave.
+- Enlace a la página oficial de Educagob de la que se ha tomado la referencia.
+
+La fuente general es el [menú de currículos básicos LOMLOE](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html). Las fichas concretas enlazan a las páginas de criterios de evaluación de cada área y ciclo.
+
+> **Nota:** este mockup resume y adapta el currículo para convertirlo en experiencia de juego. No sustituye la programación didáctica de un centro ni es material oficial del Ministerio.
+
+---
+
+## Funcionalidades del mockup
+
+- Selector de etapa **Infantil / Primaria** y tarjetas por curso.
+- Ludoteca con filtros por área y botón de **juego al azar**.
+- 13 juegos de ejemplo y 4 motores reutilizables.
+- Catálogo público para familias con juegos disponibles, cobertura por curso y próximas incorporaciones.
+- Versión imprimible del catálogo para guardar en PDF o compartir.
+- Progreso con **hasta 3 estrellas por juego**.
+- Fichas curriculares LOMLOE en modal.
+- **Voz** con `SpeechSynthesis` en español y en inglés (`es-ES` / `en-GB`).
+- Efectos de sonido opcionales con Web Audio API.
+- Botón de sonido persistente y disponible en todas las pantallas.
+- Diseño responsive para móvil, tablet y escritorio.
+- Confeti y mensajes de refuerzo al completar un juego.
+
+### Progreso y privacidad
+
+El progreso se guarda **solo en el navegador** con `localStorage`, bajo la clave:
+
+```text
+colejuegos.progress.v1
+```
+
+No hay registro, cuentas, anuncios, analítica ni envío de datos a ningún servidor. Si se borran los datos del navegador, se borra el progreso.
+
+---
+
+## Accesibilidad y diseño
+
+- Colores con alto contraste y bordes definidos.
+- Botones grandes, pensados para dedos pequeños.
+- Foco visible en todos los controles interactivos.
+- Estructura semántica con `header`, `main`, `nav`, `footer`, encabezados y listas.
+- Modales con `role="dialog"`, `aria-modal`, cierre con `Esc` y foco atrapado.
+- Mensajes de feedback con `role="status"`.
+- Barra de progreso con `role="progressbar"` y valores accesibles.
+- Botón de sonido con `aria-pressed` y etiqueta dinámica.
+- Respeto a `prefers-reduced-motion`.
+- La voz es opcional y se puede silenciar en cualquier momento.
+
+---
+
+## Limitaciones conocidas
+
+- Es un **mockup**: no hay backend, autenticación, panel docente ni sincronización entre dispositivos.
+- El progreso es local y no se comparte entre navegadores.
+- La síntesis de voz depende de las voces instaladas en el sistema operativo y del navegador.
+- Las fichas curriculares son resúmenes adaptados; para programar en el aula hay que consultar siempre el currículo oficial.
+- La pausa activa usa criterios de Educación Física del primer ciclo como referencia adaptable; cada ciclo puede concretar sus propios criterios.
+- Los juegos son ejemplos funcionales, no una batería completa de evaluación.
+
+---
+
+## Añadir o cambiar juegos
+
+Casi todo el contenido vive en `js/data.js`:
+
+1. Añade un objeto a `GAMES` con `id`, `title`, `subtitle`, `learn`, `area`, `courses`, `duration`, `mode`, `rounds` y `curriculum`.
+2. Usa uno de los modos existentes: `quiz`, `coins`, `sort` o `move`.
+3. Si el juego necesita una ilustración especial, añade un helper en `data.js` o usa HTML dentro de `round.visual`.
+4. Comprueba que el `source` de la ficha apunta a la página oficial correspondiente.
+5. Para anunciar un juego futuro sin implementarlo, añádelo a `UPCOMING_GAMES` con `title`, `subtitle`, `learn`, `area`, `courses`, `duration`, `emoji` y `status`.
+
+No hace falta tocar el HTML ni el CSS para añadir una ronda de un modo existente.

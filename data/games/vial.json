@@ -1,0 +1,1490 @@
+{
+  "version": "1.0",
+  "id": "vial",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Qué significa el semáforo en rojo?",
+      "say": "¿Qué debemos hacer cuando el semáforo está en rojo?",
+      "options": [
+        {
+          "label": "Parar y esperar",
+          "correct": true
+        },
+        {
+          "label": "Cruzar rápido"
+        },
+        {
+          "label": "Cruzar despacio"
+        }
+      ],
+      "explanation": "El rojo significa STOP. Debemos parar y esperar a que cambie.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}</span>"
+    },
+    {
+      "prompt": "¿Por dónde deben cruzar los peatones?",
+      "say": "¿Por dónde debemos cruzar la calle?",
+      "options": [
+        {
+          "label": "Por el paso de cebra",
+          "correct": true
+        },
+        {
+          "label": "Por cualquier sitio"
+        },
+        {
+          "label": "Corriendo entre los coches"
+        }
+      ],
+      "explanation": "Siempre debemos cruzar por el paso de cebra o paso de peatones."
+    },
+    {
+      "prompt": "¿Qué hay que hacer antes de cruzar?",
+      "say": "¿Qué debemos hacer antes de cruzar la calle?",
+      "options": [
+        {
+          "label": "Mirar a izquierda y derecha",
+          "correct": true
+        },
+        {
+          "label": "Cruzar sin mirar"
+        },
+        {
+          "label": "Cerrar los ojos"
+        }
+      ],
+      "explanation": "Antes de cruzar, miramos a izquierda, derecha e izquierda otra vez."
+    },
+    {
+      "prompt": "¿Qué significa esta señal?",
+      "say": "¿Qué significa la señal de STOP?",
+      "options": [
+        {
+          "label": "Parar obligatoriamente",
+          "correct": true
+        },
+        {
+          "label": "Acelerar"
+        },
+        {
+          "label": "Girar a la derecha"
+        }
+      ],
+      "explanation": "La señal de STOP indica que hay que parar completamente.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/stop_sign}</span>"
+    },
+    {
+      "prompt": "En bici, ¿debemos llevar casco?",
+      "say": "Cuando vamos en bicicleta, ¿debemos llevar casco?",
+      "options": [
+        {
+          "label": "Sí, siempre",
+          "correct": true
+        },
+        {
+          "label": "Solo los adultos"
+        },
+        {
+          "label": "No es necesario"
+        }
+      ],
+      "explanation": "El casco protege nuestra cabeza. Es obligatorio para menores y muy recomendable siempre."
+    },
+    {
+      "prompt": "¿Por dónde caminamos en la acera?",
+      "say": "¿Por qué lado debemos caminar en la acera?",
+      "options": [
+        {
+          "label": "Por la parte interior, lejos de los coches",
+          "correct": true
+        },
+        {
+          "label": "Por el borde de la carretera"
+        },
+        {
+          "label": "Por la carretera"
+        }
+      ],
+      "explanation": "Caminamos por el interior de la acera, alejados de los vehículos."
+    },
+    {
+      "prompt": "El semáforo para peatones está en verde. ¿Qué podemos hacer?",
+      "say": "El semáforo para peatones está en verde. ¿Qué podemos hacer?",
+      "options": [
+        {
+          "label": "Cruzar mirando antes a los lados",
+          "correct": true
+        },
+        {
+          "label": "Cruzar sin mirar"
+        },
+        {
+          "label": "Quedarnos en medio"
+        },
+        {
+          "label": "Cruzar corriendo con los ojos cerrados"
+        }
+      ],
+      "explanation": "Con el verde se puede cruzar, pero siempre con atención.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/green_circle}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El muñeco del semáforo peatonal está en rojo. ¿Qué hacemos?",
+      "say": "El muñeco del semáforo peatonal está en rojo. ¿Qué hacemos?",
+      "options": [
+        {
+          "label": "Esperar en la acera",
+          "correct": true
+        },
+        {
+          "label": "Cruzar rápido"
+        },
+        {
+          "label": "Cruzar despacio"
+        },
+        {
+          "label": "Bajar a la calzada"
+        }
+      ],
+      "explanation": "El rojo para peatones significa esperar.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la parte de la calle por donde andan los peatones?",
+      "say": "¿Cuál es la parte de la calle por donde andan los peatones?",
+      "options": [
+        {
+          "label": "La acera",
+          "correct": true
+        },
+        {
+          "label": "La calzada"
+        },
+        {
+          "label": "El carril bici"
+        },
+        {
+          "label": "La rotonda"
+        }
+      ],
+      "explanation": "La acera está reservada a los peatones.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Por dónde circulan los coches?",
+      "say": "¿Por dónde circulan los coches?",
+      "options": [
+        {
+          "label": "Por la calzada",
+          "correct": true
+        },
+        {
+          "label": "Por la acera"
+        },
+        {
+          "label": "Por el paso de cebra siempre"
+        },
+        {
+          "label": "Por el jardín"
+        }
+      ],
+      "explanation": "Los vehículos circulan por la calzada.",
+      "visual": "<span class=\"big-emoji\">{img:places/car}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llama el lugar marcado con rayas blancas para cruzar?",
+      "say": "¿Cómo se llama el lugar marcado con rayas blancas para cruzar?",
+      "options": [
+        {
+          "label": "Paso de cebra",
+          "correct": true
+        },
+        {
+          "label": "Rotonda"
+        },
+        {
+          "label": "Aparcamiento"
+        },
+        {
+          "label": "Carril bici"
+        }
+      ],
+      "explanation": "El paso de cebra es el sitio señalizado para cruzar.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa esta señal?",
+      "say": "¿Qué significa esta señal?",
+      "options": [
+        {
+          "label": "Prohibido el paso o la entrada",
+          "correct": true
+        },
+        {
+          "label": "Aparcamiento"
+        },
+        {
+          "label": "Zona de juegos"
+        },
+        {
+          "label": "Parada de autobús"
+        }
+      ],
+      "explanation": "Es una señal de prohibición de entrada.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/no_entry}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene la señal de STOP?",
+      "say": "¿Qué forma tiene la señal de STOP?",
+      "options": [
+        {
+          "label": "Octogonal (ocho lados)",
+          "correct": true
+        },
+        {
+          "label": "Cuadrada"
+        },
+        {
+          "label": "Triangular"
+        },
+        {
+          "label": "Redonda"
+        }
+      ],
+      "explanation": "La señal de STOP tiene ocho lados y es roja.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/stop_sign}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuándo debemos cruzar la calle?",
+      "say": "¿Cuándo debemos cruzar la calle?",
+      "options": [
+        {
+          "label": "Cuando es seguro y por un paso de peatones",
+          "correct": true
+        },
+        {
+          "label": "Cuando tenemos prisa"
+        },
+        {
+          "label": "Cuando nadie nos mira"
+        },
+        {
+          "label": "Cuando vemos un amigo al otro lado"
+        }
+      ],
+      "explanation": "Cruzamos con seguridad y por el sitio adecuado.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En el coche, ¿quién debe llevar el cinturón de seguridad?",
+      "say": "En el coche, ¿quién debe llevar el cinturón de seguridad?",
+      "options": [
+        {
+          "label": "Todos los ocupantes",
+          "correct": true
+        },
+        {
+          "label": "Solo el conductor"
+        },
+        {
+          "label": "Solo los mayores"
+        },
+        {
+          "label": "Solo quien va delante"
+        }
+      ],
+      "explanation": "En España es obligatorio para todos los ocupantes.",
+      "visual": "<span class=\"big-emoji\">{img:places/car}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Si vas en bicicleta, ¿qué debes llevar siempre en la cabeza?",
+      "say": "Si vas en bicicleta, ¿qué debes llevar siempre en la cabeza?",
+      "options": [
+        {
+          "label": "Un casco",
+          "correct": true
+        },
+        {
+          "label": "Una gorra"
+        },
+        {
+          "label": "Una bufanda"
+        },
+        {
+          "label": "Unas gafas de buceo"
+        }
+      ],
+      "explanation": "El casco protege la cabeza.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Se te cae la pelota a la calzada. ¿Qué haces?",
+      "say": "Se te cae la pelota a la calzada. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Aviso a un adulto y no salgo corriendo",
+          "correct": true
+        },
+        {
+          "label": "Salgo corriendo a cogerla"
+        },
+        {
+          "label": "Cruzo sin mirar"
+        },
+        {
+          "label": "Pido a un amigo que la coja de un salto"
+        }
+      ],
+      "explanation": "Nunca debemos salir corriendo a la calzada.",
+      "visual": "<span class=\"big-emoji\">{img:objects/soccer_ball}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Vas a cruzar con un adulto. ¿Cómo debes ir?",
+      "say": "Vas a cruzar con un adulto. ¿Cómo debes ir?",
+      "options": [
+        {
+          "label": "De su mano",
+          "correct": true
+        },
+        {
+          "label": "Corriendo por delante"
+        },
+        {
+          "label": "Jugando con el balón"
+        },
+        {
+          "label": "Mirando el suelo"
+        }
+      ],
+      "explanation": "De la mano estamos más seguros.",
+      "visual": "<span class=\"big-emoji\">{img:people/child}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "La señal circular con borde rojo suele indicar...",
+      "say": "La señal circular con borde rojo suele indicar...",
+      "options": [
+        {
+          "label": "Una prohibición o un límite",
+          "correct": true
+        },
+        {
+          "label": "Un lugar para dormir"
+        },
+        {
+          "label": "Una zona de juegos"
+        },
+        {
+          "label": "Una parada"
+        }
+      ],
+      "explanation": "Las señales redondas con borde rojo prohíben o limitan algo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/prohibited}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es el semáforo cuando los coches pueden pasar?",
+      "say": "¿De qué color es el semáforo cuando los coches pueden pasar?",
+      "options": [
+        {
+          "label": "Verde",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "En verde los coches tienen paso.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/green_circle}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Antes de cruzar por un paso de cebra, ¿qué hacemos?",
+      "say": "Antes de cruzar por un paso de cebra, ¿qué hacemos?",
+      "options": [
+        {
+          "label": "Miramos a los dos lados",
+          "correct": true
+        },
+        {
+          "label": "Cerramos los ojos"
+        },
+        {
+          "label": "Llamamos por teléfono"
+        },
+        {
+          "label": "Corremos sin mirar"
+        }
+      ],
+      "explanation": "Aunque haya paso, hay que comprobar que los coches paran.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Dónde esperamos al autobús?",
+      "say": "¿Dónde esperamos al autobús?",
+      "options": [
+        {
+          "label": "En la parada, en la acera",
+          "correct": true
+        },
+        {
+          "label": "En la calzada"
+        },
+        {
+          "label": "Delante del autobús"
+        },
+        {
+          "label": "En el medio de la calle"
+        }
+      ],
+      "explanation": "Esperamos en la parada lejos de la calzada.",
+      "visual": "<span class=\"big-emoji\">{img:places/bus_stop}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuándo nos ponemos el cinturón en el coche?",
+      "say": "¿Cuándo nos ponemos el cinturón en el coche?",
+      "options": [
+        {
+          "label": "En cada viaje, aunque sea corto",
+          "correct": true
+        },
+        {
+          "label": "Solo en carretera"
+        },
+        {
+          "label": "Solo si llueve"
+        },
+        {
+          "label": "Solo si hay policía"
+        }
+      ],
+      "explanation": "Cada viaje, por corto que sea, requiere cinturón.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Si estás en la calle con tus padres, ¿dónde caminas?",
+      "say": "Si estás en la calle con tus padres, ¿dónde caminas?",
+      "options": [
+        {
+          "label": "Por la acera, lejos del borde",
+          "correct": true
+        },
+        {
+          "label": "Por la calzada"
+        },
+        {
+          "label": "Entre los coches"
+        },
+        {
+          "label": "En la línea de la calle"
+        }
+      ],
+      "explanation": "Caminamos lejos de los coches.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hace un semáforo en rojo para los coches?",
+      "say": "¿Qué hace un semáforo en rojo para los coches?",
+      "options": [
+        {
+          "label": "Obliga a parar",
+          "correct": true
+        },
+        {
+          "label": "Permite acelerar"
+        },
+        {
+          "label": "Indica que se aparque"
+        },
+        {
+          "label": "Indica que hay una gasolinera"
+        }
+      ],
+      "explanation": "El rojo es parar para todos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué debemos usar de noche en la bici?",
+      "say": "¿Qué debemos usar de noche en la bici?",
+      "options": [
+        {
+          "label": "Luces",
+          "correct": true
+        },
+        {
+          "label": "Un paraguas"
+        },
+        {
+          "label": "Gafas de sol"
+        },
+        {
+          "label": "Una gorra"
+        }
+      ],
+      "explanation": "Las luces nos hacen visibles.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "El semáforo para coches está en ámbar fijo. ¿Qué significa?",
+      "say": "El semáforo para coches está en ámbar fijo. ¿Qué significa?",
+      "options": [
+        {
+          "label": "Precaución: hay que detenerse si se puede hacer con seguridad",
+          "correct": true
+        },
+        {
+          "label": "Acelerar para pasar"
+        },
+        {
+          "label": "Estacionar"
+        },
+        {
+          "label": "Que ya pueden pasar peatones sin mirar"
+        }
+      ],
+      "explanation": "El ámbar fijo avisa de que va a cambiar a rojo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/yellow_circle}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene la señal de 'Ceda el paso'?",
+      "say": "¿Qué forma tiene la señal de 'Ceda el paso'?",
+      "options": [
+        {
+          "label": "Triángulo con un vértice hacia abajo",
+          "correct": true
+        },
+        {
+          "label": "Octógono"
+        },
+        {
+          "label": "Círculo azul"
+        },
+        {
+          "label": "Rectángulo verde"
+        }
+      ],
+      "explanation": "Es un triángulo invertido con borde rojo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/warning}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tienen la mayoría de las señales de peligro?",
+      "say": "¿Qué forma tienen la mayoría de las señales de peligro?",
+      "options": [
+        {
+          "label": "Triángulo con borde rojo",
+          "correct": true
+        },
+        {
+          "label": "Círculo azul"
+        },
+        {
+          "label": "Octógono"
+        },
+        {
+          "label": "Cuadrado verde"
+        }
+      ],
+      "explanation": "Las señales de peligro son triángulos de borde rojo.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/warning}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Las señales con círculo azul indican...",
+      "say": "Las señales con círculo azul indican...",
+      "options": [
+        {
+          "label": "Una obligación",
+          "correct": true
+        },
+        {
+          "label": "Una prohibición"
+        },
+        {
+          "label": "Un peligro"
+        },
+        {
+          "label": "Que hay un hospital"
+        }
+      ],
+      "explanation": "Una señal circular azul indica obligación.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Si no hay acera en una carretera, ¿por dónde deben ir los peatones?",
+      "say": "Si no hay acera en una carretera, ¿por dónde deben ir los peatones?",
+      "options": [
+        {
+          "label": "Por el arcén, por la izquierda, de cara a los vehículos",
+          "correct": true
+        },
+        {
+          "label": "Por el centro de la calzada"
+        },
+        {
+          "label": "Por el arcén de la derecha de espaldas al tráfico"
+        },
+        {
+          "label": "En fila india sin mirar"
+        }
+      ],
+      "explanation": "En España los peatones usan el lado izquierdo para ver los vehículos que vienen.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Vas en bici por una calle. ¿Qué debes cumplir?",
+      "say": "Vas en bici por una calle. ¿Qué debes cumplir?",
+      "options": [
+        {
+          "label": "Las señales y los semáforos",
+          "correct": true
+        },
+        {
+          "label": "Solo las señales de STOP"
+        },
+        {
+          "label": "Nada, soy un niño"
+        },
+        {
+          "label": "Las normas solo de coches"
+        }
+      ],
+      "explanation": "Los ciclistas deben cumplir las normas de tráfico.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué número llamamos en España en una emergencia?",
+      "say": "¿Qué número llamamos en España en una emergencia?",
+      "options": [
+        {
+          "label": "112",
+          "correct": true
+        },
+        {
+          "label": "010"
+        },
+        {
+          "label": "555"
+        },
+        {
+          "label": "100"
+        }
+      ],
+      "explanation": "El 112 es el teléfono único de emergencias.",
+      "visual": "<span class=\"big-emoji\">{img:objects/telephone}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Bajas del autobús escolar. ¿Cuándo cruzas la calle?",
+      "say": "Bajas del autobús escolar. ¿Cuándo cruzas la calle?",
+      "options": [
+        {
+          "label": "Cuando el autobús se ha ido y compruebo que es seguro",
+          "correct": true
+        },
+        {
+          "label": "Corriendo por delante del autobús"
+        },
+        {
+          "label": "Pasando por detrás del autobús sin mirar"
+        },
+        {
+          "label": "Entre el autobús y los coches"
+        }
+      ],
+      "explanation": "Tras irse el autobús vemos bien y podemos cruzar con seguridad.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bus}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En el coche, ¿cuál es el sitio más seguro para un niño?",
+      "say": "En el coche, ¿cuál es el sitio más seguro para un niño?",
+      "options": [
+        {
+          "label": "Asiento trasero con su sistema de retención",
+          "correct": true
+        },
+        {
+          "label": "Delante sin cinturón"
+        },
+        {
+          "label": "De pie entre asientos"
+        },
+        {
+          "label": "En el regazo del adulto"
+        }
+      ],
+      "explanation": "Los niños viajan mejor detrás y con el sistema de retención adecuado.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Hasta qué estatura deben usar un sistema de retención infantil (sillita o elevador)?",
+      "say": "¿Hasta qué estatura deben usar un sistema de retención infantil (sillita o elevador)?",
+      "options": [
+        {
+          "label": "135 cm",
+          "correct": true
+        },
+        {
+          "label": "100 cm"
+        },
+        {
+          "label": "110 cm"
+        },
+        {
+          "label": "165 cm"
+        }
+      ],
+      "explanation": "En España, los menores de hasta 135 cm de estatura deben usarlo.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Sales del coche en la calle. ¿Por qué lado debes bajar?",
+      "say": "Sales del coche en la calle. ¿Por qué lado debes bajar?",
+      "options": [
+        {
+          "label": "Por el lado de la acera",
+          "correct": true
+        },
+        {
+          "label": "Por el lado de la calzada"
+        },
+        {
+          "label": "Por cualquiera"
+        },
+        {
+          "label": "Siempre por delante"
+        }
+      ],
+      "explanation": "Bajar por la acera evita que te atropelle otro vehículo.",
+      "visual": "<span class=\"big-emoji\">{img:places/car}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué haces si oyes una ambulancia con la sirena mientras caminas?",
+      "say": "¿Qué haces si oyes una ambulancia con la sirena mientras caminas?",
+      "options": [
+        {
+          "label": "Me aparto y dejo que pase",
+          "correct": true
+        },
+        {
+          "label": "Cruzo corriendo"
+        },
+        {
+          "label": "Me quedo en medio"
+        },
+        {
+          "label": "Hago señas"
+        }
+      ],
+      "explanation": "Hay que ceder el paso a los vehículos de emergencia.",
+      "visual": "<span class=\"big-emoji\">{img:places/ambulance}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "De noche en carretera, ¿qué debemos llevar para que nos vean?",
+      "say": "De noche en carretera, ¿qué debemos llevar para que nos vean?",
+      "options": [
+        {
+          "label": "Ropa clara y reflectante",
+          "correct": true
+        },
+        {
+          "label": "Ropa negra"
+        },
+        {
+          "label": "Ropa oscura"
+        },
+        {
+          "label": "Nada especial"
+        }
+      ],
+      "explanation": "La ropa reflectante hace visibles a los peatones.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Vas con unos amigos por la calle. ¿Cómo caminan por la acera?",
+      "say": "Vas con unos amigos por la calle. ¿Cómo caminan por la acera?",
+      "options": [
+        {
+          "label": "En fila, sin ocupar toda la acera ni empujarnos",
+          "correct": true
+        },
+        {
+          "label": "Corriendo en grupo"
+        },
+        {
+          "label": "Ocupando toda la acera"
+        },
+        {
+          "label": "Cortando el paso a los demás"
+        }
+      ],
+      "explanation": "Es una cuestión de seguridad y respeto.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué hacemos mientras cruzamos?",
+      "say": "¿Qué hacemos mientras cruzamos?",
+      "options": [
+        {
+          "label": "No usar el móvil ni los auriculares",
+          "correct": true
+        },
+        {
+          "label": "Mirar el móvil"
+        },
+        {
+          "label": "Escuchar música alta"
+        },
+        {
+          "label": "Leer un cómic"
+        }
+      ],
+      "explanation": "Hay que prestar atención al tráfico.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "En un paso de cebra con semáforo, el peatón tiene luz verde. ¿Qué deben hacer los coches?",
+      "say": "En un paso de cebra con semáforo, el peatón tiene luz verde. ¿Qué deben hacer los coches?",
+      "options": [
+        {
+          "label": "Detenerse",
+          "correct": true
+        },
+        {
+          "label": "Pasar deprisa"
+        },
+        {
+          "label": "Tocar el claxon"
+        },
+        {
+          "label": "Acelerar"
+        }
+      ],
+      "explanation": "El verde de peatones implica semáforo en rojo para coches.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una señal cuadrada azul con un peatón en un triángulo blanco indica...",
+      "say": "Una señal cuadrada azul con un peatón en un triángulo blanco indica...",
+      "options": [
+        {
+          "label": "Paso para peatones",
+          "correct": true
+        },
+        {
+          "label": "Zona de juegos"
+        },
+        {
+          "label": "Parada de bus"
+        },
+        {
+          "label": "Hospital"
+        }
+      ],
+      "explanation": "Señala el paso de peatones.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué debe llevar una bicicleta de noche?",
+      "say": "¿Qué debe llevar una bicicleta de noche?",
+      "options": [
+        {
+          "label": "Luz delantera blanca y trasera roja",
+          "correct": true
+        },
+        {
+          "label": "Solo una luz azul"
+        },
+        {
+          "label": "Luz verde"
+        },
+        {
+          "label": "No necesita luces"
+        }
+      ],
+      "explanation": "En España la luz delantera es blanca y la trasera roja.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el límite genérico de velocidad en calles de un carril por sentido en ciudad?",
+      "say": "¿Cuál es el límite genérico de velocidad en calles de un carril por sentido en ciudad?",
+      "options": [
+        {
+          "label": "30 km/h",
+          "correct": true
+        },
+        {
+          "label": "50 km/h"
+        },
+        {
+          "label": "20 km/h"
+        },
+        {
+          "label": "70 km/h"
+        }
+      ],
+      "explanation": "Desde 2021 el límite es 30 km/h en vías de un único carril por sentido.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Quién tiene prioridad si hay un semáforo y un agente de tráfico dando órdenes?",
+      "say": "¿Quién tiene prioridad si hay un semáforo y un agente de tráfico dando órdenes?",
+      "options": [
+        {
+          "label": "El agente de tráfico",
+          "correct": true
+        },
+        {
+          "label": "El semáforo"
+        },
+        {
+          "label": "Los coches más grandes"
+        },
+        {
+          "label": "El peatón más rápido"
+        }
+      ],
+      "explanation": "Las órdenes del agente prevalecen sobre las señales.",
+      "visual": "<span class=\"big-emoji\">{img:people/police}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuándo es obligatorio el casco en bici para los menores de 16 años?",
+      "say": "¿Cuándo es obligatorio el casco en bici para los menores de 16 años?",
+      "options": [
+        {
+          "label": "Siempre, en ciudad y en carretera",
+          "correct": true
+        },
+        {
+          "label": "Solo en carretera"
+        },
+        {
+          "label": "Solo en ciudad"
+        },
+        {
+          "label": "Nunca"
+        }
+      ],
+      "explanation": "Los menores de 16 años deben llevarlo siempre en bicicleta.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuándo es obligatorio el casco para los mayores de 16 en bici?",
+      "say": "¿Cuándo es obligatorio el casco para los mayores de 16 en bici?",
+      "options": [
+        {
+          "label": "Fuera de poblado",
+          "correct": true
+        },
+        {
+          "label": "En ciudad siempre"
+        },
+        {
+          "label": "Nunca"
+        },
+        {
+          "label": "Solo con lluvia"
+        }
+      ],
+      "explanation": "Fuera de poblado es obligatorio para todos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa un semáforo en ámbar intermitente?",
+      "say": "¿Qué significa un semáforo en ámbar intermitente?",
+      "options": [
+        {
+          "label": "Precaución: se puede pasar con cuidado",
+          "correct": true
+        },
+        {
+          "label": "Prohibido pasar"
+        },
+        {
+          "label": "Parar siempre"
+        },
+        {
+          "label": "Que no funciona nunca"
+        }
+      ],
+      "explanation": "El ámbar intermitente avisa de precaución.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/yellow_circle}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa el verde intermitente en un semáforo peatonal?",
+      "say": "¿Qué significa el verde intermitente en un semáforo peatonal?",
+      "options": [
+        {
+          "label": "No empezar a cruzar: va a cambiar a rojo",
+          "correct": true
+        },
+        {
+          "label": "Que podemos empezar a cruzar"
+        },
+        {
+          "label": "Que hay obras"
+        },
+        {
+          "label": "Que debemos correr"
+        }
+      ],
+      "explanation": "El verde parpadeante indica que el tiempo se acaba.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué indica una señal triangular con dos niños caminando?",
+      "say": "¿Qué indica una señal triangular con dos niños caminando?",
+      "options": [
+        {
+          "label": "Peligro por presencia de niños",
+          "correct": true
+        },
+        {
+          "label": "Parada de autobús"
+        },
+        {
+          "label": "Zona de ocio"
+        },
+        {
+          "label": "Límite de velocidad"
+        }
+      ],
+      "explanation": "Alerta de que hay escolares o niños cerca.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una señal circular con borde rojo y un número, por ejemplo 30, indica...",
+      "say": "Una señal circular con borde rojo y un número, por ejemplo 30, indica...",
+      "options": [
+        {
+          "label": "Límite máximo de velocidad",
+          "correct": true
+        },
+        {
+          "label": "Distancia a la ciudad"
+        },
+        {
+          "label": "Peso del vehículo"
+        },
+        {
+          "label": "Hora de cierre"
+        }
+      ],
+      "explanation": "Es una señal de límite de velocidad.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Si el coche se avería en la carretera y hay que salir, ¿qué debemos usar?",
+      "say": "Si el coche se avería en la carretera y hay que salir, ¿qué debemos usar?",
+      "options": [
+        {
+          "label": "Chaleco reflectante",
+          "correct": true
+        },
+        {
+          "label": "Chaqueta oscura"
+        },
+        {
+          "label": "Nada"
+        },
+        {
+          "label": "Una manta"
+        }
+      ],
+      "explanation": "El chaleco reflectante es obligatorio para salir en carretera.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Para ir de excursión en grupo por una carretera estrecha sin acera, ¿cómo vamos?",
+      "say": "Para ir de excursión en grupo por una carretera estrecha sin acera, ¿cómo vamos?",
+      "options": [
+        {
+          "label": "En fila, por el borde izquierdo, de cara al tráfico",
+          "correct": true
+        },
+        {
+          "label": "En fila, por el borde derecho"
+        },
+        {
+          "label": "En fila, por el centro"
+        },
+        {
+          "label": "En grupo ocupando toda la calzada"
+        }
+      ],
+      "explanation": "Los grupos de peatones circulan en fila por la izquierda.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué es una rotonda?",
+      "say": "¿Qué es una rotonda?",
+      "options": [
+        {
+          "label": "Un cruce circular donde se circula en sentido contrario a las agujas del reloj",
+          "correct": true
+        },
+        {
+          "label": "Una plaza sin tráfico"
+        },
+        {
+          "label": "Un parque"
+        },
+        {
+          "label": "Un puente"
+        }
+      ],
+      "explanation": "En España se circula en sentido contrario a las agujas del reloj.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué es un carril bici?",
+      "say": "¿Qué es un carril bici?",
+      "options": [
+        {
+          "label": "Un carril reservado para las bicicletas",
+          "correct": true
+        },
+        {
+          "label": "Un carril para coches"
+        },
+        {
+          "label": "Un carril para peatones"
+        },
+        {
+          "label": "Un carril solo para autobuses"
+        }
+      ],
+      "explanation": "Es una vía específica para bicis.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Hay un semáforo averiado (apagado). ¿Qué hacemos?",
+      "say": "Hay un semáforo averiado (apagado). ¿Qué hacemos?",
+      "options": [
+        {
+          "label": "Extremar la precaución y seguir las indicaciones de los agentes o señales",
+          "correct": true
+        },
+        {
+          "label": "Cruzar sin mirar"
+        },
+        {
+          "label": "Pasar corriendo"
+        },
+        {
+          "label": "Quedarnos parados siempre"
+        }
+      ],
+      "explanation": "Un semáforo apagado exige precaución.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué es un paso a nivel?",
+      "say": "¿Qué es un paso a nivel?",
+      "options": [
+        {
+          "label": "Un cruce entre la carretera y la vía del tren",
+          "correct": true
+        },
+        {
+          "label": "Un paso peatonal"
+        },
+        {
+          "label": "Un puente"
+        },
+        {
+          "label": "Un túnel"
+        }
+      ],
+      "explanation": "Cuando suena la alarma y bajan las barreras hay que parar.",
+      "visual": "<span class=\"big-emoji\">{img:places/train}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Cuando los coches se detienen en un paso de cebra, ¿qué debe hacer el peatón?",
+      "say": "Cuando los coches se detienen en un paso de cebra, ¿qué debe hacer el peatón?",
+      "options": [
+        {
+          "label": "Comprobar que todos los carriles están detenidos antes de cruzar",
+          "correct": true
+        },
+        {
+          "label": "Cruzar sin mirar"
+        },
+        {
+          "label": "Cruzar corriendo siempre"
+        },
+        {
+          "label": "Cruzar si ve un coche parado"
+        }
+      ],
+      "explanation": "Podría venir otro vehículo por otro carril.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa la señal P (Parking) azul?",
+      "say": "¿Qué significa la señal P (Parking) azul?",
+      "options": [
+        {
+          "label": "Zona de estacionamiento",
+          "correct": true
+        },
+        {
+          "label": "Prohibido el paso"
+        },
+        {
+          "label": "Peligro"
+        },
+        {
+          "label": "Parada de bus"
+        }
+      ],
+      "explanation": "Indica que se puede aparcar.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/parking}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una señal con un obrero y una pala en triángulo indica...",
+      "say": "Una señal con un obrero y una pala en triángulo indica...",
+      "options": [
+        {
+          "label": "Obras",
+          "correct": true
+        },
+        {
+          "label": "Hospital"
+        },
+        {
+          "label": "Parada"
+        },
+        {
+          "label": "Prohibido el paso"
+        }
+      ],
+      "explanation": "Avisa de obras en la calzada.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/construction}</span>",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la distancia mínima a mantener con un ciclista al adelantarlo en carretera?",
+      "say": "¿Cuál es la distancia mínima a mantener con un ciclista al adelantarlo en carretera?",
+      "options": [
+        {
+          "label": "1,5 metros",
+          "correct": true
+        },
+        {
+          "label": "20 centímetros"
+        },
+        {
+          "label": "50 centímetros"
+        },
+        {
+          "label": "Ninguna"
+        }
+      ],
+      "explanation": "La normativa exige un metro y medio como mínimo.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p4"
+      ]
+    }
+  ]
+}

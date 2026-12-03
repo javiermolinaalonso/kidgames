@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/home/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "door": {
+      "emoji": "🚪",
+      "status": "ready"
+    },
+    "key": {
+      "emoji": "🔑",
+      "status": "ready"
+    },
+    "sofa": {
+      "emoji": "🛋️",
+      "status": "ready"
+    },
+    "toilet": {
+      "emoji": "🚽",
+      "status": "ready"
+    },
+    "shower": {
+      "emoji": "🚿",
+      "status": "ready"
+    },
+    "tv": {
+      "emoji": "📺",
+      "status": "ready"
+    },
+    "mirror": {
+      "emoji": "🪞",
+      "status": "ready"
+    },
+    "clock": {
+      "emoji": "⏰",
+      "status": "ready"
+    }
+  }
+}

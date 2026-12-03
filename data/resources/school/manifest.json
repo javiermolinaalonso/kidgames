@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/school/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "pencil": {
+      "emoji": "✏️",
+      "status": "ready"
+    },
+    "backpack": {
+      "emoji": "🎒",
+      "status": "ready"
+    },
+    "scissors": {
+      "emoji": "✂️",
+      "status": "ready"
+    },
+    "ruler": {
+      "emoji": "📏",
+      "status": "ready"
+    },
+    "computer": {
+      "emoji": "💻",
+      "status": "ready"
+    },
+    "school": {
+      "emoji": "🏫",
+      "status": "ready"
+    },
+    "paintbrush": {
+      "emoji": "🖌️",
+      "status": "ready"
+    },
+    "notebook": {
+      "emoji": "📓",
+      "status": "ready"
+    },
+    "globe": {
+      "emoji": "🌍",
+      "status": "ready"
+    },
+    "bell": {
+      "emoji": "🔔",
+      "status": "ready"
+    }
+  }
+}

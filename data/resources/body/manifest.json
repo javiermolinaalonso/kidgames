@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/body/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "eye": {
+      "emoji": "👁️",
+      "status": "ready"
+    },
+    "nose": {
+      "emoji": "👃",
+      "status": "ready"
+    },
+    "mouth": {
+      "emoji": "👄",
+      "status": "ready"
+    },
+    "ear": {
+      "emoji": "👂",
+      "status": "ready"
+    },
+    "foot": {
+      "emoji": "🦶",
+      "status": "ready"
+    },
+    "leg": {
+      "emoji": "🦵",
+      "status": "ready"
+    },
+    "tooth": {
+      "emoji": "🦷",
+      "status": "ready"
+    },
+    "brain": {
+      "emoji": "🧠",
+      "status": "ready"
+    },
+    "arm": {
+      "emoji": "💪",
+      "status": "ready"
+    }
+  }
+}

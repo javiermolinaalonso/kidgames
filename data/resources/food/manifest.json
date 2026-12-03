@@ -1,0 +1,241 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/food/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "apple": {
+      "emoji": "🍎",
+      "status": "ready"
+    },
+    "banana": {
+      "emoji": "🍌",
+      "status": "ready"
+    },
+    "baguette": {
+      "emoji": "🥖",
+      "status": "ready"
+    },
+    "blueberries": {
+      "emoji": "🫐",
+      "status": "ready"
+    },
+    "bread": {
+      "emoji": "🍞",
+      "status": "ready"
+    },
+    "broccoli": {
+      "emoji": "🥦",
+      "status": "ready"
+    },
+    "canned_food": {
+      "emoji": "🥫",
+      "status": "ready"
+    },
+    "cheese": {
+      "emoji": "🧀",
+      "status": "ready"
+    },
+    "cooking": {
+      "emoji": "🍳",
+      "status": "ready"
+    },
+    "juice_box": {
+      "emoji": "🧃",
+      "status": "ready"
+    },
+    "kiwi": {
+      "emoji": "🥝",
+      "status": "ready"
+    },
+    "lemon": {
+      "emoji": "🍋",
+      "status": "ready"
+    },
+    "milk": {
+      "emoji": "🥛",
+      "status": "ready"
+    },
+    "plate": {
+      "emoji": "🍽️",
+      "status": "ready"
+    },
+    "strawberry": {
+      "emoji": "🍓",
+      "status": "ready"
+    },
+    "wine_bottle": {
+      "emoji": "🍾",
+      "status": "ready"
+    },
+    "cake": {
+      "emoji": "🎂",
+      "status": "ready"
+    },
+    "icecream": {
+      "emoji": "🍦",
+      "status": "ready"
+    },
+    "carrot": {
+      "emoji": "🥕",
+      "status": "ready"
+    },
+    "egg": {
+      "emoji": "🥚",
+      "status": "ready"
+    },
+    "cookie": {
+      "emoji": "🍪",
+      "status": "ready"
+    },
+    "pizza": {
+      "emoji": "🍕",
+      "status": "ready"
+    },
+    "candy": {
+      "emoji": "🍬",
+      "status": "ready"
+    },
+    "honey": {
+      "emoji": "🍯",
+      "status": "ready"
+    },
+    "water_drop": {
+      "emoji": "💧",
+      "status": "ready"
+    },
+    "orange": {
+      "emoji": "🍊",
+      "status": "ready"
+    },
+    "grapes": {
+      "emoji": "🍇",
+      "status": "ready"
+    },
+    "watermelon": {
+      "emoji": "🍉",
+      "status": "ready"
+    },
+    "pear": {
+      "emoji": "🍐",
+      "status": "ready"
+    },
+    "potato": {
+      "emoji": "🥔",
+      "status": "ready"
+    },
+    "corn": {
+      "emoji": "🌽",
+      "status": "ready"
+    },
+    "cherries": {
+      "emoji": "🍒",
+      "status": "ready"
+    },
+    "tomato": {
+      "emoji": "🍅",
+      "status": "ready"
+    },
+    "pineapple": {
+      "emoji": "🍍",
+      "status": "ready"
+    },
+    "peach": {
+      "emoji": "🍑",
+      "status": "ready"
+    },
+    "lettuce": {
+      "emoji": "🥬",
+      "status": "ready"
+    },
+    "onion": {
+      "emoji": "🧅",
+      "status": "ready"
+    },
+    "cucumber": {
+      "emoji": "🥒",
+      "status": "ready"
+    },
+    "cup_straw": {
+      "emoji": "🥤",
+      "status": "ready"
+    },
+    "champagne": {
+      "emoji": "🍾",
+      "status": "ready"
+    },
+    "honey_pot": {
+      "emoji": "🍯",
+      "status": "ready"
+    },
+    "jar": {
+      "emoji": "🫙",
+      "status": "ready"
+    },
+    "butter": {
+      "emoji": "🧈",
+      "status": "ready"
+    },
+    "donut": {
+      "emoji": "🍩",
+      "status": "ready"
+    },
+    "chocolate": {
+      "emoji": "🍫",
+      "status": "ready"
+    },
+    "ice_cream": {
+      "emoji": "🍦",
+      "status": "ready"
+    },
+    "hamburger": {
+      "emoji": "🍔",
+      "status": "ready"
+    },
+    "croissant": {
+      "emoji": "🥐",
+      "status": "ready"
+    },
+    "popcorn": {
+      "emoji": "🍿",
+      "status": "ready"
+    },
+    "peanuts": {
+      "emoji": "🥜",
+      "status": "ready"
+    },
+    "pancakes": {
+      "emoji": "🥞",
+      "status": "ready"
+    },
+    "cupcake": {
+      "emoji": "🧁",
+      "status": "ready"
+    },
+    "rice": {
+      "emoji": "🍚",
+      "status": "ready"
+    },
+    "bubble_tea": {
+      "emoji": "🧋",
+      "status": "ready"
+    },
+    "mushroom": {
+      "emoji": "🍄",
+      "status": "ready"
+    },
+    "avocado": {
+      "emoji": "🥑",
+      "status": "ready"
+    },
+    "eggplant": {
+      "emoji": "🍆",
+      "status": "ready"
+    },
+    "pumpkin": {
+      "emoji": "🎃",
+      "status": "ready"
+    }
+  }
+}

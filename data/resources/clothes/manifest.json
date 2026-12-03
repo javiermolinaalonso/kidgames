@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/clothes/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "tshirt": {
+      "emoji": "👕",
+      "status": "ready"
+    },
+    "jeans": {
+      "emoji": "👖",
+      "status": "ready"
+    },
+    "dress": {
+      "emoji": "👗",
+      "status": "ready"
+    },
+    "cap": {
+      "emoji": "🧢",
+      "status": "ready"
+    },
+    "socks": {
+      "emoji": "🧦",
+      "status": "ready"
+    },
+    "shoe": {
+      "emoji": "👟",
+      "status": "ready"
+    },
+    "coat": {
+      "emoji": "🧥",
+      "status": "ready"
+    },
+    "gloves": {
+      "emoji": "🧤",
+      "status": "ready"
+    },
+    "scarf": {
+      "emoji": "🧣",
+      "status": "ready"
+    }
+  }
+}

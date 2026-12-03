@@ -1,0 +1,1833 @@
+{
+  "version": "1.0",
+  "id": "colores",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Qué color sale si mezclas ROJO y AMARILLO?",
+      "say": "¿Qué color sale si mezclas rojo y amarillo?",
+      "visual": "{mix:#FF5A5F:#FFD23F}",
+      "options": [
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#18B99A:Verde}",
+          "aria": "Verde"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        }
+      ],
+      "explanation": "Rojo + amarillo = naranja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AZUL y AMARILLO?",
+      "say": "¿Qué color sale si mezclas azul y amarillo?",
+      "visual": "{mix:#3D8BFF:#FFD23F}",
+      "options": [
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#18B99A:Verde}",
+          "aria": "Verde",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Rojo}",
+          "aria": "Rojo"
+        }
+      ],
+      "explanation": "Azul + amarillo = verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas ROJO y AZUL?",
+      "say": "¿Qué color sale si mezclas rojo y azul?",
+      "visual": "{mix:#FF5A5F:#3D8BFF}",
+      "options": [
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        },
+        {
+          "html": "{swatch:#18B99A:Verde}",
+          "aria": "Verde"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        }
+      ],
+      "explanation": "Rojo + azul = morado.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas BLANCO y NEGRO?",
+      "say": "¿Qué color sale si mezclas blanco y negro?",
+      "visual": "{mix:#FFFFFF:#2B2B2B}",
+      "options": [
+        {
+          "html": "{swatch:#B9B9B9:Gris}",
+          "aria": "Gris",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Azul}",
+          "aria": "Azul"
+        },
+        {
+          "html": "{swatch:#FFD23F:Amarillo}",
+          "aria": "Amarillo"
+        }
+      ],
+      "explanation": "Blanco + negro = gris.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas ROJO y BLANCO?",
+      "say": "¿Qué color sale si mezclas rojo y blanco?",
+      "visual": "{mix:#FF5A5F:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        }
+      ],
+      "explanation": "Rojo + blanco = rosa.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AZUL y BLANCO?",
+      "say": "¿Qué color sale si mezclas azul y blanco?",
+      "visual": "{mix:#3D8BFF:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#BFE3FF:Azul claro}",
+          "aria": "Azul claro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#159B57:Verde oscuro}",
+          "aria": "Verde oscuro"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#FFD23F:Amarillo}",
+          "aria": "Amarillo"
+        }
+      ],
+      "explanation": "Azul + blanco = azul claro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AMARILLO y BLANCO?",
+      "say": "¿Qué color sale si mezclas amarillo y blanco?",
+      "visual": "{mix:#FFD23F:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#E8D5B0:Beige}",
+          "aria": "Beige"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        },
+        {
+          "html": "{swatch:#18B99A:Verde}",
+          "aria": "Verde"
+        },
+        {
+          "html": "{swatch:#FFF1A8:Amarillo claro}",
+          "aria": "Amarillo claro",
+          "correct": true
+        }
+      ],
+      "explanation": "Amarillo + blanco = amarillo claro. El blanco aclara cualquier color.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas VERDE y BLANCO?",
+      "say": "¿Qué color sale si mezclas verde y blanco?",
+      "visual": "{mix:#18B99A:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#8FE3C9:Verde claro}",
+          "aria": "Verde claro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FFF1A8:Amarillo claro}",
+          "aria": "Amarillo claro"
+        },
+        {
+          "html": "{swatch:#A9D1FF:Azul claro}",
+          "aria": "Azul claro"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        }
+      ],
+      "explanation": "Verde + blanco = verde claro. El blanco aclara cualquier color.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas ROJO y NEGRO?",
+      "say": "¿Qué color sale si mezclas rojo y negro?",
+      "visual": "{mix:#FF5A5F:#222222}",
+      "options": [
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        },
+        {
+          "html": "{swatch:#A82B30:Rojo oscuro}",
+          "aria": "Rojo oscuro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        }
+      ],
+      "explanation": "Rojo + negro = rojo oscuro. El negro oscurece cualquier color.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AZUL y NEGRO?",
+      "say": "¿Qué color sale si mezclas azul y negro?",
+      "visual": "{mix:#3D8BFF:#222222}",
+      "options": [
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#A9D1FF:Azul claro}",
+          "aria": "Azul claro"
+        },
+        {
+          "html": "{swatch:#1F4E99:Azul oscuro}",
+          "aria": "Azul oscuro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#0E6B58:Verde oscuro}",
+          "aria": "Verde oscuro"
+        }
+      ],
+      "explanation": "Azul + negro = azul oscuro. El negro oscurece cualquier color.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas VERDE y NEGRO?",
+      "say": "¿Qué color sale si mezclas verde y negro?",
+      "visual": "{mix:#18B99A:#222222}",
+      "options": [
+        {
+          "html": "{swatch:#0E6B58:Verde oscuro}",
+          "aria": "Verde oscuro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#8FE3C9:Verde claro}",
+          "aria": "Verde claro"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        },
+        {
+          "html": "{swatch:#1F4E99:Azul oscuro}",
+          "aria": "Azul oscuro"
+        }
+      ],
+      "explanation": "Verde + negro = verde oscuro. El negro oscurece cualquier color.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas MORADO y BLANCO?",
+      "say": "¿Qué color sale si mezclas morado y blanco?",
+      "visual": "{mix:#8E5BFF:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#A9D1FF:Azul claro}",
+          "aria": "Azul claro"
+        },
+        {
+          "html": "{swatch:#C5B0FF:Morado claro}",
+          "aria": "Morado claro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#9AA0A6:Gris}",
+          "aria": "Gris"
+        }
+      ],
+      "explanation": "Morado + blanco = morado claro. El blanco aclara cualquier color.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas NARANJA y BLANCO?",
+      "say": "¿Qué color sale si mezclas naranja y blanco?",
+      "visual": "{mix:#FF8A3D:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#FFF1A8:Amarillo claro}",
+          "aria": "Amarillo claro"
+        },
+        {
+          "html": "{swatch:#E8D5B0:Beige}",
+          "aria": "Beige"
+        },
+        {
+          "html": "{swatch:#FFC08F:Naranja claro}",
+          "aria": "Naranja claro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        }
+      ],
+      "explanation": "Naranja + blanco = naranja claro. El blanco aclara cualquier color.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas ROSA y BLANCO?",
+      "say": "¿Qué color sale si mezclas rosa y blanco?",
+      "visual": "{mix:#FF7FB0:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#C5B0FF:Morado claro}",
+          "aria": "Morado claro"
+        },
+        {
+          "html": "{swatch:#FFC08F:Naranja claro}",
+          "aria": "Naranja claro"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Rojo}",
+          "aria": "Rojo"
+        },
+        {
+          "html": "{swatch:#FFC2D9:Rosa claro}",
+          "aria": "Rosa claro",
+          "correct": true
+        }
+      ],
+      "explanation": "Rosa + blanco = rosa claro. El blanco aclara cualquier color.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas MARRÓN y BLANCO?",
+      "say": "¿Qué color sale si mezclas marrón y blanco?",
+      "visual": "{mix:#9B6B43:#FFFFFF}",
+      "options": [
+        {
+          "html": "{swatch:#E8D5B0:Beige}",
+          "aria": "Beige",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        },
+        {
+          "html": "{swatch:#FF5A5F:Rojo}",
+          "aria": "Rojo"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Gris}",
+          "aria": "Gris"
+        }
+      ],
+      "explanation": "Marrón + blanco = beige. El blanco aclara cualquier color.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AZUL y VERDE?",
+      "say": "¿Qué color sale si mezclas azul y verde?",
+      "visual": "{mix:#3D8BFF:#18B99A}",
+      "options": [
+        {
+          "html": "{swatch:#2EC4C4:Turquesa}",
+          "aria": "Turquesa",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        }
+      ],
+      "explanation": "Azul + verde = turquesa.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas VERDE y AMARILLO?",
+      "say": "¿Qué color sale si mezclas verde y amarillo?",
+      "visual": "{mix:#18B99A:#FFD23F}",
+      "options": [
+        {
+          "html": "{swatch:#2EC4C4:Turquesa}",
+          "aria": "Turquesa"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón"
+        },
+        {
+          "html": "{swatch:#3D8BFF:Azul}",
+          "aria": "Azul"
+        },
+        {
+          "html": "{swatch:#A8D83F:Verde lima}",
+          "aria": "Verde lima",
+          "correct": true
+        }
+      ],
+      "explanation": "Verde + amarillo = verde lima.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas ROJO y VERDE?",
+      "say": "¿Qué color sale si mezclas rojo y verde?",
+      "visual": "{mix:#FF5A5F:#18B99A}",
+      "options": [
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        },
+        {
+          "html": "{swatch:#8E5BFF:Morado}",
+          "aria": "Morado"
+        },
+        {
+          "html": "{swatch:#9AA0A6:Gris}",
+          "aria": "Gris"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo + verde = marrón.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AZUL y NARANJA?",
+      "say": "¿Qué color sale si mezclas azul y naranja?",
+      "visual": "{mix:#3D8BFF:#FF8A3D}",
+      "options": [
+        {
+          "html": "{swatch:#FFD23F:Amarillo}",
+          "aria": "Amarillo"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#18B99A:Verde}",
+          "aria": "Verde"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón",
+          "correct": true
+        }
+      ],
+      "explanation": "Azul + naranja = marrón.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas AMARILLO y MORADO?",
+      "say": "¿Qué color sale si mezclas amarillo y morado?",
+      "visual": "{mix:#FFD23F:#8E5BFF}",
+      "options": [
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#18B99A:Verde}",
+          "aria": "Verde"
+        },
+        {
+          "html": "{swatch:#FF8A3D:Naranja}",
+          "aria": "Naranja"
+        },
+        {
+          "html": "{swatch:#9B6B43:Marrón}",
+          "aria": "Marrón",
+          "correct": true
+        }
+      ],
+      "explanation": "Amarillo + morado = marrón.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas MORADO y NEGRO?",
+      "say": "¿Qué color sale si mezclas morado y negro?",
+      "visual": "{mix:#8E5BFF:#222222}",
+      "options": [
+        {
+          "html": "{swatch:#5A3BA8:Morado oscuro}",
+          "aria": "Morado oscuro",
+          "correct": true
+        },
+        {
+          "html": "{swatch:#A9D1FF:Azul claro}",
+          "aria": "Azul claro"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#C5B0FF:Morado claro}",
+          "aria": "Morado claro"
+        }
+      ],
+      "explanation": "Morado + negro = morado oscuro. El negro oscurece cualquier color.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale si mezclas NARANJA y NEGRO?",
+      "say": "¿Qué color sale si mezclas naranja y negro?",
+      "visual": "{mix:#FF8A3D:#222222}",
+      "options": [
+        {
+          "html": "{swatch:#FFD23F:Amarillo}",
+          "aria": "Amarillo"
+        },
+        {
+          "html": "{swatch:#FFC08F:Naranja claro}",
+          "aria": "Naranja claro"
+        },
+        {
+          "html": "{swatch:#FF7FB0:Rosa}",
+          "aria": "Rosa"
+        },
+        {
+          "html": "{swatch:#C75B12:Naranja oscuro}",
+          "aria": "Naranja oscuro",
+          "correct": true
+        }
+      ],
+      "explanation": "Naranja + negro = naranja oscuro. El negro oscurece cualquier color.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir NARANJA?",
+      "say": "¿Qué dos colores mezclamos para conseguir naranja?",
+      "visual": "{swatch:#FF8A3D:Naranja}",
+      "options": [
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Rojo y azul"
+        },
+        {
+          "label": "Azul y amarillo"
+        },
+        {
+          "label": "Rojo y amarillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo y amarillo dan naranja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir VERDE?",
+      "say": "¿Qué dos colores mezclamos para conseguir verde?",
+      "visual": "{swatch:#18B99A:Verde}",
+      "options": [
+        {
+          "label": "Azul y blanco"
+        },
+        {
+          "label": "Rojo y amarillo"
+        },
+        {
+          "label": "Azul y amarillo",
+          "correct": true
+        },
+        {
+          "label": "Rojo y azul"
+        }
+      ],
+      "explanation": "Azul y amarillo dan verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir MORADO?",
+      "say": "¿Qué dos colores mezclamos para conseguir morado?",
+      "visual": "{swatch:#8E5BFF:Morado}",
+      "options": [
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Rojo y azul",
+          "correct": true
+        },
+        {
+          "label": "Azul y amarillo"
+        },
+        {
+          "label": "Rojo y amarillo"
+        }
+      ],
+      "explanation": "Rojo y azul dan morado.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir ROSA?",
+      "say": "¿Qué dos colores mezclamos para conseguir rosa?",
+      "visual": "{swatch:#FF7FB0:Rosa}",
+      "options": [
+        {
+          "label": "Rojo y amarillo"
+        },
+        {
+          "label": "Rojo y negro"
+        },
+        {
+          "label": "Azul y blanco"
+        },
+        {
+          "label": "Rojo y blanco",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo y blanco dan rosa.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir GRIS?",
+      "say": "¿Qué dos colores mezclamos para conseguir gris?",
+      "visual": "{swatch:#9AA0A6:Gris}",
+      "options": [
+        {
+          "label": "Azul y amarillo"
+        },
+        {
+          "label": "Amarillo y negro"
+        },
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Blanco y negro",
+          "correct": true
+        }
+      ],
+      "explanation": "Blanco y negro dan gris.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir AZUL CLARO?",
+      "say": "¿Qué dos colores mezclamos para conseguir azul claro?",
+      "visual": "{swatch:#A9D1FF:Azul claro}",
+      "options": [
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Azul y blanco",
+          "correct": true
+        },
+        {
+          "label": "Azul y negro"
+        },
+        {
+          "label": "Azul y amarillo"
+        }
+      ],
+      "explanation": "Azul y blanco dan azul claro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir AZUL OSCURO?",
+      "say": "¿Qué dos colores mezclamos para conseguir azul oscuro?",
+      "visual": "{swatch:#1F4E99:Azul oscuro}",
+      "options": [
+        {
+          "label": "Azul y negro",
+          "correct": true
+        },
+        {
+          "label": "Rojo y negro"
+        },
+        {
+          "label": "Azul y amarillo"
+        },
+        {
+          "label": "Azul y blanco"
+        }
+      ],
+      "explanation": "Azul y negro dan azul oscuro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir VERDE CLARO?",
+      "say": "¿Qué dos colores mezclamos para conseguir verde claro?",
+      "visual": "{swatch:#8FE3C9:Verde claro}",
+      "options": [
+        {
+          "label": "Verde y negro"
+        },
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Azul y rojo"
+        },
+        {
+          "label": "Verde y blanco",
+          "correct": true
+        }
+      ],
+      "explanation": "Verde y blanco dan verde claro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir MARRÓN?",
+      "say": "¿Qué dos colores mezclamos para conseguir marrón?",
+      "visual": "{swatch:#9B6B43:Marrón}",
+      "options": [
+        {
+          "label": "Amarillo y blanco"
+        },
+        {
+          "label": "Azul y amarillo"
+        },
+        {
+          "label": "Rojo y verde",
+          "correct": true
+        },
+        {
+          "label": "Rojo y azul"
+        }
+      ],
+      "explanation": "Rojo y verde dan marrón.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir TURQUESA?",
+      "say": "¿Qué dos colores mezclamos para conseguir turquesa?",
+      "visual": "{swatch:#2EC4C4:Turquesa}",
+      "options": [
+        {
+          "label": "Azul y verde",
+          "correct": true
+        },
+        {
+          "label": "Amarillo y blanco"
+        },
+        {
+          "label": "Rojo y verde"
+        },
+        {
+          "label": "Azul y rojo"
+        }
+      ],
+      "explanation": "Azul y verde dan turquesa.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir VERDE LIMA?",
+      "say": "¿Qué dos colores mezclamos para conseguir verde lima?",
+      "visual": "{swatch:#A8D83F:Verde lima}",
+      "options": [
+        {
+          "label": "Amarillo y rojo"
+        },
+        {
+          "label": "Verde y amarillo",
+          "correct": true
+        },
+        {
+          "label": "Verde y azul"
+        },
+        {
+          "label": "Verde y negro"
+        }
+      ],
+      "explanation": "Verde y amarillo dan verde lima.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir MORADO CLARO?",
+      "say": "¿Qué dos colores mezclamos para conseguir morado claro?",
+      "visual": "{swatch:#C5B0FF:Morado claro}",
+      "options": [
+        {
+          "label": "Morado y negro"
+        },
+        {
+          "label": "Morado y blanco",
+          "correct": true
+        },
+        {
+          "label": "Azul y negro"
+        },
+        {
+          "label": "Rojo y amarillo"
+        }
+      ],
+      "explanation": "Morado y blanco dan morado claro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir ROJO OSCURO?",
+      "say": "¿Qué dos colores mezclamos para conseguir rojo oscuro?",
+      "visual": "{swatch:#A82B30:Rojo oscuro}",
+      "options": [
+        {
+          "label": "Rojo y amarillo"
+        },
+        {
+          "label": "Azul y negro"
+        },
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Rojo y negro",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo y negro dan rojo oscuro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir AMARILLO CLARO?",
+      "say": "¿Qué dos colores mezclamos para conseguir amarillo claro?",
+      "visual": "{swatch:#FFF1A8:Amarillo claro}",
+      "options": [
+        {
+          "label": "Amarillo y blanco",
+          "correct": true
+        },
+        {
+          "label": "Amarillo y negro"
+        },
+        {
+          "label": "Amarillo y rojo"
+        },
+        {
+          "label": "Azul y blanco"
+        }
+      ],
+      "explanation": "Amarillo y blanco dan amarillo claro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir BEIGE?",
+      "say": "¿Qué dos colores mezclamos para conseguir beige?",
+      "visual": "{swatch:#E8D5B0:Beige}",
+      "options": [
+        {
+          "label": "Rojo y verde"
+        },
+        {
+          "label": "Marrón y negro"
+        },
+        {
+          "label": "Amarillo y azul"
+        },
+        {
+          "label": "Marrón y blanco",
+          "correct": true
+        }
+      ],
+      "explanation": "Marrón y blanco dan beige.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué dos colores mezclamos para conseguir NARANJA OSCURO?",
+      "say": "¿Qué dos colores mezclamos para conseguir naranja oscuro?",
+      "visual": "{swatch:#C75B12:Naranja oscuro}",
+      "options": [
+        {
+          "label": "Amarillo y blanco"
+        },
+        {
+          "label": "Rojo y blanco"
+        },
+        {
+          "label": "Naranja y blanco"
+        },
+        {
+          "label": "Naranja y negro",
+          "correct": true
+        }
+      ],
+      "explanation": "Naranja y negro dan naranja oscuro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color añades a un color para hacerlo más claro?",
+      "say": "¿Qué color añades a un color para hacerlo más claro?",
+      "options": [
+        {
+          "label": "Negro"
+        },
+        {
+          "label": "Blanco",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Marrón"
+        }
+      ],
+      "explanation": "El blanco aclara los colores: azul + blanco = azul claro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color añades a un color para hacerlo más oscuro?",
+      "say": "¿Qué color añades a un color para hacerlo más oscuro?",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Negro",
+          "correct": true
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Blanco"
+        }
+      ],
+      "explanation": "El negro oscurece los colores: rojo + negro = rojo oscuro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos colores primarios hay en pintura?",
+      "say": "¿Cuántos colores primarios hay en pintura?",
+      "options": [
+        {
+          "label": "Dos"
+        },
+        {
+          "label": "Tres",
+          "correct": true
+        },
+        {
+          "label": "Cuatro"
+        },
+        {
+          "label": "Siete"
+        }
+      ],
+      "explanation": "Los colores primarios son tres: rojo, amarillo y azul.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos es un color primario?",
+      "say": "¿Cuál de estos es un color primario?",
+      "options": [
+        {
+          "label": "Amarillo",
+          "correct": true
+        },
+        {
+          "label": "Morado"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Verde"
+        }
+      ],
+      "explanation": "El amarillo es primario: no se puede conseguir mezclando otros colores.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos NO es un color primario?",
+      "say": "¿Cuál de estos NO es un color primario?",
+      "options": [
+        {
+          "label": "Verde",
+          "correct": true
+        },
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Azul"
+        }
+      ],
+      "explanation": "El verde es secundario: sale de mezclar azul y amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos colores es secundario?",
+      "say": "¿Cuál de estos colores es secundario?",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Naranja",
+          "correct": true
+        }
+      ],
+      "explanation": "El naranja es secundario: se obtiene mezclando rojo y amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué tres colores primarios mezclamos para crear todos los demás?",
+      "say": "¿Qué tres colores primarios mezclamos para crear todos los demás?",
+      "options": [
+        {
+          "label": "Rosa, naranja y morado"
+        },
+        {
+          "label": "Rojo, amarillo y azul",
+          "correct": true
+        },
+        {
+          "label": "Negro, blanco y gris"
+        },
+        {
+          "label": "Rojo, verde y azul"
+        }
+      ],
+      "explanation": "Con rojo, amarillo y azul, más blanco y negro, se consiguen casi todos los colores.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se llaman los colores que salen de mezclar dos primarios?",
+      "say": "¿Cómo se llaman los colores que salen de mezclar dos primarios?",
+      "options": [
+        {
+          "label": "Fríos"
+        },
+        {
+          "label": "Secundarios",
+          "correct": true
+        },
+        {
+          "label": "Primarios"
+        },
+        {
+          "label": "Claros"
+        }
+      ],
+      "explanation": "Naranja, verde y morado son colores secundarios.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Quieres pintar un cielo muy claro. ¿Qué añades al azul?",
+      "say": "Quieres pintar un cielo muy claro. ¿Qué añades al azul?",
+      "options": [
+        {
+          "label": "Blanco",
+          "correct": true
+        },
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Negro"
+        }
+      ],
+      "explanation": "Azul + blanco = azul claro, ideal para un cielo despejado.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Quieres pintar una noche muy oscura. ¿Qué añades al azul?",
+      "say": "Quieres pintar una noche muy oscura. ¿Qué añades al azul?",
+      "options": [
+        {
+          "label": "Blanco"
+        },
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Negro",
+          "correct": true
+        },
+        {
+          "label": "Naranja"
+        }
+      ],
+      "explanation": "Azul + negro = azul oscuro, perfecto para la noche.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Con qué color de pintura puedes hacer una hoja verde si no tienes verde?",
+      "say": "¿Con qué color de pintura puedes hacer una hoja verde si no tienes verde?",
+      "options": [
+        {
+          "label": "Rojo y azul"
+        },
+        {
+          "label": "Negro y blanco"
+        },
+        {
+          "label": "Azul y amarillo",
+          "correct": true
+        },
+        {
+          "label": "Rojo y blanco"
+        }
+      ],
+      "explanation": "Azul + amarillo = verde.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Tienes rojo, blanco y azul. ¿Cuál puedes conseguir?",
+      "say": "Tienes rojo, blanco y azul. ¿Cuál puedes conseguir?",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Rosa",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo + blanco = rosa. Verde, naranja y amarillo necesitan amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué color NO se puede conseguir mezclando otros?",
+      "say": "¿Qué color NO se puede conseguir mezclando otros?",
+      "options": [
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Rojo",
+          "correct": true
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "El rojo es primario: no sale de ninguna mezcla.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos colores es cálido?",
+      "say": "¿Cuál de estos colores es cálido?",
+      "options": [
+        {
+          "label": "Naranja",
+          "correct": true
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "Los colores cálidos son rojo, naranja y amarillo: recuerdan al fuego y al sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos colores es frío?",
+      "say": "¿Cuál de estos colores es frío?",
+      "options": [
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Azul",
+          "correct": true
+        },
+        {
+          "label": "Amarillo"
+        }
+      ],
+      "explanation": "Los colores fríos son azul, verde y morado: recuerdan al agua y al hielo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué colores son cálidos?",
+      "say": "¿Qué colores son cálidos?",
+      "options": [
+        {
+          "label": "Verde y morado"
+        },
+        {
+          "label": "Rojo y amarillo",
+          "correct": true
+        },
+        {
+          "label": "Azul y morado"
+        },
+        {
+          "label": "Azul y verde"
+        }
+      ],
+      "explanation": "Rojo y amarillo son cálidos, como el fuego y el sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué colores son fríos?",
+      "say": "¿Qué colores son fríos?",
+      "options": [
+        {
+          "label": "Naranja y amarillo"
+        },
+        {
+          "label": "Amarillo y rojo"
+        },
+        {
+          "label": "Rojo y naranja"
+        },
+        {
+          "label": "Azul y verde",
+          "correct": true
+        }
+      ],
+      "explanation": "Azul y verde son fríos, como el mar y la hierba fresca.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Si mezclas muchos colores de pintura distintos, ¿qué suele salir?",
+      "say": "Si mezclas muchos colores de pintura distintos, ¿qué suele salir?",
+      "options": [
+        {
+          "label": "Un amarillo claro"
+        },
+        {
+          "label": "Un rosa suave"
+        },
+        {
+          "label": "Un blanco brillante"
+        },
+        {
+          "label": "Un marrón o gris oscuro apagado",
+          "correct": true
+        }
+      ],
+      "explanation": "Al mezclar muchos colores se apaga el resultado y sale un tono marrón o grisáceo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el complementario del rojo, es decir, el que más contrasta con él?",
+      "say": "¿Cuál es el complementario del rojo, es decir, el que más contrasta con él?",
+      "options": [
+        {
+          "label": "Verde",
+          "correct": true
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Rosa"
+        }
+      ],
+      "explanation": "Rojo y verde son complementarios: están enfrentados en el círculo cromático.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el complementario del azul?",
+      "say": "¿Cuál es el complementario del azul?",
+      "options": [
+        {
+          "label": "Naranja",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "Azul y naranja son complementarios.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el complementario del amarillo?",
+      "say": "¿Cuál es el complementario del amarillo?",
+      "options": [
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Morado",
+          "correct": true
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Verde"
+        }
+      ],
+      "explanation": "Amarillo y morado son complementarios.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos colores tiene el arcoíris?",
+      "say": "¿Cuántos colores tiene el arcoíris?",
+      "options": [
+        {
+          "label": "Tres"
+        },
+        {
+          "label": "Cinco"
+        },
+        {
+          "label": "Diez"
+        },
+        {
+          "label": "Siete",
+          "correct": true
+        }
+      ],
+      "explanation": "El arcoíris tiene siete colores: rojo, naranja, amarillo, verde, azul, añil y violeta.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Para que un morado sea más rojizo, ¿qué color añades?",
+      "say": "Para que un morado sea más rojizo, ¿qué color añades?",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Rojo",
+          "correct": true
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Negro"
+        }
+      ],
+      "explanation": "Morado es rojo + azul; con más rojo se vuelve más rojizo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Para que un verde sea más amarillento, ¿qué añades?",
+      "say": "Para que un verde sea más amarillento, ¿qué añades?",
+      "options": [
+        {
+          "label": "Amarillo",
+          "correct": true
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Negro"
+        }
+      ],
+      "explanation": "Verde es azul + amarillo; con más amarillo se acerca al verde lima.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué haces para que un color quede menos intenso, más suave y pastel?",
+      "say": "¿Qué haces para que un color quede menos intenso, más suave y pastel?",
+      "options": [
+        {
+          "label": "Añadir más color igual"
+        },
+        {
+          "label": "Añadir negro"
+        },
+        {
+          "label": "Mezclar con rojo"
+        },
+        {
+          "label": "Añadir blanco",
+          "correct": true
+        }
+      ],
+      "explanation": "El blanco rebaja la intensidad y da tonos pastel.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mezclas pintura roja y pintura amarilla a partes iguales. Si añades más amarillo, ¿qué naranja sale?",
+      "say": "Mezclas pintura roja y pintura amarilla a partes iguales. Si añades más amarillo, ¿qué naranja sale?",
+      "options": [
+        {
+          "label": "Un naranja más amarillento",
+          "correct": true
+        },
+        {
+          "label": "Un naranja más rojizo"
+        },
+        {
+          "label": "Un morado"
+        },
+        {
+          "label": "Un verde"
+        }
+      ],
+      "explanation": "Con más amarillo, el naranja se vuelve más claro y amarillento.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "El gris se consigue mezclando...",
+      "say": "El gris se consigue mezclando...",
+      "options": [
+        {
+          "label": "Blanco y negro",
+          "correct": true
+        },
+        {
+          "label": "Amarillo y blanco"
+        },
+        {
+          "label": "Verde y rojo"
+        },
+        {
+          "label": "Rojo y azul"
+        }
+      ],
+      "explanation": "Blanco + negro = gris. Más blanco, gris claro; más negro, gris oscuro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de azul. ¿Cuál es el más oscuro?",
+      "say": "Mira los tres tonos de azul. ¿Cuál es el más oscuro?",
+      "visual": "{swatch:#A9D1FF:A}{swatch:#3D8BFF:B}{swatch:#1F4E99:C}",
+      "options": [
+        {
+          "label": "A"
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "C",
+          "correct": true
+        }
+      ],
+      "explanation": "El más oscuro es el que lleva negro: azul oscuro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de azul. ¿Cuál es el más claro?",
+      "say": "Mira los tres tonos de azul. ¿Cuál es el más claro?",
+      "visual": "{swatch:#A9D1FF:A}{swatch:#3D8BFF:B}{swatch:#1F4E99:C}",
+      "options": [
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "El más claro es el que lleva blanco: azul claro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de verde. ¿Cuál es el más oscuro?",
+      "say": "Mira los tres tonos de verde. ¿Cuál es el más oscuro?",
+      "visual": "{swatch:#8FE3C9:A}{swatch:#18B99A:B}{swatch:#0E6B58:C}",
+      "options": [
+        {
+          "label": "A"
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "C",
+          "correct": true
+        }
+      ],
+      "explanation": "El más oscuro es el que lleva negro: verde oscuro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de verde. ¿Cuál es el más claro?",
+      "say": "Mira los tres tonos de verde. ¿Cuál es el más claro?",
+      "visual": "{swatch:#8FE3C9:A}{swatch:#18B99A:B}{swatch:#0E6B58:C}",
+      "options": [
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "El más claro es el que lleva blanco: verde claro.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de rojo. ¿Cuál es el más oscuro?",
+      "say": "Mira los tres tonos de rojo. ¿Cuál es el más oscuro?",
+      "visual": "{swatch:#A82B30:A}{swatch:#FFC2D9:B}{swatch:#FF5A5F:C}",
+      "options": [
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "El más oscuro es el que lleva negro: rojo oscuro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de rojo. ¿Cuál es el más claro?",
+      "say": "Mira los tres tonos de rojo. ¿Cuál es el más claro?",
+      "visual": "{swatch:#A82B30:A}{swatch:#FFC2D9:B}{swatch:#FF5A5F:C}",
+      "options": [
+        {
+          "label": "A"
+        },
+        {
+          "label": "B",
+          "correct": true
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "El más claro es el que lleva blanco: rosa.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de morado. ¿Cuál es el más oscuro?",
+      "say": "Mira los tres tonos de morado. ¿Cuál es el más oscuro?",
+      "visual": "{swatch:#C5B0FF:A}{swatch:#5A3BA8:B}{swatch:#8E5BFF:C}",
+      "options": [
+        {
+          "label": "A"
+        },
+        {
+          "label": "B",
+          "correct": true
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "El más oscuro es el que lleva negro: morado oscuro.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Mira los tres tonos de morado. ¿Cuál es el más claro?",
+      "say": "Mira los tres tonos de morado. ¿Cuál es el más claro?",
+      "visual": "{swatch:#C5B0FF:A}{swatch:#5A3BA8:B}{swatch:#8E5BFF:C}",
+      "options": [
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "El más claro es el que lleva blanco: morado claro.",
+      "courses": [
+        "p2"
+      ]
+    }
+  ]
+}

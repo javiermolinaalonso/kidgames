@@ -1,0 +1,173 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/nature/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "bone": {
+      "emoji": "🦴",
+      "status": "ready"
+    },
+    "butterfly": {
+      "emoji": "🦋",
+      "status": "ready"
+    },
+    "cat": {
+      "emoji": "🐱",
+      "status": "ready"
+    },
+    "caterpillar": {
+      "emoji": "🐛",
+      "status": "ready"
+    },
+    "crab": {
+      "emoji": "🦀",
+      "status": "ready"
+    },
+    "dog": {
+      "emoji": "🐕",
+      "status": "ready"
+    },
+    "elephant": {
+      "emoji": "🐘",
+      "status": "ready"
+    },
+    "fish": {
+      "emoji": "🐟",
+      "status": "ready"
+    },
+    "flamingo": {
+      "emoji": "🦩",
+      "status": "ready"
+    },
+    "flower": {
+      "emoji": "🌸",
+      "status": "ready"
+    },
+    "leaf": {
+      "emoji": "🍃",
+      "status": "ready"
+    },
+    "lion": {
+      "emoji": "🦁",
+      "status": "ready"
+    },
+    "moon_crescent": {
+      "emoji": "🌙",
+      "status": "ready"
+    },
+    "rabbit": {
+      "emoji": "🐰",
+      "status": "ready"
+    },
+    "rain": {
+      "emoji": "🌧️",
+      "status": "ready"
+    },
+    "rainbow": {
+      "emoji": "🌈",
+      "status": "ready"
+    },
+    "seedling": {
+      "emoji": "🌱",
+      "status": "ready"
+    },
+    "sun": {
+      "emoji": "☀️",
+      "status": "ready"
+    },
+    "sunflower": {
+      "emoji": "🌻",
+      "status": "ready"
+    },
+    "tree": {
+      "emoji": "🌳",
+      "status": "ready"
+    },
+    "snowflake": {
+      "emoji": "❄️",
+      "status": "ready"
+    },
+    "snowman": {
+      "emoji": "⛄",
+      "status": "ready"
+    },
+    "fire": {
+      "emoji": "🔥",
+      "status": "ready"
+    },
+    "chick": {
+      "emoji": "🐣",
+      "status": "ready"
+    },
+    "egg_crack": {
+      "emoji": "🥚",
+      "status": "ready"
+    },
+    "cloud": {
+      "emoji": "☁️",
+      "status": "ready"
+    },
+    "star_sky": {
+      "emoji": "🌟",
+      "status": "ready"
+    },
+    "bee": {
+      "emoji": "🐝",
+      "status": "ready"
+    },
+    "honey_pot": {
+      "emoji": "🍯",
+      "status": "ready"
+    },
+    "mountain": {
+      "emoji": "⛰️",
+      "status": "ready"
+    },
+    "wave": {
+      "emoji": "🌊",
+      "status": "ready"
+    },
+    "fallen_leaf": {
+      "emoji": "🍂",
+      "status": "ready"
+    },
+    "wind": {
+      "emoji": "💨",
+      "status": "ready"
+    },
+    "snail": {
+      "emoji": "🐌",
+      "status": "ready"
+    },
+    "cactus": {
+      "emoji": "🌵",
+      "status": "ready"
+    },
+    "palm_tree": {
+      "emoji": "🌴",
+      "status": "ready"
+    },
+    "water": {
+      "emoji": "💧",
+      "status": "ready"
+    },
+    "snow": {
+      "emoji": "❄️",
+      "status": "ready"
+    },
+    "volcano": {
+      "emoji": "🌋",
+      "status": "ready"
+    },
+    "island": {
+      "emoji": "🏝️",
+      "status": "ready"
+    },
+    "rose": {
+      "emoji": "🌹",
+      "status": "ready"
+    }
+  }
+}

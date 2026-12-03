@@ -1,0 +1,62 @@
+/**
+ * Jugador automático, independiente del motor. Las funciones son AUTOCONTENIDAS
+ * (no usan variables externas) para poder ejecutarlas tanto en jsdom como con
+ * page.evaluate() en Chrome.
+ *
+ * Para un motor nuevo: añade su rama en playStep() (qué hay que tocar para
+ * avanzar una ronda) y, si procede, en inspectRound() (qué debe verse).
+ */
+
+/** Hace UNA acción para avanzar el juego y devuelve qué hizo. */
+function playStep(doc) {
+  const q = s => doc.querySelector(s);
+  const live = s => doc.querySelector(`${s}:not([disabled])`);
+  if (q('.results-emoji')) return { t: 'done' };
+  const next = live('#next-round');
+  if (next) { next.click(); return { t: 'next' }; }
+  const start = live('#start-game');
+  if (start) { start.click(); return { t: 'start' }; }
+
+  if (live('#move-done')) { live('#move-done').click(); return { t: 'move' }; }
+
+  if (q('#pay')) {
+    let price = parseInt((q('.price-tag') || {}).textContent, 10);
+    for (const c of [5, 2, 1]) while (price >= c) { q(`[data-coin="${c}"]`).click(); price -= c; }
+    q('#pay').click();
+    return { t: 'coins' };
+  }
+
+  if (q('.match-board')) {
+    let item;
+    while ((item = live('.match-item'))) {
+      for (const target of doc.querySelectorAll('.match-target')) {
+        if (item.disabled) break;
+        item.click();
+        target.click();
+      }
+      if (!item.disabled) return { t: 'error', msg: 'elemento sin sitio en el juego de arrastrar' };
+    }
+    return { t: 'match' };
+  }
+
+  if (live('[data-bin]')) { live('[data-bin]').click(); return { t: 'sort' }; }
+  if (live('[data-option]')) { live('[data-option]').click(); return { t: 'quiz' }; }
+  return { t: 'wait' };
+}
+
+/** Problemas visibles en la ronda actual (lista vacía = OK). */
+function inspectRound(doc) {
+  const issues = [];
+  const stage = doc.getElementById('stage');
+  if (!stage) return ['no hay #stage'];
+  const html = stage.innerHTML;
+  const text = stage.textContent;
+  if (/\{(img|shape|swatch|mix|pizza):/.test(html)) issues.push('token sin resolver');
+  if (/undefined|NaN|\[object|null\b/.test(text)) issues.push(`texto sospechoso: ${(text.match(/.{0,20}(undefined|NaN|\[object|null\b).{0,20}/) || [''])[0]}`);
+  if (doc.querySelector('[data-option]') && doc.querySelectorAll('[data-option]').length < 2) issues.push('menos de 2 opciones');
+  if (doc.querySelector('.match-board') && !doc.querySelector('.match-item')) issues.push('juego de arrastrar sin elementos');
+  doc.querySelectorAll('img').forEach(img => { if (!img.getAttribute('src')) issues.push('imagen sin src'); });
+  return issues;
+}
+
+module.exports = { playStep, inspectRound };

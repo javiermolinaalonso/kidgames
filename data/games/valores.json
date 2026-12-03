@@ -1,0 +1,1402 @@
+{
+  "version": "1.0",
+  "id": "valores",
+  "config": {
+    "roundCount": 5
+  },
+  "rounds": [
+    {
+      "prompt": "Un compañero nuevo está solo en el recreo. ¿Qué haces?",
+      "say": "Un compañero nuevo está solo en el recreo. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le invito a jugar con mi grupo.",
+          "correct": true
+        },
+        {
+          "label": "Me río de él con mis amigos."
+        },
+        {
+          "label": "Hago como que no lo veo."
+        }
+      ],
+      "explanation": "Invitarle es una conducta empática e inclusiva. Todos tenemos derecho a sentirnos parte del grupo."
+    },
+    {
+      "prompt": "Ves que alguien tira un envoltorio al patio. ¿Qué haces?",
+      "say": "Ves que alguien tira un envoltorio al patio. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Lo recojo y le animo a usar la papelera.",
+          "correct": true
+        },
+        {
+          "label": "Lo piso para que no se vea."
+        },
+        {
+          "label": "Le grito delante de todos."
+        }
+      ],
+      "explanation": "Cuidar el entorno es responsabilidad de todos. Podemos ayudar con calma y sin humillar a nadie."
+    },
+    {
+      "prompt": "Se ríen de un compañero por su acento. ¿Qué haces?",
+      "say": "Se ríen de un compañero por su acento. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Defiendo a mi compañero y aviso a un adulto.",
+          "correct": true
+        },
+        {
+          "label": "Me río también para no quedar mal."
+        },
+        {
+          "label": "Me alejo sin decir nada."
+        }
+      ],
+      "explanation": "Todas las lenguas y acentos son valiosos. Defender a quien sufre burlas es una conducta valiente y justa."
+    },
+    {
+      "prompt": "Dos amigos se pelean por una pelota. ¿Qué propones?",
+      "say": "Dos amigos se pelean por una pelota. ¿Qué propones?",
+      "options": [
+        {
+          "label": "Hablar y jugar por turnos.",
+          "correct": true
+        },
+        {
+          "label": "Quedarme la pelota yo."
+        },
+        {
+          "label": "Decir que se dejen de hablar."
+        }
+      ],
+      "explanation": "El diálogo y los turnos ayudan a resolver conflictos sin violencia."
+    },
+    {
+      "prompt": "Dicen que una niña no puede jugar al fútbol. ¿Qué piensas?",
+      "say": "Dicen que una niña no puede jugar al fútbol. ¿Qué piensas?",
+      "options": [
+        {
+          "label": "Que todos y todas podemos jugar a lo que nos guste.",
+          "correct": true
+        },
+        {
+          "label": "Que el fútbol es solo para niños."
+        },
+        {
+          "label": "Que mejor no diga nada."
+        }
+      ],
+      "explanation": "Los juegos y deportes son para todas las personas. La igualdad también se practica en el recreo."
+    },
+    {
+      "prompt": "Un compañero saca mala nota y le llaman 'torpe'. ¿Qué haces?",
+      "say": "Un compañero saca mala nota y le llaman 'torpe'. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Digo que no está bien y le ofrezco ayudarle a estudiar.",
+          "correct": true
+        },
+        {
+          "label": "Me río también para que no la tomen conmigo."
+        },
+        {
+          "label": "Callo y miro hacia otro lado."
+        }
+      ],
+      "explanation": "Respetar y ayudar es lo más justo; los insultos hacen daño.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En clase hay que hacer un trabajo en grupo y alguien no sabe qué hacer. ¿Qué haces?",
+      "say": "En clase hay que hacer un trabajo en grupo y alguien no sabe qué hacer. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le asigno una tarea que pueda hacer y le explico cómo.",
+          "correct": true
+        },
+        {
+          "label": "Lo dejo sin tarea para ir más rápido."
+        },
+        {
+          "label": "Hago su parte sin decirle nada."
+        }
+      ],
+      "explanation": "Incluir a todos hace que el grupo aprenda y colabore.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Ves que un compañero copia en un examen. ¿Qué es lo más justo?",
+      "say": "Ves que un compañero copia en un examen. ¿Qué es lo más justo?",
+      "options": [
+        {
+          "label": "Decirle que no está bien y que lo haga por sí mismo.",
+          "correct": true
+        },
+        {
+          "label": "Copiar yo también porque todos lo hacen."
+        },
+        {
+          "label": "Hacer chistes sobre ello."
+        }
+      ],
+      "explanation": "Copiar es injusto con quienes estudian; hablar con respeto es lo adecuado.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Encuentras un estuche con el nombre de un compañero. ¿Qué haces?",
+      "say": "Encuentras un estuche con el nombre de un compañero. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Se lo devuelvo o se lo entrego a la profe.",
+          "correct": true
+        },
+        {
+          "label": "Me lo quedo porque es bonito."
+        },
+        {
+          "label": "Lo escondo en el fondo de mi mochila."
+        }
+      ],
+      "explanation": "Devolver lo que no es nuestro es honrado.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un niño no sabe jugar bien al juego del recreo y todos se quejan. ¿Qué haces?",
+      "say": "Un niño no sabe jugar bien al juego del recreo y todos se quejan. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le enseño con paciencia cómo se juega.",
+          "correct": true
+        },
+        {
+          "label": "Le digo que no juegue más."
+        },
+        {
+          "label": "Cambio el juego solo con mis amigos."
+        }
+      ],
+      "explanation": "Enseñar con paciencia fomenta la inclusión.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "La profe pregunta quién ha roto la ventana y fuiste tú sin querer. ¿Qué haces?",
+      "say": "La profe pregunta quién ha roto la ventana y fuiste tú sin querer. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Digo la verdad y pido perdón.",
+          "correct": true
+        },
+        {
+          "label": "Echo la culpa a otro niño."
+        },
+        {
+          "label": "Me callo y espero que nadie lo sepa."
+        }
+      ],
+      "explanation": "Asumir nuestros errores es una muestra de honradez.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En el recreo, un grupo no deja jugar a una niña por ser nueva. ¿Qué propones?",
+      "say": "En el recreo, un grupo no deja jugar a una niña por ser nueva. ¿Qué propones?",
+      "options": [
+        {
+          "label": "Que juegue con nosotros y que nos presentemos.",
+          "correct": true
+        },
+        {
+          "label": "Que juegue en otro rincón del patio."
+        },
+        {
+          "label": "Que espere a que se aburra."
+        }
+      ],
+      "explanation": "Acoger a quien llega nuevo es una actitud inclusiva.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu delegado de clase pide opiniones para decidir una excursión. ¿Qué haces?",
+      "say": "Tu delegado de clase pide opiniones para decidir una excursión. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Doy mi opinión y respeto lo que decida la mayoría.",
+          "correct": true
+        },
+        {
+          "label": "No voto y luego me quejo."
+        },
+        {
+          "label": "Insisto hasta que se haga lo que yo quiero."
+        }
+      ],
+      "explanation": "Participar y aceptar lo decidido es democrático.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un compañero tiene un acento distinto y algunos imitan cómo habla. ¿Qué haces?",
+      "say": "Un compañero tiene un acento distinto y algunos imitan cómo habla. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Les digo que no se burlen y hablo con él con normalidad.",
+          "correct": true
+        },
+        {
+          "label": "Me río para encajar."
+        },
+        {
+          "label": "Pido que se calle para no hablar mal."
+        }
+      ],
+      "explanation": "La diversidad es una riqueza; la burla es una falta de respeto.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Ves que alguien ha pintado una pared del colegio. ¿Qué es lo más responsable?",
+      "say": "Ves que alguien ha pintado una pared del colegio. ¿Qué es lo más responsable?",
+      "options": [
+        {
+          "label": "Avisar a un adulto y ayudar a limpiarla si me lo piden.",
+          "correct": true
+        },
+        {
+          "label": "Hacerme una foto allí."
+        },
+        {
+          "label": "No decir nada porque no fui yo."
+        }
+      ],
+      "explanation": "Cuidar lo común es responsabilidad de todos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te piden hacer un trabajo sobre un tema que no te gusta. ¿Qué haces?",
+      "say": "Te piden hacer un trabajo sobre un tema que no te gusta. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Lo hago con esfuerzo y busco algo interesante.",
+          "correct": true
+        },
+        {
+          "label": "No lo hago."
+        },
+        {
+          "label": "Copio de internet sin leer."
+        }
+      ],
+      "explanation": "El esfuerzo y la honestidad son valores del estudio.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En equipo ganáis un torneo. ¿Qué haces?",
+      "say": "En equipo ganáis un torneo. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Celebro con todos y felicito al equipo rival.",
+          "correct": true
+        },
+        {
+          "label": "Me burlo del equipo que perdió."
+        },
+        {
+          "label": "Digo que he ganado yo solo."
+        }
+      ],
+      "explanation": "Respetar a los rivales y compartir el mérito es deportividad.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu amigo te pide el examen que acabas de hacer 'para mirarlo'. ¿Qué haces?",
+      "say": "Tu amigo te pide el examen que acabas de hacer 'para mirarlo'. ¿Qué haces?",
+      "options": [
+        {
+          "label": "No se lo doy, pero le ofrezco estudiar juntos.",
+          "correct": true
+        },
+        {
+          "label": "Se lo doy rápido."
+        },
+        {
+          "label": "Se lo vendo a escondidas."
+        }
+      ],
+      "explanation": "Estudiar juntos es justo para todos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Alguien se ha equivocado en clase y todos se ríen. ¿Qué haces?",
+      "say": "Alguien se ha equivocado en clase y todos se ríen. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Digo que todos nos equivocamos y que así se aprende.",
+          "correct": true
+        },
+        {
+          "label": "Me río más fuerte."
+        },
+        {
+          "label": "Le digo que no hable más."
+        }
+      ],
+      "explanation": "Respetar los errores ayuda a aprender.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te encuentras 20 euros en el patio. ¿Qué haces?",
+      "say": "Te encuentras 20 euros en el patio. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Se los doy a la profesora para que busque al dueño.",
+          "correct": true
+        },
+        {
+          "label": "Me los gasto en chuches."
+        },
+        {
+          "label": "Pregunto quién los quiere y me quedo lo que sobre."
+        }
+      ],
+      "explanation": "Ser honrado es entregar lo que no es nuestro.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu hermano pequeño te pide jugar, pero estás con tu móvil. ¿Qué haces?",
+      "say": "Tu hermano pequeño te pide jugar, pero estás con tu móvil. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Dejo el móvil un rato y juego con él.",
+          "correct": true
+        },
+        {
+          "label": "Le digo que me deje en paz."
+        },
+        {
+          "label": "Le doy el móvil sin mirar qué hace."
+        }
+      ],
+      "explanation": "Compartir tiempo con la familia fortalece los lazos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tus padres te piden recoger tu habitación antes de salir. ¿Qué haces?",
+      "say": "Tus padres te piden recoger tu habitación antes de salir. ¿Qué haces?",
+      "options": [
+        {
+          "label": "La recojo y luego salgo.",
+          "correct": true
+        },
+        {
+          "label": "Salgo sin recogerla."
+        },
+        {
+          "label": "Pido a mi hermano que la recoja."
+        }
+      ],
+      "explanation": "Cumplir con las tareas del hogar es responsabilidad compartida.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En casa, solo tu madre recoge la mesa. ¿Qué propones?",
+      "say": "En casa, solo tu madre recoge la mesa. ¿Qué propones?",
+      "options": [
+        {
+          "label": "Que todos ayudemos a recoger por turnos.",
+          "correct": true
+        },
+        {
+          "label": "Que siga ella porque es lo normal."
+        },
+        {
+          "label": "Que lo hagan solo las chicas."
+        }
+      ],
+      "explanation": "Las tareas del hogar se reparten por igual, sin importar el sexo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Rompes sin querer un jarrón de tu abuela. ¿Qué haces?",
+      "say": "Rompes sin querer un jarrón de tu abuela. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Se lo cuento y le pido perdón.",
+          "correct": true
+        },
+        {
+          "label": "Escondo los trozos."
+        },
+        {
+          "label": "Digo que fue el gato."
+        }
+      ],
+      "explanation": "La sinceridad es el primer paso para arreglar un error.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu abuelo no oye bien y repite las cosas. ¿Qué haces?",
+      "say": "Tu abuelo no oye bien y repite las cosas. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Hablo despacio y con paciencia.",
+          "correct": true
+        },
+        {
+          "label": "Me río de cómo lo dice."
+        },
+        {
+          "label": "Dejo de hablar con él."
+        }
+      ],
+      "explanation": "Respetar a los mayores es un valor básico.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tus padres no te dejan salir porque tienes que estudiar. ¿Qué haces?",
+      "say": "Tus padres no te dejan salir porque tienes que estudiar. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Hablo con ellos con calma y propongo un horario.",
+          "correct": true
+        },
+        {
+          "label": "Salgo sin permiso."
+        },
+        {
+          "label": "Grito y doy un portazo."
+        }
+      ],
+      "explanation": "El diálogo respetuoso es la mejor manera de acordar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu hermano ha sacado una nota peor que la tuya. ¿Qué haces?",
+      "say": "Tu hermano ha sacado una nota peor que la tuya. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le animo y le ofrezco ayuda.",
+          "correct": true
+        },
+        {
+          "label": "Le llamo 'tonto'."
+        },
+        {
+          "label": "Se lo cuento a todos."
+        }
+      ],
+      "explanation": "Apoyar a la familia es mejor que humillar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Ves que tu padre cocina y limpia cada día. ¿Qué es lo más justo?",
+      "say": "Ves que tu padre cocina y limpia cada día. ¿Qué es lo más justo?",
+      "options": [
+        {
+          "label": "Darle las gracias y ayudar.",
+          "correct": true
+        },
+        {
+          "label": "Esperar sin hacer nada."
+        },
+        {
+          "label": "Criticar lo que cocina."
+        }
+      ],
+      "explanation": "Agradecer y colaborar demuestra respeto.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tus primos pequeños rompen tus cosas jugando. ¿Qué haces?",
+      "say": "Tus primos pequeños rompen tus cosas jugando. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Les explico con calma que las cuiden.",
+          "correct": true
+        },
+        {
+          "label": "Les grito."
+        },
+        {
+          "label": "Les escondo sus juguetes."
+        }
+      ],
+      "explanation": "Hablar con calma enseña mejor que gritar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te dan un regalo que no te gusta. ¿Qué haces?",
+      "say": "Te dan un regalo que no te gusta. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Doy las gracias porque tuvieron un detalle.",
+          "correct": true
+        },
+        {
+          "label": "Digo que es feo."
+        },
+        {
+          "label": "Lo tiro delante de ellos."
+        }
+      ],
+      "explanation": "Agradecer el gesto es lo respetuoso.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un amigo te envía una foto graciosa de otro compañero sin su permiso. ¿Qué haces?",
+      "say": "Un amigo te envía una foto graciosa de otro compañero sin su permiso. ¿Qué haces?",
+      "options": [
+        {
+          "label": "No la reenvío y le digo que la borre.",
+          "correct": true
+        },
+        {
+          "label": "La reenvío a todos."
+        },
+        {
+          "label": "La publico en una red social."
+        }
+      ],
+      "explanation": "Compartir fotos sin permiso vulnera la intimidad.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Alguien que no conoces te pide tu dirección por internet. ¿Qué haces?",
+      "say": "Alguien que no conoces te pide tu dirección por internet. ¿Qué haces?",
+      "options": [
+        {
+          "label": "No se la doy y se lo cuento a un adulto.",
+          "correct": true
+        },
+        {
+          "label": "Se la doy si parece simpático."
+        },
+        {
+          "label": "Le doy solo mi calle."
+        }
+      ],
+      "explanation": "Nunca debemos dar datos personales a desconocidos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Ves un mensaje insultando a un compañero en el chat de clase. ¿Qué haces?",
+      "say": "Ves un mensaje insultando a un compañero en el chat de clase. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Aviso a un adulto y no participo.",
+          "correct": true
+        },
+        {
+          "label": "Pongo un emoji de risa."
+        },
+        {
+          "label": "Escribo yo también un insulto."
+        }
+      ],
+      "explanation": "Callar o reír hace más grande el acoso; hay que avisar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te piden una contraseña para jugar. ¿Qué haces?",
+      "say": "Te piden una contraseña para jugar. ¿Qué haces?",
+      "options": [
+        {
+          "label": "No la comparto y lo consulto con un adulto.",
+          "correct": true
+        },
+        {
+          "label": "La doy porque es mi amigo."
+        },
+        {
+          "label": "La publico en el chat."
+        }
+      ],
+      "explanation": "Las contraseñas son privadas.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un vídeo dice que 'un caramelo cura todas las enfermedades'. ¿Qué haces?",
+      "say": "Un vídeo dice que 'un caramelo cura todas las enfermedades'. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Compruebo en fuentes fiables antes de creerlo.",
+          "correct": true
+        },
+        {
+          "label": "Lo comparto porque suena bien."
+        },
+        {
+          "label": "Lo creo porque tiene muchos 'me gusta'."
+        }
+      ],
+      "explanation": "Hay que contrastar la información antes de difundirla.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu amigo pasa horas jugando y no sale de casa. ¿Qué le propones?",
+      "say": "Tu amigo pasa horas jugando y no sale de casa. ¿Qué le propones?",
+      "options": [
+        {
+          "label": "Quedar un rato para jugar fuera y descansar de la pantalla.",
+          "correct": true
+        },
+        {
+          "label": "Que juegue más para ganar."
+        },
+        {
+          "label": "Que no hable con nadie."
+        }
+      ],
+      "explanation": "Equilibrar pantallas y vida social cuida la salud.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En un grupo de WhatsApp excluyen a una niña. ¿Qué haces?",
+      "say": "En un grupo de WhatsApp excluyen a una niña. ¿Qué haces?",
+      "options": [
+        {
+          "label": "La incluyo y pido que se respete a todos.",
+          "correct": true
+        },
+        {
+          "label": "Salgo del grupo sin decir nada."
+        },
+        {
+          "label": "Me quedo callado."
+        }
+      ],
+      "explanation": "Incluir a todos es lo justo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En la excursión, un compañero tira un papel al campo. ¿Qué haces?",
+      "say": "En la excursión, un compañero tira un papel al campo. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Lo recojo y le explico que hay que usar la papelera.",
+          "correct": true
+        },
+        {
+          "label": "Tiro yo también otro."
+        },
+        {
+          "label": "Hago una foto para reírme."
+        }
+      ],
+      "explanation": "Cuidar la naturaleza es tarea de todos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En casa, tu familia tira todo en el mismo cubo. ¿Qué propones?",
+      "say": "En casa, tu familia tira todo en el mismo cubo. ¿Qué propones?",
+      "options": [
+        {
+          "label": "Separar los residuos en los contenedores adecuados.",
+          "correct": true
+        },
+        {
+          "label": "Dejarlo como está."
+        },
+        {
+          "label": "Quemar la basura."
+        }
+      ],
+      "explanation": "Reciclar evita contaminar y ahorra recursos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te lavas los dientes y dejas el grifo abierto. ¿Qué es mejor?",
+      "say": "Te lavas los dientes y dejas el grifo abierto. ¿Qué es mejor?",
+      "options": [
+        {
+          "label": "Cerrarlo mientras me cepillo.",
+          "correct": true
+        },
+        {
+          "label": "Dejarlo corriendo."
+        },
+        {
+          "label": "Abrirlo más fuerte."
+        }
+      ],
+      "explanation": "El agua es un bien limitado.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Vas a la tienda de la esquina. ¿Qué es lo más sostenible?",
+      "say": "Vas a la tienda de la esquina. ¿Qué es lo más sostenible?",
+      "options": [
+        {
+          "label": "Ir andando con una bolsa reutilizable.",
+          "correct": true
+        },
+        {
+          "label": "Ir en coche y pedir bolsa de plástico."
+        },
+        {
+          "label": "Pedir que lo traigan en moto."
+        }
+      ],
+      "explanation": "Andar y reutilizar bolsas reduce residuos y emisiones.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Ves a un compañero arrancar flores del parque para jugar. ¿Qué haces?",
+      "say": "Ves a un compañero arrancar flores del parque para jugar. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le explico que las flores son de todos y es mejor dejarlas.",
+          "correct": true
+        },
+        {
+          "label": "Arranco otras."
+        },
+        {
+          "label": "Las pisoteo."
+        }
+      ],
+      "explanation": "Los parques se cuidan para disfrutarlos entre todos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Hay una luz encendida en un aula vacía. ¿Qué haces?",
+      "say": "Hay una luz encendida en un aula vacía. ¿Qué haces?",
+      "options": [
+        {
+          "label": "La apago porque ahorra energía.",
+          "correct": true
+        },
+        {
+          "label": "La dejo encendida."
+        },
+        {
+          "label": "Enciendo más luces."
+        }
+      ],
+      "explanation": "Ahorrar energía cuida el planeta.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tienes ropa que ya no usas pero está en buen estado. ¿Qué haces?",
+      "say": "Tienes ropa que ya no usas pero está en buen estado. ¿Qué haces?",
+      "options": [
+        {
+          "label": "La dono para que otra persona la use.",
+          "correct": true
+        },
+        {
+          "label": "La tiro a la basura."
+        },
+        {
+          "label": "La rompo."
+        }
+      ],
+      "explanation": "Reutilizar y compartir reduce residuos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un vecino tira restos de comida en el río. ¿Qué haces?",
+      "say": "Un vecino tira restos de comida en el río. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le explico que contamina y aviso a un adulto.",
+          "correct": true
+        },
+        {
+          "label": "Hago como si no lo viera."
+        },
+        {
+          "label": "Hago lo mismo."
+        }
+      ],
+      "explanation": "Proteger el agua y a los seres vivos es nuestro deber.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En el autobús hay una persona mayor de pie y tú estás sentado. ¿Qué haces?",
+      "say": "En el autobús hay una persona mayor de pie y tú estás sentado. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le cedo mi asiento.",
+          "correct": true
+        },
+        {
+          "label": "Sigo sentado mirando el móvil."
+        },
+        {
+          "label": "Me hago el dormido."
+        }
+      ],
+      "explanation": "Ceder asiento es un gesto de respeto.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un niño con silla de ruedas no puede entrar a la fiesta por unos escalones. ¿Qué propones?",
+      "say": "Un niño con silla de ruedas no puede entrar a la fiesta por unos escalones. ¿Qué propones?",
+      "options": [
+        {
+          "label": "Buscar otra entrada o ayudarle a pasar para que esté con nosotros.",
+          "correct": true
+        },
+        {
+          "label": "Que se quede fuera."
+        },
+        {
+          "label": "Celebrar sin él."
+        }
+      ],
+      "explanation": "Todos tenemos derecho a participar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un anuncio dice 'las chicas no juegan al rugby'. ¿Qué piensas?",
+      "say": "Un anuncio dice 'las chicas no juegan al rugby'. ¿Qué piensas?",
+      "options": [
+        {
+          "label": "Que cualquiera puede practicar el deporte que quiera.",
+          "correct": true
+        },
+        {
+          "label": "Que es verdad."
+        },
+        {
+          "label": "Que solo los chicos tienen fuerza."
+        }
+      ],
+      "explanation": "El deporte es para todas las personas.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Dos vecinos discuten por el ruido. ¿Cuál es la mejor solución?",
+      "say": "Dos vecinos discuten por el ruido. ¿Cuál es la mejor solución?",
+      "options": [
+        {
+          "label": "Hablar con respeto y llegar a un acuerdo.",
+          "correct": true
+        },
+        {
+          "label": "Insultarse."
+        },
+        {
+          "label": "Tirar basura al otro lado."
+        }
+      ],
+      "explanation": "El diálogo evita los conflictos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Una compañera es de otro país y no habla bien español. ¿Qué haces?",
+      "say": "Una compañera es de otro país y no habla bien español. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Hablo despacio y le enseño palabras.",
+          "correct": true
+        },
+        {
+          "label": "La ignoro."
+        },
+        {
+          "label": "Imito su forma de hablar."
+        }
+      ],
+      "explanation": "La acogida y la paciencia ayudan a integrarse.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un compañero lleva ropa de segunda mano y se burlan. ¿Qué haces?",
+      "say": "Un compañero lleva ropa de segunda mano y se burlan. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Digo que lo importante no es la ropa.",
+          "correct": true
+        },
+        {
+          "label": "Me río con ellos."
+        },
+        {
+          "label": "Pido que se aparte."
+        }
+      ],
+      "explanation": "Las personas valen por cómo son, no por su ropa.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un anciano se cae en la calle. ¿Qué haces?",
+      "say": "Un anciano se cae en la calle. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le ayudo y aviso al 112 si hace falta.",
+          "correct": true
+        },
+        {
+          "label": "Paso rápido."
+        },
+        {
+          "label": "Me quedo mirando."
+        }
+      ],
+      "explanation": "Ayudar a quien lo necesita es solidaridad.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "En una votación pierde tu propuesta. ¿Qué haces?",
+      "say": "En una votación pierde tu propuesta. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Acepto el resultado y colaboro con lo elegido.",
+          "correct": true
+        },
+        {
+          "label": "No participo en la actividad."
+        },
+        {
+          "label": "Digo que hubo trampas sin pruebas."
+        }
+      ],
+      "explanation": "Respetar la decisión democrática es civismo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Alguien publica un rumor falso sobre un compañero. ¿Qué haces?",
+      "say": "Alguien publica un rumor falso sobre un compañero. ¿Qué haces?",
+      "options": [
+        {
+          "label": "No lo difundo y aviso de que es falso.",
+          "correct": true
+        },
+        {
+          "label": "Lo comparto 'por si acaso'."
+        },
+        {
+          "label": "Lo comento riendo."
+        }
+      ],
+      "explanation": "Los rumores falsos dañan a las personas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te ofrecen unas zapatillas muy baratas hechas con trabajo infantil. ¿Qué es lo más justo?",
+      "say": "Te ofrecen unas zapatillas muy baratas hechas con trabajo infantil. ¿Qué es lo más justo?",
+      "options": [
+        {
+          "label": "No comprarlas e informarme sobre comercio justo.",
+          "correct": true
+        },
+        {
+          "label": "Comprarlas porque son baratas."
+        },
+        {
+          "label": "Comprar el doble."
+        }
+      ],
+      "explanation": "El consumo responsable respeta los derechos de los niños.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu amigo quiere que le hagas la tarea a cambio de unos cromos. ¿Qué haces?",
+      "say": "Tu amigo quiere que le hagas la tarea a cambio de unos cromos. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Le digo que no y le animo a hacerla.",
+          "correct": true
+        },
+        {
+          "label": "Acepto."
+        },
+        {
+          "label": "Hago solo la mitad."
+        }
+      ],
+      "explanation": "Hacer la tarea por otro es deshonesto y no le ayuda a aprender.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Una persona te insulta por redes por tus gustos. ¿Qué haces?",
+      "say": "Una persona te insulta por redes por tus gustos. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Lo bloqueo, guardo las pruebas y se lo cuento a un adulto.",
+          "correct": true
+        },
+        {
+          "label": "Respondo con insultos."
+        },
+        {
+          "label": "Borro mi cuenta sin decir nada."
+        }
+      ],
+      "explanation": "Bloquear, guardar pruebas y pedir ayuda protege a la víctima.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un grupo grande de amigos se burla de uno que es distinto. ¿Qué haces?",
+      "say": "Un grupo grande de amigos se burla de uno que es distinto. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Me posiciono a favor de él aunque sea difícil.",
+          "correct": true
+        },
+        {
+          "label": "Me quedo con el grupo."
+        },
+        {
+          "label": "Me voy sin decir nada."
+        }
+      ],
+      "explanation": "La valentía es defender al que sufre.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Descubres que una empresa vierte residuos a un río. ¿Qué haces?",
+      "say": "Descubres que una empresa vierte residuos a un río. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Aviso a las autoridades o a un adulto de confianza.",
+          "correct": true
+        },
+        {
+          "label": "Lo grabo para reírme."
+        },
+        {
+          "label": "Me callo."
+        }
+      ],
+      "explanation": "Denunciar protege el medio ambiente y a las personas.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te hacen una 'broma' pesada y la gente se ríe. ¿Qué es lo correcto si a ti no te gusta?",
+      "say": "Te hacen una 'broma' pesada y la gente se ríe. ¿Qué es lo correcto si a ti no te gusta?",
+      "options": [
+        {
+          "label": "Digo claramente que no me hace gracia.",
+          "correct": true
+        },
+        {
+          "label": "Me río aunque duela."
+        },
+        {
+          "label": "Respondo con otra broma peor."
+        }
+      ],
+      "explanation": "Podemos poner límites con respeto.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te piden firmar una petición para limpiar el barrio. ¿Qué haces?",
+      "say": "Te piden firmar una petición para limpiar el barrio. ¿Qué haces?",
+      "options": [
+        {
+          "label": "La leo y la firmo si estoy de acuerdo.",
+          "correct": true
+        },
+        {
+          "label": "Firmo sin leer."
+        },
+        {
+          "label": "Rompo el papel."
+        }
+      ],
+      "explanation": "Participar informado es ser un ciudadano responsable.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Ves un anuncio que presiona a los niños para comprar un juguete. ¿Qué haces?",
+      "say": "Ves un anuncio que presiona a los niños para comprar un juguete. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Pienso si de verdad lo necesito antes de pedirlo.",
+          "correct": true
+        },
+        {
+          "label": "Lo pido ya."
+        },
+        {
+          "label": "Lloro hasta tenerlo."
+        }
+      ],
+      "explanation": "La publicidad busca vender; decidir con criterio es consumo responsable.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un compañero te cuenta un secreto personal y luego se enfada con otro. ¿Qué haces?",
+      "say": "Un compañero te cuenta un secreto personal y luego se enfada con otro. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Guardo su secreto sin usarlo en su contra.",
+          "correct": true
+        },
+        {
+          "label": "Se lo cuento al otro."
+        },
+        {
+          "label": "Lo publico."
+        }
+      ],
+      "explanation": "Guardar la confianza es lealtad.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tus amigos no quieren incluir a un niño con un trastorno del lenguaje. ¿Qué propones?",
+      "say": "Tus amigos no quieren incluir a un niño con un trastorno del lenguaje. ¿Qué propones?",
+      "options": [
+        {
+          "label": "Hablar con calma, y que juegue con nosotros.",
+          "correct": true
+        },
+        {
+          "label": "Que juegue solo."
+        },
+        {
+          "label": "Que se quede en casa."
+        }
+      ],
+      "explanation": "Los derechos de todos incluyen participar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Te sientes mal porque alguien te excluye. ¿Qué es lo más sano?",
+      "say": "Te sientes mal porque alguien te excluye. ¿Qué es lo más sano?",
+      "options": [
+        {
+          "label": "Hablarlo con alguien de confianza.",
+          "correct": true
+        },
+        {
+          "label": "Guardarlo para siempre."
+        },
+        {
+          "label": "Vengarme."
+        }
+      ],
+      "explanation": "Contar lo que sentimos nos ayuda.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Una celebridad dice en redes que no hace falta vacunarse y tiene muchos seguidores. ¿Qué haces?",
+      "say": "Una celebridad dice en redes que no hace falta vacunarse y tiene muchos seguidores. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Consulto a un médico o a fuentes oficiales.",
+          "correct": true
+        },
+        {
+          "label": "Le hago caso porque es famosa."
+        },
+        {
+          "label": "Lo comparto."
+        }
+      ],
+      "explanation": "Las decisiones de salud se basan en fuentes médicas fiables.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Tu clase organiza una recogida de alimentos. ¿Qué haces?",
+      "say": "Tu clase organiza una recogida de alimentos. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Participo y animo a mi familia a colaborar.",
+          "correct": true
+        },
+        {
+          "label": "Digo que es una pérdida de tiempo."
+        },
+        {
+          "label": "Tomo alimentos para mí."
+        }
+      ],
+      "explanation": "La solidaridad ayuda a quien más lo necesita.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "Un amigo te propone hacer una apuesta de dinero con un videojuego. ¿Qué haces?",
+      "say": "Un amigo te propone hacer una apuesta de dinero con un videojuego. ¿Qué haces?",
+      "options": [
+        {
+          "label": "Digo que no y le explico que es peligroso.",
+          "correct": true
+        },
+        {
+          "label": "Acepto porque no pasa nada."
+        },
+        {
+          "label": "Apuesto menos."
+        }
+      ],
+      "explanation": "Las apuestas pueden crear adicción; es mejor evitarlas.",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}

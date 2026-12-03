@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ColeJuegos · Juegos para aprender, curso a curso</title>
+  <meta name="description" content="Juegos cortos y divertidos para Educación Infantil y Primaria, alineados con el currículo LOMLOE. Elige el curso y empieza a jugar.">
+  <meta name="theme-color" content="#FFF7EA">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎒</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="ColeJuegos, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">🎒</span>
+        <span class="brand-name">Cole<span>Juegos</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#cursos">Cursos</a>
+        <a href="contenido.html">Contenido</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#curriculo">Currículo</a>
+      </nav>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="true" aria-label="Silenciar sonidos y voz">
+        <span aria-hidden="true">🔊</span><span class="sound-label">Sonido</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Portada -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero-copy">
+          <span class="hero-kicker"><span aria-hidden="true">🇪🇸</span> Alineado con la LOMLOE</span>
+          <h1>Juegos para aprender, <em>curso a curso</em>.</h1>
+          <p class="hero-lead">
+            Elige el curso de tu peque y descubre juegos cortos de mates, lengua, inglés,
+            naturaleza y mucho más. Sin registro, sin anuncios y sin pantallas infinitas.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#cursos">Elegir curso <span aria-hidden="true">↓</span></a>
+            <button class="btn btn-ghost btn-lg" type="button" id="surprise-btn">
+              Sorpréndeme <span aria-hidden="true">🎲</span>
+            </button>
+          </div>
+          <ul class="hero-badges">
+            <li><span aria-hidden="true">🧒</span> Infantil y Primaria</li>
+            <li><span aria-hidden="true">⏱️</span> Partidas de 3 a 5 minutos</li>
+            <li><span aria-hidden="true">🔒</span> Sin registro ni anuncios</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-blob"></span>
+          <span class="hero-sun"></span>
+          <span class="hero-mascot">🦊</span>
+
+          <div class="hero-card hero-card--1">
+            <span class="hero-card__emoji">🍕</span>
+            <span class="hero-card__value">3/4</span>
+            <span class="hero-card__tag">Fracciones</span>
+          </div>
+          <div class="hero-card hero-card--2">
+            <span class="hero-card__emoji">🔤</span>
+            <span class="hero-card__value">A · B · C</span>
+            <span class="hero-card__tag">Letras</span>
+          </div>
+          <div class="hero-card hero-card--3">
+            <span class="hero-card__emoji">🌍</span>
+            <span class="hero-card__value">Ecosistemas</span>
+            <span class="hero-card__tag">Medio</span>
+          </div>
+          <span class="hero-sticker">★ 3</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selector de curso -->
+    <section class="courses-section" id="cursos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Paso 1 · Elige el curso</span>
+            <h2>¿A qué curso va?</h2>
+            <p>Cada curso tiene su propia selección de juegos, pensada para su edad y para lo que toca aprender en clase.</p>
+          </div>
+          <div class="stage-tabs" role="tablist" aria-label="Etapa educativa">
+            <button class="stage-tab is-active" type="button" role="tab" aria-selected="true" data-stage-tab="Infantil">🧸 Infantil</button>
+            <button class="stage-tab" type="button" role="tab" aria-selected="false" data-stage-tab="Primaria">🚀 Primaria</button>
+          </div>
+        </div>
+
+        <div class="course-grid" id="course-grid" aria-live="polite"></div>
+        <noscript>
+          <p class="stage-note">Activa JavaScript en tu navegador para ver los cursos y poder jugar.</p>
+        </noscript>
+        <p class="stage-note">Educación Infantil (3, 4 y 5 años) y Educación Primaria (1º a 6º), según el currículo LOMLOE.</p>
+        <p class="stage-note">¿Quieres ver todo lo que incluye? <a href="contenido.html">Consulta el catálogo para familias</a>.</p>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="how-section" id="como-funciona">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div>
+            <span class="eyebrow">Así de fácil</span>
+            <h2>Un juego corto, una idea clara</h2>
+            <p>Partidas pensadas para el ratito de después del cole o para una pausa en clase.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-card__num">1</span>
+            <span class="step-card__emoji" aria-hidden="true">🎓</span>
+            <h3>Elige el curso</h3>
+            <p>Infantil o Primaria, de 3 años a 6º. Cada nivel muestra solo los juegos que le corresponden.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__num">2</span>
+            <span class="step-card__emoji" aria-hidden="true">🎮</span>
+            <h3>Juega un reto</h3>
+            <p>Preguntas, monedas, reciclaje o una pausa activa. Siempre con instrucciones claras y voz opcional.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__num">3</span>
+            <span class="step-card__emoji" aria-hidden="true">⭐</span>
+            <h3>Gana estrellas</h3>
+            <p>El progreso se guarda solo en este dispositivo. Hasta tres estrellas por juego para volver a intentarlo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currículo -->
+    <section class="curriculum-section" id="curriculo">
+      <div class="container">
+        <div class="curriculum-callout">
+          <div class="curriculum-callout__copy">
+            <span class="eyebrow eyebrow--light">Currículo oficial</span>
+            <h2>Contenido alineado con la LOMLOE</h2>
+            <p>
+              Cada juego incluye una ficha curricular con la etapa, el ciclo, el área y los
+              aprendizajes que trabaja. Así familias y docentes sabéis qué hay detrás de cada partida.
+            </p>
+            <ul class="curriculum-points">
+              <li>Competencias específicas y criterios de evaluación</li>
+              <li>Saberes básicos por área y ciclo</li>
+              <li>Competencias clave y enlace a la fuente oficial de Educagob</li>
+            </ul>
+            <a class="btn btn-primary" href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">
+              Ver currículos oficiales <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="curriculum-stamp" aria-hidden="true">
+            <span class="curriculum-stamp__ring">Currículo</span>
+            <span class="curriculum-stamp__emoji">🏛️</span>
+            <span class="curriculum-stamp__text">LOMLOE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer-brand">
+        <span aria-hidden="true">🎒</span>
+        <span>ColeJuegos</span>
+      </div>
+      <p class="footer-note">
+        Mockup educativo sin ánimo de lucro. El progreso se guarda únicamente en tu navegador.
+        <a href="contenido.html">Catálogo para familias</a>.
+        Referencia curricular: <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- build:scripts -->
+  <script src="js/data/paths.js" defer></script>
+  <script src="js/data/courses.js" defer></script>
+  <script src="js/data/areas.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/games/GameRegistry.js" defer></script>
+  <script src="js/games/acentos.game.js" defer></script>
+  <script src="js/games/animales.game.js" defer></script>
+  <script src="js/games/casa-animal.game.js" defer></script>
+  <script src="js/games/colores.game.js" defer></script>
+  <script src="js/games/contar.game.js" defer></script>
+  <script src="js/games/coordenadas.game.js" defer></script>
+  <script src="js/games/cuentos.game.js" defer></script>
+  <script src="js/games/cuerpo.game.js" defer></script>
+  <script src="js/games/emociones.game.js" defer></script>
+  <script src="js/games/english.game.js" defer></script>
+  <script src="js/games/formas.game.js" defer></script>
+  <script src="js/games/habitats.game.js" defer></script>
+  <script src="js/games/historia.game.js" defer></script>
+  <script src="js/games/lectura.game.js" defer></script>
+  <script src="js/games/mercado.game.js" defer></script>
+  <script src="js/games/move.game.js" defer></script>
+  <script src="js/games/ortografia.game.js" defer></script>
+  <script src="js/games/phonics.game.js" defer></script>
+  <script src="js/games/pizza.game.js" defer></script>
+  <script src="js/games/problemas.game.js" defer></script>
+  <script src="js/games/reciclaje.game.js" defer></script>
+  <script src="js/games/ritmo.game.js" defer></script>
+  <script src="js/games/silabas.game.js" defer></script>
+  <script src="js/games/simetria.game.js" defer></script>
+  <script src="js/games/sonidos.game.js" defer></script>
+  <script src="js/games/tablas.game.js" defer></script>
+  <script src="js/games/valores.game.js" defer></script>
+  <script src="js/games/vial.game.js" defer></script>
+  <script src="js/games/vocabulario.game.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <!-- /build:scripts -->
+</body>
+</html>

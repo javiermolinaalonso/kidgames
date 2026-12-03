@@ -1,0 +1,7008 @@
+{
+  "version": "1.0",
+  "id": "vocabulario",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Cómo se dice \"cocina\" en inglés?",
+      "say": "How do you say cocina in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/cooking}</span>",
+      "options": [
+        {
+          "label": "Kitchen",
+          "correct": true
+        },
+        {
+          "label": "Bedroom"
+        },
+        {
+          "label": "Bathroom"
+        },
+        {
+          "label": "Garden"
+        }
+      ],
+      "explanation": "Kitchen es cocina en inglés. Es donde cocinamos.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"dormitorio\" en inglés?",
+      "say": "How do you say dormitorio in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/bed}</span>",
+      "options": [
+        {
+          "label": "Bedroom",
+          "correct": true
+        },
+        {
+          "label": "Kitchen"
+        },
+        {
+          "label": "Living room"
+        },
+        {
+          "label": "Dining room"
+        }
+      ],
+      "explanation": "Bedroom es dormitorio. Es donde dormimos.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"madre\" en inglés?",
+      "say": "How do you say madre in English?",
+      "visual": "<span class=\"big-emoji\">{img:people/woman}</span>",
+      "options": [
+        {
+          "label": "Mother",
+          "correct": true
+        },
+        {
+          "label": "Father"
+        },
+        {
+          "label": "Sister"
+        },
+        {
+          "label": "Brother"
+        }
+      ],
+      "explanation": "Mother es madre en inglés.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"padre\" en inglés?",
+      "say": "How do you say padre in English?",
+      "visual": "<span class=\"big-emoji\">{img:people/man}</span>",
+      "options": [
+        {
+          "label": "Father",
+          "correct": true
+        },
+        {
+          "label": "Mother"
+        },
+        {
+          "label": "Uncle"
+        },
+        {
+          "label": "Grandpa"
+        }
+      ],
+      "explanation": "Father es padre en inglés.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"bathroom\"?",
+      "say": "What does bathroom mean in Spanish?",
+      "visual": "<span class=\"big-emoji\">{img:objects/bathtub}</span>",
+      "options": [
+        {
+          "label": "Baño",
+          "correct": true
+        },
+        {
+          "label": "Cocina"
+        },
+        {
+          "label": "Salón"
+        },
+        {
+          "label": "Jardín"
+        }
+      ],
+      "explanation": "Bathroom significa baño en español.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"hermano\" en inglés?",
+      "say": "How do you say hermano in English?",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span>",
+      "options": [
+        {
+          "label": "Brother",
+          "correct": true
+        },
+        {
+          "label": "Sister"
+        },
+        {
+          "label": "Cousin"
+        },
+        {
+          "label": "Friend"
+        }
+      ],
+      "explanation": "Brother es hermano. Sister es hermana.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"baño\" en inglés?",
+      "say": "How do you say baño in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/bathtub}</span>",
+      "options": [
+        {
+          "label": "Garden"
+        },
+        {
+          "label": "Key"
+        },
+        {
+          "label": "Bathroom",
+          "correct": true
+        },
+        {
+          "label": "Window"
+        }
+      ],
+      "explanation": "Bathroom es baño en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"casa\" en inglés?",
+      "say": "How do you say casa in English?",
+      "visual": "<span class=\"big-emoji\">{img:places/house}</span>",
+      "options": [
+        {
+          "label": "Mirror"
+        },
+        {
+          "label": "Shower"
+        },
+        {
+          "label": "House",
+          "correct": true
+        },
+        {
+          "label": "Bed"
+        }
+      ],
+      "explanation": "House es casa en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ventana\" en inglés?",
+      "say": "How do you say ventana in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/window}</span>",
+      "options": [
+        {
+          "label": "Garden"
+        },
+        {
+          "label": "Window",
+          "correct": true
+        },
+        {
+          "label": "Door"
+        },
+        {
+          "label": "Television"
+        }
+      ],
+      "explanation": "Window es ventana en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"silla\" en inglés?",
+      "say": "How do you say silla in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/chair}</span>",
+      "options": [
+        {
+          "label": "Roof"
+        },
+        {
+          "label": "Key"
+        },
+        {
+          "label": "Chair",
+          "correct": true
+        },
+        {
+          "label": "Door"
+        }
+      ],
+      "explanation": "Chair es silla en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"puerta\" en inglés?",
+      "say": "How do you say puerta in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/door}</span>",
+      "options": [
+        {
+          "label": "House"
+        },
+        {
+          "label": "Door",
+          "correct": true
+        },
+        {
+          "label": "Television"
+        },
+        {
+          "label": "Toilet"
+        }
+      ],
+      "explanation": "Door es puerta en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"llave\" en inglés?",
+      "say": "How do you say llave in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/key}</span>",
+      "options": [
+        {
+          "label": "Bed"
+        },
+        {
+          "label": "Mirror"
+        },
+        {
+          "label": "Sofa"
+        },
+        {
+          "label": "Key",
+          "correct": true
+        }
+      ],
+      "explanation": "Key es llave en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"key\"?",
+      "say": "key. ¿Qué significa key?",
+      "options": [
+        {
+          "label": "Reloj"
+        },
+        {
+          "label": "Televisión"
+        },
+        {
+          "label": "Llave",
+          "correct": true
+        },
+        {
+          "label": "Comedor"
+        }
+      ],
+      "explanation": "Key significa llave.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"sofá\" en inglés?",
+      "say": "How do you say sofá in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/sofa}</span>",
+      "options": [
+        {
+          "label": "Television"
+        },
+        {
+          "label": "Sofa",
+          "correct": true
+        },
+        {
+          "label": "House"
+        },
+        {
+          "label": "Wall"
+        }
+      ],
+      "explanation": "Sofa es sofá en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"sofa\"?",
+      "say": "sofa. ¿Qué significa sofa?",
+      "options": [
+        {
+          "label": "Tejado"
+        },
+        {
+          "label": "Sofá",
+          "correct": true
+        },
+        {
+          "label": "Váter"
+        },
+        {
+          "label": "Suelo"
+        }
+      ],
+      "explanation": "Sofa significa sofá.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"váter\" en inglés?",
+      "say": "How do you say váter in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/toilet}</span>",
+      "options": [
+        {
+          "label": "House"
+        },
+        {
+          "label": "Toilet",
+          "correct": true
+        },
+        {
+          "label": "Wall"
+        },
+        {
+          "label": "Door"
+        }
+      ],
+      "explanation": "Toilet es váter en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"toilet\"?",
+      "say": "toilet. ¿Qué significa toilet?",
+      "options": [
+        {
+          "label": "Baño"
+        },
+        {
+          "label": "Váter",
+          "correct": true
+        },
+        {
+          "label": "Comedor"
+        },
+        {
+          "label": "Llave"
+        }
+      ],
+      "explanation": "Toilet significa váter.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ducha\" en inglés?",
+      "say": "How do you say ducha in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/shower}</span>",
+      "options": [
+        {
+          "label": "Mirror"
+        },
+        {
+          "label": "Television"
+        },
+        {
+          "label": "Shower",
+          "correct": true
+        },
+        {
+          "label": "Living room"
+        }
+      ],
+      "explanation": "Shower es ducha en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"shower\"?",
+      "say": "shower. ¿Qué significa shower?",
+      "options": [
+        {
+          "label": "Reloj"
+        },
+        {
+          "label": "Ducha",
+          "correct": true
+        },
+        {
+          "label": "Baño"
+        },
+        {
+          "label": "Váter"
+        }
+      ],
+      "explanation": "Shower significa ducha.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"televisión\" en inglés?",
+      "say": "How do you say televisión in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/tv}</span>",
+      "options": [
+        {
+          "label": "Key"
+        },
+        {
+          "label": "Bed"
+        },
+        {
+          "label": "Clock"
+        },
+        {
+          "label": "Television",
+          "correct": true
+        }
+      ],
+      "explanation": "Television es televisión en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"television\"?",
+      "say": "television. ¿Qué significa television?",
+      "options": [
+        {
+          "label": "Ventana"
+        },
+        {
+          "label": "Escaleras"
+        },
+        {
+          "label": "Televisión",
+          "correct": true
+        },
+        {
+          "label": "Suelo"
+        }
+      ],
+      "explanation": "Television significa televisión.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"espejo\" en inglés?",
+      "say": "How do you say espejo in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/mirror}</span>",
+      "options": [
+        {
+          "label": "Mirror",
+          "correct": true
+        },
+        {
+          "label": "Wall"
+        },
+        {
+          "label": "Toilet"
+        },
+        {
+          "label": "Garden"
+        }
+      ],
+      "explanation": "Mirror es espejo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"mirror\"?",
+      "say": "mirror. ¿Qué significa mirror?",
+      "options": [
+        {
+          "label": "Espejo",
+          "correct": true
+        },
+        {
+          "label": "Cama"
+        },
+        {
+          "label": "Reloj"
+        },
+        {
+          "label": "Salón"
+        }
+      ],
+      "explanation": "Mirror significa espejo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"reloj\" en inglés?",
+      "say": "How do you say reloj in English?",
+      "visual": "<span class=\"big-emoji\">{img:home/clock}</span>",
+      "options": [
+        {
+          "label": "Shower"
+        },
+        {
+          "label": "Chair"
+        },
+        {
+          "label": "Kitchen"
+        },
+        {
+          "label": "Clock",
+          "correct": true
+        }
+      ],
+      "explanation": "Clock es reloj en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"clock\"?",
+      "say": "clock. ¿Qué significa clock?",
+      "options": [
+        {
+          "label": "Reloj",
+          "correct": true
+        },
+        {
+          "label": "Televisión"
+        },
+        {
+          "label": "Casa"
+        },
+        {
+          "label": "Silla"
+        }
+      ],
+      "explanation": "Clock significa reloj.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"jardín\" en inglés?",
+      "say": "How do you say jardín in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/tree}</span>",
+      "options": [
+        {
+          "label": "Garden",
+          "correct": true
+        },
+        {
+          "label": "House"
+        },
+        {
+          "label": "Table"
+        },
+        {
+          "label": "Stairs"
+        }
+      ],
+      "explanation": "Garden es jardín en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"garden\"?",
+      "say": "garden. ¿Qué significa garden?",
+      "options": [
+        {
+          "label": "Escaleras"
+        },
+        {
+          "label": "Cama"
+        },
+        {
+          "label": "Jardín",
+          "correct": true
+        },
+        {
+          "label": "Mesa"
+        }
+      ],
+      "explanation": "Garden significa jardín.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"salón\" en inglés?",
+      "say": "How do you say salón in English?",
+      "options": [
+        {
+          "label": "Television"
+        },
+        {
+          "label": "Living room",
+          "correct": true
+        },
+        {
+          "label": "Mirror"
+        },
+        {
+          "label": "Floor"
+        }
+      ],
+      "explanation": "Living room es salón en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"living room\"?",
+      "say": "living room. ¿Qué significa living room?",
+      "options": [
+        {
+          "label": "Sofá"
+        },
+        {
+          "label": "Suelo"
+        },
+        {
+          "label": "Escaleras"
+        },
+        {
+          "label": "Salón",
+          "correct": true
+        }
+      ],
+      "explanation": "Living room significa salón.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"comedor\" en inglés?",
+      "say": "How do you say comedor in English?",
+      "options": [
+        {
+          "label": "Window"
+        },
+        {
+          "label": "Bed"
+        },
+        {
+          "label": "Dining room",
+          "correct": true
+        },
+        {
+          "label": "Chair"
+        }
+      ],
+      "explanation": "Dining room es comedor en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"dining room\"?",
+      "say": "dining room. ¿Qué significa dining room?",
+      "options": [
+        {
+          "label": "Salón"
+        },
+        {
+          "label": "Comedor",
+          "correct": true
+        },
+        {
+          "label": "Silla"
+        },
+        {
+          "label": "Mesa"
+        }
+      ],
+      "explanation": "Dining room significa comedor.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"escaleras\" en inglés?",
+      "say": "How do you say escaleras in English?",
+      "options": [
+        {
+          "label": "Door"
+        },
+        {
+          "label": "Key"
+        },
+        {
+          "label": "Stairs",
+          "correct": true
+        },
+        {
+          "label": "Living room"
+        }
+      ],
+      "explanation": "Stairs es escaleras en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"stairs\"?",
+      "say": "stairs. ¿Qué significa stairs?",
+      "options": [
+        {
+          "label": "Silla"
+        },
+        {
+          "label": "Escaleras",
+          "correct": true
+        },
+        {
+          "label": "Cama"
+        },
+        {
+          "label": "Jardín"
+        }
+      ],
+      "explanation": "Stairs significa escaleras.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tejado\" en inglés?",
+      "say": "How do you say tejado in English?",
+      "options": [
+        {
+          "label": "Table"
+        },
+        {
+          "label": "Window"
+        },
+        {
+          "label": "Living room"
+        },
+        {
+          "label": "Roof",
+          "correct": true
+        }
+      ],
+      "explanation": "Roof es tejado en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"roof\"?",
+      "say": "roof. ¿Qué significa roof?",
+      "options": [
+        {
+          "label": "Tejado",
+          "correct": true
+        },
+        {
+          "label": "Llave"
+        },
+        {
+          "label": "Silla"
+        },
+        {
+          "label": "Dormitorio"
+        }
+      ],
+      "explanation": "Roof significa tejado.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"suelo\" en inglés?",
+      "say": "How do you say suelo in English?",
+      "options": [
+        {
+          "label": "House"
+        },
+        {
+          "label": "Floor",
+          "correct": true
+        },
+        {
+          "label": "Roof"
+        },
+        {
+          "label": "Bed"
+        }
+      ],
+      "explanation": "Floor es suelo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"floor\"?",
+      "say": "floor. ¿Qué significa floor?",
+      "options": [
+        {
+          "label": "Suelo",
+          "correct": true
+        },
+        {
+          "label": "Casa"
+        },
+        {
+          "label": "Jardín"
+        },
+        {
+          "label": "Reloj"
+        }
+      ],
+      "explanation": "Floor significa suelo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pared\" en inglés?",
+      "say": "How do you say pared in English?",
+      "options": [
+        {
+          "label": "Table"
+        },
+        {
+          "label": "Wall",
+          "correct": true
+        },
+        {
+          "label": "Garden"
+        },
+        {
+          "label": "Window"
+        }
+      ],
+      "explanation": "Wall es pared en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"wall\"?",
+      "say": "wall. ¿Qué significa wall?",
+      "options": [
+        {
+          "label": "Pared",
+          "correct": true
+        },
+        {
+          "label": "Llave"
+        },
+        {
+          "label": "Espejo"
+        },
+        {
+          "label": "Dormitorio"
+        }
+      ],
+      "explanation": "Wall significa pared.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"mesa\" en inglés?",
+      "say": "How do you say mesa in English?",
+      "options": [
+        {
+          "label": "Key"
+        },
+        {
+          "label": "Table",
+          "correct": true
+        },
+        {
+          "label": "Garden"
+        },
+        {
+          "label": "Kitchen"
+        }
+      ],
+      "explanation": "Table es mesa en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"table\"?",
+      "say": "table. ¿Qué significa table?",
+      "options": [
+        {
+          "label": "Espejo"
+        },
+        {
+          "label": "Mesa",
+          "correct": true
+        },
+        {
+          "label": "Silla"
+        },
+        {
+          "label": "Suelo"
+        }
+      ],
+      "explanation": "Table significa mesa.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cama\" en inglés?",
+      "say": "How do you say cama in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/bed}</span>",
+      "options": [
+        {
+          "label": "Bed",
+          "correct": true
+        },
+        {
+          "label": "Table"
+        },
+        {
+          "label": "Wall"
+        },
+        {
+          "label": "Clock"
+        }
+      ],
+      "explanation": "Bed es cama en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"bebé\" en inglés?",
+      "say": "How do you say bebé in English?",
+      "visual": "<span class=\"big-emoji\">{img:family/baby}</span>",
+      "options": [
+        {
+          "label": "Sister"
+        },
+        {
+          "label": "Friend"
+        },
+        {
+          "label": "Family"
+        },
+        {
+          "label": "Baby",
+          "correct": true
+        }
+      ],
+      "explanation": "Baby es bebé en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"niño\" en inglés?",
+      "say": "How do you say niño in English?",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span>",
+      "options": [
+        {
+          "label": "Boy",
+          "correct": true
+        },
+        {
+          "label": "Grandmother"
+        },
+        {
+          "label": "Aunt"
+        },
+        {
+          "label": "Cousin"
+        }
+      ],
+      "explanation": "Boy es niño en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"niña\" en inglés?",
+      "say": "How do you say niña in English?",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span>",
+      "options": [
+        {
+          "label": "Grandmother"
+        },
+        {
+          "label": "Sister"
+        },
+        {
+          "label": "Girl",
+          "correct": true
+        },
+        {
+          "label": "Boy"
+        }
+      ],
+      "explanation": "Girl es niña en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"abuela\" en inglés?",
+      "say": "How do you say abuela in English?",
+      "visual": "<span class=\"big-emoji\">{img:family/grandmother}</span>",
+      "options": [
+        {
+          "label": "Brother"
+        },
+        {
+          "label": "Friend"
+        },
+        {
+          "label": "Grandmother",
+          "correct": true
+        },
+        {
+          "label": "Sister"
+        }
+      ],
+      "explanation": "Grandmother es abuela en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"grandmother\"?",
+      "say": "grandmother. ¿Qué significa grandmother?",
+      "options": [
+        {
+          "label": "Hermana"
+        },
+        {
+          "label": "Abuela",
+          "correct": true
+        },
+        {
+          "label": "Amigo"
+        },
+        {
+          "label": "Tía"
+        }
+      ],
+      "explanation": "Grandmother significa abuela.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"abuelo\" en inglés?",
+      "say": "How do you say abuelo in English?",
+      "visual": "<span class=\"big-emoji\">{img:family/grandfather}</span>",
+      "options": [
+        {
+          "label": "Mother"
+        },
+        {
+          "label": "Friend"
+        },
+        {
+          "label": "Boy"
+        },
+        {
+          "label": "Grandfather",
+          "correct": true
+        }
+      ],
+      "explanation": "Grandfather es abuelo en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"grandfather\"?",
+      "say": "grandfather. ¿Qué significa grandfather?",
+      "options": [
+        {
+          "label": "Familia"
+        },
+        {
+          "label": "Hermana"
+        },
+        {
+          "label": "Abuelo",
+          "correct": true
+        },
+        {
+          "label": "Bebé"
+        }
+      ],
+      "explanation": "Grandfather significa abuelo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"brother\"?",
+      "say": "brother. ¿Qué significa brother?",
+      "options": [
+        {
+          "label": "Hermano",
+          "correct": true
+        },
+        {
+          "label": "Amigo"
+        },
+        {
+          "label": "Madre"
+        },
+        {
+          "label": "Padre"
+        }
+      ],
+      "explanation": "Brother significa hermano.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"hermana\" en inglés?",
+      "say": "How do you say hermana in English?",
+      "options": [
+        {
+          "label": "Sister",
+          "correct": true
+        },
+        {
+          "label": "Boy"
+        },
+        {
+          "label": "Uncle"
+        },
+        {
+          "label": "Brother"
+        }
+      ],
+      "explanation": "Sister es hermana en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"sister\"?",
+      "say": "sister. ¿Qué significa sister?",
+      "options": [
+        {
+          "label": "Niña"
+        },
+        {
+          "label": "Amigo"
+        },
+        {
+          "label": "Tío"
+        },
+        {
+          "label": "Hermana",
+          "correct": true
+        }
+      ],
+      "explanation": "Sister significa hermana.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tío\" en inglés?",
+      "say": "How do you say tío in English?",
+      "options": [
+        {
+          "label": "Grandmother"
+        },
+        {
+          "label": "Uncle",
+          "correct": true
+        },
+        {
+          "label": "Aunt"
+        },
+        {
+          "label": "Friend"
+        }
+      ],
+      "explanation": "Uncle es tío en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"uncle\"?",
+      "say": "uncle. ¿Qué significa uncle?",
+      "options": [
+        {
+          "label": "Niño"
+        },
+        {
+          "label": "Tío",
+          "correct": true
+        },
+        {
+          "label": "Bebé"
+        },
+        {
+          "label": "Niña"
+        }
+      ],
+      "explanation": "Uncle significa tío.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tía\" en inglés?",
+      "say": "How do you say tía in English?",
+      "options": [
+        {
+          "label": "Family"
+        },
+        {
+          "label": "Aunt",
+          "correct": true
+        },
+        {
+          "label": "Grandfather"
+        },
+        {
+          "label": "Cousin"
+        }
+      ],
+      "explanation": "Aunt es tía en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"aunt\"?",
+      "say": "aunt. ¿Qué significa aunt?",
+      "options": [
+        {
+          "label": "Tía",
+          "correct": true
+        },
+        {
+          "label": "Abuelo"
+        },
+        {
+          "label": "Hermano"
+        },
+        {
+          "label": "Familia"
+        }
+      ],
+      "explanation": "Aunt significa tía.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"primo\" en inglés?",
+      "say": "How do you say primo in English?",
+      "options": [
+        {
+          "label": "Cousin",
+          "correct": true
+        },
+        {
+          "label": "Friend"
+        },
+        {
+          "label": "Sister"
+        },
+        {
+          "label": "Grandmother"
+        }
+      ],
+      "explanation": "Cousin es primo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"cousin\"?",
+      "say": "cousin. ¿Qué significa cousin?",
+      "options": [
+        {
+          "label": "Familia"
+        },
+        {
+          "label": "Tía"
+        },
+        {
+          "label": "Hermana"
+        },
+        {
+          "label": "Primo",
+          "correct": true
+        }
+      ],
+      "explanation": "Cousin significa primo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"amigo\" en inglés?",
+      "say": "How do you say amigo in English?",
+      "options": [
+        {
+          "label": "Brother"
+        },
+        {
+          "label": "Uncle"
+        },
+        {
+          "label": "Grandfather"
+        },
+        {
+          "label": "Friend",
+          "correct": true
+        }
+      ],
+      "explanation": "Friend es amigo en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"friend\"?",
+      "say": "friend. ¿Qué significa friend?",
+      "options": [
+        {
+          "label": "Hermana"
+        },
+        {
+          "label": "Amigo",
+          "correct": true
+        },
+        {
+          "label": "Bebé"
+        },
+        {
+          "label": "Niña"
+        }
+      ],
+      "explanation": "Friend significa amigo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"familia\" en inglés?",
+      "say": "How do you say familia in English?",
+      "options": [
+        {
+          "label": "Friend"
+        },
+        {
+          "label": "Cousin"
+        },
+        {
+          "label": "Boy"
+        },
+        {
+          "label": "Family",
+          "correct": true
+        }
+      ],
+      "explanation": "Family es familia en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"family\"?",
+      "say": "family. ¿Qué significa family?",
+      "options": [
+        {
+          "label": "Niño"
+        },
+        {
+          "label": "Familia",
+          "correct": true
+        },
+        {
+          "label": "Abuelo"
+        },
+        {
+          "label": "Hermano"
+        }
+      ],
+      "explanation": "Family significa familia.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"manzana\" en inglés?",
+      "say": "How do you say manzana in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}</span>",
+      "options": [
+        {
+          "label": "Strawberry"
+        },
+        {
+          "label": "Apple",
+          "correct": true
+        },
+        {
+          "label": "Water"
+        },
+        {
+          "label": "Ice cream"
+        }
+      ],
+      "explanation": "Apple es manzana en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"plátano\" en inglés?",
+      "say": "How do you say plátano in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/banana}</span>",
+      "options": [
+        {
+          "label": "Rice"
+        },
+        {
+          "label": "Banana",
+          "correct": true
+        },
+        {
+          "label": "Cheese"
+        },
+        {
+          "label": "Apple"
+        }
+      ],
+      "explanation": "Banana es plátano en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pan\" en inglés?",
+      "say": "How do you say pan in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/bread}</span>",
+      "options": [
+        {
+          "label": "Cherries"
+        },
+        {
+          "label": "Bread",
+          "correct": true
+        },
+        {
+          "label": "Water"
+        },
+        {
+          "label": "Cake"
+        }
+      ],
+      "explanation": "Bread es pan en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"queso\" en inglés?",
+      "say": "How do you say queso in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/cheese}</span>",
+      "options": [
+        {
+          "label": "Pear"
+        },
+        {
+          "label": "Cheese",
+          "correct": true
+        },
+        {
+          "label": "Strawberry"
+        },
+        {
+          "label": "Water"
+        }
+      ],
+      "explanation": "Cheese es queso en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"leche\" en inglés?",
+      "say": "How do you say leche in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/milk}</span>",
+      "options": [
+        {
+          "label": "Rice"
+        },
+        {
+          "label": "Cherries"
+        },
+        {
+          "label": "Milk",
+          "correct": true
+        },
+        {
+          "label": "Corn"
+        }
+      ],
+      "explanation": "Milk es leche en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"huevo\" en inglés?",
+      "say": "How do you say huevo in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/egg}</span>",
+      "options": [
+        {
+          "label": "Lemon"
+        },
+        {
+          "label": "Egg",
+          "correct": true
+        },
+        {
+          "label": "Pear"
+        },
+        {
+          "label": "Ice cream"
+        }
+      ],
+      "explanation": "Egg es huevo en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"zanahoria\" en inglés?",
+      "say": "How do you say zanahoria in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/carrot}</span>",
+      "options": [
+        {
+          "label": "Cherries"
+        },
+        {
+          "label": "Carrot",
+          "correct": true
+        },
+        {
+          "label": "Corn"
+        },
+        {
+          "label": "Apple"
+        }
+      ],
+      "explanation": "Carrot es zanahoria en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"carrot\"?",
+      "say": "carrot. ¿Qué significa carrot?",
+      "options": [
+        {
+          "label": "Uvas"
+        },
+        {
+          "label": "Zanahoria",
+          "correct": true
+        },
+        {
+          "label": "Arroz"
+        },
+        {
+          "label": "Tarta"
+        }
+      ],
+      "explanation": "Carrot significa zanahoria.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"naranja\" en inglés?",
+      "say": "How do you say naranja in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/orange}</span>",
+      "options": [
+        {
+          "label": "Grapes"
+        },
+        {
+          "label": "Cheese"
+        },
+        {
+          "label": "Carrot"
+        },
+        {
+          "label": "Orange",
+          "correct": true
+        }
+      ],
+      "explanation": "Orange es naranja en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"uvas\" en inglés?",
+      "say": "How do you say uvas in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span>",
+      "options": [
+        {
+          "label": "Strawberry"
+        },
+        {
+          "label": "Grapes",
+          "correct": true
+        },
+        {
+          "label": "Water"
+        },
+        {
+          "label": "Lemon"
+        }
+      ],
+      "explanation": "Grapes es uvas en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"grapes\"?",
+      "say": "grapes. ¿Qué significa grapes?",
+      "options": [
+        {
+          "label": "Zanahoria"
+        },
+        {
+          "label": "Hamburguesa"
+        },
+        {
+          "label": "Zumo"
+        },
+        {
+          "label": "Uvas",
+          "correct": true
+        }
+      ],
+      "explanation": "Grapes significa uvas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pizza\" en inglés?",
+      "say": "How do you say pizza in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/pizza}</span>",
+      "options": [
+        {
+          "label": "Egg"
+        },
+        {
+          "label": "Potato"
+        },
+        {
+          "label": "Strawberry"
+        },
+        {
+          "label": "Pizza",
+          "correct": true
+        }
+      ],
+      "explanation": "Pizza es pizza en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"hamburguesa\" en inglés?",
+      "say": "How do you say hamburguesa in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/hamburger}</span>",
+      "options": [
+        {
+          "label": "Hamburger",
+          "correct": true
+        },
+        {
+          "label": "Orange"
+        },
+        {
+          "label": "Juice"
+        },
+        {
+          "label": "Corn"
+        }
+      ],
+      "explanation": "Hamburger es hamburguesa en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"hamburger\"?",
+      "say": "hamburger. ¿Qué significa hamburger?",
+      "options": [
+        {
+          "label": "Patata"
+        },
+        {
+          "label": "Zumo"
+        },
+        {
+          "label": "Hamburguesa",
+          "correct": true
+        },
+        {
+          "label": "Sandía"
+        }
+      ],
+      "explanation": "Hamburger significa hamburguesa.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tarta\" en inglés?",
+      "say": "How do you say tarta in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/cake}</span>",
+      "options": [
+        {
+          "label": "Orange"
+        },
+        {
+          "label": "Egg"
+        },
+        {
+          "label": "Potato"
+        },
+        {
+          "label": "Cake",
+          "correct": true
+        }
+      ],
+      "explanation": "Cake es tarta en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"cake\"?",
+      "say": "cake. ¿Qué significa cake?",
+      "options": [
+        {
+          "label": "Pan"
+        },
+        {
+          "label": "Helado"
+        },
+        {
+          "label": "Tarta",
+          "correct": true
+        },
+        {
+          "label": "Naranja"
+        }
+      ],
+      "explanation": "Cake significa tarta.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"helado\" en inglés?",
+      "say": "How do you say helado in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/ice_cream}</span>",
+      "options": [
+        {
+          "label": "Juice"
+        },
+        {
+          "label": "Ice cream",
+          "correct": true
+        },
+        {
+          "label": "Cherries"
+        },
+        {
+          "label": "Hamburger"
+        }
+      ],
+      "explanation": "Ice cream es helado en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"ice cream\"?",
+      "say": "ice cream. ¿Qué significa ice cream?",
+      "options": [
+        {
+          "label": "Fresa"
+        },
+        {
+          "label": "Limón"
+        },
+        {
+          "label": "Agua"
+        },
+        {
+          "label": "Helado",
+          "correct": true
+        }
+      ],
+      "explanation": "Ice cream significa helado.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tomate\" en inglés?",
+      "say": "How do you say tomate in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/tomato}</span>",
+      "options": [
+        {
+          "label": "Lemon"
+        },
+        {
+          "label": "Cheese"
+        },
+        {
+          "label": "Apple"
+        },
+        {
+          "label": "Tomato",
+          "correct": true
+        }
+      ],
+      "explanation": "Tomato es tomate en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"tomato\"?",
+      "say": "tomato. ¿Qué significa tomato?",
+      "options": [
+        {
+          "label": "Tomate",
+          "correct": true
+        },
+        {
+          "label": "Agua"
+        },
+        {
+          "label": "Zanahoria"
+        },
+        {
+          "label": "Uvas"
+        }
+      ],
+      "explanation": "Tomato significa tomate.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"patata\" en inglés?",
+      "say": "How do you say patata in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/potato}</span>",
+      "options": [
+        {
+          "label": "Cookie"
+        },
+        {
+          "label": "Corn"
+        },
+        {
+          "label": "Potato",
+          "correct": true
+        },
+        {
+          "label": "Ice cream"
+        }
+      ],
+      "explanation": "Potato es patata en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"potato\"?",
+      "say": "potato. ¿Qué significa potato?",
+      "options": [
+        {
+          "label": "Patata",
+          "correct": true
+        },
+        {
+          "label": "Tarta"
+        },
+        {
+          "label": "Sandía"
+        },
+        {
+          "label": "Pizza"
+        }
+      ],
+      "explanation": "Potato significa patata.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cerezas\" en inglés?",
+      "say": "How do you say cerezas in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/cherries}</span>",
+      "options": [
+        {
+          "label": "Potato"
+        },
+        {
+          "label": "Cherries",
+          "correct": true
+        },
+        {
+          "label": "Ice cream"
+        },
+        {
+          "label": "Banana"
+        }
+      ],
+      "explanation": "Cherries es cerezas en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"cherries\"?",
+      "say": "cherries. ¿Qué significa cherries?",
+      "options": [
+        {
+          "label": "Tarta"
+        },
+        {
+          "label": "Tomate"
+        },
+        {
+          "label": "Huevo"
+        },
+        {
+          "label": "Cerezas",
+          "correct": true
+        }
+      ],
+      "explanation": "Cherries significa cerezas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pera\" en inglés?",
+      "say": "How do you say pera in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/pear}</span>",
+      "options": [
+        {
+          "label": "Ice cream"
+        },
+        {
+          "label": "Hamburger"
+        },
+        {
+          "label": "Orange"
+        },
+        {
+          "label": "Pear",
+          "correct": true
+        }
+      ],
+      "explanation": "Pear es pera en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"pear\"?",
+      "say": "pear. ¿Qué significa pear?",
+      "options": [
+        {
+          "label": "Maíz"
+        },
+        {
+          "label": "Pera",
+          "correct": true
+        },
+        {
+          "label": "Queso"
+        },
+        {
+          "label": "Agua"
+        }
+      ],
+      "explanation": "Pear significa pera.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"sandía\" en inglés?",
+      "say": "How do you say sandía in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/watermelon}</span>",
+      "options": [
+        {
+          "label": "Watermelon",
+          "correct": true
+        },
+        {
+          "label": "Cheese"
+        },
+        {
+          "label": "Ice cream"
+        },
+        {
+          "label": "Corn"
+        }
+      ],
+      "explanation": "Watermelon es sandía en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"watermelon\"?",
+      "say": "watermelon. ¿Qué significa watermelon?",
+      "options": [
+        {
+          "label": "Helado"
+        },
+        {
+          "label": "Agua"
+        },
+        {
+          "label": "Pera"
+        },
+        {
+          "label": "Sandía",
+          "correct": true
+        }
+      ],
+      "explanation": "Watermelon significa sandía.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"fresa\" en inglés?",
+      "say": "How do you say fresa in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/strawberry}</span>",
+      "options": [
+        {
+          "label": "Potato"
+        },
+        {
+          "label": "Hamburger"
+        },
+        {
+          "label": "Lemon"
+        },
+        {
+          "label": "Strawberry",
+          "correct": true
+        }
+      ],
+      "explanation": "Strawberry es fresa en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"strawberry\"?",
+      "say": "strawberry. ¿Qué significa strawberry?",
+      "options": [
+        {
+          "label": "Cerezas"
+        },
+        {
+          "label": "Plátano"
+        },
+        {
+          "label": "Fresa",
+          "correct": true
+        },
+        {
+          "label": "Helado"
+        }
+      ],
+      "explanation": "Strawberry significa fresa.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"limón\" en inglés?",
+      "say": "How do you say limón in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/lemon}</span>",
+      "options": [
+        {
+          "label": "Lemon",
+          "correct": true
+        },
+        {
+          "label": "Cake"
+        },
+        {
+          "label": "Potato"
+        },
+        {
+          "label": "Orange"
+        }
+      ],
+      "explanation": "Lemon es limón en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"lemon\"?",
+      "say": "lemon. ¿Qué significa lemon?",
+      "options": [
+        {
+          "label": "Fresa"
+        },
+        {
+          "label": "Limón",
+          "correct": true
+        },
+        {
+          "label": "Zumo"
+        },
+        {
+          "label": "Huevo"
+        }
+      ],
+      "explanation": "Lemon significa limón.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"galleta\" en inglés?",
+      "say": "How do you say galleta in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/cookie}</span>",
+      "options": [
+        {
+          "label": "Carrot"
+        },
+        {
+          "label": "Corn"
+        },
+        {
+          "label": "Watermelon"
+        },
+        {
+          "label": "Cookie",
+          "correct": true
+        }
+      ],
+      "explanation": "Cookie es galleta en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"cookie\"?",
+      "say": "cookie. ¿Qué significa cookie?",
+      "options": [
+        {
+          "label": "Fresa"
+        },
+        {
+          "label": "Galleta",
+          "correct": true
+        },
+        {
+          "label": "Manzana"
+        },
+        {
+          "label": "Pan"
+        }
+      ],
+      "explanation": "Cookie significa galleta.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"arroz\" en inglés?",
+      "say": "How do you say arroz in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/rice}</span>",
+      "options": [
+        {
+          "label": "Cheese"
+        },
+        {
+          "label": "Rice",
+          "correct": true
+        },
+        {
+          "label": "Grapes"
+        },
+        {
+          "label": "Potato"
+        }
+      ],
+      "explanation": "Rice es arroz en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"rice\"?",
+      "say": "rice. ¿Qué significa rice?",
+      "options": [
+        {
+          "label": "Huevo"
+        },
+        {
+          "label": "Galleta"
+        },
+        {
+          "label": "Arroz",
+          "correct": true
+        },
+        {
+          "label": "Agua"
+        }
+      ],
+      "explanation": "Rice significa arroz.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"maíz\" en inglés?",
+      "say": "How do you say maíz in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/corn}</span>",
+      "options": [
+        {
+          "label": "Cookie"
+        },
+        {
+          "label": "Potato"
+        },
+        {
+          "label": "Grapes"
+        },
+        {
+          "label": "Corn",
+          "correct": true
+        }
+      ],
+      "explanation": "Corn es maíz en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"corn\"?",
+      "say": "corn. ¿Qué significa corn?",
+      "options": [
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Zanahoria"
+        },
+        {
+          "label": "Maíz",
+          "correct": true
+        },
+        {
+          "label": "Huevo"
+        }
+      ],
+      "explanation": "Corn significa maíz.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"zumo\" en inglés?",
+      "say": "How do you say zumo in English?",
+      "visual": "<span class=\"big-emoji\">{img:food/juice_box}</span>",
+      "options": [
+        {
+          "label": "Juice",
+          "correct": true
+        },
+        {
+          "label": "Pizza"
+        },
+        {
+          "label": "Strawberry"
+        },
+        {
+          "label": "Carrot"
+        }
+      ],
+      "explanation": "Juice es zumo en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"juice\"?",
+      "say": "juice. ¿Qué significa juice?",
+      "options": [
+        {
+          "label": "Pan"
+        },
+        {
+          "label": "Zumo",
+          "correct": true
+        },
+        {
+          "label": "Agua"
+        },
+        {
+          "label": "Fresa"
+        }
+      ],
+      "explanation": "Juice significa zumo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"agua\" en inglés?",
+      "say": "How do you say agua in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/water}</span>",
+      "options": [
+        {
+          "label": "Juice"
+        },
+        {
+          "label": "Water",
+          "correct": true
+        },
+        {
+          "label": "Milk"
+        },
+        {
+          "label": "Rice"
+        }
+      ],
+      "explanation": "Water es agua en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"perro\" en inglés?",
+      "say": "How do you say perro in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/perro}</span>",
+      "options": [
+        {
+          "label": "Butterfly"
+        },
+        {
+          "label": "Fish"
+        },
+        {
+          "label": "Dog",
+          "correct": true
+        },
+        {
+          "label": "Dolphin"
+        }
+      ],
+      "explanation": "Dog es perro en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"gato\" en inglés?",
+      "say": "How do you say gato in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/gato}</span>",
+      "options": [
+        {
+          "label": "Snake"
+        },
+        {
+          "label": "Octopus"
+        },
+        {
+          "label": "Cat",
+          "correct": true
+        },
+        {
+          "label": "Spider"
+        }
+      ],
+      "explanation": "Cat es gato en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"vaca\" en inglés?",
+      "say": "How do you say vaca in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/vaca}</span>",
+      "options": [
+        {
+          "label": "Horse"
+        },
+        {
+          "label": "Fish"
+        },
+        {
+          "label": "Cow",
+          "correct": true
+        },
+        {
+          "label": "Octopus"
+        }
+      ],
+      "explanation": "Cow es vaca en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"oveja\" en inglés?",
+      "say": "How do you say oveja in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oveja}</span>",
+      "options": [
+        {
+          "label": "Snake"
+        },
+        {
+          "label": "Sheep",
+          "correct": true
+        },
+        {
+          "label": "Turtle"
+        },
+        {
+          "label": "Pig"
+        }
+      ],
+      "explanation": "Sheep es oveja en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"caballo\" en inglés?",
+      "say": "How do you say caballo in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/caballo}</span>",
+      "options": [
+        {
+          "label": "Lion"
+        },
+        {
+          "label": "Giraffe"
+        },
+        {
+          "label": "Rabbit"
+        },
+        {
+          "label": "Horse",
+          "correct": true
+        }
+      ],
+      "explanation": "Horse es caballo en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cerdo\" en inglés?",
+      "say": "How do you say cerdo in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/cerdo}</span>",
+      "options": [
+        {
+          "label": "Squirrel"
+        },
+        {
+          "label": "Parrot"
+        },
+        {
+          "label": "Pig",
+          "correct": true
+        },
+        {
+          "label": "Bird"
+        }
+      ],
+      "explanation": "Pig es cerdo en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pato\" en inglés?",
+      "say": "How do you say pato in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pato}</span>",
+      "options": [
+        {
+          "label": "Horse"
+        },
+        {
+          "label": "Bird"
+        },
+        {
+          "label": "Owl"
+        },
+        {
+          "label": "Duck",
+          "correct": true
+        }
+      ],
+      "explanation": "Duck es pato en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"rana\" en inglés?",
+      "say": "How do you say rana in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/rana}</span>",
+      "options": [
+        {
+          "label": "Frog",
+          "correct": true
+        },
+        {
+          "label": "Fish"
+        },
+        {
+          "label": "Turtle"
+        },
+        {
+          "label": "Pig"
+        }
+      ],
+      "explanation": "Frog es rana en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pájaro\" en inglés?",
+      "say": "How do you say pájaro in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pajaro}</span>",
+      "options": [
+        {
+          "label": "Duck"
+        },
+        {
+          "label": "Bird",
+          "correct": true
+        },
+        {
+          "label": "Lion"
+        },
+        {
+          "label": "Horse"
+        }
+      ],
+      "explanation": "Bird es pájaro en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pez\" en inglés?",
+      "say": "How do you say pez in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pez}</span>",
+      "options": [
+        {
+          "label": "Duck"
+        },
+        {
+          "label": "Fish",
+          "correct": true
+        },
+        {
+          "label": "Bird"
+        },
+        {
+          "label": "Zebra"
+        }
+      ],
+      "explanation": "Fish es pez en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"conejo\" en inglés?",
+      "say": "How do you say conejo in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/conejo}</span>",
+      "options": [
+        {
+          "label": "Whale"
+        },
+        {
+          "label": "Fish"
+        },
+        {
+          "label": "Rabbit",
+          "correct": true
+        },
+        {
+          "label": "Spider"
+        }
+      ],
+      "explanation": "Rabbit es conejo en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ratón\" en inglés?",
+      "say": "How do you say ratón in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/raton}</span>",
+      "options": [
+        {
+          "label": "Monkey"
+        },
+        {
+          "label": "Turtle"
+        },
+        {
+          "label": "Mouse",
+          "correct": true
+        },
+        {
+          "label": "Frog"
+        }
+      ],
+      "explanation": "Mouse es ratón en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"mouse\"?",
+      "say": "mouse. ¿Qué significa mouse?",
+      "options": [
+        {
+          "label": "Zorro"
+        },
+        {
+          "label": "Ratón",
+          "correct": true
+        },
+        {
+          "label": "Mono"
+        },
+        {
+          "label": "Serpiente"
+        }
+      ],
+      "explanation": "Mouse significa ratón.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"mono\" en inglés?",
+      "say": "How do you say mono in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/mono}</span>",
+      "options": [
+        {
+          "label": "Frog"
+        },
+        {
+          "label": "Whale"
+        },
+        {
+          "label": "Zebra"
+        },
+        {
+          "label": "Monkey",
+          "correct": true
+        }
+      ],
+      "explanation": "Monkey es mono en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"monkey\"?",
+      "say": "monkey. ¿Qué significa monkey?",
+      "options": [
+        {
+          "label": "Tiburón"
+        },
+        {
+          "label": "Ratón"
+        },
+        {
+          "label": "Mono",
+          "correct": true
+        },
+        {
+          "label": "Perro"
+        }
+      ],
+      "explanation": "Monkey significa mono.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"elefante\" en inglés?",
+      "say": "How do you say elefante in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/elefante}</span>",
+      "options": [
+        {
+          "label": "Shark"
+        },
+        {
+          "label": "Dolphin"
+        },
+        {
+          "label": "Lion"
+        },
+        {
+          "label": "Elephant",
+          "correct": true
+        }
+      ],
+      "explanation": "Elephant es elefante en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"león\" en inglés?",
+      "say": "How do you say león in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/leon}</span>",
+      "options": [
+        {
+          "label": "Elephant"
+        },
+        {
+          "label": "Bear"
+        },
+        {
+          "label": "Snake"
+        },
+        {
+          "label": "Lion",
+          "correct": true
+        }
+      ],
+      "explanation": "Lion es león en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tigre\" en inglés?",
+      "say": "How do you say tigre in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tigre}</span>",
+      "options": [
+        {
+          "label": "Crab"
+        },
+        {
+          "label": "Wolf"
+        },
+        {
+          "label": "Butterfly"
+        },
+        {
+          "label": "Tiger",
+          "correct": true
+        }
+      ],
+      "explanation": "Tiger es tigre en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"tiger\"?",
+      "say": "tiger. ¿Qué significa tiger?",
+      "options": [
+        {
+          "label": "Pájaro"
+        },
+        {
+          "label": "Tigre",
+          "correct": true
+        },
+        {
+          "label": "Elefante"
+        },
+        {
+          "label": "Pez"
+        }
+      ],
+      "explanation": "Tiger significa tigre.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"oso\" en inglés?",
+      "say": "How do you say oso in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oso}</span>",
+      "options": [
+        {
+          "label": "Whale"
+        },
+        {
+          "label": "Wolf"
+        },
+        {
+          "label": "Bear",
+          "correct": true
+        },
+        {
+          "label": "Horse"
+        }
+      ],
+      "explanation": "Bear es oso en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"bear\"?",
+      "say": "bear. ¿Qué significa bear?",
+      "options": [
+        {
+          "label": "Abeja"
+        },
+        {
+          "label": "Oso",
+          "correct": true
+        },
+        {
+          "label": "Elefante"
+        },
+        {
+          "label": "Tiburón"
+        }
+      ],
+      "explanation": "Bear significa oso.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"serpiente\" en inglés?",
+      "say": "How do you say serpiente in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/serpiente}</span>",
+      "options": [
+        {
+          "label": "Bear"
+        },
+        {
+          "label": "Snake",
+          "correct": true
+        },
+        {
+          "label": "Elephant"
+        },
+        {
+          "label": "Bird"
+        }
+      ],
+      "explanation": "Snake es serpiente en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"snake\"?",
+      "say": "snake. ¿Qué significa snake?",
+      "options": [
+        {
+          "label": "Oveja"
+        },
+        {
+          "label": "Serpiente",
+          "correct": true
+        },
+        {
+          "label": "Ratón"
+        },
+        {
+          "label": "Caballo"
+        }
+      ],
+      "explanation": "Snake significa serpiente.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tortuga\" en inglés?",
+      "say": "How do you say tortuga in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tortuga}</span>",
+      "options": [
+        {
+          "label": "Turtle",
+          "correct": true
+        },
+        {
+          "label": "Spider"
+        },
+        {
+          "label": "Octopus"
+        },
+        {
+          "label": "Crab"
+        }
+      ],
+      "explanation": "Turtle es tortuga en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"turtle\"?",
+      "say": "turtle. ¿Qué significa turtle?",
+      "options": [
+        {
+          "label": "Serpiente"
+        },
+        {
+          "label": "Tortuga",
+          "correct": true
+        },
+        {
+          "label": "Pato"
+        },
+        {
+          "label": "Camello"
+        }
+      ],
+      "explanation": "Turtle significa tortuga.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"araña\" en inglés?",
+      "say": "How do you say araña in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/arana}</span>",
+      "options": [
+        {
+          "label": "Mouse"
+        },
+        {
+          "label": "Wolf"
+        },
+        {
+          "label": "Spider",
+          "correct": true
+        },
+        {
+          "label": "Zebra"
+        }
+      ],
+      "explanation": "Spider es araña en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"spider\"?",
+      "say": "spider. ¿Qué significa spider?",
+      "options": [
+        {
+          "label": "Araña",
+          "correct": true
+        },
+        {
+          "label": "Vaca"
+        },
+        {
+          "label": "Conejo"
+        },
+        {
+          "label": "Abeja"
+        }
+      ],
+      "explanation": "Spider significa araña.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"abeja\" en inglés?",
+      "say": "How do you say abeja in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/abeja}</span>",
+      "options": [
+        {
+          "label": "Bee",
+          "correct": true
+        },
+        {
+          "label": "Camel"
+        },
+        {
+          "label": "Fish"
+        },
+        {
+          "label": "Owl"
+        }
+      ],
+      "explanation": "Bee es abeja en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"bee\"?",
+      "say": "bee. ¿Qué significa bee?",
+      "options": [
+        {
+          "label": "Lobo"
+        },
+        {
+          "label": "Araña"
+        },
+        {
+          "label": "Abeja",
+          "correct": true
+        },
+        {
+          "label": "Tiburón"
+        }
+      ],
+      "explanation": "Bee significa abeja.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"jirafa\" en inglés?",
+      "say": "How do you say jirafa in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/jirafa}</span>",
+      "options": [
+        {
+          "label": "Giraffe",
+          "correct": true
+        },
+        {
+          "label": "Shark"
+        },
+        {
+          "label": "Zebra"
+        },
+        {
+          "label": "Mouse"
+        }
+      ],
+      "explanation": "Giraffe es jirafa en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"giraffe\"?",
+      "say": "giraffe. ¿Qué significa giraffe?",
+      "options": [
+        {
+          "label": "Búho"
+        },
+        {
+          "label": "Jirafa",
+          "correct": true
+        },
+        {
+          "label": "Oso"
+        },
+        {
+          "label": "Delfín"
+        }
+      ],
+      "explanation": "Giraffe significa jirafa.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pingüino\" en inglés?",
+      "say": "How do you say pingüino in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pinguino}</span>",
+      "options": [
+        {
+          "label": "Monkey"
+        },
+        {
+          "label": "Tiger"
+        },
+        {
+          "label": "Camel"
+        },
+        {
+          "label": "Penguin",
+          "correct": true
+        }
+      ],
+      "explanation": "Penguin es pingüino en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"penguin\"?",
+      "say": "penguin. ¿Qué significa penguin?",
+      "options": [
+        {
+          "label": "Araña"
+        },
+        {
+          "label": "Elefante"
+        },
+        {
+          "label": "Pingüino",
+          "correct": true
+        },
+        {
+          "label": "Perro"
+        }
+      ],
+      "explanation": "Penguin significa pingüino.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ballena\" en inglés?",
+      "say": "How do you say ballena in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/ballena}</span>",
+      "options": [
+        {
+          "label": "Fox"
+        },
+        {
+          "label": "Snake"
+        },
+        {
+          "label": "Elephant"
+        },
+        {
+          "label": "Whale",
+          "correct": true
+        }
+      ],
+      "explanation": "Whale es ballena en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"whale\"?",
+      "say": "whale. ¿Qué significa whale?",
+      "options": [
+        {
+          "label": "Ardilla"
+        },
+        {
+          "label": "Pájaro"
+        },
+        {
+          "label": "Ballena",
+          "correct": true
+        },
+        {
+          "label": "Pato"
+        }
+      ],
+      "explanation": "Whale significa ballena.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"delfín\" en inglés?",
+      "say": "How do you say delfín in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/delfin}</span>",
+      "options": [
+        {
+          "label": "Elephant"
+        },
+        {
+          "label": "Dolphin",
+          "correct": true
+        },
+        {
+          "label": "Penguin"
+        },
+        {
+          "label": "Cow"
+        }
+      ],
+      "explanation": "Dolphin es delfín en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"dolphin\"?",
+      "say": "dolphin. ¿Qué significa dolphin?",
+      "options": [
+        {
+          "label": "Ardilla"
+        },
+        {
+          "label": "León"
+        },
+        {
+          "label": "Jirafa"
+        },
+        {
+          "label": "Delfín",
+          "correct": true
+        }
+      ],
+      "explanation": "Dolphin significa delfín.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tiburón\" en inglés?",
+      "say": "How do you say tiburón in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tiburon}</span>",
+      "options": [
+        {
+          "label": "Shark",
+          "correct": true
+        },
+        {
+          "label": "Lion"
+        },
+        {
+          "label": "Bird"
+        },
+        {
+          "label": "Camel"
+        }
+      ],
+      "explanation": "Shark es tiburón en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"shark\"?",
+      "say": "shark. ¿Qué significa shark?",
+      "options": [
+        {
+          "label": "Búho"
+        },
+        {
+          "label": "Oveja"
+        },
+        {
+          "label": "Tiburón",
+          "correct": true
+        },
+        {
+          "label": "Gato"
+        }
+      ],
+      "explanation": "Shark significa tiburón.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pulpo\" en inglés?",
+      "say": "How do you say pulpo in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pulpo}</span>",
+      "options": [
+        {
+          "label": "Snake"
+        },
+        {
+          "label": "Octopus",
+          "correct": true
+        },
+        {
+          "label": "Dog"
+        },
+        {
+          "label": "Whale"
+        }
+      ],
+      "explanation": "Octopus es pulpo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"octopus\"?",
+      "say": "octopus. ¿Qué significa octopus?",
+      "options": [
+        {
+          "label": "Pulpo",
+          "correct": true
+        },
+        {
+          "label": "Búho"
+        },
+        {
+          "label": "Abeja"
+        },
+        {
+          "label": "Rana"
+        }
+      ],
+      "explanation": "Octopus significa pulpo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cangrejo\" en inglés?",
+      "say": "How do you say cangrejo in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/cangrejo}</span>",
+      "options": [
+        {
+          "label": "Penguin"
+        },
+        {
+          "label": "Butterfly"
+        },
+        {
+          "label": "Crab",
+          "correct": true
+        },
+        {
+          "label": "Octopus"
+        }
+      ],
+      "explanation": "Crab es cangrejo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"crab\"?",
+      "say": "crab. ¿Qué significa crab?",
+      "options": [
+        {
+          "label": "Búho"
+        },
+        {
+          "label": "Pingüino"
+        },
+        {
+          "label": "Tortuga"
+        },
+        {
+          "label": "Cangrejo",
+          "correct": true
+        }
+      ],
+      "explanation": "Crab significa cangrejo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"búho\" en inglés?",
+      "say": "How do you say búho in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/buho}</span>",
+      "options": [
+        {
+          "label": "Turtle"
+        },
+        {
+          "label": "Zebra"
+        },
+        {
+          "label": "Cat"
+        },
+        {
+          "label": "Owl",
+          "correct": true
+        }
+      ],
+      "explanation": "Owl es búho en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"owl\"?",
+      "say": "owl. ¿Qué significa owl?",
+      "options": [
+        {
+          "label": "Cebra"
+        },
+        {
+          "label": "León"
+        },
+        {
+          "label": "Búho",
+          "correct": true
+        },
+        {
+          "label": "Oveja"
+        }
+      ],
+      "explanation": "Owl significa búho.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"loro\" en inglés?",
+      "say": "How do you say loro in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/loro}</span>",
+      "options": [
+        {
+          "label": "Fish"
+        },
+        {
+          "label": "Parrot",
+          "correct": true
+        },
+        {
+          "label": "Duck"
+        },
+        {
+          "label": "Elephant"
+        }
+      ],
+      "explanation": "Parrot es loro en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"parrot\"?",
+      "say": "parrot. ¿Qué significa parrot?",
+      "options": [
+        {
+          "label": "Loro",
+          "correct": true
+        },
+        {
+          "label": "Búho"
+        },
+        {
+          "label": "Elefante"
+        },
+        {
+          "label": "Tiburón"
+        }
+      ],
+      "explanation": "Parrot significa loro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"zorro\" en inglés?",
+      "say": "How do you say zorro in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/zorro}</span>",
+      "options": [
+        {
+          "label": "Frog"
+        },
+        {
+          "label": "Dog"
+        },
+        {
+          "label": "Fox",
+          "correct": true
+        },
+        {
+          "label": "Monkey"
+        }
+      ],
+      "explanation": "Fox es zorro en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"fox\"?",
+      "say": "fox. ¿Qué significa fox?",
+      "options": [
+        {
+          "label": "Zorro",
+          "correct": true
+        },
+        {
+          "label": "Pingüino"
+        },
+        {
+          "label": "Caballo"
+        },
+        {
+          "label": "Ardilla"
+        }
+      ],
+      "explanation": "Fox significa zorro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"lobo\" en inglés?",
+      "say": "How do you say lobo in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/lobo}</span>",
+      "options": [
+        {
+          "label": "Whale"
+        },
+        {
+          "label": "Fox"
+        },
+        {
+          "label": "Wolf",
+          "correct": true
+        },
+        {
+          "label": "Turtle"
+        }
+      ],
+      "explanation": "Wolf es lobo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"wolf\"?",
+      "say": "wolf. ¿Qué significa wolf?",
+      "options": [
+        {
+          "label": "Lobo",
+          "correct": true
+        },
+        {
+          "label": "Ardilla"
+        },
+        {
+          "label": "Pato"
+        },
+        {
+          "label": "Elefante"
+        }
+      ],
+      "explanation": "Wolf significa lobo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ardilla\" en inglés?",
+      "say": "How do you say ardilla in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/ardilla}</span>",
+      "options": [
+        {
+          "label": "Squirrel",
+          "correct": true
+        },
+        {
+          "label": "Mouse"
+        },
+        {
+          "label": "Lion"
+        },
+        {
+          "label": "Turtle"
+        }
+      ],
+      "explanation": "Squirrel es ardilla en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"squirrel\"?",
+      "say": "squirrel. ¿Qué significa squirrel?",
+      "options": [
+        {
+          "label": "Búho"
+        },
+        {
+          "label": "Ardilla",
+          "correct": true
+        },
+        {
+          "label": "Cangrejo"
+        },
+        {
+          "label": "Pájaro"
+        }
+      ],
+      "explanation": "Squirrel significa ardilla.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"camello\" en inglés?",
+      "say": "How do you say camello in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/camello}</span>",
+      "options": [
+        {
+          "label": "Octopus"
+        },
+        {
+          "label": "Cat"
+        },
+        {
+          "label": "Camel",
+          "correct": true
+        },
+        {
+          "label": "Owl"
+        }
+      ],
+      "explanation": "Camel es camello en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"camel\"?",
+      "say": "camel. ¿Qué significa camel?",
+      "options": [
+        {
+          "label": "Camello",
+          "correct": true
+        },
+        {
+          "label": "Pato"
+        },
+        {
+          "label": "Ardilla"
+        },
+        {
+          "label": "Vaca"
+        }
+      ],
+      "explanation": "Camel significa camello.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cebra\" en inglés?",
+      "say": "How do you say cebra in English?",
+      "visual": "<span class=\"big-emoji\">{img:animals/cebra}</span>",
+      "options": [
+        {
+          "label": "Turtle"
+        },
+        {
+          "label": "Zebra",
+          "correct": true
+        },
+        {
+          "label": "Camel"
+        },
+        {
+          "label": "Dog"
+        }
+      ],
+      "explanation": "Zebra es cebra en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"zebra\"?",
+      "say": "zebra. ¿Qué significa zebra?",
+      "options": [
+        {
+          "label": "Rana"
+        },
+        {
+          "label": "Cangrejo"
+        },
+        {
+          "label": "Pulpo"
+        },
+        {
+          "label": "Cebra",
+          "correct": true
+        }
+      ],
+      "explanation": "Zebra significa cebra.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"mariposa\" en inglés?",
+      "say": "How do you say mariposa in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/butterfly}</span>",
+      "options": [
+        {
+          "label": "Spider"
+        },
+        {
+          "label": "Butterfly",
+          "correct": true
+        },
+        {
+          "label": "Cat"
+        },
+        {
+          "label": "Snake"
+        }
+      ],
+      "explanation": "Butterfly es mariposa en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"butterfly\"?",
+      "say": "butterfly. ¿Qué significa butterfly?",
+      "options": [
+        {
+          "label": "Tigre"
+        },
+        {
+          "label": "Conejo"
+        },
+        {
+          "label": "Pato"
+        },
+        {
+          "label": "Mariposa",
+          "correct": true
+        }
+      ],
+      "explanation": "Butterfly significa mariposa.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ojo\" en inglés?",
+      "say": "How do you say ojo in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span>",
+      "options": [
+        {
+          "label": "Eye",
+          "correct": true
+        },
+        {
+          "label": "Heart"
+        },
+        {
+          "label": "Head"
+        },
+        {
+          "label": "Arm"
+        }
+      ],
+      "explanation": "Eye es ojo en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"nariz\" en inglés?",
+      "say": "How do you say nariz in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/nose}</span>",
+      "options": [
+        {
+          "label": "Hair"
+        },
+        {
+          "label": "Leg"
+        },
+        {
+          "label": "Tooth"
+        },
+        {
+          "label": "Nose",
+          "correct": true
+        }
+      ],
+      "explanation": "Nose es nariz en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"boca\" en inglés?",
+      "say": "How do you say boca in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/mouth}</span>",
+      "options": [
+        {
+          "label": "Brain"
+        },
+        {
+          "label": "Mouth",
+          "correct": true
+        },
+        {
+          "label": "Tooth"
+        },
+        {
+          "label": "Heart"
+        }
+      ],
+      "explanation": "Mouth es boca en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"oreja\" en inglés?",
+      "say": "How do you say oreja in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/ear}</span>",
+      "options": [
+        {
+          "label": "Shoulder"
+        },
+        {
+          "label": "Ear",
+          "correct": true
+        },
+        {
+          "label": "Brain"
+        },
+        {
+          "label": "Hair"
+        }
+      ],
+      "explanation": "Ear es oreja en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"mano\" en inglés?",
+      "say": "How do you say mano in English?",
+      "visual": "<span class=\"big-emoji\">{img:people/hand}</span>",
+      "options": [
+        {
+          "label": "Hand",
+          "correct": true
+        },
+        {
+          "label": "Tooth"
+        },
+        {
+          "label": "Heart"
+        },
+        {
+          "label": "Foot"
+        }
+      ],
+      "explanation": "Hand es mano en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pie\" en inglés?",
+      "say": "How do you say pie in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/foot}</span>",
+      "options": [
+        {
+          "label": "Arm"
+        },
+        {
+          "label": "Leg"
+        },
+        {
+          "label": "Foot",
+          "correct": true
+        },
+        {
+          "label": "Mouth"
+        }
+      ],
+      "explanation": "Foot es pie en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"foot\"?",
+      "say": "foot. ¿Qué significa foot?",
+      "options": [
+        {
+          "label": "Oreja"
+        },
+        {
+          "label": "Pie",
+          "correct": true
+        },
+        {
+          "label": "Cerebro"
+        },
+        {
+          "label": "Corazón"
+        }
+      ],
+      "explanation": "Foot significa pie.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pierna\" en inglés?",
+      "say": "How do you say pierna in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/leg}</span>",
+      "options": [
+        {
+          "label": "Leg",
+          "correct": true
+        },
+        {
+          "label": "Mouth"
+        },
+        {
+          "label": "Eye"
+        },
+        {
+          "label": "Head"
+        }
+      ],
+      "explanation": "Leg es pierna en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"leg\"?",
+      "say": "leg. ¿Qué significa leg?",
+      "options": [
+        {
+          "label": "Dedo"
+        },
+        {
+          "label": "Cerebro"
+        },
+        {
+          "label": "Pierna",
+          "correct": true
+        },
+        {
+          "label": "Cabeza"
+        }
+      ],
+      "explanation": "Leg significa pierna.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"diente\" en inglés?",
+      "say": "How do you say diente in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/tooth}</span>",
+      "options": [
+        {
+          "label": "Knee"
+        },
+        {
+          "label": "Tooth",
+          "correct": true
+        },
+        {
+          "label": "Arm"
+        },
+        {
+          "label": "Eye"
+        }
+      ],
+      "explanation": "Tooth es diente en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"tooth\"?",
+      "say": "tooth. ¿Qué significa tooth?",
+      "options": [
+        {
+          "label": "Cabeza"
+        },
+        {
+          "label": "Boca"
+        },
+        {
+          "label": "Diente",
+          "correct": true
+        },
+        {
+          "label": "Hombro"
+        }
+      ],
+      "explanation": "Tooth significa diente.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"corazón\" en inglés?",
+      "say": "How do you say corazón in English?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/heart}</span>",
+      "options": [
+        {
+          "label": "Nose"
+        },
+        {
+          "label": "Finger"
+        },
+        {
+          "label": "Heart",
+          "correct": true
+        },
+        {
+          "label": "Knee"
+        }
+      ],
+      "explanation": "Heart es corazón en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"heart\"?",
+      "say": "heart. ¿Qué significa heart?",
+      "options": [
+        {
+          "label": "Corazón",
+          "correct": true
+        },
+        {
+          "label": "Cerebro"
+        },
+        {
+          "label": "Nariz"
+        },
+        {
+          "label": "Pierna"
+        }
+      ],
+      "explanation": "Heart significa corazón.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cerebro\" en inglés?",
+      "say": "How do you say cerebro in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/brain}</span>",
+      "options": [
+        {
+          "label": "Heart"
+        },
+        {
+          "label": "Finger"
+        },
+        {
+          "label": "Brain",
+          "correct": true
+        },
+        {
+          "label": "Head"
+        }
+      ],
+      "explanation": "Brain es cerebro en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"brain\"?",
+      "say": "brain. ¿Qué significa brain?",
+      "options": [
+        {
+          "label": "Oreja"
+        },
+        {
+          "label": "Pierna"
+        },
+        {
+          "label": "Corazón"
+        },
+        {
+          "label": "Cerebro",
+          "correct": true
+        }
+      ],
+      "explanation": "Brain significa cerebro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"brazo\" en inglés?",
+      "say": "How do you say brazo in English?",
+      "visual": "<span class=\"big-emoji\">{img:body/arm}</span>",
+      "options": [
+        {
+          "label": "Eye"
+        },
+        {
+          "label": "Finger"
+        },
+        {
+          "label": "Nose"
+        },
+        {
+          "label": "Arm",
+          "correct": true
+        }
+      ],
+      "explanation": "Arm es brazo en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"arm\"?",
+      "say": "arm. ¿Qué significa arm?",
+      "options": [
+        {
+          "label": "Brazo",
+          "correct": true
+        },
+        {
+          "label": "Pelo"
+        },
+        {
+          "label": "Diente"
+        },
+        {
+          "label": "Nariz"
+        }
+      ],
+      "explanation": "Arm significa brazo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cabeza\" en inglés?",
+      "say": "How do you say cabeza in English?",
+      "options": [
+        {
+          "label": "Arm"
+        },
+        {
+          "label": "Ear"
+        },
+        {
+          "label": "Head",
+          "correct": true
+        },
+        {
+          "label": "Hair"
+        }
+      ],
+      "explanation": "Head es cabeza en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"head\"?",
+      "say": "head. ¿Qué significa head?",
+      "options": [
+        {
+          "label": "Dedo"
+        },
+        {
+          "label": "Diente"
+        },
+        {
+          "label": "Cabeza",
+          "correct": true
+        },
+        {
+          "label": "Oreja"
+        }
+      ],
+      "explanation": "Head significa cabeza.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pelo\" en inglés?",
+      "say": "How do you say pelo in English?",
+      "options": [
+        {
+          "label": "Shoulder"
+        },
+        {
+          "label": "Head"
+        },
+        {
+          "label": "Hair",
+          "correct": true
+        },
+        {
+          "label": "Brain"
+        }
+      ],
+      "explanation": "Hair es pelo en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"hair\"?",
+      "say": "hair. ¿Qué significa hair?",
+      "options": [
+        {
+          "label": "Diente"
+        },
+        {
+          "label": "Brazo"
+        },
+        {
+          "label": "Pelo",
+          "correct": true
+        },
+        {
+          "label": "Oreja"
+        }
+      ],
+      "explanation": "Hair significa pelo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"dedo\" en inglés?",
+      "say": "How do you say dedo in English?",
+      "options": [
+        {
+          "label": "Finger",
+          "correct": true
+        },
+        {
+          "label": "Hair"
+        },
+        {
+          "label": "Shoulder"
+        },
+        {
+          "label": "Ear"
+        }
+      ],
+      "explanation": "Finger es dedo en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"finger\"?",
+      "say": "finger. ¿Qué significa finger?",
+      "options": [
+        {
+          "label": "Boca"
+        },
+        {
+          "label": "Ojo"
+        },
+        {
+          "label": "Dedo",
+          "correct": true
+        },
+        {
+          "label": "Nariz"
+        }
+      ],
+      "explanation": "Finger significa dedo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"rodilla\" en inglés?",
+      "say": "How do you say rodilla in English?",
+      "options": [
+        {
+          "label": "Knee",
+          "correct": true
+        },
+        {
+          "label": "Hair"
+        },
+        {
+          "label": "Leg"
+        },
+        {
+          "label": "Mouth"
+        }
+      ],
+      "explanation": "Knee es rodilla en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"knee\"?",
+      "say": "knee. ¿Qué significa knee?",
+      "options": [
+        {
+          "label": "Brazo"
+        },
+        {
+          "label": "Boca"
+        },
+        {
+          "label": "Rodilla",
+          "correct": true
+        },
+        {
+          "label": "Dedo"
+        }
+      ],
+      "explanation": "Knee significa rodilla.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"hombro\" en inglés?",
+      "say": "How do you say hombro in English?",
+      "options": [
+        {
+          "label": "Brain"
+        },
+        {
+          "label": "Shoulder",
+          "correct": true
+        },
+        {
+          "label": "Tooth"
+        },
+        {
+          "label": "Eye"
+        }
+      ],
+      "explanation": "Shoulder es hombro en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"shoulder\"?",
+      "say": "shoulder. ¿Qué significa shoulder?",
+      "options": [
+        {
+          "label": "Boca"
+        },
+        {
+          "label": "Hombro",
+          "correct": true
+        },
+        {
+          "label": "Dedo"
+        },
+        {
+          "label": "Brazo"
+        }
+      ],
+      "explanation": "Shoulder significa hombro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"camiseta\" en inglés?",
+      "say": "How do you say camiseta in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/tshirt}</span>",
+      "options": [
+        {
+          "label": "Scarf"
+        },
+        {
+          "label": "Gloves"
+        },
+        {
+          "label": "Trousers"
+        },
+        {
+          "label": "T-shirt",
+          "correct": true
+        }
+      ],
+      "explanation": "T-shirt es camiseta en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pantalones\" en inglés?",
+      "say": "How do you say pantalones in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/jeans}</span>",
+      "options": [
+        {
+          "label": "Dress"
+        },
+        {
+          "label": "Sunglasses"
+        },
+        {
+          "label": "Cap"
+        },
+        {
+          "label": "Trousers",
+          "correct": true
+        }
+      ],
+      "explanation": "Trousers es pantalones en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"trousers\"?",
+      "say": "trousers. ¿Qué significa trousers?",
+      "options": [
+        {
+          "label": "Pantalones",
+          "correct": true
+        },
+        {
+          "label": "Abrigo"
+        },
+        {
+          "label": "Gorra"
+        },
+        {
+          "label": "Camiseta"
+        }
+      ],
+      "explanation": "Trousers significa pantalones.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"vestido\" en inglés?",
+      "say": "How do you say vestido in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/dress}</span>",
+      "options": [
+        {
+          "label": "Dress",
+          "correct": true
+        },
+        {
+          "label": "Cap"
+        },
+        {
+          "label": "Coat"
+        },
+        {
+          "label": "T-shirt"
+        }
+      ],
+      "explanation": "Dress es vestido en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"dress\"?",
+      "say": "dress. ¿Qué significa dress?",
+      "options": [
+        {
+          "label": "Gorra"
+        },
+        {
+          "label": "Zapato"
+        },
+        {
+          "label": "Gafas de sol"
+        },
+        {
+          "label": "Vestido",
+          "correct": true
+        }
+      ],
+      "explanation": "Dress significa vestido.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"gorra\" en inglés?",
+      "say": "How do you say gorra in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/cap}</span>",
+      "options": [
+        {
+          "label": "Gloves"
+        },
+        {
+          "label": "Cap",
+          "correct": true
+        },
+        {
+          "label": "Coat"
+        },
+        {
+          "label": "Scarf"
+        }
+      ],
+      "explanation": "Cap es gorra en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"cap\"?",
+      "say": "cap. ¿Qué significa cap?",
+      "options": [
+        {
+          "label": "Vestido"
+        },
+        {
+          "label": "Gafas de sol"
+        },
+        {
+          "label": "Paraguas"
+        },
+        {
+          "label": "Gorra",
+          "correct": true
+        }
+      ],
+      "explanation": "Cap significa gorra.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"calcetines\" en inglés?",
+      "say": "How do you say calcetines in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/socks}</span>",
+      "options": [
+        {
+          "label": "Socks",
+          "correct": true
+        },
+        {
+          "label": "Gloves"
+        },
+        {
+          "label": "Coat"
+        },
+        {
+          "label": "T-shirt"
+        }
+      ],
+      "explanation": "Socks es calcetines en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"socks\"?",
+      "say": "socks. ¿Qué significa socks?",
+      "options": [
+        {
+          "label": "Calcetines",
+          "correct": true
+        },
+        {
+          "label": "Pantalones"
+        },
+        {
+          "label": "Vestido"
+        },
+        {
+          "label": "Camiseta"
+        }
+      ],
+      "explanation": "Socks significa calcetines.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"zapato\" en inglés?",
+      "say": "How do you say zapato in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/shoe}</span>",
+      "options": [
+        {
+          "label": "Shoe",
+          "correct": true
+        },
+        {
+          "label": "Umbrella"
+        },
+        {
+          "label": "Dress"
+        },
+        {
+          "label": "Trousers"
+        }
+      ],
+      "explanation": "Shoe es zapato en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"abrigo\" en inglés?",
+      "say": "How do you say abrigo in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/coat}</span>",
+      "options": [
+        {
+          "label": "Umbrella"
+        },
+        {
+          "label": "Coat",
+          "correct": true
+        },
+        {
+          "label": "Scarf"
+        },
+        {
+          "label": "Sunglasses"
+        }
+      ],
+      "explanation": "Coat es abrigo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"coat\"?",
+      "say": "coat. ¿Qué significa coat?",
+      "options": [
+        {
+          "label": "Vestido"
+        },
+        {
+          "label": "Abrigo",
+          "correct": true
+        },
+        {
+          "label": "Gorra"
+        },
+        {
+          "label": "Calcetines"
+        }
+      ],
+      "explanation": "Coat significa abrigo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"guantes\" en inglés?",
+      "say": "How do you say guantes in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/gloves}</span>",
+      "options": [
+        {
+          "label": "Sunglasses"
+        },
+        {
+          "label": "Cap"
+        },
+        {
+          "label": "T-shirt"
+        },
+        {
+          "label": "Gloves",
+          "correct": true
+        }
+      ],
+      "explanation": "Gloves es guantes en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"gloves\"?",
+      "say": "gloves. ¿Qué significa gloves?",
+      "options": [
+        {
+          "label": "Vestido"
+        },
+        {
+          "label": "Pantalones"
+        },
+        {
+          "label": "Paraguas"
+        },
+        {
+          "label": "Guantes",
+          "correct": true
+        }
+      ],
+      "explanation": "Gloves significa guantes.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"bufanda\" en inglés?",
+      "say": "How do you say bufanda in English?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/scarf}</span>",
+      "options": [
+        {
+          "label": "Scarf",
+          "correct": true
+        },
+        {
+          "label": "Swimsuit"
+        },
+        {
+          "label": "Dress"
+        },
+        {
+          "label": "Gloves"
+        }
+      ],
+      "explanation": "Scarf es bufanda en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"scarf\"?",
+      "say": "scarf. ¿Qué significa scarf?",
+      "options": [
+        {
+          "label": "Calcetines"
+        },
+        {
+          "label": "Paraguas"
+        },
+        {
+          "label": "Abrigo"
+        },
+        {
+          "label": "Bufanda",
+          "correct": true
+        }
+      ],
+      "explanation": "Scarf significa bufanda.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"bañador\" en inglés?",
+      "say": "How do you say bañador in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/swimsuit}</span>",
+      "options": [
+        {
+          "label": "T-shirt"
+        },
+        {
+          "label": "Gloves"
+        },
+        {
+          "label": "Dress"
+        },
+        {
+          "label": "Swimsuit",
+          "correct": true
+        }
+      ],
+      "explanation": "Swimsuit es bañador en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"swimsuit\"?",
+      "say": "swimsuit. ¿Qué significa swimsuit?",
+      "options": [
+        {
+          "label": "Calcetines"
+        },
+        {
+          "label": "Bañador",
+          "correct": true
+        },
+        {
+          "label": "Gorra"
+        },
+        {
+          "label": "Zapato"
+        }
+      ],
+      "explanation": "Swimsuit significa bañador.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"gafas de sol\" en inglés?",
+      "say": "How do you say gafas de sol in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/sunglasses}</span>",
+      "options": [
+        {
+          "label": "Umbrella"
+        },
+        {
+          "label": "Scarf"
+        },
+        {
+          "label": "Shoe"
+        },
+        {
+          "label": "Sunglasses",
+          "correct": true
+        }
+      ],
+      "explanation": "Sunglasses es gafas de sol en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"sunglasses\"?",
+      "say": "sunglasses. ¿Qué significa sunglasses?",
+      "options": [
+        {
+          "label": "Bañador"
+        },
+        {
+          "label": "Gorra"
+        },
+        {
+          "label": "Gafas de sol",
+          "correct": true
+        },
+        {
+          "label": "Paraguas"
+        }
+      ],
+      "explanation": "Sunglasses significa gafas de sol.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"paraguas\" en inglés?",
+      "say": "How do you say paraguas in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/umbrella}</span>",
+      "options": [
+        {
+          "label": "Dress"
+        },
+        {
+          "label": "Umbrella",
+          "correct": true
+        },
+        {
+          "label": "Shoe"
+        },
+        {
+          "label": "Sunglasses"
+        }
+      ],
+      "explanation": "Umbrella es paraguas en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"umbrella\"?",
+      "say": "umbrella. ¿Qué significa umbrella?",
+      "options": [
+        {
+          "label": "Gorra"
+        },
+        {
+          "label": "Calcetines"
+        },
+        {
+          "label": "Paraguas",
+          "correct": true
+        },
+        {
+          "label": "Gafas de sol"
+        }
+      ],
+      "explanation": "Umbrella significa paraguas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"lápiz\" en inglés?",
+      "say": "How do you say lápiz in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/pencil}</span>",
+      "options": [
+        {
+          "label": "Pencil",
+          "correct": true
+        },
+        {
+          "label": "School"
+        },
+        {
+          "label": "Globe"
+        },
+        {
+          "label": "Computer"
+        }
+      ],
+      "explanation": "Pencil es lápiz en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"mochila\" en inglés?",
+      "say": "How do you say mochila in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/backpack}</span>",
+      "options": [
+        {
+          "label": "Backpack",
+          "correct": true
+        },
+        {
+          "label": "Classroom"
+        },
+        {
+          "label": "Book"
+        },
+        {
+          "label": "Ruler"
+        }
+      ],
+      "explanation": "Backpack es mochila en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tijeras\" en inglés?",
+      "say": "How do you say tijeras in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/scissors}</span>",
+      "options": [
+        {
+          "label": "Classroom"
+        },
+        {
+          "label": "Scissors",
+          "correct": true
+        },
+        {
+          "label": "School"
+        },
+        {
+          "label": "Notebook"
+        }
+      ],
+      "explanation": "Scissors es tijeras en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"scissors\"?",
+      "say": "scissors. ¿Qué significa scissors?",
+      "options": [
+        {
+          "label": "Tijeras",
+          "correct": true
+        },
+        {
+          "label": "Pincel"
+        },
+        {
+          "label": "Regla"
+        },
+        {
+          "label": "Globo terráqueo"
+        }
+      ],
+      "explanation": "Scissors significa tijeras.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"libro\" en inglés?",
+      "say": "How do you say libro in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/book}</span>",
+      "options": [
+        {
+          "label": "Scissors"
+        },
+        {
+          "label": "Ruler"
+        },
+        {
+          "label": "Teacher"
+        },
+        {
+          "label": "Book",
+          "correct": true
+        }
+      ],
+      "explanation": "Book es libro en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"regla\" en inglés?",
+      "say": "How do you say regla in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/ruler}</span>",
+      "options": [
+        {
+          "label": "Ruler",
+          "correct": true
+        },
+        {
+          "label": "Book"
+        },
+        {
+          "label": "Paintbrush"
+        },
+        {
+          "label": "Bell"
+        }
+      ],
+      "explanation": "Ruler es regla en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"ruler\"?",
+      "say": "ruler. ¿Qué significa ruler?",
+      "options": [
+        {
+          "label": "Ordenador"
+        },
+        {
+          "label": "Profesor"
+        },
+        {
+          "label": "Regla",
+          "correct": true
+        },
+        {
+          "label": "Lápiz"
+        }
+      ],
+      "explanation": "Ruler significa regla.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"ordenador\" en inglés?",
+      "say": "How do you say ordenador in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/computer}</span>",
+      "options": [
+        {
+          "label": "Classroom"
+        },
+        {
+          "label": "Computer",
+          "correct": true
+        },
+        {
+          "label": "School"
+        },
+        {
+          "label": "Desk"
+        }
+      ],
+      "explanation": "Computer es ordenador en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"computer\"?",
+      "say": "computer. ¿Qué significa computer?",
+      "options": [
+        {
+          "label": "Cuaderno"
+        },
+        {
+          "label": "Timbre"
+        },
+        {
+          "label": "Libro"
+        },
+        {
+          "label": "Ordenador",
+          "correct": true
+        }
+      ],
+      "explanation": "Computer significa ordenador.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"colegio\" en inglés?",
+      "say": "How do you say colegio in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/school}</span>",
+      "options": [
+        {
+          "label": "Bell"
+        },
+        {
+          "label": "Book"
+        },
+        {
+          "label": "Paintbrush"
+        },
+        {
+          "label": "School",
+          "correct": true
+        }
+      ],
+      "explanation": "School es colegio en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pincel\" en inglés?",
+      "say": "How do you say pincel in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/paintbrush}</span>",
+      "options": [
+        {
+          "label": "Book"
+        },
+        {
+          "label": "Ruler"
+        },
+        {
+          "label": "Desk"
+        },
+        {
+          "label": "Paintbrush",
+          "correct": true
+        }
+      ],
+      "explanation": "Paintbrush es pincel en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"paintbrush\"?",
+      "say": "paintbrush. ¿Qué significa paintbrush?",
+      "options": [
+        {
+          "label": "Pincel",
+          "correct": true
+        },
+        {
+          "label": "Globo terráqueo"
+        },
+        {
+          "label": "Cuaderno"
+        },
+        {
+          "label": "Libro"
+        }
+      ],
+      "explanation": "Paintbrush significa pincel.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"cuaderno\" en inglés?",
+      "say": "How do you say cuaderno in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/notebook}</span>",
+      "options": [
+        {
+          "label": "Paintbrush"
+        },
+        {
+          "label": "Globe"
+        },
+        {
+          "label": "Ruler"
+        },
+        {
+          "label": "Notebook",
+          "correct": true
+        }
+      ],
+      "explanation": "Notebook es cuaderno en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"notebook\"?",
+      "say": "notebook. ¿Qué significa notebook?",
+      "options": [
+        {
+          "label": "Globo terráqueo"
+        },
+        {
+          "label": "Profesor"
+        },
+        {
+          "label": "Libro"
+        },
+        {
+          "label": "Cuaderno",
+          "correct": true
+        }
+      ],
+      "explanation": "Notebook significa cuaderno.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"globo terráqueo\" en inglés?",
+      "say": "How do you say globo terráqueo in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/globe}</span>",
+      "options": [
+        {
+          "label": "Desk"
+        },
+        {
+          "label": "Notebook"
+        },
+        {
+          "label": "Globe",
+          "correct": true
+        },
+        {
+          "label": "Bell"
+        }
+      ],
+      "explanation": "Globe es globo terráqueo en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"globe\"?",
+      "say": "globe. ¿Qué significa globe?",
+      "options": [
+        {
+          "label": "Profesor"
+        },
+        {
+          "label": "Libro"
+        },
+        {
+          "label": "Globo terráqueo",
+          "correct": true
+        },
+        {
+          "label": "Aula"
+        }
+      ],
+      "explanation": "Globe significa globo terráqueo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"timbre\" en inglés?",
+      "say": "How do you say timbre in English?",
+      "visual": "<span class=\"big-emoji\">{img:school/bell}</span>",
+      "options": [
+        {
+          "label": "Bell",
+          "correct": true
+        },
+        {
+          "label": "Ruler"
+        },
+        {
+          "label": "Backpack"
+        },
+        {
+          "label": "School"
+        }
+      ],
+      "explanation": "Bell es timbre en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"bell\"?",
+      "say": "bell. ¿Qué significa bell?",
+      "options": [
+        {
+          "label": "Profesor"
+        },
+        {
+          "label": "Colegio"
+        },
+        {
+          "label": "Tijeras"
+        },
+        {
+          "label": "Timbre",
+          "correct": true
+        }
+      ],
+      "explanation": "Bell significa timbre.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"profesor\" en inglés?",
+      "say": "How do you say profesor in English?",
+      "options": [
+        {
+          "label": "Notebook"
+        },
+        {
+          "label": "Backpack"
+        },
+        {
+          "label": "Paintbrush"
+        },
+        {
+          "label": "Teacher",
+          "correct": true
+        }
+      ],
+      "explanation": "Teacher es profesor en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"teacher\"?",
+      "say": "teacher. ¿Qué significa teacher?",
+      "options": [
+        {
+          "label": "Pupitre"
+        },
+        {
+          "label": "Tijeras"
+        },
+        {
+          "label": "Pincel"
+        },
+        {
+          "label": "Profesor",
+          "correct": true
+        }
+      ],
+      "explanation": "Teacher significa profesor.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"aula\" en inglés?",
+      "say": "How do you say aula in English?",
+      "options": [
+        {
+          "label": "Classroom",
+          "correct": true
+        },
+        {
+          "label": "Globe"
+        },
+        {
+          "label": "Bell"
+        },
+        {
+          "label": "Paintbrush"
+        }
+      ],
+      "explanation": "Classroom es aula en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"classroom\"?",
+      "say": "classroom. ¿Qué significa classroom?",
+      "options": [
+        {
+          "label": "Aula",
+          "correct": true
+        },
+        {
+          "label": "Cuaderno"
+        },
+        {
+          "label": "Pincel"
+        },
+        {
+          "label": "Tijeras"
+        }
+      ],
+      "explanation": "Classroom significa aula.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"pupitre\" en inglés?",
+      "say": "How do you say pupitre in English?",
+      "options": [
+        {
+          "label": "Bell"
+        },
+        {
+          "label": "Ruler"
+        },
+        {
+          "label": "Backpack"
+        },
+        {
+          "label": "Desk",
+          "correct": true
+        }
+      ],
+      "explanation": "Desk es pupitre en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"desk\"?",
+      "say": "desk. ¿Qué significa desk?",
+      "options": [
+        {
+          "label": "Aula"
+        },
+        {
+          "label": "Globo terráqueo"
+        },
+        {
+          "label": "Tijeras"
+        },
+        {
+          "label": "Pupitre",
+          "correct": true
+        }
+      ],
+      "explanation": "Desk significa pupitre.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"coche\" en inglés?",
+      "say": "How do you say coche in English?",
+      "visual": "<span class=\"big-emoji\">{img:places/car}</span>",
+      "options": [
+        {
+          "label": "Car",
+          "correct": true
+        },
+        {
+          "label": "Plane"
+        },
+        {
+          "label": "Boat"
+        },
+        {
+          "label": "Bus"
+        }
+      ],
+      "explanation": "Car es coche en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"autobús\" en inglés?",
+      "say": "How do you say autobús in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/bus}</span>",
+      "options": [
+        {
+          "label": "Car"
+        },
+        {
+          "label": "Bus",
+          "correct": true
+        },
+        {
+          "label": "Bike"
+        },
+        {
+          "label": "Train"
+        }
+      ],
+      "explanation": "Bus es autobús en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"bicicleta\" en inglés?",
+      "say": "How do you say bicicleta in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/bicycle}</span>",
+      "options": [
+        {
+          "label": "Plane"
+        },
+        {
+          "label": "Car"
+        },
+        {
+          "label": "Bike",
+          "correct": true
+        },
+        {
+          "label": "Bus"
+        }
+      ],
+      "explanation": "Bike es bicicleta en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"avión\" en inglés?",
+      "say": "How do you say avión in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/plane}</span>",
+      "options": [
+        {
+          "label": "Tractor"
+        },
+        {
+          "label": "Car"
+        },
+        {
+          "label": "Helicopter"
+        },
+        {
+          "label": "Plane",
+          "correct": true
+        }
+      ],
+      "explanation": "Plane es avión en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tren\" en inglés?",
+      "say": "How do you say tren in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/train}</span>",
+      "options": [
+        {
+          "label": "Taxi"
+        },
+        {
+          "label": "Train",
+          "correct": true
+        },
+        {
+          "label": "Bike"
+        },
+        {
+          "label": "Plane"
+        }
+      ],
+      "explanation": "Train es tren en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"barco\" en inglés?",
+      "say": "How do you say barco in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/boat}</span>",
+      "options": [
+        {
+          "label": "Boat",
+          "correct": true
+        },
+        {
+          "label": "Train"
+        },
+        {
+          "label": "Bus"
+        },
+        {
+          "label": "Bike"
+        }
+      ],
+      "explanation": "Boat es barco en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"boat\"?",
+      "say": "boat. ¿Qué significa boat?",
+      "options": [
+        {
+          "label": "Helicóptero"
+        },
+        {
+          "label": "Avión"
+        },
+        {
+          "label": "Barco",
+          "correct": true
+        },
+        {
+          "label": "Moto"
+        }
+      ],
+      "explanation": "Boat significa barco.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"moto\" en inglés?",
+      "say": "How do you say moto in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/motorbike}</span>",
+      "options": [
+        {
+          "label": "Motorbike",
+          "correct": true
+        },
+        {
+          "label": "Bike"
+        },
+        {
+          "label": "Boat"
+        },
+        {
+          "label": "Bus"
+        }
+      ],
+      "explanation": "Motorbike es moto en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"motorbike\"?",
+      "say": "motorbike. ¿Qué significa motorbike?",
+      "options": [
+        {
+          "label": "Taxi"
+        },
+        {
+          "label": "Moto",
+          "correct": true
+        },
+        {
+          "label": "Coche"
+        },
+        {
+          "label": "Tren"
+        }
+      ],
+      "explanation": "Motorbike significa moto.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"taxi\" en inglés?",
+      "say": "How do you say taxi in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/taxi}</span>",
+      "options": [
+        {
+          "label": "Taxi",
+          "correct": true
+        },
+        {
+          "label": "Motorbike"
+        },
+        {
+          "label": "Tractor"
+        },
+        {
+          "label": "Train"
+        }
+      ],
+      "explanation": "Taxi es taxi en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"taxi\"?",
+      "say": "taxi. ¿Qué significa taxi?",
+      "options": [
+        {
+          "label": "Barco"
+        },
+        {
+          "label": "Taxi",
+          "correct": true
+        },
+        {
+          "label": "Moto"
+        },
+        {
+          "label": "Bicicleta"
+        }
+      ],
+      "explanation": "Taxi significa taxi.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"helicóptero\" en inglés?",
+      "say": "How do you say helicóptero in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/helicopter}</span>",
+      "options": [
+        {
+          "label": "Boat"
+        },
+        {
+          "label": "Tractor"
+        },
+        {
+          "label": "Motorbike"
+        },
+        {
+          "label": "Helicopter",
+          "correct": true
+        }
+      ],
+      "explanation": "Helicopter es helicóptero en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"helicopter\"?",
+      "say": "helicopter. ¿Qué significa helicopter?",
+      "options": [
+        {
+          "label": "Autobús"
+        },
+        {
+          "label": "Helicóptero",
+          "correct": true
+        },
+        {
+          "label": "Avión"
+        },
+        {
+          "label": "Bicicleta"
+        }
+      ],
+      "explanation": "Helicopter significa helicóptero.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"tractor\" en inglés?",
+      "say": "How do you say tractor in English?",
+      "visual": "<span class=\"big-emoji\">{img:transport/tractor}</span>",
+      "options": [
+        {
+          "label": "Motorbike"
+        },
+        {
+          "label": "Helicopter"
+        },
+        {
+          "label": "Tractor",
+          "correct": true
+        },
+        {
+          "label": "Bike"
+        }
+      ],
+      "explanation": "Tractor es tractor en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"tractor\"?",
+      "say": "tractor. ¿Qué significa tractor?",
+      "options": [
+        {
+          "label": "Coche"
+        },
+        {
+          "label": "Tractor",
+          "correct": true
+        },
+        {
+          "label": "Bicicleta"
+        },
+        {
+          "label": "Taxi"
+        }
+      ],
+      "explanation": "Tractor significa tractor.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"sol\" en inglés?",
+      "say": "How do you say sol in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "options": [
+        {
+          "label": "Snow"
+        },
+        {
+          "label": "Mountain"
+        },
+        {
+          "label": "Leaf"
+        },
+        {
+          "label": "Sun",
+          "correct": true
+        }
+      ],
+      "explanation": "Sun es sol en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"luna\" en inglés?",
+      "say": "How do you say luna in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span>",
+      "options": [
+        {
+          "label": "Leaf"
+        },
+        {
+          "label": "Moon",
+          "correct": true
+        },
+        {
+          "label": "Sea"
+        },
+        {
+          "label": "Cloud"
+        }
+      ],
+      "explanation": "Moon es luna en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"estrella\" en inglés?",
+      "say": "How do you say estrella in English?",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}</span>",
+      "options": [
+        {
+          "label": "Rain"
+        },
+        {
+          "label": "Flower"
+        },
+        {
+          "label": "Star",
+          "correct": true
+        },
+        {
+          "label": "Snow"
+        }
+      ],
+      "explanation": "Star es estrella en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"nube\" en inglés?",
+      "say": "How do you say nube in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/cloud}</span>",
+      "options": [
+        {
+          "label": "Moon"
+        },
+        {
+          "label": "Star"
+        },
+        {
+          "label": "Cloud",
+          "correct": true
+        },
+        {
+          "label": "Rain"
+        }
+      ],
+      "explanation": "Cloud es nube en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"cloud\"?",
+      "say": "cloud. ¿Qué significa cloud?",
+      "options": [
+        {
+          "label": "Nube",
+          "correct": true
+        },
+        {
+          "label": "Luna"
+        },
+        {
+          "label": "Montaña"
+        },
+        {
+          "label": "Sol"
+        }
+      ],
+      "explanation": "Cloud significa nube.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"lluvia\" en inglés?",
+      "say": "How do you say lluvia in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rain}</span>",
+      "options": [
+        {
+          "label": "Sea"
+        },
+        {
+          "label": "Fire"
+        },
+        {
+          "label": "Rain",
+          "correct": true
+        },
+        {
+          "label": "Mountain"
+        }
+      ],
+      "explanation": "Rain es lluvia en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"rain\"?",
+      "say": "rain. ¿Qué significa rain?",
+      "options": [
+        {
+          "label": "Flor"
+        },
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Arcoíris"
+        },
+        {
+          "label": "Lluvia",
+          "correct": true
+        }
+      ],
+      "explanation": "Rain significa lluvia.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"arcoíris\" en inglés?",
+      "say": "How do you say arcoíris in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rainbow}</span>",
+      "options": [
+        {
+          "label": "Star"
+        },
+        {
+          "label": "Rainbow",
+          "correct": true
+        },
+        {
+          "label": "Rain"
+        },
+        {
+          "label": "Moon"
+        }
+      ],
+      "explanation": "Rainbow es arcoíris en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"rainbow\"?",
+      "say": "rainbow. ¿Qué significa rainbow?",
+      "options": [
+        {
+          "label": "Nieve"
+        },
+        {
+          "label": "Flor"
+        },
+        {
+          "label": "Montaña"
+        },
+        {
+          "label": "Arcoíris",
+          "correct": true
+        }
+      ],
+      "explanation": "Rainbow significa arcoíris.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"árbol\" en inglés?",
+      "say": "How do you say árbol in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/tree}</span>",
+      "options": [
+        {
+          "label": "Rainbow"
+        },
+        {
+          "label": "Star"
+        },
+        {
+          "label": "Leaf"
+        },
+        {
+          "label": "Tree",
+          "correct": true
+        }
+      ],
+      "explanation": "Tree es árbol en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"flor\" en inglés?",
+      "say": "How do you say flor in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/flower}</span>",
+      "options": [
+        {
+          "label": "Mountain"
+        },
+        {
+          "label": "Star"
+        },
+        {
+          "label": "Flower",
+          "correct": true
+        },
+        {
+          "label": "Moon"
+        }
+      ],
+      "explanation": "Flower es flor en inglés.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"nieve\" en inglés?",
+      "say": "How do you say nieve in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/snow}</span>",
+      "options": [
+        {
+          "label": "Rain"
+        },
+        {
+          "label": "Fire"
+        },
+        {
+          "label": "Snow",
+          "correct": true
+        },
+        {
+          "label": "Moon"
+        }
+      ],
+      "explanation": "Snow es nieve en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"snow\"?",
+      "say": "snow. ¿Qué significa snow?",
+      "options": [
+        {
+          "label": "Mar"
+        },
+        {
+          "label": "Árbol"
+        },
+        {
+          "label": "Nieve",
+          "correct": true
+        },
+        {
+          "label": "Flor"
+        }
+      ],
+      "explanation": "Snow significa nieve.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"montaña\" en inglés?",
+      "say": "How do you say montaña in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/mountain}</span>",
+      "options": [
+        {
+          "label": "Sea"
+        },
+        {
+          "label": "Rainbow"
+        },
+        {
+          "label": "Tree"
+        },
+        {
+          "label": "Mountain",
+          "correct": true
+        }
+      ],
+      "explanation": "Mountain es montaña en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"mountain\"?",
+      "say": "mountain. ¿Qué significa mountain?",
+      "options": [
+        {
+          "label": "Árbol"
+        },
+        {
+          "label": "Arcoíris"
+        },
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Montaña",
+          "correct": true
+        }
+      ],
+      "explanation": "Mountain significa montaña.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"mar\" en inglés?",
+      "say": "How do you say mar in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/wave}</span>",
+      "options": [
+        {
+          "label": "Flower"
+        },
+        {
+          "label": "Sea",
+          "correct": true
+        },
+        {
+          "label": "Rain"
+        },
+        {
+          "label": "Moon"
+        }
+      ],
+      "explanation": "Sea es mar en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"sea\"?",
+      "say": "sea. ¿Qué significa sea?",
+      "options": [
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Arcoíris"
+        },
+        {
+          "label": "Mar",
+          "correct": true
+        },
+        {
+          "label": "Montaña"
+        }
+      ],
+      "explanation": "Sea significa mar.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"fuego\" en inglés?",
+      "say": "How do you say fuego in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/fire}</span>",
+      "options": [
+        {
+          "label": "Rainbow"
+        },
+        {
+          "label": "Snow"
+        },
+        {
+          "label": "Leaf"
+        },
+        {
+          "label": "Fire",
+          "correct": true
+        }
+      ],
+      "explanation": "Fire es fuego en inglés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"fire\"?",
+      "say": "fire. ¿Qué significa fire?",
+      "options": [
+        {
+          "label": "Fuego",
+          "correct": true
+        },
+        {
+          "label": "Mar"
+        },
+        {
+          "label": "Nieve"
+        },
+        {
+          "label": "Flor"
+        }
+      ],
+      "explanation": "Fire significa fuego.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se dice \"hoja\" en inglés?",
+      "say": "How do you say hoja in English?",
+      "visual": "<span class=\"big-emoji\">{img:nature/leaf}</span>",
+      "options": [
+        {
+          "label": "Mountain"
+        },
+        {
+          "label": "Leaf",
+          "correct": true
+        },
+        {
+          "label": "Rainbow"
+        },
+        {
+          "label": "Star"
+        }
+      ],
+      "explanation": "Leaf es hoja en inglés.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué significa \"leaf\"?",
+      "say": "leaf. ¿Qué significa leaf?",
+      "options": [
+        {
+          "label": "Hoja",
+          "correct": true
+        },
+        {
+          "label": "Sol"
+        },
+        {
+          "label": "Árbol"
+        },
+        {
+          "label": "Estrella"
+        }
+      ],
+      "explanation": "Leaf significa hoja.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde dormimos?",
+      "say": "Where do we sleep?",
+      "visual": "<span class=\"big-emoji\">{img:objects/bed}</span>",
+      "options": [
+        {
+          "label": "Bathroom"
+        },
+        {
+          "label": "Garden"
+        },
+        {
+          "label": "Bedroom",
+          "correct": true
+        },
+        {
+          "label": "Kitchen"
+        }
+      ],
+      "explanation": "We sleep in the bedroom: dormimos en el dormitorio.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde cocinamos la comida?",
+      "say": "Where do we cook food?",
+      "visual": "<span class=\"big-emoji\">{img:food/cooking}</span>",
+      "options": [
+        {
+          "label": "Kitchen",
+          "correct": true
+        },
+        {
+          "label": "Garage"
+        },
+        {
+          "label": "Bathroom"
+        },
+        {
+          "label": "Bedroom"
+        }
+      ],
+      "explanation": "We cook in the kitchen: cocinamos en la cocina.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde nos duchamos?",
+      "say": "Where do we take a shower?",
+      "visual": "<span class=\"big-emoji\">{img:home/shower}</span>",
+      "options": [
+        {
+          "label": "Garden"
+        },
+        {
+          "label": "Bathroom",
+          "correct": true
+        },
+        {
+          "label": "Living room"
+        },
+        {
+          "label": "Kitchen"
+        }
+      ],
+      "explanation": "We take a shower in the bathroom.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué usamos para escribir?",
+      "say": "What do we use to write?",
+      "visual": "<span class=\"big-emoji\">{img:school/pencil}</span>",
+      "options": [
+        {
+          "label": "Pencil",
+          "correct": true
+        },
+        {
+          "label": "Ruler"
+        },
+        {
+          "label": "Scissors"
+        },
+        {
+          "label": "Backpack"
+        }
+      ],
+      "explanation": "We write with a pencil: escribimos con un lápiz.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué usamos para cortar papel?",
+      "say": "What do we use to cut paper?",
+      "visual": "<span class=\"big-emoji\">{img:school/scissors}</span>",
+      "options": [
+        {
+          "label": "Pencil"
+        },
+        {
+          "label": "Scissors",
+          "correct": true
+        },
+        {
+          "label": "Book"
+        },
+        {
+          "label": "Notebook"
+        }
+      ],
+      "explanation": "We cut paper with scissors: cortamos con tijeras.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué usamos para ver dibujos animados?",
+      "say": "What do we use to watch cartoons?",
+      "visual": "<span class=\"big-emoji\">{img:home/tv}</span>",
+      "options": [
+        {
+          "label": "Television",
+          "correct": true
+        },
+        {
+          "label": "Mirror"
+        },
+        {
+          "label": "Window"
+        },
+        {
+          "label": "Clock"
+        }
+      ],
+      "explanation": "We watch cartoons on the television.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué lleva tu abuelo en los pies?",
+      "say": "What do you wear on your feet?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/socks}</span>",
+      "options": [
+        {
+          "label": "Gloves"
+        },
+        {
+          "label": "Scarf"
+        },
+        {
+          "label": "Cap"
+        },
+        {
+          "label": "Socks",
+          "correct": true
+        }
+      ],
+      "explanation": "We wear socks on our feet: llevamos calcetines en los pies.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué te pones en las manos cuando hace frío?",
+      "say": "What do you wear on your hands when it is cold?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/gloves}</span>",
+      "options": [
+        {
+          "label": "Scarf"
+        },
+        {
+          "label": "Socks"
+        },
+        {
+          "label": "Gloves",
+          "correct": true
+        },
+        {
+          "label": "Shoes"
+        }
+      ],
+      "explanation": "We wear gloves on our hands: guantes.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué usamos para ver la hora?",
+      "say": "What do we use to tell the time?",
+      "visual": "<span class=\"big-emoji\">{img:home/clock}</span>",
+      "options": [
+        {
+          "label": "Door"
+        },
+        {
+          "label": "Mirror"
+        },
+        {
+          "label": "Key"
+        },
+        {
+          "label": "Clock",
+          "correct": true
+        }
+      ],
+      "explanation": "We look at the clock to know the time.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Con qué oímos?",
+      "say": "What do we hear with?",
+      "visual": "<span class=\"big-emoji\">{img:body/ear}</span>",
+      "options": [
+        {
+          "label": "Eyes"
+        },
+        {
+          "label": "Ears",
+          "correct": true
+        },
+        {
+          "label": "Nose"
+        },
+        {
+          "label": "Mouth"
+        }
+      ],
+      "explanation": "We hear with our ears: con las orejas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Con qué vemos?",
+      "say": "What do we see with?",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span>",
+      "options": [
+        {
+          "label": "Hands"
+        },
+        {
+          "label": "Eyes",
+          "correct": true
+        },
+        {
+          "label": "Ears"
+        },
+        {
+          "label": "Feet"
+        }
+      ],
+      "explanation": "We see with our eyes: con los ojos.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Con qué olemos?",
+      "say": "What do we smell with?",
+      "visual": "<span class=\"big-emoji\">{img:body/nose}</span>",
+      "options": [
+        {
+          "label": "Ear"
+        },
+        {
+          "label": "Nose",
+          "correct": true
+        },
+        {
+          "label": "Hand"
+        },
+        {
+          "label": "Mouth"
+        }
+      ],
+      "explanation": "We smell with our nose: con la nariz.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué animal dice \"moo\"?",
+      "say": "Which animal says moo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/vaca}</span>",
+      "options": [
+        {
+          "label": "Pig"
+        },
+        {
+          "label": "Duck"
+        },
+        {
+          "label": "Cow",
+          "correct": true
+        },
+        {
+          "label": "Dog"
+        }
+      ],
+      "explanation": "The cow says moo: la vaca hace muuu.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué animal vive en el agua?",
+      "say": "Which animal lives in the water?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pez}</span>",
+      "options": [
+        {
+          "label": "Horse"
+        },
+        {
+          "label": "Fish",
+          "correct": true
+        },
+        {
+          "label": "Rabbit"
+        },
+        {
+          "label": "Cat"
+        }
+      ],
+      "explanation": "A fish lives in the water: el pez vive en el agua.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos es un medio de transporte con alas?",
+      "say": "Which one has wings and flies?",
+      "visual": "<span class=\"big-emoji\">{img:transport/plane}</span>",
+      "options": [
+        {
+          "label": "Plane",
+          "correct": true
+        },
+        {
+          "label": "Bike"
+        },
+        {
+          "label": "Bus"
+        },
+        {
+          "label": "Train"
+        }
+      ],
+      "explanation": "A plane flies in the sky: el avión vuela.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué nos protege de la lluvia?",
+      "say": "What protects us from the rain?",
+      "visual": "<span class=\"big-emoji\">{img:objects/umbrella}</span>",
+      "options": [
+        {
+          "label": "Scarf"
+        },
+        {
+          "label": "Swimsuit"
+        },
+        {
+          "label": "Sunglasses"
+        },
+        {
+          "label": "Umbrella",
+          "correct": true
+        }
+      ],
+      "explanation": "An umbrella protects us from the rain: el paraguas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué brilla en el cielo durante el día?",
+      "say": "What shines in the sky during the day?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "options": [
+        {
+          "label": "Sun",
+          "correct": true
+        },
+        {
+          "label": "Cloud"
+        },
+        {
+          "label": "Moon"
+        },
+        {
+          "label": "Star"
+        }
+      ],
+      "explanation": "The sun shines during the day.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué brilla en el cielo por la noche?",
+      "say": "What shines in the sky at night?",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span>",
+      "options": [
+        {
+          "label": "Sun"
+        },
+        {
+          "label": "Rain"
+        },
+        {
+          "label": "Rainbow"
+        },
+        {
+          "label": "Moon",
+          "correct": true
+        }
+      ],
+      "explanation": "The moon shines at night: la luna.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué fruta es roja y tiene pepitas pequeñas por fuera?",
+      "say": "Which red fruit has tiny seeds on the outside?",
+      "visual": "<span class=\"big-emoji\">{img:food/strawberry}</span>",
+      "options": [
+        {
+          "label": "Strawberry",
+          "correct": true
+        },
+        {
+          "label": "Lemon"
+        },
+        {
+          "label": "Pear"
+        },
+        {
+          "label": "Banana"
+        }
+      ],
+      "explanation": "A strawberry is red: fresa.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas palabras es de la familia?",
+      "say": "Which word is a family member?",
+      "visual": "<span class=\"big-emoji\">{img:people/woman}</span>",
+      "options": [
+        {
+          "label": "Mother",
+          "correct": true
+        },
+        {
+          "label": "Neighbour"
+        },
+        {
+          "label": "Teacher"
+        },
+        {
+          "label": "Friend"
+        }
+      ],
+      "explanation": "Mother is part of the family: la madre.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    }
+  ]
+}

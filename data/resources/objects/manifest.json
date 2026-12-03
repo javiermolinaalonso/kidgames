@@ -1,0 +1,305 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/objects/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "bathtub": {
+      "emoji": "🛁",
+      "status": "ready"
+    },
+    "bed": {
+      "emoji": "🛏️",
+      "status": "ready"
+    },
+    "book": {
+      "emoji": "📖",
+      "status": "ready"
+    },
+    "cardboard_box": {
+      "emoji": "📦",
+      "status": "ready"
+    },
+    "chair": {
+      "emoji": "🪑",
+      "status": "ready"
+    },
+    "newspaper": {
+      "emoji": "📰",
+      "status": "ready"
+    },
+    "paper": {
+      "emoji": "📄",
+      "status": "ready"
+    },
+    "plastic_bottle": {
+      "emoji": "🧴",
+      "status": "ready"
+    },
+    "rock": {
+      "emoji": "🪨",
+      "status": "ready"
+    },
+    "soccer_ball": {
+      "emoji": "⚽",
+      "status": "ready"
+    },
+    "star": {
+      "emoji": "⭐",
+      "status": "ready"
+    },
+    "sunglasses": {
+      "emoji": "🕶️",
+      "status": "ready"
+    },
+    "swimsuit": {
+      "emoji": "🩱",
+      "status": "ready"
+    },
+    "teddy_bear": {
+      "emoji": "🧸",
+      "status": "ready"
+    },
+    "triangular_ruler": {
+      "emoji": "📐",
+      "status": "ready"
+    },
+    "umbrella": {
+      "emoji": "☂️",
+      "status": "ready"
+    },
+    "window": {
+      "emoji": "🪟",
+      "status": "ready"
+    },
+    "toothbrush": {
+      "emoji": "🪥",
+      "status": "ready"
+    },
+    "soap": {
+      "emoji": "🧼",
+      "status": "ready"
+    },
+    "shoe": {
+      "emoji": "👟",
+      "status": "ready"
+    },
+    "tshirt": {
+      "emoji": "👕",
+      "status": "ready"
+    },
+    "coat": {
+      "emoji": "🧥",
+      "status": "ready"
+    },
+    "hat": {
+      "emoji": "👒",
+      "status": "ready"
+    },
+    "scarf": {
+      "emoji": "🧣",
+      "status": "ready"
+    },
+    "gloves": {
+      "emoji": "🧤",
+      "status": "ready"
+    },
+    "key": {
+      "emoji": "🔑",
+      "status": "ready"
+    },
+    "door": {
+      "emoji": "🚪",
+      "status": "ready"
+    },
+    "bicycle": {
+      "emoji": "🚲",
+      "status": "ready"
+    },
+    "bus": {
+      "emoji": "🚌",
+      "status": "ready"
+    },
+    "gift": {
+      "emoji": "🎁",
+      "status": "ready"
+    },
+    "balloon": {
+      "emoji": "🎈",
+      "status": "ready"
+    },
+    "spoon": {
+      "emoji": "🥄",
+      "status": "ready"
+    },
+    "clock": {
+      "emoji": "⏰",
+      "status": "ready"
+    },
+    "flashlight": {
+      "emoji": "🔦",
+      "status": "ready"
+    },
+    "kite": {
+      "emoji": "🪁",
+      "status": "ready"
+    },
+    "boat": {
+      "emoji": "⛵",
+      "status": "ready"
+    },
+    "airplane": {
+      "emoji": "✈️",
+      "status": "ready"
+    },
+    "pencil": {
+      "emoji": "✏️",
+      "status": "ready"
+    },
+    "scissors": {
+      "emoji": "✂️",
+      "status": "ready"
+    },
+    "bell": {
+      "emoji": "🔔",
+      "status": "ready"
+    },
+    "candle": {
+      "emoji": "🕯️",
+      "status": "ready"
+    },
+    "bucket": {
+      "emoji": "🪣",
+      "status": "ready"
+    },
+    "telephone": {
+      "emoji": "☎️",
+      "status": "ready"
+    },
+    "crayon": {
+      "emoji": "🖍️",
+      "status": "ready"
+    },
+    "puzzle": {
+      "emoji": "🧩",
+      "status": "ready"
+    },
+    "trash": {
+      "emoji": "🗑️",
+      "status": "ready"
+    },
+    "bandage": {
+      "emoji": "🩹",
+      "status": "ready"
+    },
+    "lotion_bottle": {
+      "emoji": "🧴",
+      "status": "ready"
+    },
+    "shopping_bags": {
+      "emoji": "🛍️",
+      "status": "ready"
+    },
+    "envelope": {
+      "emoji": "✉️",
+      "status": "ready"
+    },
+    "notebook": {
+      "emoji": "📓",
+      "status": "ready"
+    },
+    "rolled_newspaper": {
+      "emoji": "🗞️",
+      "status": "ready"
+    },
+    "toilet_paper": {
+      "emoji": "🧻",
+      "status": "ready"
+    },
+    "calendar": {
+      "emoji": "📅",
+      "status": "ready"
+    },
+    "notepad": {
+      "emoji": "🗒️",
+      "status": "ready"
+    },
+    "page": {
+      "emoji": "📄",
+      "status": "ready"
+    },
+    "closed_book": {
+      "emoji": "📕",
+      "status": "ready"
+    },
+    "books": {
+      "emoji": "📚",
+      "status": "ready"
+    },
+    "yoyo": {
+      "emoji": "🪀",
+      "status": "ready"
+    },
+    "palette": {
+      "emoji": "🎨",
+      "status": "ready"
+    },
+    "ruler": {
+      "emoji": "📏",
+      "status": "ready"
+    },
+    "backpack": {
+      "emoji": "🎒",
+      "status": "ready"
+    },
+    "drum": {
+      "emoji": "🥁",
+      "status": "ready"
+    },
+    "music_note": {
+      "emoji": "🎵",
+      "status": "ready"
+    },
+    "rocket": {
+      "emoji": "🚀",
+      "status": "ready"
+    },
+    "robot": {
+      "emoji": "🤖",
+      "status": "ready"
+    },
+    "ring": {
+      "emoji": "💍",
+      "status": "ready"
+    },
+    "watch": {
+      "emoji": "⌚",
+      "status": "ready"
+    },
+    "dice": {
+      "emoji": "🎲",
+      "status": "ready"
+    },
+    "broom": {
+      "emoji": "🧹",
+      "status": "ready"
+    },
+    "magnet": {
+      "emoji": "🧲",
+      "status": "ready"
+    },
+    "cup": {
+      "emoji": "☕",
+      "status": "ready"
+    },
+    "gold_medal": {
+      "emoji": "🥇",
+      "status": "ready"
+    },
+    "coin": {
+      "emoji": "🪙",
+      "status": "ready"
+    }
+  }
+}

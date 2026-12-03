@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/symbols/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "angry": {
+      "emoji": "😠",
+      "status": "ready"
+    },
+    "blue_circle": {
+      "emoji": "🔵",
+      "status": "ready"
+    },
+    "crying": {
+      "emoji": "😢",
+      "status": "ready"
+    },
+    "fearful": {
+      "emoji": "😨",
+      "status": "ready"
+    },
+    "happy": {
+      "emoji": "😊",
+      "status": "ready"
+    },
+    "heart": {
+      "emoji": "❤️",
+      "status": "ready"
+    },
+    "recycle": {
+      "emoji": "♻️",
+      "status": "ready"
+    },
+    "red_circle": {
+      "emoji": "🔴",
+      "status": "ready"
+    },
+    "sleeping": {
+      "emoji": "😴",
+      "status": "ready"
+    },
+    "stop_sign": {
+      "emoji": "🛑",
+      "status": "ready"
+    },
+    "surprised": {
+      "emoji": "😮",
+      "status": "ready"
+    },
+    "white_square": {
+      "emoji": "⬜",
+      "status": "ready"
+    },
+    "yum": {
+      "emoji": "😋",
+      "status": "ready"
+    },
+    "green_circle": {
+      "emoji": "🟢",
+      "status": "ready"
+    },
+    "love": {
+      "emoji": "🥰",
+      "status": "ready"
+    },
+    "laugh": {
+      "emoji": "😆",
+      "status": "ready"
+    },
+    "sad": {
+      "emoji": "😞",
+      "status": "ready"
+    },
+    "worried": {
+      "emoji": "😟",
+      "status": "ready"
+    },
+    "calm": {
+      "emoji": "😌",
+      "status": "ready"
+    },
+    "sick": {
+      "emoji": "🤒",
+      "status": "ready"
+    },
+    "shy": {
+      "emoji": "😳",
+      "status": "ready"
+    },
+    "thinking": {
+      "emoji": "🤔",
+      "status": "ready"
+    },
+    "scream": {
+      "emoji": "😱",
+      "status": "ready"
+    },
+    "grimace": {
+      "emoji": "😬",
+      "status": "ready"
+    },
+    "hug": {
+      "emoji": "🤗",
+      "status": "ready"
+    },
+    "cool": {
+      "emoji": "😎",
+      "status": "ready"
+    },
+    "sleepy": {
+      "emoji": "🥱",
+      "status": "ready"
+    },
+    "no_entry": {
+      "emoji": "⛔",
+      "status": "ready"
+    },
+    "yellow_circle": {
+      "emoji": "🟡",
+      "status": "ready"
+    },
+    "warning": {
+      "emoji": "⚠️",
+      "status": "ready"
+    },
+    "prohibited": {
+      "emoji": "🚫",
+      "status": "ready"
+    },
+    "check": {
+      "emoji": "✅",
+      "status": "ready"
+    },
+    "cross": {
+      "emoji": "❌",
+      "status": "ready"
+    },
+    "speed_limit": {
+      "emoji": "🚸",
+      "status": "ready"
+    },
+    "parking": {
+      "emoji": "🅿️",
+      "status": "ready"
+    },
+    "construction": {
+      "emoji": "🚧",
+      "status": "ready"
+    },
+    "orange_circle": {
+      "emoji": "🟠",
+      "status": "ready"
+    },
+    "purple_circle": {
+      "emoji": "🟣",
+      "status": "ready"
+    },
+    "red_square": {
+      "emoji": "🟥",
+      "status": "ready"
+    },
+    "blue_square": {
+      "emoji": "🟦",
+      "status": "ready"
+    },
+    "green_square": {
+      "emoji": "🟩",
+      "status": "ready"
+    },
+    "yellow_square": {
+      "emoji": "🟨",
+      "status": "ready"
+    }
+  }
+}

@@ -1,0 +1,3513 @@
+{
+  "version": "1.0",
+  "id": "ortografia",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Haber o aber?</span>",
+      "options": [
+        {
+          "label": "Haber",
+          "correct": true
+        },
+        {
+          "label": "Aber"
+        }
+      ],
+      "explanation": "Haber se escribe con H. Es un verbo auxiliar."
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta?",
+      "visual": "<span class=\"word-display\">¿Vaca o baca?</span>",
+      "options": [
+        {
+          "label": "Vaca (el animal)",
+          "correct": true
+        },
+        {
+          "label": "Baca (el animal)"
+        }
+      ],
+      "explanation": "Vaca (animal) se escribe con V. Baca con B es la del coche."
+    },
+    {
+      "prompt": "¿Cuál tiene un error ortográfico?",
+      "say": "¿Cuál de estas palabras tiene un error?",
+      "options": [
+        {
+          "label": "Girasol",
+          "correct": false
+        },
+        {
+          "label": "Girafa",
+          "correct": true
+        },
+        {
+          "label": "Gigante"
+        }
+      ],
+      "explanation": "Jirafa se escribe con J, no con G."
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta?",
+      "visual": "<span class=\"word-display\">¿Huevo o uevo?</span>",
+      "options": [
+        {
+          "label": "Huevo",
+          "correct": true
+        },
+        {
+          "label": "Uevo"
+        }
+      ],
+      "explanation": "Huevo se escribe con H. Las palabras que empiezan por hue- llevan H."
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Avión",
+          "correct": true
+        },
+        {
+          "label": "Abión"
+        },
+        {
+          "label": "Habión"
+        }
+      ],
+      "explanation": "Avión se escribe con V y sin H."
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta?",
+      "visual": "<span class=\"word-display\">¿Reloj o relog?</span>",
+      "options": [
+        {
+          "label": "Reloj",
+          "correct": true
+        },
+        {
+          "label": "Relog"
+        }
+      ],
+      "explanation": "Reloj se escribe con J al final."
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Hueso",
+          "correct": true
+        },
+        {
+          "label": "Ueso"
+        }
+      ],
+      "explanation": "Hueso se escribe con H: las palabras que empiezan por hue- llevan H.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Hormiga o Ormiga?</span>",
+      "options": [
+        {
+          "label": "Ormiga"
+        },
+        {
+          "label": "Hormiga",
+          "correct": true
+        }
+      ],
+      "explanation": "Hormiga se escribe con H inicial.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Ielo"
+        },
+        {
+          "label": "Hielo",
+          "correct": true
+        }
+      ],
+      "explanation": "Hielo se escribe con H: las palabras que empiezan por hie- llevan H.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Hospital o Ospital?</span>",
+      "options": [
+        {
+          "label": "Hospital",
+          "correct": true
+        },
+        {
+          "label": "Ospital"
+        }
+      ],
+      "explanation": "Las palabras que empiezan por hosp- llevan H: hospital, hospedaje.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Umo"
+        },
+        {
+          "label": "Humo",
+          "correct": true
+        }
+      ],
+      "explanation": "Humo se escribe con H inicial.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Hermano o Ermano?</span>",
+      "options": [
+        {
+          "label": "Ermano"
+        },
+        {
+          "label": "Hermano",
+          "correct": true
+        }
+      ],
+      "explanation": "Hermano se escribe con H: las palabras que empiezan por herm- llevan H.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Istoria"
+        },
+        {
+          "label": "Historia",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras que empiezan por hist- llevan H: historia, historieta.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Zanaoria o Zanahoria?</span>",
+      "options": [
+        {
+          "label": "Zanaoria"
+        },
+        {
+          "label": "Zanahoria",
+          "correct": true
+        }
+      ],
+      "explanation": "Zanahoria lleva H en medio, entre dos vocales.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Almohada",
+          "correct": true
+        },
+        {
+          "label": "Almoada"
+        }
+      ],
+      "explanation": "Almohada lleva H en medio, delante de -ada.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Aora o Ahora?</span>",
+      "options": [
+        {
+          "label": "Aora"
+        },
+        {
+          "label": "Ahora",
+          "correct": true
+        }
+      ],
+      "explanation": "Ahora se escribe con H en medio.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Proibir"
+        },
+        {
+          "label": "Prohibir",
+          "correct": true
+        }
+      ],
+      "explanation": "Prohibir lleva H en medio: pro-hi-bir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Búho o Búo?</span>",
+      "options": [
+        {
+          "label": "Búo"
+        },
+        {
+          "label": "Búho",
+          "correct": true
+        }
+      ],
+      "explanation": "Búho termina en H muda en medio de la palabra: bú-ho.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Ambre"
+        },
+        {
+          "label": "Hambre",
+          "correct": true
+        }
+      ],
+      "explanation": "Hambre se escribe con H inicial.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Ierba o Hierba?</span>",
+      "options": [
+        {
+          "label": "Hierba",
+          "correct": true
+        },
+        {
+          "label": "Ierba"
+        }
+      ],
+      "explanation": "Hierba se escribe con H: las palabras que empiezan por hie- llevan H.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Hoja",
+          "correct": true
+        },
+        {
+          "label": "Oja"
+        }
+      ],
+      "explanation": "Hoja se escribe con H inicial y con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Alcool o Alcohol?</span>",
+      "options": [
+        {
+          "label": "Alcool"
+        },
+        {
+          "label": "Alcohol",
+          "correct": true
+        }
+      ],
+      "explanation": "Alcohol lleva H en medio.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Ojo",
+          "correct": true
+        },
+        {
+          "label": "Ogo"
+        }
+      ],
+      "explanation": "Ojo se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Conego o Conejo?</span>",
+      "options": [
+        {
+          "label": "Conejo",
+          "correct": true
+        },
+        {
+          "label": "Conego"
+        }
+      ],
+      "explanation": "Conejo se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Abega"
+        },
+        {
+          "label": "Abeja",
+          "correct": true
+        }
+      ],
+      "explanation": "Abeja se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Narangá o Naranja?</span>",
+      "options": [
+        {
+          "label": "Naranja",
+          "correct": true
+        },
+        {
+          "label": "Narangá"
+        }
+      ],
+      "explanation": "Naranja se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Viaje",
+          "correct": true
+        },
+        {
+          "label": "Viage"
+        }
+      ],
+      "explanation": "Las palabras terminadas en -aje se escriben con J: viaje, paisaje, mensaje.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Paisaje o Paisage?</span>",
+      "options": [
+        {
+          "label": "Paisaje",
+          "correct": true
+        },
+        {
+          "label": "Paisage"
+        }
+      ],
+      "explanation": "Las palabras terminadas en -aje se escriben con J.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Mensaje",
+          "correct": true
+        },
+        {
+          "label": "Mensage"
+        }
+      ],
+      "explanation": "Las palabras terminadas en -aje se escriben con J.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Garage o Garaje?</span>",
+      "options": [
+        {
+          "label": "Garage"
+        },
+        {
+          "label": "Garaje",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras terminadas en -aje se escriben con J: garaje.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Equipage"
+        },
+        {
+          "label": "Equipaje",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras terminadas en -aje se escriben con J.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Lenguaje o Lenguage?</span>",
+      "options": [
+        {
+          "label": "Lenguaje",
+          "correct": true
+        },
+        {
+          "label": "Lenguage"
+        }
+      ],
+      "explanation": "Las palabras terminadas en -aje se escriben con J: lenguaje.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Gigante",
+          "correct": true
+        },
+        {
+          "label": "Jigante"
+        }
+      ],
+      "explanation": "Gigante se escribe con G: gi-gan-te.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Gimnasia o Jimnasia?</span>",
+      "options": [
+        {
+          "label": "Gimnasia",
+          "correct": true
+        },
+        {
+          "label": "Jimnasia"
+        }
+      ],
+      "explanation": "Gimnasia se escribe con G.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Gente",
+          "correct": true
+        },
+        {
+          "label": "Jente"
+        }
+      ],
+      "explanation": "Gente se escribe con G.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Gemelos o Jemelos?</span>",
+      "options": [
+        {
+          "label": "Gemelos",
+          "correct": true
+        },
+        {
+          "label": "Jemelos"
+        }
+      ],
+      "explanation": "Gemelos se escribe con G.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Mágico",
+          "correct": true
+        },
+        {
+          "label": "Májico"
+        }
+      ],
+      "explanation": "Mágico se escribe con G: las palabras acabadas en -gico llevan G.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Jirar o Girar?</span>",
+      "options": [
+        {
+          "label": "Jirar"
+        },
+        {
+          "label": "Girar",
+          "correct": true
+        }
+      ],
+      "explanation": "Girar se escribe con G.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Coger",
+          "correct": true
+        },
+        {
+          "label": "Cojer"
+        }
+      ],
+      "explanation": "Los verbos acabados en -ger se escriben con G: coger, escoger, proteger.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Escojer o Escoger?</span>",
+      "options": [
+        {
+          "label": "Escoger",
+          "correct": true
+        },
+        {
+          "label": "Escojer"
+        }
+      ],
+      "explanation": "Los verbos acabados en -ger se escriben con G: escoger.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Proteger",
+          "correct": true
+        },
+        {
+          "label": "Protejer"
+        }
+      ],
+      "explanation": "Los verbos acabados en -ger se escriben con G: proteger.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Dirijir o Dirigir?</span>",
+      "options": [
+        {
+          "label": "Dirijir"
+        },
+        {
+          "label": "Dirigir",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos acabados en -gir se escriben con G: dirigir, elegir, exigir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Elejir"
+        },
+        {
+          "label": "Elegir",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos acabados en -gir se escriben con G: elegir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Corregir o Correjir?</span>",
+      "options": [
+        {
+          "label": "Correjir"
+        },
+        {
+          "label": "Corregir",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos acabados en -gir se escriben con G: corregir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Exigir",
+          "correct": true
+        },
+        {
+          "label": "Exijir"
+        }
+      ],
+      "explanation": "Los verbos acabados en -gir se escriben con G: exigir.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Gitarra o Guitarra?</span>",
+      "options": [
+        {
+          "label": "Gitarra"
+        },
+        {
+          "label": "Guitarra",
+          "correct": true
+        }
+      ],
+      "explanation": "Para el sonido /g/ delante de i o e se escribe gu: gui-ta-rra.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Guerra",
+          "correct": true
+        },
+        {
+          "label": "Gerra"
+        }
+      ],
+      "explanation": "Para el sonido /g/ delante de e se escribe gu: guerra.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Guisante o Gisante?</span>",
+      "options": [
+        {
+          "label": "Guisante",
+          "correct": true
+        },
+        {
+          "label": "Gisante"
+        }
+      ],
+      "explanation": "Para el sonido /g/ delante de i se escribe gu: guisante.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Pingüino",
+          "correct": true
+        },
+        {
+          "label": "Pinguino"
+        }
+      ],
+      "explanation": "Se escribe ü para que la u suene: pin-güi-no.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Ciguena o Cigüeña?</span>",
+      "options": [
+        {
+          "label": "Cigüeña",
+          "correct": true
+        },
+        {
+          "label": "Ciguena"
+        }
+      ],
+      "explanation": "Se escribe ü para que la u suene: ci-güe-ña.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Verguenza"
+        },
+        {
+          "label": "Vergüenza",
+          "correct": true
+        }
+      ],
+      "explanation": "Se escribe ü para que la u suene: ver-güen-za.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Queso o Keso?</span>",
+      "options": [
+        {
+          "label": "Queso",
+          "correct": true
+        },
+        {
+          "label": "Keso"
+        }
+      ],
+      "explanation": "Queso se escribe con qu delante de e.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Quince",
+          "correct": true
+        },
+        {
+          "label": "Cince"
+        }
+      ],
+      "explanation": "Quince se escribe con qu delante de i.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Máquina o Mácina?</span>",
+      "options": [
+        {
+          "label": "Mácina"
+        },
+        {
+          "label": "Máquina",
+          "correct": true
+        }
+      ],
+      "explanation": "Máquina se escribe con qu delante de i.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Esquina",
+          "correct": true
+        },
+        {
+          "label": "Escina"
+        }
+      ],
+      "explanation": "Esquina se escribe con qu delante de i.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Zapato o Capato?</span>",
+      "options": [
+        {
+          "label": "Capato"
+        },
+        {
+          "label": "Zapato",
+          "correct": true
+        }
+      ],
+      "explanation": "Zapato se escribe con Z delante de a.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Cielo",
+          "correct": true
+        },
+        {
+          "label": "Zielo"
+        }
+      ],
+      "explanation": "Delante de i se escribe c: cielo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Acúcar o Azúcar?</span>",
+      "options": [
+        {
+          "label": "Azúcar",
+          "correct": true
+        },
+        {
+          "label": "Acúcar"
+        }
+      ],
+      "explanation": "Azúcar se escribe con Z delante de ú.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Lluvia",
+          "correct": true
+        },
+        {
+          "label": "Yuvia"
+        }
+      ],
+      "explanation": "Lluvia se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Yave o Llave?</span>",
+      "options": [
+        {
+          "label": "Llave",
+          "correct": true
+        },
+        {
+          "label": "Yave"
+        }
+      ],
+      "explanation": "Llave se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Gayina"
+        },
+        {
+          "label": "Gallina",
+          "correct": true
+        }
+      ],
+      "explanation": "Gallina se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Calle o Caye?</span>",
+      "options": [
+        {
+          "label": "Calle",
+          "correct": true
+        },
+        {
+          "label": "Caye"
+        }
+      ],
+      "explanation": "Calle se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Ceboya"
+        },
+        {
+          "label": "Cebolla",
+          "correct": true
+        }
+      ],
+      "explanation": "Cebolla se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Estrella o Estreya?</span>",
+      "options": [
+        {
+          "label": "Estreya"
+        },
+        {
+          "label": "Estrella",
+          "correct": true
+        }
+      ],
+      "explanation": "Estrella se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Bolsiyo"
+        },
+        {
+          "label": "Bolsillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illo e -illa se escriben con LL: bolsillo.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Ladriyo o Ladrillo?</span>",
+      "options": [
+        {
+          "label": "Ladriyo"
+        },
+        {
+          "label": "Ladrillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illo e -illa se escriben con LL: ladrillo.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Ardilla",
+          "correct": true
+        },
+        {
+          "label": "Ardiya"
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illa se escriben con LL: ardilla.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Tortilla o Tortiya?</span>",
+      "options": [
+        {
+          "label": "Tortiya"
+        },
+        {
+          "label": "Tortilla",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illa se escriben con LL: tortilla.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Castiyo"
+        },
+        {
+          "label": "Castillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illo se escriben con LL: castillo.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Pallaso o Payaso?</span>",
+      "options": [
+        {
+          "label": "Pallaso"
+        },
+        {
+          "label": "Payaso",
+          "correct": true
+        }
+      ],
+      "explanation": "Payaso se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Playa",
+          "correct": true
+        },
+        {
+          "label": "Plalla"
+        }
+      ],
+      "explanation": "Playa se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Llogur o Yogur?</span>",
+      "options": [
+        {
+          "label": "Yogur",
+          "correct": true
+        },
+        {
+          "label": "Llogur"
+        }
+      ],
+      "explanation": "Yogur se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Yema",
+          "correct": true
+        },
+        {
+          "label": "Llema"
+        }
+      ],
+      "explanation": "Yema se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Leyenda o Lellenda?</span>",
+      "options": [
+        {
+          "label": "Lellenda"
+        },
+        {
+          "label": "Leyenda",
+          "correct": true
+        }
+      ],
+      "explanation": "Leyenda se escribe con Y.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Alluda"
+        },
+        {
+          "label": "Ayuda",
+          "correct": true
+        }
+      ],
+      "explanation": "Ayuda se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Jolla o Joya?</span>",
+      "options": [
+        {
+          "label": "Joya",
+          "correct": true
+        },
+        {
+          "label": "Jolla"
+        }
+      ],
+      "explanation": "Joya se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Yate",
+          "correct": true
+        },
+        {
+          "label": "Llate"
+        }
+      ],
+      "explanation": "Yate se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Escribir o Escrivir?</span>",
+      "options": [
+        {
+          "label": "Escribir",
+          "correct": true
+        },
+        {
+          "label": "Escrivir"
+        }
+      ],
+      "explanation": "Los verbos acabados en -bir se escriben con B: escribir, recibir, subir (excepto vivir, hervir y servir).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Recivir"
+        },
+        {
+          "label": "Recibir",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos acabados en -bir se escriben con B: recibir.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Suvir o Subir?</span>",
+      "options": [
+        {
+          "label": "Suvir"
+        },
+        {
+          "label": "Subir",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos acabados en -bir se escriben con B: subir.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Vivir",
+          "correct": true
+        },
+        {
+          "label": "Bibir"
+        }
+      ],
+      "explanation": "Vivir se escribe con V: es una de las excepciones de los verbos acabados en -vir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Servir o Cerbir?</span>",
+      "options": [
+        {
+          "label": "Cerbir"
+        },
+        {
+          "label": "Servir",
+          "correct": true
+        }
+      ],
+      "explanation": "Servir se escribe con V: es una de las excepciones.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Jugava"
+        },
+        {
+          "label": "Jugaba",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos en -aba (pretérito imperfecto) se escriben con B: jugaba, cantaba.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Caminava o Caminaba?</span>",
+      "options": [
+        {
+          "label": "Caminaba",
+          "correct": true
+        },
+        {
+          "label": "Caminava"
+        }
+      ],
+      "explanation": "Los verbos en -aba se escriben con B: caminaba.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Havlar"
+        },
+        {
+          "label": "Hablar",
+          "correct": true
+        }
+      ],
+      "explanation": "Hablar se escribe con B: bl- siempre lleva B.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Hombre o Honbre?</span>",
+      "options": [
+        {
+          "label": "Honbre"
+        },
+        {
+          "label": "Hombre",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: hombre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Cavra"
+        },
+        {
+          "label": "Cabra",
+          "correct": true
+        }
+      ],
+      "explanation": "Tras la b va r o l: br-, bl- se escriben con B: cabra.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Nombre o Nonbre?</span>",
+      "options": [
+        {
+          "label": "Nombre",
+          "correct": true
+        },
+        {
+          "label": "Nonbre"
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: nombre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Canpo"
+        },
+        {
+          "label": "Campo",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: campo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Sienpre o Siempre?</span>",
+      "options": [
+        {
+          "label": "Siempre",
+          "correct": true
+        },
+        {
+          "label": "Sienpre"
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: siempre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Cambio",
+          "correct": true
+        },
+        {
+          "label": "Canbio"
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: cambio.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Emviar o Enviar?</span>",
+      "options": [
+        {
+          "label": "Emviar"
+        },
+        {
+          "label": "Enviar",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: enviar.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Invierno",
+          "correct": true
+        },
+        {
+          "label": "Imbierno"
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: invierno.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Invitar o Imvitar?</span>",
+      "options": [
+        {
+          "label": "Imvitar"
+        },
+        {
+          "label": "Invitar",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: invitar.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Envase",
+          "correct": true
+        },
+        {
+          "label": "Embase"
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: envase.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Empezar o Enpezar?</span>",
+      "options": [
+        {
+          "label": "Empezar",
+          "correct": true
+        },
+        {
+          "label": "Enpezar"
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: empezar.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Inportante"
+        },
+        {
+          "label": "Importante",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: importante.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Explicar o Esplicar?</span>",
+      "options": [
+        {
+          "label": "Explicar",
+          "correct": true
+        },
+        {
+          "label": "Esplicar"
+        }
+      ],
+      "explanation": "Delante de pl y pr se escribe ex: explicar, explorar, expresar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Explorar",
+          "correct": true
+        },
+        {
+          "label": "Esplorar"
+        }
+      ],
+      "explanation": "Delante de pl se escribe ex: explorar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Expresar o Espresar?</span>",
+      "options": [
+        {
+          "label": "Expresar",
+          "correct": true
+        },
+        {
+          "label": "Espresar"
+        }
+      ],
+      "explanation": "Delante de pr se escribe ex: expresar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Exprimir",
+          "correct": true
+        },
+        {
+          "label": "Esprimir"
+        }
+      ],
+      "explanation": "Delante de pr se escribe ex: exprimir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Escursión o Excursión?</span>",
+      "options": [
+        {
+          "label": "Escursión"
+        },
+        {
+          "label": "Excursión",
+          "correct": true
+        }
+      ],
+      "explanation": "Excursión se escribe con X.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Examen",
+          "correct": true
+        },
+        {
+          "label": "Esamen"
+        }
+      ],
+      "explanation": "Examen se escribe con X.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Extranjero o Estranjero?</span>",
+      "options": [
+        {
+          "label": "Estranjero"
+        },
+        {
+          "label": "Extranjero",
+          "correct": true
+        }
+      ],
+      "explanation": "Extranjero se escribe con X.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Octavo",
+          "correct": true
+        },
+        {
+          "label": "Octabo"
+        }
+      ],
+      "explanation": "Los adjetivos terminados en -avo, -ave, -eve se escriben con V: octavo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Breve o Brebe?</span>",
+      "options": [
+        {
+          "label": "Breve",
+          "correct": true
+        },
+        {
+          "label": "Brebe"
+        }
+      ],
+      "explanation": "Las palabras acabadas en -eve se escriben con V: breve.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Suave",
+          "correct": true
+        },
+        {
+          "label": "Suabe"
+        }
+      ],
+      "explanation": "Las palabras acabadas en -ave se escriben con V: suave.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Nueve o Nuebe?</span>",
+      "options": [
+        {
+          "label": "Nueve",
+          "correct": true
+        },
+        {
+          "label": "Nuebe"
+        }
+      ],
+      "explanation": "Nueve se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Nuve"
+        },
+        {
+          "label": "Nube",
+          "correct": true
+        }
+      ],
+      "explanation": "Nube se escribe con B.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Labar o Lavar?</span>",
+      "options": [
+        {
+          "label": "Labar"
+        },
+        {
+          "label": "Lavar",
+          "correct": true
+        }
+      ],
+      "explanation": "Lavar (limpiar) se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Bentana"
+        },
+        {
+          "label": "Ventana",
+          "correct": true
+        }
+      ],
+      "explanation": "Ventana se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Abrigo o Avrigo?</span>",
+      "options": [
+        {
+          "label": "Abrigo",
+          "correct": true
+        },
+        {
+          "label": "Avrigo"
+        }
+      ],
+      "explanation": "Abrigo se escribe con B: br- siempre lleva B.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Tambor",
+          "correct": true
+        },
+        {
+          "label": "Tanbor"
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: tambor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Ombligo o Onbligo?</span>",
+      "options": [
+        {
+          "label": "Ombligo",
+          "correct": true
+        },
+        {
+          "label": "Onbligo"
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: ombligo.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Sonbra"
+        },
+        {
+          "label": "Sombra",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: sombra.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cómo se escribe correctamente?",
+      "say": "¿Cuál es la forma correcta de escribir esta palabra?",
+      "visual": "<span class=\"word-display\">¿Egemplo o Ejemplo?</span>",
+      "options": [
+        {
+          "label": "Ejemplo",
+          "correct": true
+        },
+        {
+          "label": "Egemplo"
+        }
+      ],
+      "explanation": "Ejemplo se escribe con J.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál está bien escrita?",
+      "say": "¿Cuál de estas palabras está bien escrita?",
+      "options": [
+        {
+          "label": "Trabajo",
+          "correct": true
+        },
+        {
+          "label": "Trabago"
+        }
+      ],
+      "explanation": "Trabajo se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Es el insecto que hace la miel.",
+      "say": "¿Qué falta en la palabra? Es el insecto que hace la miel",
+      "visual": "<span class=\"word-display\">a_eja</span>",
+      "options": [
+        {
+          "label": "b",
+          "correct": true
+        },
+        {
+          "label": "v"
+        }
+      ],
+      "explanation": "Abeja se escribe con B.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Se abre en la pared para que entre la luz.",
+      "say": "¿Qué falta en la palabra? Se abre en la pared para que entre la luz",
+      "visual": "<span class=\"word-display\">_entana</span>",
+      "options": [
+        {
+          "label": "b"
+        },
+        {
+          "label": "v",
+          "correct": true
+        }
+      ],
+      "explanation": "Ventana se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Fruta que crece en racimos.",
+      "say": "¿Qué falta en la palabra? Fruta que crece en racimos",
+      "visual": "<span class=\"word-display\">u_a</span>",
+      "options": [
+        {
+          "label": "b"
+        },
+        {
+          "label": "v",
+          "correct": true
+        }
+      ],
+      "explanation": "Uva se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Sirve para leer y tiene muchas páginas.",
+      "say": "¿Qué falta en la palabra? Sirve para leer y tiene muchas páginas",
+      "visual": "<span class=\"word-display\">li_ro</span>",
+      "options": [
+        {
+          "label": "v"
+        },
+        {
+          "label": "b",
+          "correct": true
+        }
+      ],
+      "explanation": "Libro se escribe con B (br- lleva B).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Color de la hierba.",
+      "say": "¿Qué falta en la palabra? Color de la hierba",
+      "visual": "<span class=\"word-display\">_erde</span>",
+      "options": [
+        {
+          "label": "b"
+        },
+        {
+          "label": "v",
+          "correct": true
+        }
+      ],
+      "explanation": "Verde se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Animal que da lana.",
+      "say": "¿Qué falta en la palabra? Animal que da lana",
+      "visual": "<span class=\"word-display\">o_eja</span>",
+      "options": [
+        {
+          "label": "b"
+        },
+        {
+          "label": "v",
+          "correct": true
+        }
+      ],
+      "explanation": "Oveja se escribe con V.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Acción de poner por escrito.",
+      "say": "¿Qué falta en la palabra? Acción de poner por escrito",
+      "visual": "<span class=\"word-display\">escri_ir</span>",
+      "options": [
+        {
+          "label": "b",
+          "correct": true
+        },
+        {
+          "label": "v"
+        }
+      ],
+      "explanation": "Los verbos acabados en -bir se escriben con B: escribir.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Animal con crines que relincha.",
+      "say": "¿Qué falta en la palabra? Animal con crines que relincha",
+      "visual": "<span class=\"word-display\">ca_allo</span>",
+      "options": [
+        {
+          "label": "b",
+          "correct": true
+        },
+        {
+          "label": "v"
+        }
+      ],
+      "explanation": "Caballo se escribe con B.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo que haces en tu empleo cada día.",
+      "say": "¿Qué falta en la palabra? Lo que haces en tu empleo cada día",
+      "visual": "<span class=\"word-display\">tra_ajo</span>",
+      "options": [
+        {
+          "label": "g"
+        },
+        {
+          "label": "j",
+          "correct": true
+        }
+      ],
+      "explanation": "Trabajo se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Salir de un lugar a otro lejano.",
+      "say": "¿Qué falta en la palabra? Salir de un lugar a otro lejano",
+      "visual": "<span class=\"word-display\">via_e</span>",
+      "options": [
+        {
+          "label": "g"
+        },
+        {
+          "label": "j",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras acabadas en -aje se escriben con J: viaje.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Sirve para oír.",
+      "say": "¿Qué falta en la palabra? Sirve para oír",
+      "visual": "<span class=\"word-display\">ore_a</span>",
+      "options": [
+        {
+          "label": "j",
+          "correct": true
+        },
+        {
+          "label": "g"
+        }
+      ],
+      "explanation": "Oreja se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Persona muy alta, de cuento.",
+      "say": "¿Qué falta en la palabra? Persona muy alta, de cuento",
+      "visual": "<span class=\"word-display\">_igante</span>",
+      "options": [
+        {
+          "label": "j"
+        },
+        {
+          "label": "g",
+          "correct": true
+        }
+      ],
+      "explanation": "Gigante se escribe con G.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo que se hace en el parque o con amigos.",
+      "say": "¿Qué falta en la palabra? Lo que se hace en el parque o con amigos",
+      "visual": "<span class=\"word-display\">_ugar</span>",
+      "options": [
+        {
+          "label": "j",
+          "correct": true
+        },
+        {
+          "label": "g"
+        }
+      ],
+      "explanation": "Jugar se escribe con J.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Dos niños que nacieron a la vez.",
+      "say": "¿Qué falta en la palabra? Dos niños que nacieron a la vez",
+      "visual": "<span class=\"word-display\">_emelos</span>",
+      "options": [
+        {
+          "label": "g",
+          "correct": true
+        },
+        {
+          "label": "j"
+        }
+      ],
+      "explanation": "Gemelos se escribe con G.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo que escribes en el móvil para avisar a alguien.",
+      "say": "¿Qué falta en la palabra? Lo que escribes en el móvil para avisar a alguien",
+      "visual": "<span class=\"word-display\">mensa_e</span>",
+      "options": [
+        {
+          "label": "j",
+          "correct": true
+        },
+        {
+          "label": "g"
+        }
+      ],
+      "explanation": "Las palabras acabadas en -aje se escriben con J: mensaje.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Elegir una cosa entre varias.",
+      "say": "¿Qué falta en la palabra? Elegir una cosa entre varias",
+      "visual": "<span class=\"word-display\">esco_er</span>",
+      "options": [
+        {
+          "label": "j"
+        },
+        {
+          "label": "g",
+          "correct": true
+        }
+      ],
+      "explanation": "Los verbos acabados en -ger se escriben con G: escoger.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Cuidar de algo para que no sufra daño.",
+      "say": "¿Qué falta en la palabra? Cuidar de algo para que no sufra daño",
+      "visual": "<span class=\"word-display\">prote_er</span>",
+      "options": [
+        {
+          "label": "g",
+          "correct": true
+        },
+        {
+          "label": "j"
+        }
+      ],
+      "explanation": "Los verbos acabados en -ger se escriben con G: proteger.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo que da una gallina.",
+      "say": "¿Qué falta en la palabra? Lo que da una gallina",
+      "visual": "<span class=\"word-display\">ga_ina</span>",
+      "options": [
+        {
+          "label": "ll",
+          "correct": true
+        },
+        {
+          "label": "y"
+        }
+      ],
+      "explanation": "Gallina se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Cae de las nubes.",
+      "say": "¿Qué falta en la palabra? Cae de las nubes",
+      "visual": "<span class=\"word-display\">_uvia</span>",
+      "options": [
+        {
+          "label": "y"
+        },
+        {
+          "label": "ll",
+          "correct": true
+        }
+      ],
+      "explanation": "Lluvia se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Sirve para abrir y cerrar la puerta con cerradura.",
+      "say": "¿Qué falta en la palabra? Sirve para abrir y cerrar la puerta con cerradura",
+      "visual": "<span class=\"word-display\">_ave</span>",
+      "options": [
+        {
+          "label": "ll",
+          "correct": true
+        },
+        {
+          "label": "y"
+        }
+      ],
+      "explanation": "Llave se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Persona disfrazada que hace reír en el circo.",
+      "say": "¿Qué falta en la palabra? Persona disfrazada que hace reír en el circo",
+      "visual": "<span class=\"word-display\">pa_aso</span>",
+      "options": [
+        {
+          "label": "ll"
+        },
+        {
+          "label": "y",
+          "correct": true
+        }
+      ],
+      "explanation": "Payaso se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Arena y mar.",
+      "say": "¿Qué falta en la palabra? Arena y mar",
+      "visual": "<span class=\"word-display\">pla_a</span>",
+      "options": [
+        {
+          "label": "ll"
+        },
+        {
+          "label": "y",
+          "correct": true
+        }
+      ],
+      "explanation": "Playa se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Por ella van los coches y las personas en la ciudad.",
+      "say": "¿Qué falta en la palabra? Por ella van los coches y las personas en la ciudad",
+      "visual": "<span class=\"word-display\">ca_e</span>",
+      "options": [
+        {
+          "label": "ll",
+          "correct": true
+        },
+        {
+          "label": "y"
+        }
+      ],
+      "explanation": "Calle se escribe con LL.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Alimento de leche con fermentos.",
+      "say": "¿Qué falta en la palabra? Alimento de leche con fermentos",
+      "visual": "<span class=\"word-display\">_ogur</span>",
+      "options": [
+        {
+          "label": "ll"
+        },
+        {
+          "label": "y",
+          "correct": true
+        }
+      ],
+      "explanation": "Yogur se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Un anillo o collar de oro es una.",
+      "say": "¿Qué falta en la palabra? Un anillo o collar de oro es una",
+      "visual": "<span class=\"word-display\">jo_a</span>",
+      "options": [
+        {
+          "label": "y",
+          "correct": true
+        },
+        {
+          "label": "ll"
+        }
+      ],
+      "explanation": "Joya se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo que damos a quien lo necesita.",
+      "say": "¿Qué falta en la palabra? Lo que damos a quien lo necesita",
+      "visual": "<span class=\"word-display\">a_uda</span>",
+      "options": [
+        {
+          "label": "ll"
+        },
+        {
+          "label": "y",
+          "correct": true
+        }
+      ],
+      "explanation": "Ayuda se escribe con Y.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Animal pequeño de cola peluda que trepa a los árboles.",
+      "say": "¿Qué falta en la palabra? Animal pequeño de cola peluda que trepa a los árboles",
+      "visual": "<span class=\"word-display\">ardi_a</span>",
+      "options": [
+        {
+          "label": "y"
+        },
+        {
+          "label": "ll",
+          "correct": true
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illa se escriben con LL: ardilla.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo llevan los pantalones para guardar cosas.",
+      "say": "¿Qué falta en la palabra? Lo llevan los pantalones para guardar cosas",
+      "visual": "<span class=\"word-display\">bolsi_o</span>",
+      "options": [
+        {
+          "label": "ll",
+          "correct": true
+        },
+        {
+          "label": "y"
+        }
+      ],
+      "explanation": "Las palabras acabadas en -illo se escriben con LL: bolsillo.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Es el color del sol y de los plátanos maduros.",
+      "say": "¿Qué falta en la palabra? Es el color del sol y de los plátanos maduros",
+      "visual": "<span class=\"word-display\">amari_o</span>",
+      "options": [
+        {
+          "label": "y"
+        },
+        {
+          "label": "ll",
+          "correct": true
+        }
+      ],
+      "explanation": "Amarillo se escribe con LL.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Es un instrumento musical con cuerdas.",
+      "say": "¿Qué falta en la palabra? Es un instrumento musical con cuerdas",
+      "visual": "<span class=\"word-display\">_itarra</span>",
+      "options": [
+        {
+          "label": "g"
+        },
+        {
+          "label": "gu",
+          "correct": true
+        }
+      ],
+      "explanation": "Guitarra se escribe con gu delante de i.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Lo que se libra entre ejércitos.",
+      "say": "¿Qué falta en la palabra? Lo que se libra entre ejércitos",
+      "visual": "<span class=\"word-display\">_erra</span>",
+      "options": [
+        {
+          "label": "g"
+        },
+        {
+          "label": "gu",
+          "correct": true
+        }
+      ],
+      "explanation": "Guerra se escribe con gu delante de e.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Bigote.",
+      "say": "¿Qué falta en la palabra? Bigote",
+      "visual": "<span class=\"word-display\">pin_ino</span>",
+      "options": [
+        {
+          "label": "gü",
+          "correct": true
+        },
+        {
+          "label": "gu"
+        }
+      ],
+      "explanation": "Pingüino se escribe con ü para que la u suene.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Ave que trae cuentos de bebés.",
+      "say": "¿Qué falta en la palabra? Ave que trae cuentos de bebés",
+      "visual": "<span class=\"word-display\">ci_eña</span>",
+      "options": [
+        {
+          "label": "gu"
+        },
+        {
+          "label": "gü",
+          "correct": true
+        }
+      ],
+      "explanation": "Cigüeña se escribe con ü.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de lápiz.",
+      "say": "¿Qué falta en la palabra? Plural de lápiz",
+      "visual": "<span class=\"word-display\">lápi_es</span>",
+      "options": [
+        {
+          "label": "c",
+          "correct": true
+        },
+        {
+          "label": "z"
+        }
+      ],
+      "explanation": "Las palabras acabadas en z cambian la z por c en plural: lápices.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de pez.",
+      "say": "¿Qué falta en la palabra? Plural de pez",
+      "visual": "<span class=\"word-display\">pe_es</span>",
+      "options": [
+        {
+          "label": "z"
+        },
+        {
+          "label": "c",
+          "correct": true
+        }
+      ],
+      "explanation": "Pez cambia la z por c en plural: peces.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de luz.",
+      "say": "¿Qué falta en la palabra? Plural de luz",
+      "visual": "<span class=\"word-display\">lu_es</span>",
+      "options": [
+        {
+          "label": "c",
+          "correct": true
+        },
+        {
+          "label": "z"
+        }
+      ],
+      "explanation": "Luz cambia la z por c en plural: luces.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de vez.",
+      "say": "¿Qué falta en la palabra? Plural de vez",
+      "visual": "<span class=\"word-display\">ve_es</span>",
+      "options": [
+        {
+          "label": "c",
+          "correct": true
+        },
+        {
+          "label": "z"
+        }
+      ],
+      "explanation": "Vez cambia la z por c en plural: veces.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de voz.",
+      "say": "¿Qué falta en la palabra? Plural de voz",
+      "visual": "<span class=\"word-display\">vo_es</span>",
+      "options": [
+        {
+          "label": "c",
+          "correct": true
+        },
+        {
+          "label": "z"
+        }
+      ],
+      "explanation": "Voz cambia la z por c en plural: voces.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de cruz.",
+      "say": "¿Qué falta en la palabra? Plural de cruz",
+      "visual": "<span class=\"word-display\">cru_es</span>",
+      "options": [
+        {
+          "label": "z"
+        },
+        {
+          "label": "c",
+          "correct": true
+        }
+      ],
+      "explanation": "Cruz cambia la z por c en plural: cruces.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de feliz.",
+      "say": "¿Qué falta en la palabra? Plural de feliz",
+      "visual": "<span class=\"word-display\">feli_es</span>",
+      "options": [
+        {
+          "label": "z"
+        },
+        {
+          "label": "c",
+          "correct": true
+        }
+      ],
+      "explanation": "Feliz cambia la z por c en plural: felices.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de nariz.",
+      "say": "¿Qué falta en la palabra? Plural de nariz",
+      "visual": "<span class=\"word-display\">nari_es</span>",
+      "options": [
+        {
+          "label": "z"
+        },
+        {
+          "label": "c",
+          "correct": true
+        }
+      ],
+      "explanation": "Nariz cambia la z por c en plural: narices.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Plural de lombriz.",
+      "say": "¿Qué falta en la palabra? Plural de lombriz",
+      "visual": "<span class=\"word-display\">lombri_es</span>",
+      "options": [
+        {
+          "label": "z"
+        },
+        {
+          "label": "c",
+          "correct": true
+        }
+      ],
+      "explanation": "Lombriz cambia la z por c en plural: lombrices.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de b va m.",
+      "say": "¿Qué falta en la palabra? Antes de b va m",
+      "visual": "<span class=\"word-display\">ca_bio</span>",
+      "options": [
+        {
+          "label": "n"
+        },
+        {
+          "label": "m",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: cambio.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de p va m.",
+      "say": "¿Qué falta en la palabra? Antes de p va m",
+      "visual": "<span class=\"word-display\">ca_po</span>",
+      "options": [
+        {
+          "label": "m",
+          "correct": true
+        },
+        {
+          "label": "n"
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: campo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de v va n.",
+      "say": "¿Qué falta en la palabra? Antes de v va n",
+      "visual": "<span class=\"word-display\">i_vierno</span>",
+      "options": [
+        {
+          "label": "m"
+        },
+        {
+          "label": "n",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: invierno.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de v va n.",
+      "say": "¿Qué falta en la palabra? Antes de v va n",
+      "visual": "<span class=\"word-display\">e_vase</span>",
+      "options": [
+        {
+          "label": "m"
+        },
+        {
+          "label": "n",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: envase.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de b va m.",
+      "say": "¿Qué falta en la palabra? Antes de b va m",
+      "visual": "<span class=\"word-display\">so_bra</span>",
+      "options": [
+        {
+          "label": "n"
+        },
+        {
+          "label": "m",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de B siempre se escribe M: sombra.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de p va m.",
+      "say": "¿Qué falta en la palabra? Antes de p va m",
+      "visual": "<span class=\"word-display\">sie_pre</span>",
+      "options": [
+        {
+          "label": "m",
+          "correct": true
+        },
+        {
+          "label": "n"
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: siempre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de v va n.",
+      "say": "¿Qué falta en la palabra? Antes de v va n",
+      "visual": "<span class=\"word-display\">co_vivir</span>",
+      "options": [
+        {
+          "label": "n",
+          "correct": true
+        },
+        {
+          "label": "m"
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: convivir.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de p va m.",
+      "say": "¿Qué falta en la palabra? Antes de p va m",
+      "visual": "<span class=\"word-display\">i_portante</span>",
+      "options": [
+        {
+          "label": "n"
+        },
+        {
+          "label": "m",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: importante.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de v va n.",
+      "say": "¿Qué falta en la palabra? Antes de v va n",
+      "visual": "<span class=\"word-display\">i_vitar</span>",
+      "options": [
+        {
+          "label": "n",
+          "correct": true
+        },
+        {
+          "label": "m"
+        }
+      ],
+      "explanation": "Antes de V siempre se escribe N: invitar.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué falta en la palabra? Pista: Antes de p va m.",
+      "say": "¿Qué falta en la palabra? Antes de p va m",
+      "visual": "<span class=\"word-display\">te_plo</span>",
+      "options": [
+        {
+          "label": "m",
+          "correct": true
+        },
+        {
+          "label": "n"
+        }
+      ],
+      "explanation": "Antes de P siempre se escribe M: templo.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Yo ___ agua en el vaso.</span>",
+      "options": [
+        {
+          "label": "hecho"
+        },
+        {
+          "label": "echo",
+          "correct": true
+        }
+      ],
+      "explanation": "Echo viene del verbo echar (yo echo). Hecho viene de hacer: he hecho los deberes.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Ya he ___ los deberes.</span>",
+      "options": [
+        {
+          "label": "hecho",
+          "correct": true
+        },
+        {
+          "label": "echo"
+        }
+      ],
+      "explanation": "Hecho viene de hacer: he hecho los deberes. Echo viene de echar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Voy andando ___ el colegio.</span>",
+      "options": [
+        {
+          "label": "hasta",
+          "correct": true
+        },
+        {
+          "label": "asta"
+        }
+      ],
+      "explanation": "Hasta indica el límite de un lugar o tiempo. Asta es el palo de una bandera.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">La bandera ondea en el ___.</span>",
+      "options": [
+        {
+          "label": "hasta"
+        },
+        {
+          "label": "asta",
+          "correct": true
+        }
+      ],
+      "explanation": "Asta es el palo de la bandera. Hasta indica un límite.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Ayer Marta ___ fiebre.</span>",
+      "options": [
+        {
+          "label": "tuvo",
+          "correct": true
+        },
+        {
+          "label": "tubo"
+        }
+      ],
+      "explanation": "Tuvo viene del verbo tener. Tubo es un cilindro hueco.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Por el ___ del patio corre el agua.</span>",
+      "options": [
+        {
+          "label": "tuvo"
+        },
+        {
+          "label": "tubo",
+          "correct": true
+        }
+      ],
+      "explanation": "Tubo es un cilindro hueco. Tuvo viene del verbo tener.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">El caballo saltó la ___ del campo.</span>",
+      "options": [
+        {
+          "label": "baya"
+        },
+        {
+          "label": "valla",
+          "correct": true
+        }
+      ],
+      "explanation": "Valla es una cerca. Baya es un fruto pequeño y carnoso.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">En el arbusto crecen unas ___ rojas muy pequeñas.</span>",
+      "options": [
+        {
+          "label": "vayas"
+        },
+        {
+          "label": "bayas",
+          "correct": true
+        }
+      ],
+      "explanation": "Baya es un fruto pequeño; vayas viene del verbo ir.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Vamos ___ qué hay en la caja.</span>",
+      "options": [
+        {
+          "label": "haber"
+        },
+        {
+          "label": "a ver",
+          "correct": true
+        }
+      ],
+      "explanation": "A ver se usa para mirar o comprobar algo. Haber es un verbo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Mañana va a ___ fiesta en clase.</span>",
+      "options": [
+        {
+          "label": "haber",
+          "correct": true
+        },
+        {
+          "label": "a ver"
+        }
+      ],
+      "explanation": "Haber es el verbo (va a haber fiesta). A ver se usa para comprobar algo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">___ muchos libros en la mesa.</span>",
+      "options": [
+        {
+          "label": "Ahí"
+        },
+        {
+          "label": "Hay",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay (del verbo haber) indica que algo existe. Ahí indica un lugar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Deja la mochila ___.</span>",
+      "options": [
+        {
+          "label": "ahí",
+          "correct": true
+        },
+        {
+          "label": "hay"
+        }
+      ],
+      "explanation": "Ahí indica un lugar. Hay viene del verbo haber.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">El surfista cogió una ___ enorme.</span>",
+      "options": [
+        {
+          "label": "hola"
+        },
+        {
+          "label": "ola",
+          "correct": true
+        }
+      ],
+      "explanation": "Ola es el movimiento del mar. Hola es el saludo.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Al entrar en clase dijo: «___, buenos días».</span>",
+      "options": [
+        {
+          "label": "Hola",
+          "correct": true
+        },
+        {
+          "label": "Ola"
+        }
+      ],
+      "explanation": "Hola es un saludo. Ola es el movimiento del agua.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">La clase va a ___ al delegado.</span>",
+      "options": [
+        {
+          "label": "votar",
+          "correct": true
+        },
+        {
+          "label": "botar"
+        }
+      ],
+      "explanation": "Votar es elegir en unas elecciones. Botar es hacer rebotar una pelota.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Mi hermano ___ la pelota contra el suelo.</span>",
+      "options": [
+        {
+          "label": "bota",
+          "correct": true
+        },
+        {
+          "label": "vota"
+        }
+      ],
+      "explanation": "Botar es hacer rebotar; votar es elegir.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">Dime ___ no vienes al parque.</span>",
+      "options": [
+        {
+          "label": "por qué",
+          "correct": true
+        },
+        {
+          "label": "porque"
+        }
+      ],
+      "explanation": "Por qué (separado y con tilde) se usa para preguntar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué palabra completa la frase?",
+      "say": "¿Qué palabra completa bien la frase?",
+      "visual": "<span class=\"word-display\">No voy ___ estoy cansado.</span>",
+      "options": [
+        {
+          "label": "por qué"
+        },
+        {
+          "label": "porque",
+          "correct": true
+        }
+      ],
+      "explanation": "Porque (junto y sin tilde) sirve para dar una causa.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "Mi amiga se llama lucía."
+        },
+        {
+          "label": "Mi amiga se llama Lucía.",
+          "correct": true
+        }
+      ],
+      "explanation": "Los nombres propios de persona se escriben con mayúscula inicial.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "Vivo en Madrid.",
+          "correct": true
+        },
+        {
+          "label": "Vivo en madrid."
+        }
+      ],
+      "explanation": "Los nombres de ciudades se escriben con mayúscula inicial.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "Hoy es Lunes."
+        },
+        {
+          "label": "Hoy es lunes.",
+          "correct": true
+        }
+      ],
+      "explanation": "Los días de la semana se escriben con minúscula.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "Nací en el mes de Marzo."
+        },
+        {
+          "label": "Nací en el mes de marzo.",
+          "correct": true
+        }
+      ],
+      "explanation": "Los meses del año se escriben con minúscula.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "Mi perro se llama Toby. Es muy listo.",
+          "correct": true
+        },
+        {
+          "label": "Mi perro se llama Toby. es muy listo."
+        }
+      ],
+      "explanation": "Después de un punto se escribe con mayúscula.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "El río Ebro pasa por Zaragoza.",
+          "correct": true
+        },
+        {
+          "label": "El río ebro pasa por zaragoza."
+        }
+      ],
+      "explanation": "Los nombres propios de ríos y ciudades llevan mayúscula.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "¿Qué frase está bien escrita?",
+      "say": "¿Qué frase está bien escrita?",
+      "options": [
+        {
+          "label": "españa está en europa."
+        },
+        {
+          "label": "España está en Europa.",
+          "correct": true
+        }
+      ],
+      "explanation": "Los nombres de países y continentes llevan mayúscula inicial.",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    }
+  ]
+}

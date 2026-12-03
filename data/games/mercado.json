@@ -1,0 +1,824 @@
+{
+  "version": "1.0",
+  "id": "mercado",
+  "config": {
+    "roundCount": 5
+  },
+  "rounds": [
+    {
+      "item": "manzana",
+      "article": "La",
+      "emoji": "{img:food/apple}",
+      "price": 3,
+      "say": "La manzana cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con una moneda de 2 € y otra de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "leche",
+      "article": "La",
+      "emoji": "{img:food/milk}",
+      "price": 4,
+      "say": "La leche cuesta 4 euros. Paga con el dinero justo.",
+      "explanation": "4 € se paga con dos monedas de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "pan",
+      "article": "El",
+      "emoji": "{img:food/baguette}",
+      "price": 5,
+      "say": "El pan cuesta 5 euros. Paga con el dinero justo.",
+      "explanation": "5 € se paga con un billete de 5 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "queso",
+      "article": "El",
+      "emoji": "{img:food/cheese}",
+      "price": 6,
+      "say": "El queso cuesta 6 euros. Paga con el dinero justo.",
+      "explanation": "6 € se paga con un billete de 5 € y una moneda de 1 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "zumo",
+      "article": "El",
+      "emoji": "{img:food/juice_box}",
+      "price": 7,
+      "say": "El zumo cuesta 7 euros. Paga con el dinero justo.",
+      "explanation": "7 € se paga con un billete de 5 € y una moneda de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "sandía",
+      "article": "La",
+      "emoji": "{img:food/watermelon}",
+      "price": 8,
+      "say": "La sandía cuesta 8 euros. Paga con el dinero justo.",
+      "explanation": "8 € se paga con 1 billete de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "piña",
+      "article": "La",
+      "emoji": "{img:food/pineapple}",
+      "price": 9,
+      "say": "La piña cuesta 9 euros. Paga con el dinero justo.",
+      "explanation": "9 € se paga con 1 billete de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "chocolate",
+      "article": "La",
+      "emoji": "{img:food/chocolate}",
+      "price": 4,
+      "say": "La chocolate cuesta 4 euros. Paga con el dinero justo.",
+      "explanation": "4 € se paga con 2 monedas de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "pizza",
+      "article": "La",
+      "emoji": "{img:food/pizza}",
+      "price": 7,
+      "say": "La pizza cuesta 7 euros. Paga con el dinero justo.",
+      "explanation": "7 € se paga con 1 billete de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "hamburguesa",
+      "article": "La",
+      "emoji": "{img:food/hamburger}",
+      "price": 8,
+      "say": "La hamburguesa cuesta 8 euros. Paga con el dinero justo.",
+      "explanation": "8 € se paga con 1 billete de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "cruasán",
+      "article": "El",
+      "emoji": "{img:food/croissant}",
+      "price": 4,
+      "say": "El cruasán cuesta 4 euros. Paga con el dinero justo.",
+      "explanation": "4 € se paga con 2 monedas de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "pastel",
+      "article": "El",
+      "emoji": "{img:food/cake}",
+      "price": 6,
+      "say": "El pastel cuesta 6 euros. Paga con el dinero justo.",
+      "explanation": "6 € se paga con 1 billete de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "palomitas",
+      "article": "Las",
+      "emoji": "{img:food/popcorn}",
+      "price": 5,
+      "say": "Las palomitas cuestan 5 euros. Paga con el dinero justo.",
+      "explanation": "5 € se paga con 1 billete de 5 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "cacahuetes",
+      "article": "Los",
+      "emoji": "{img:food/peanuts}",
+      "price": 3,
+      "say": "Los cacahuetes cuestan 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "tortitas",
+      "article": "Las",
+      "emoji": "{img:food/pancakes}",
+      "price": 6,
+      "say": "Las tortitas cuestan 6 euros. Paga con el dinero justo.",
+      "explanation": "6 € se paga con 1 billete de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "magdalena",
+      "article": "La",
+      "emoji": "{img:food/cupcake}",
+      "price": 2,
+      "say": "La magdalena cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "lechuga",
+      "article": "La",
+      "emoji": "{img:food/lettuce}",
+      "price": 3,
+      "say": "La lechuga cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "cebolla",
+      "article": "La",
+      "emoji": "{img:food/onion}",
+      "price": 1,
+      "say": "La cebolla cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "pepino",
+      "article": "El",
+      "emoji": "{img:food/cucumber}",
+      "price": 2,
+      "say": "El pepino cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "maíz",
+      "article": "El",
+      "emoji": "{img:food/corn}",
+      "price": 3,
+      "say": "El maíz cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "miel",
+      "article": "La",
+      "emoji": "{img:food/honey_pot}",
+      "price": 7,
+      "say": "La miel cuesta 7 euros. Paga con el dinero justo.",
+      "explanation": "7 € se paga con 1 billete de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "cuaderno",
+      "article": "El",
+      "emoji": "{img:objects/notebook}",
+      "price": 4,
+      "say": "El cuaderno cuesta 4 euros. Paga con el dinero justo.",
+      "explanation": "4 € se paga con 2 monedas de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "sobre",
+      "article": "El",
+      "emoji": "{img:objects/envelope}",
+      "price": 1,
+      "say": "El sobre cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "cometa",
+      "article": "La",
+      "emoji": "{img:objects/kite}",
+      "price": 9,
+      "say": "La cometa cuesta 9 euros. Paga con el dinero justo.",
+      "explanation": "9 € se paga con 1 billete de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "peonza",
+      "article": "El",
+      "emoji": "{img:objects/yoyo}",
+      "price": 5,
+      "say": "El peonza cuesta 5 euros. Paga con el dinero justo.",
+      "explanation": "5 € se paga con 1 billete de 5 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "regla",
+      "article": "La",
+      "emoji": "{img:objects/ruler}",
+      "price": 3,
+      "say": "La regla cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "tijeras",
+      "article": "Las",
+      "emoji": "{img:objects/scissors}",
+      "price": 4,
+      "say": "Las tijeras cuestan 4 euros. Paga con el dinero justo.",
+      "explanation": "4 € se paga con 2 monedas de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "pelota",
+      "article": "La",
+      "emoji": "{img:objects/soccer_ball}",
+      "price": 9,
+      "say": "La pelota cuesta 9 euros. Paga con el dinero justo.",
+      "explanation": "9 € se paga con 1 billete de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "paraguas",
+      "article": "El",
+      "emoji": "{img:objects/umbrella}",
+      "price": 9,
+      "say": "El paraguas cuesta 9 euros. Paga con el dinero justo.",
+      "explanation": "9 € se paga con 1 billete de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "mochila",
+      "article": "La",
+      "emoji": "{img:objects/backpack}",
+      "price": 16,
+      "say": "La mochila cuesta 16 euros. Paga con el dinero justo.",
+      "explanation": "16 € se paga con 3 billetes de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "osito de peluche",
+      "article": "El",
+      "emoji": "{img:objects/teddy_bear}",
+      "price": 12,
+      "say": "El osito de peluche cuesta 12 euros. Paga con el dinero justo.",
+      "explanation": "12 € se paga con 2 billetes de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "libro",
+      "article": "El",
+      "emoji": "{img:objects/book}",
+      "price": 13,
+      "say": "El libro cuesta 13 euros. Paga con el dinero justo.",
+      "explanation": "13 € se paga con 2 billetes de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "balón",
+      "article": "El",
+      "emoji": "{img:objects/soccer_ball}",
+      "price": 15,
+      "say": "El balón cuesta 15 euros. Paga con el dinero justo.",
+      "explanation": "15 € se paga con 3 billetes de 5 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "bicicleta",
+      "article": "La",
+      "emoji": "{img:objects/bicycle}",
+      "price": 20,
+      "say": "La bicicleta cuesta 20 euros. Paga con el dinero justo.",
+      "explanation": "20 € se paga con 4 billetes de 5 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "robot",
+      "article": "El",
+      "emoji": "{img:objects/robot}",
+      "price": 19,
+      "say": "El robot cuesta 19 euros. Paga con el dinero justo.",
+      "explanation": "19 € se paga con 3 billetes de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "tambor",
+      "article": "El",
+      "emoji": "{img:objects/drum}",
+      "price": 14,
+      "say": "El tambor cuesta 14 euros. Paga con el dinero justo.",
+      "explanation": "14 € se paga con 2 billetes de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "gafas de sol",
+      "article": "Las",
+      "emoji": "{img:objects/sunglasses}",
+      "price": 11,
+      "say": "Las gafas de sol cuestan 11 euros. Paga con el dinero justo.",
+      "explanation": "11 € se paga con 2 billetes de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "paraguas",
+      "article": "El",
+      "emoji": "{img:objects/umbrella}",
+      "price": 12,
+      "say": "El paraguas cuesta 12 euros. Paga con el dinero justo.",
+      "explanation": "12 € se paga con 2 billetes de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "cometa",
+      "article": "La",
+      "emoji": "{img:objects/kite}",
+      "price": 10,
+      "say": "La cometa cuesta 10 euros. Paga con el dinero justo.",
+      "explanation": "10 € se paga con 2 billetes de 5 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "caja de pinturas",
+      "article": "La",
+      "emoji": "{img:objects/palette}",
+      "price": 8,
+      "say": "La caja de pinturas cuesta 8 euros. Paga con el dinero justo.",
+      "explanation": "8 € se paga con 1 billete de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "estuche de ceras",
+      "article": "El",
+      "emoji": "{img:objects/crayon}",
+      "price": 6,
+      "say": "El estuche de ceras cuesta 6 euros. Paga con el dinero justo.",
+      "explanation": "6 € se paga con 1 billete de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "calendario",
+      "article": "El",
+      "emoji": "{img:objects/calendar}",
+      "price": 7,
+      "say": "El calendario cuesta 7 euros. Paga con el dinero justo.",
+      "explanation": "7 € se paga con 1 billete de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "libros de cuentos",
+      "article": "Los",
+      "emoji": "{img:objects/books}",
+      "price": 17,
+      "say": "Los libros de cuentos cuestan 17 euros. Paga con el dinero justo.",
+      "explanation": "17 € se paga con 3 billetes de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "pizza",
+      "article": "La",
+      "emoji": "{img:food/pizza}",
+      "price": 10,
+      "say": "La pizza cuesta 10 euros. Paga con el dinero justo.",
+      "explanation": "10 € se paga con 2 billetes de 5 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "tarta",
+      "article": "La",
+      "emoji": "{img:food/cake}",
+      "price": 18,
+      "say": "La tarta cuesta 18 euros. Paga con el dinero justo.",
+      "explanation": "18 € se paga con 3 billetes de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "hamburguesa",
+      "article": "La",
+      "emoji": "{img:food/hamburger}",
+      "price": 14,
+      "say": "La hamburguesa cuesta 14 euros. Paga con el dinero justo.",
+      "explanation": "14 € se paga con 2 billetes de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "sandía",
+      "article": "La",
+      "emoji": "{img:food/watermelon}",
+      "price": 11,
+      "say": "La sandía cuesta 11 euros. Paga con el dinero justo.",
+      "explanation": "11 € se paga con 2 billetes de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "piña",
+      "article": "La",
+      "emoji": "{img:food/pineapple}",
+      "price": 12,
+      "say": "La piña cuesta 12 euros. Paga con el dinero justo.",
+      "explanation": "12 € se paga con 2 billetes de 5 € y 1 moneda de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "queso",
+      "article": "El",
+      "emoji": "{img:food/cheese}",
+      "price": 9,
+      "say": "El queso cuesta 9 euros. Paga con el dinero justo.",
+      "explanation": "9 € se paga con 1 billete de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "pan",
+      "article": "El",
+      "emoji": "{img:food/baguette}",
+      "price": 6,
+      "say": "El pan cuesta 6 euros. Paga con el dinero justo.",
+      "explanation": "6 € se paga con 1 billete de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "caja de bombones",
+      "article": "La",
+      "emoji": "{img:food/chocolate}",
+      "price": 13,
+      "say": "La caja de bombones cuesta 13 euros. Paga con el dinero justo.",
+      "explanation": "13 € se paga con 2 billetes de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "bote de miel",
+      "article": "El",
+      "emoji": "{img:food/honey_pot}",
+      "price": 15,
+      "say": "El bote de miel cuesta 15 euros. Paga con el dinero justo.",
+      "explanation": "15 € se paga con 3 billetes de 5 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "cohete de juguete",
+      "article": "El",
+      "emoji": "{img:objects/rocket}",
+      "price": 16,
+      "say": "El cohete de juguete cuesta 16 euros. Paga con el dinero justo.",
+      "explanation": "16 € se paga con 3 billetes de 5 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "tarro de mermelada",
+      "article": "El",
+      "emoji": "{img:food/jar}",
+      "price": 9,
+      "say": "El tarro de mermelada cuesta 9 euros. Paga con el dinero justo.",
+      "explanation": "9 € se paga con 1 billete de 5 € y 2 monedas de 2 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "bañador",
+      "article": "El",
+      "emoji": "{img:objects/swimsuit}",
+      "price": 18,
+      "say": "El bañador cuesta 18 euros. Paga con el dinero justo.",
+      "explanation": "18 € se paga con 3 billetes de 5 €, 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "fresa",
+      "article": "La",
+      "emoji": "{img:food/strawberry}",
+      "price": 1,
+      "say": "La fresa cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "galleta",
+      "article": "La",
+      "emoji": "{img:food/cookie}",
+      "price": 1,
+      "say": "La galleta cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "caramelo",
+      "article": "El",
+      "emoji": "{img:food/candy}",
+      "price": 1,
+      "say": "El caramelo cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "pera",
+      "article": "La",
+      "emoji": "{img:food/pear}",
+      "price": 2,
+      "say": "La pera cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "kiwi",
+      "article": "El",
+      "emoji": "{img:food/kiwi}",
+      "price": 2,
+      "say": "El kiwi cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "uva",
+      "article": "La",
+      "emoji": "{img:food/grapes}",
+      "price": 2,
+      "say": "La uva cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "cereza",
+      "article": "La",
+      "emoji": "{img:food/cherries}",
+      "price": 1,
+      "say": "La cereza cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "limón",
+      "article": "El",
+      "emoji": "{img:food/lemon}",
+      "price": 1,
+      "say": "El limón cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "huevo",
+      "article": "El",
+      "emoji": "{img:food/egg}",
+      "price": 1,
+      "say": "El huevo cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "tomate",
+      "article": "El",
+      "emoji": "{img:food/tomato}",
+      "price": 2,
+      "say": "El tomate cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "zanahoria",
+      "article": "La",
+      "emoji": "{img:food/carrot}",
+      "price": 1,
+      "say": "La zanahoria cuesta 1 euro. Paga con el dinero justo.",
+      "explanation": "1 € se paga con una moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "patata",
+      "article": "La",
+      "emoji": "{img:food/potato}",
+      "price": 2,
+      "say": "La patata cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "naranja",
+      "article": "La",
+      "emoji": "{img:food/orange}",
+      "price": 2,
+      "say": "La naranja cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "melocotón",
+      "article": "El",
+      "emoji": "{img:food/peach}",
+      "price": 3,
+      "say": "El melocotón cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "helado",
+      "article": "El",
+      "emoji": "{img:food/ice_cream}",
+      "price": 3,
+      "say": "El helado cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "donut",
+      "article": "El",
+      "emoji": "{img:food/donut}",
+      "price": 3,
+      "say": "El donut cuesta 3 euros. Paga con el dinero justo.",
+      "explanation": "3 € se paga con 1 moneda de 2 € y 1 moneda de 1 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "globo",
+      "article": "El",
+      "emoji": "{img:objects/balloon}",
+      "price": 2,
+      "say": "El globo cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "lápiz",
+      "article": "El",
+      "emoji": "{img:objects/pencil}",
+      "price": 2,
+      "say": "El lápiz cuesta 2 euros. Paga con el dinero justo.",
+      "explanation": "2 € se paga con 1 moneda de 2 €.",
+      "courses": [
+        "p1"
+      ]
+    }
+  ]
+}

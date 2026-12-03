@@ -1,0 +1,2870 @@
+{
+  "version": "1.0",
+  "id": "contar",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Cuántas manzanas hay?",
+      "say": "Cuenta las manzanas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:food/apple}{img:food/apple}{img:food/apple}</span>",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Hay 3 manzanas: una, dos, tres.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas estrellas hay?",
+      "say": "Cuenta las estrellas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}</span>",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Hay 5 estrellas: una, dos, tres, cuatro, cinco.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos corazones hay?",
+      "say": "Cuenta los corazones. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:symbols/heart}{img:symbols/heart}</span>",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Hay 2 corazones: uno, dos.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos peces hay?",
+      "say": "Cuenta los peces. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}</span>",
+      "options": [
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Hay 7 peces. Contamos: 1, 2, 3, 4, 5, 6, 7.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: flores o mariposas?",
+      "say": "¿Dónde hay más, flores o mariposas?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}</span><span>{img:nature/butterfly}{img:nature/butterfly}</span></span>",
+      "options": [
+        {
+          "label": "Flores",
+          "correct": true
+        },
+        {
+          "label": "Mariposas"
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay más flores: 4 flores y solo 2 mariposas.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos dedos hay en una mano?",
+      "say": "¿Cuántos dedos tiene una mano?",
+      "visual": "<span class=\"count-items\">{img:people/hand}</span>",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "Una mano tiene 5 dedos.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos quesos hay?",
+      "say": "Cuenta los quesos. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:food/cheese}</span>",
+      "options": [
+        {
+          "label": "1",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "Contamos: 1. Hay 1.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos perros hay?",
+      "say": "Cuenta los perros. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/dog}</span>",
+      "options": [
+        {
+          "label": "1",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Contamos: 1. Hay 1.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos conejos hay?",
+      "say": "Cuenta los conejos. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/rabbit}{img:nature/rabbit}</span>",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "2",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2. Hay 2.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos girasoles hay?",
+      "say": "Cuenta los girasoles. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/sunflower}{img:nature/sunflower}{img:nature/sunflower}</span>",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3. Hay 3.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas orugas hay?",
+      "say": "Cuenta las orugas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:nature/caterpillar}{img:nature/caterpillar}{img:nature/caterpillar}</span>",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3. Hay 3.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos soles hay?",
+      "say": "Cuenta los soles. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/sun}{img:nature/sun}{img:nature/sun}</span>",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3. Hay 3.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos vasos de leche hay?",
+      "say": "Cuenta los vasos de leche. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:food/milk}{img:food/milk}</span>",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Contamos: 1, 2. Hay 2.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas mariposas hay?",
+      "say": "Cuenta las mariposas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}</span>",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5. Hay 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas casas hay?",
+      "say": "Cuenta las casas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:places/house}{img:places/house}{img:places/house}{img:places/house}</span>",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4. Hay 4.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos quesos hay?",
+      "say": "Cuenta los quesos. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:food/cheese}{img:food/cheese}{img:food/cheese}{img:food/cheese}{img:food/cheese}</span>",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5. Hay 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas fresas hay?",
+      "say": "Cuenta las fresas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}</span>",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4. Hay 4.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos coches hay?",
+      "say": "Cuenta los coches. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:places/car}{img:places/car}{img:places/car}{img:places/car}</span>",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4. Hay 4.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas manzanas hay?",
+      "say": "Cuenta las manzanas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}</span>",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5. Hay 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas ventanas hay?",
+      "say": "Cuenta las ventanas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}</span>",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5. Hay 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas casas hay?",
+      "say": "Cuenta las casas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}</span>",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5. Hay 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos panes hay?",
+      "say": "Cuenta los panes. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}</span>",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "6",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6. Hay 6.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas pelotas hay?",
+      "say": "Cuenta las pelotas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}</span>",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7. Hay 7.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas casas hay?",
+      "say": "Cuenta las casas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}</span>",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7. Hay 7.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas hojas hay?",
+      "say": "Cuenta las hojas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:nature/leaf}{img:nature/leaf}{img:nature/leaf}{img:nature/leaf}{img:nature/leaf}{img:nature/leaf}{img:nature/leaf}</span>",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7. Hay 7.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos kiwis hay?",
+      "say": "Cuenta los kiwis. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}</span>",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7. Hay 7.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos perros hay?",
+      "say": "Cuenta los perros. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}</span>",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "6",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6. Hay 6.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos gatos hay?",
+      "say": "Cuenta los gatos. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/cat}{img:nature/cat}{img:nature/cat}{img:nature/cat}{img:nature/cat}{img:nature/cat}</span>",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "6",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6. Hay 6.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas estrellas hay?",
+      "say": "Cuenta las estrellas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}</span>",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8. Hay 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas ventanas hay?",
+      "say": "Cuenta las ventanas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}</span>",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8. Hay 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos conejos hay?",
+      "say": "Cuenta los conejos. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}</span>",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8, 9. Hay 9.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas mariposas hay?",
+      "say": "Cuenta las mariposas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}</span>",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8. Hay 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos panes hay?",
+      "say": "Cuenta los panes. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}</span>",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8. Hay 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos coches hay?",
+      "say": "Cuenta los coches. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:places/car}{img:places/car}{img:places/car}{img:places/car}{img:places/car}{img:places/car}{img:places/car}{img:places/car}</span>",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8. Hay 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos soles hay?",
+      "say": "Cuenta los soles. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}</span>",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8. Hay 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ositos hay?",
+      "say": "Cuenta los ositos. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}</span>",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "10",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Hay 10.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas casas hay?",
+      "say": "Cuenta las casas. ¿Cuántas hay?",
+      "visual": "<span class=\"count-items\">{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}</span>",
+      "options": [
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8, 9. Hay 9.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos leones hay?",
+      "say": "Cuenta los leones. ¿Cuántos hay?",
+      "visual": "<span class=\"count-items\">{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}{img:nature/lion}</span>",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "Contamos: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Hay 10.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: ventanas o perros?",
+      "say": "¿Dónde hay más, ventanas o perros?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}</span><span>{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}</span></span>",
+      "options": [
+        {
+          "label": "Perros",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Ventanas"
+        }
+      ],
+      "explanation": "Hay más perros. Ventanas: 4. Perros: 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: sillas o orugas?",
+      "say": "¿Dónde hay menos, sillas o orugas?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/chair}{img:objects/chair}{img:objects/chair}{img:objects/chair}</span><span>{img:nature/caterpillar}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Sillas"
+        },
+        {
+          "label": "Orugas",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay menos orugas. Sillas: 4. Orugas: 1.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: sillas o camas?",
+      "say": "¿Dónde hay más, sillas o camas?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/chair}{img:objects/chair}</span><span>{img:objects/bed}</span></span>",
+      "options": [
+        {
+          "label": "Sillas",
+          "correct": true
+        },
+        {
+          "label": "Camas"
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay más sillas. Sillas: 2. Camas: 1.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: limones o casas?",
+      "say": "¿Dónde hay menos, limones o casas?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}</span><span>{img:places/house}{img:places/house}{img:places/house}{img:places/house}{img:places/house}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Limones",
+          "correct": true
+        },
+        {
+          "label": "Casas"
+        }
+      ],
+      "explanation": "Hay menos limones. Limones: 4. Casas: 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Hay más camas o limones?",
+      "say": "¿Hay más camas o limones?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/bed}{img:objects/bed}{img:objects/bed}</span><span>{img:food/lemon}{img:food/lemon}{img:food/lemon}</span></span>",
+      "options": [
+        {
+          "label": "Igual",
+          "correct": true
+        },
+        {
+          "label": "Limones"
+        },
+        {
+          "label": "Camas"
+        }
+      ],
+      "explanation": "Hay la misma cantidad de camas que de limones: 3 y 3.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: conejos o corazones?",
+      "say": "¿Dónde hay menos, conejos o corazones?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/rabbit}</span><span>{img:symbols/heart}{img:symbols/heart}{img:symbols/heart}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Corazones"
+        },
+        {
+          "label": "Conejos",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay menos conejos. Conejos: 1. Corazones: 3.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: libros o vasos de leche?",
+      "say": "¿Dónde hay más, libros o vasos de leche?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}</span><span>{img:food/milk}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Vasos de leche"
+        },
+        {
+          "label": "Libros",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay más libros. Libros: 5. Vasos de leche: 1.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: quesos o cangrejos?",
+      "say": "¿Dónde hay menos, quesos o cangrejos?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/cheese}{img:food/cheese}</span><span>{img:nature/crab}{img:nature/crab}{img:nature/crab}{img:nature/crab}</span></span>",
+      "options": [
+        {
+          "label": "Cangrejos"
+        },
+        {
+          "label": "Quesos",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay menos quesos. Quesos: 2. Cangrejos: 4.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: cangrejos o quesos?",
+      "say": "¿Dónde hay más, cangrejos o quesos?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/crab}{img:nature/crab}{img:nature/crab}{img:nature/crab}</span><span>{img:food/cheese}{img:food/cheese}{img:food/cheese}{img:food/cheese}{img:food/cheese}</span></span>",
+      "options": [
+        {
+          "label": "Cangrejos"
+        },
+        {
+          "label": "Quesos",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay más quesos. Cangrejos: 4. Quesos: 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: limones o kiwis?",
+      "say": "¿Dónde hay más, limones o kiwis?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/lemon}{img:food/lemon}{img:food/lemon}</span><span>{img:food/kiwi}{img:food/kiwi}</span></span>",
+      "options": [
+        {
+          "label": "Kiwis"
+        },
+        {
+          "label": "Limones",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay más limones. Limones: 3. Kiwis: 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: elefantes o vasos de leche?",
+      "say": "¿Dónde hay menos, elefantes o vasos de leche?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/elephant}</span><span>{img:food/milk}{img:food/milk}{img:food/milk}</span></span>",
+      "options": [
+        {
+          "label": "Vasos de leche"
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Elefantes",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay menos elefantes. Elefantes: 1. Vasos de leche: 3.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: estrellas o limones?",
+      "say": "¿Dónde hay más, estrellas o limones?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/star}{img:objects/star}{img:objects/star}</span><span>{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}</span></span>",
+      "options": [
+        {
+          "label": "Limones",
+          "correct": true
+        },
+        {
+          "label": "Estrellas"
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay más limones. Estrellas: 3. Limones: 6.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: estrellas o plátanos?",
+      "say": "¿Dónde hay menos, estrellas o plátanos?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}</span><span>{img:food/banana}{img:food/banana}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Plátanos",
+          "correct": true
+        },
+        {
+          "label": "Estrellas"
+        }
+      ],
+      "explanation": "Hay menos plátanos. Estrellas: 5. Plátanos: 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Hay más pelotas o árboles?",
+      "say": "¿Hay más pelotas o árboles?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/soccer_ball}{img:objects/soccer_ball}</span><span>{img:nature/tree}{img:nature/tree}</span></span>",
+      "options": [
+        {
+          "label": "Pelotas"
+        },
+        {
+          "label": "Igual",
+          "correct": true
+        },
+        {
+          "label": "Árboles"
+        }
+      ],
+      "explanation": "Hay la misma cantidad de pelotas que de árboles: 2 y 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: estrellas o coches?",
+      "say": "¿Dónde hay menos, estrellas o coches?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/star}{img:objects/star}{img:objects/star}{img:objects/star}</span><span>{img:places/car}{img:places/car}{img:places/car}</span></span>",
+      "options": [
+        {
+          "label": "Coches",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Estrellas"
+        }
+      ],
+      "explanation": "Hay menos coches. Estrellas: 4. Coches: 3.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: casas o soles?",
+      "say": "¿Dónde hay más, casas o soles?",
+      "visual": "<span class=\"count-compare\"><span>{img:places/house}{img:places/house}{img:places/house}</span><span>{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}{img:nature/sun}</span></span>",
+      "options": [
+        {
+          "label": "Casas"
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Soles",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay más soles. Casas: 3. Soles: 6.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: libros o flores?",
+      "say": "¿Dónde hay menos, libros o flores?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}</span><span>{img:nature/flower}{img:nature/flower}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Libros"
+        },
+        {
+          "label": "Flores",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay menos flores. Libros: 5. Flores: 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: kiwis o perros?",
+      "say": "¿Dónde hay más, kiwis o perros?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}</span><span>{img:nature/dog}{img:nature/dog}{img:nature/dog}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Kiwis",
+          "correct": true
+        },
+        {
+          "label": "Perros"
+        }
+      ],
+      "explanation": "Hay más kiwis. Kiwis: 4. Perros: 3.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: girasoles o ventanas?",
+      "say": "¿Dónde hay más, girasoles o ventanas?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/sunflower}{img:nature/sunflower}{img:nature/sunflower}{img:nature/sunflower}{img:nature/sunflower}{img:nature/sunflower}</span><span>{img:objects/window}{img:objects/window}{img:objects/window}</span></span>",
+      "options": [
+        {
+          "label": "Ventanas"
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Girasoles",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay más girasoles. Girasoles: 6. Ventanas: 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: libros o camas?",
+      "say": "¿Dónde hay menos, libros o camas?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}</span><span>{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}</span></span>",
+      "options": [
+        {
+          "label": "Libros",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Camas"
+        }
+      ],
+      "explanation": "Hay menos libros. Libros: 7. Camas: 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: perros o ventanas?",
+      "say": "¿Dónde hay más, perros o ventanas?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}</span><span>{img:objects/window}{img:objects/window}</span></span>",
+      "options": [
+        {
+          "label": "Perros",
+          "correct": true
+        },
+        {
+          "label": "Ventanas"
+        },
+        {
+          "label": "Igual"
+        }
+      ],
+      "explanation": "Hay más perros. Perros: 6. Ventanas: 2.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: soles o camas?",
+      "say": "¿Dónde hay menos, soles o camas?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/sun}{img:nature/sun}</span><span>{img:objects/bed}{img:objects/bed}{img:objects/bed}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Camas"
+        },
+        {
+          "label": "Soles",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay menos soles. Soles: 2. Camas: 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Hay más kiwis o flores?",
+      "say": "¿Hay más kiwis o flores?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}{img:food/kiwi}</span><span>{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}</span></span>",
+      "options": [
+        {
+          "label": "Kiwis"
+        },
+        {
+          "label": "Igual",
+          "correct": true
+        },
+        {
+          "label": "Flores"
+        }
+      ],
+      "explanation": "Hay la misma cantidad de kiwis que de flores: 8 y 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: gatos o peces?",
+      "say": "¿Dónde hay menos, gatos o peces?",
+      "visual": "<span class=\"count-compare\"><span>{img:nature/cat}{img:nature/cat}{img:nature/cat}{img:nature/cat}</span><span>{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Gatos",
+          "correct": true
+        },
+        {
+          "label": "Peces"
+        }
+      ],
+      "explanation": "Hay menos gatos. Gatos: 4. Peces: 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: plátanos o ositos?",
+      "say": "¿Dónde hay más, plátanos o ositos?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/banana}{img:food/banana}{img:food/banana}</span><span>{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}{img:objects/teddy_bear}</span></span>",
+      "options": [
+        {
+          "label": "Ositos",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Plátanos"
+        }
+      ],
+      "explanation": "Hay más ositos. Plátanos: 3. Ositos: 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay menos: camas o conejos?",
+      "say": "¿Dónde hay menos, camas o conejos?",
+      "visual": "<span class=\"count-compare\"><span>{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}{img:objects/bed}</span><span>{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}{img:nature/rabbit}</span></span>",
+      "options": [
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Conejos"
+        },
+        {
+          "label": "Camas",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay menos camas. Camas: 8. Conejos: 9.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay más: manzanas o estrellas?",
+      "say": "¿Dónde hay más, manzanas o estrellas?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}</span><span>{img:objects/star}{img:objects/star}</span></span>",
+      "options": [
+        {
+          "label": "Manzanas",
+          "correct": true
+        },
+        {
+          "label": "Igual"
+        },
+        {
+          "label": "Estrellas"
+        }
+      ],
+      "explanation": "Hay más manzanas. Manzanas: 9. Estrellas: 2.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Hay más fresas o peces?",
+      "say": "¿Hay más fresas o peces?",
+      "visual": "<span class=\"count-compare\"><span>{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}</span><span>{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}</span></span>",
+      "options": [
+        {
+          "label": "Peces"
+        },
+        {
+          "label": "Igual",
+          "correct": true
+        },
+        {
+          "label": "Fresas"
+        }
+      ],
+      "explanation": "Hay la misma cantidad de fresas que de peces: 5 y 5.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:nature/caterpillar}{img:food/apple}{img:food/apple}{img:food/apple}</span>",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4. 1 + 3 = 4.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:symbols/heart}{img:symbols/heart}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}{img:objects/book}</span>",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5, 6, 7. 2 + 5 = 7.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:objects/book}{img:objects/book}{img:objects/soccer_ball}{img:objects/soccer_ball}</span>",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4. 2 + 2 = 4.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:nature/tree}{img:nature/tree}{img:nature/tree}{img:nature/sunflower}</span>",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4. 3 + 1 = 4.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:nature/flower}{img:objects/bed}{img:objects/bed}{img:objects/bed}</span>",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5, 6, 7, 8. 5 + 3 = 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:nature/elephant}{img:nature/elephant}{img:nature/elephant}{img:nature/elephant}{img:nature/caterpillar}{img:nature/caterpillar}{img:nature/caterpillar}</span>",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5, 6, 7. 4 + 3 = 7.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:nature/cat}{img:nature/cat}{img:nature/cat}{img:objects/bed}{img:objects/bed}</span>",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5. 3 + 2 = 5.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}</span>",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "10",
+          "correct": true
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 5 + 5 = 10.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:objects/chair}{img:objects/chair}{img:objects/chair}{img:objects/chair}{img:objects/chair}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}{img:nature/dog}</span>",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 5 + 5 = 10.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos objetos hay en total?",
+      "say": "Cuenta todos los objetos. ¿Cuántos hay en total?",
+      "visual": "<span class=\"count-items\">{img:objects/teddy_bear}{img:objects/teddy_bear}{img:nature/caterpillar}{img:nature/caterpillar}{img:nature/caterpillar}</span>",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Contamos todos juntos: 1, 2, 3, 4, 5. 2 + 3 = 5.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 1?",
+      "say": "¿Qué número va después del uno?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "Después del 1 va el 2: 1, 2.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 2?",
+      "say": "¿Qué número va después del dos?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "Después del 2 va el 3: 1, 2, 3.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 3?",
+      "say": "¿Qué número va después del tres?",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "Después del 3 va el 4: 1, 2, 3, 4.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 4?",
+      "say": "¿Qué número va después del cuatro?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "Después del 4 va el 5: 1, 2, 3, 4, 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 5?",
+      "say": "¿Qué número va después del cinco?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Después del 5 va el 6: 1, 2, 3, 4, 5, 6.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 6?",
+      "say": "¿Qué número va después del seis?",
+      "options": [
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Después del 6 va el 7: 1, 2, 3, 4, 5, 6, 7.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 7?",
+      "say": "¿Qué número va después del siete?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "Después del 7 va el 8: 1, 2, 3, 4, 5, 6, 7, 8.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 8?",
+      "say": "¿Qué número va después del ocho?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Después del 8 va el 9: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va después del 9?",
+      "say": "¿Qué número va después del nueve?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Después del 9 va el 10: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 2?",
+      "say": "¿Qué número va antes del dos?",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "1",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "Antes del 2 va el 1.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 3?",
+      "say": "¿Qué número va antes del tres?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "Antes del 3 va el 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 4?",
+      "say": "¿Qué número va antes del cuatro?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Antes del 4 va el 3.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 5?",
+      "say": "¿Qué número va antes del cinco?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Antes del 5 va el 4.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 6?",
+      "say": "¿Qué número va antes del seis?",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Antes del 6 va el 5.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 7?",
+      "say": "¿Qué número va antes del siete?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes del 7 va el 6.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 8?",
+      "say": "¿Qué número va antes del ocho?",
+      "options": [
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Antes del 8 va el 7.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 9?",
+      "say": "¿Qué número va antes del nueve?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "Antes del 9 va el 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número va antes del 10?",
+      "say": "¿Qué número va antes del diez?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "9",
+          "correct": true
+        }
+      ],
+      "explanation": "Antes del 10 va el 9.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 1, _, 3, 4",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Contando: 1, 2, 3, 4. Falta el 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 1, 2, _, 4, 5",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "Contando: 1, 2, 3, 4, 5. Falta el 3.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 1, _, 3, 4, 5",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Contando: 1, 2, 3, 4, 5. Falta el 2.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 2, 3, _, 5, 6",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "Contando: 2, 3, 4, 5, 6. Falta el 4.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 3, 4, _, 6, 7",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Contando: 3, 4, 5, 6, 7. Falta el 5.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 4, 5, _, 7, 8",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Contando: 4, 5, 6, 7, 8. Falta el 6.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 5, 6, _, 8, 9",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contando: 5, 6, 7, 8, 9. Falta el 7.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 6, 7, _, 9, 10",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Contando: 6, 7, 8, 9, 10. Falta el 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 1, 2, 3, 4, _, 6",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "Contando: 1, 2, 3, 4, 5, 6. Falta el 5.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué número falta? 2, _, 4, 5, 6, 7",
+      "say": "¿Qué número falta en la fila de números?",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "Contando: 2, 3, 4, 5, 6, 7. Falta el 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el número más grande?",
+      "say": "¿Cuál es el número más grande?",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "El mayor es el 8.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el número más pequeño?",
+      "say": "¿Cuál es el número más pequeño?",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "El menor es el 4.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el grupo que tiene 1 objeto.",
+      "say": "Toca el grupo que tiene uno objeto.",
+      "options": [
+        {
+          "html": "<span class=\"count-items\">{img:nature/cat}{img:nature/cat}</span>",
+          "aria": "Grupo de 2"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:nature/caterpillar}</span>",
+          "aria": "Grupo de 1",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"count-items\">{img:nature/moon_crescent}{img:nature/moon_crescent}{img:nature/moon_crescent}</span>",
+          "aria": "Grupo de 3"
+        }
+      ],
+      "explanation": "El grupo correcto tiene 1: 1.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Toca el grupo que tiene 2 objetos.",
+      "say": "Toca el grupo que tiene dos objetos.",
+      "options": [
+        {
+          "html": "<span class=\"count-items\">{img:food/apple}{img:food/apple}</span>",
+          "aria": "Grupo de 2",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"count-items\">{img:nature/cat}{img:nature/cat}{img:nature/cat}</span>",
+          "aria": "Grupo de 3"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:symbols/heart}</span>",
+          "aria": "Grupo de 1"
+        }
+      ],
+      "explanation": "El grupo correcto tiene 2: 1, 2.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Toca el grupo que tiene 3 objetos.",
+      "say": "Toca el grupo que tiene tres objetos.",
+      "options": [
+        {
+          "html": "<span class=\"count-items\">{img:nature/moon_crescent}{img:nature/moon_crescent}{img:nature/moon_crescent}</span>",
+          "aria": "Grupo de 3",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"count-items\">{img:nature/cat}{img:nature/cat}</span>",
+          "aria": "Grupo de 2"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:nature/tree}{img:nature/tree}{img:nature/tree}{img:nature/tree}</span>",
+          "aria": "Grupo de 4"
+        }
+      ],
+      "explanation": "El grupo correcto tiene 3: 1, 2, 3.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Toca el grupo que tiene 4 objetos.",
+      "say": "Toca el grupo que tiene cuatro objetos.",
+      "options": [
+        {
+          "html": "<span class=\"count-items\">{img:food/milk}{img:food/milk}{img:food/milk}</span>",
+          "aria": "Grupo de 3"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}{img:nature/butterfly}</span>",
+          "aria": "Grupo de 5"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}</span>",
+          "aria": "Grupo de 4",
+          "correct": true
+        }
+      ],
+      "explanation": "El grupo correcto tiene 4: 1, 2, 3, 4.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el grupo que tiene 5 objetos.",
+      "say": "Toca el grupo que tiene cinco objetos.",
+      "options": [
+        {
+          "html": "<span class=\"count-items\">{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}</span>",
+          "aria": "Grupo de 4"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:places/car}{img:places/car}{img:places/car}{img:places/car}{img:places/car}</span>",
+          "aria": "Grupo de 5",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"count-items\">{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}{img:food/apple}</span>",
+          "aria": "Grupo de 6"
+        }
+      ],
+      "explanation": "El grupo correcto tiene 5: 1, 2, 3, 4, 5.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el grupo que tiene 6 objetos.",
+      "say": "Toca el grupo que tiene seis objetos.",
+      "options": [
+        {
+          "html": "<span class=\"count-items\">{img:nature/crab}{img:nature/crab}{img:nature/crab}{img:nature/crab}{img:nature/crab}{img:nature/crab}{img:nature/crab}</span>",
+          "aria": "Grupo de 7"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}{img:objects/window}</span>",
+          "aria": "Grupo de 5"
+        },
+        {
+          "html": "<span class=\"count-items\">{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}{img:food/bread}</span>",
+          "aria": "Grupo de 6",
+          "correct": true
+        }
+      ],
+      "explanation": "El grupo correcto tiene 6: 1, 2, 3, 4, 5, 6.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 2 perros. ¿Cuántos faltan para tener 5?",
+      "say": "Hay 2 perros. ¿Cuántos faltan para tener 5?",
+      "visual": "<span class=\"count-items\">{img:nature/dog}{img:nature/dog}</span>",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "2 y 3 son 5. Faltan 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 3 pelotas. ¿Cuántas faltan para tener 5?",
+      "say": "Hay 3 pelotas. ¿Cuántas faltan para tener 5?",
+      "visual": "<span class=\"count-items\">{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}</span>",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "2",
+          "correct": true
+        }
+      ],
+      "explanation": "3 y 2 son 5. Faltan 2.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 4 fresas. ¿Cuántas faltan para tener 6?",
+      "say": "Hay 4 fresas. ¿Cuántas faltan para tener 6?",
+      "visual": "<span class=\"count-items\">{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}{img:food/strawberry}</span>",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "4 y 2 son 6. Faltan 2.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 3 pelotas. ¿Cuántas faltan para tener 6?",
+      "say": "Hay 3 pelotas. ¿Cuántas faltan para tener 6?",
+      "visual": "<span class=\"count-items\">{img:objects/soccer_ball}{img:objects/soccer_ball}{img:objects/soccer_ball}</span>",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "3 y 3 son 6. Faltan 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 5 paraguas. ¿Cuántos faltan para tener 8?",
+      "say": "Hay 5 paraguas. ¿Cuántos faltan para tener 8?",
+      "visual": "<span class=\"count-items\">{img:objects/umbrella}{img:objects/umbrella}{img:objects/umbrella}{img:objects/umbrella}{img:objects/umbrella}</span>",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "5 y 3 son 8. Faltan 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 6 lunas. ¿Cuántas faltan para tener 8?",
+      "say": "Hay 6 lunas. ¿Cuántas faltan para tener 8?",
+      "visual": "<span class=\"count-items\">{img:nature/moon_crescent}{img:nature/moon_crescent}{img:nature/moon_crescent}{img:nature/moon_crescent}{img:nature/moon_crescent}{img:nature/moon_crescent}</span>",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "2",
+          "correct": true
+        }
+      ],
+      "explanation": "6 y 2 son 8. Faltan 2.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 7 limones. ¿Cuántos faltan para tener 10?",
+      "say": "Hay 7 limones. ¿Cuántos faltan para tener 10?",
+      "visual": "<span class=\"count-items\">{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}{img:food/lemon}</span>",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "7 y 3 son 10. Faltan 3.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 5 peces. ¿Cuántos faltan para tener 10?",
+      "say": "Hay 5 peces. ¿Cuántos faltan para tener 10?",
+      "visual": "<span class=\"count-items\">{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}{img:nature/fish}</span>",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "5 y 5 son 10. Faltan 5.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 4 casas. ¿Cuántas faltan para tener 8?",
+      "say": "Hay 4 casas. ¿Cuántas faltan para tener 8?",
+      "visual": "<span class=\"count-items\">{img:places/house}{img:places/house}{img:places/house}{img:places/house}</span>",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "4 y 4 son 8. Faltan 4.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hay 2 limones. ¿Cuántos faltan para tener 4?",
+      "say": "Hay 2 limones. ¿Cuántos faltan para tener 4?",
+      "visual": "<span class=\"count-items\">{img:food/lemon}{img:food/lemon}</span>",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "2 y 2 son 4. Faltan 2.",
+      "courses": [
+        "inf5"
+      ]
+    }
+  ]
+}

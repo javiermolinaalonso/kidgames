@@ -1,0 +1,508 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "habitats-animales",
+  "resourceManifest": "data/resources/animals/manifest.json",
+  "config": {
+    "roundCount": 6,
+    "distractorCount": 3,
+    "match": {
+      "roundCount": 4,
+      "prompt": "Lleva cada animal a su casa",
+      "say": "Lleva cada animal al lugar donde vive",
+      "byCourse": {
+        "p3": {
+          "items": 3,
+          "targets": 3
+        },
+        "p4": {
+          "items": 4,
+          "targets": 5
+        }
+      }
+    }
+  },
+  "habitats": [
+    {
+      "id": "agua",
+      "label": "Agua",
+      "emoji": "{img:habitats/wave}",
+      "description": "Oceanos, mares, rios y lagos"
+    },
+    {
+      "id": "polo",
+      "label": "Polo",
+      "emoji": "{img:habitats/ice}",
+      "description": "Zonas polares frias"
+    },
+    {
+      "id": "desierto",
+      "label": "Desierto",
+      "emoji": "{img:habitats/desert}",
+      "description": "Zonas aridas y calurosas"
+    },
+    {
+      "id": "sabana",
+      "label": "Sabana",
+      "emoji": "{img:habitats/grass}",
+      "description": "Praderas africanas"
+    },
+    {
+      "id": "selva",
+      "label": "Selva",
+      "emoji": "{img:habitats/palm}",
+      "description": "Bosques tropicales"
+    },
+    {
+      "id": "bosque",
+      "label": "Bosque",
+      "emoji": "{img:habitats/pine}",
+      "description": "Bosques templados"
+    },
+    {
+      "id": "granja",
+      "label": "Granja",
+      "emoji": "{img:habitats/tractor}",
+      "description": "Animales domesticos"
+    }
+  ],
+  "entities": [
+    {
+      "id": "pez",
+      "label": "Pez",
+      "habitat": "agua"
+    },
+    {
+      "id": "delfin",
+      "label": "Delfín",
+      "habitat": "agua"
+    },
+    {
+      "id": "ballena",
+      "label": "Ballena",
+      "habitat": "agua"
+    },
+    {
+      "id": "tiburon",
+      "label": "Tiburón",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "pulpo",
+      "label": "Pulpo",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "cangrejo",
+      "label": "Cangrejo",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "foca",
+      "label": "Foca",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "pinguino",
+      "label": "Pingüino",
+      "habitat": "polo"
+    },
+    {
+      "id": "oso_polar",
+      "label": "Oso polar",
+      "habitat": "polo"
+    },
+    {
+      "id": "camello",
+      "label": "Camello",
+      "habitat": "desierto"
+    },
+    {
+      "id": "escorpion",
+      "label": "Escorpión",
+      "habitat": "desierto",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "jirafa",
+      "label": "Jirafa",
+      "habitat": "sabana"
+    },
+    {
+      "id": "cebra",
+      "label": "Cebra",
+      "habitat": "sabana"
+    },
+    {
+      "id": "leon",
+      "label": "León",
+      "habitat": "sabana"
+    },
+    {
+      "id": "elefante",
+      "label": "Elefante",
+      "habitat": "sabana"
+    },
+    {
+      "id": "hipopotamo",
+      "label": "Hipopótamo",
+      "habitat": "sabana",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "rinoceronte",
+      "label": "Rinoceronte",
+      "habitat": "sabana",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "tigre",
+      "label": "Tigre",
+      "habitat": "selva"
+    },
+    {
+      "id": "mono",
+      "label": "Mono",
+      "habitat": "selva"
+    },
+    {
+      "id": "gorila",
+      "label": "Gorila",
+      "habitat": "selva",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "loro",
+      "label": "Loro",
+      "habitat": "selva"
+    },
+    {
+      "id": "koala",
+      "label": "Koala",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "panda",
+      "label": "Panda",
+      "habitat": "bosque"
+    },
+    {
+      "id": "ardilla",
+      "label": "Ardilla",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "oso",
+      "label": "Oso",
+      "habitat": "bosque"
+    },
+    {
+      "id": "zorro",
+      "label": "Zorro",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "vaca",
+      "label": "Vaca",
+      "habitat": "granja"
+    },
+    {
+      "id": "cerdo",
+      "label": "Cerdo",
+      "habitat": "granja"
+    },
+    {
+      "id": "gallina",
+      "label": "Gallina",
+      "habitat": "granja"
+    },
+    {
+      "id": "caballo",
+      "label": "Caballo",
+      "habitat": "granja"
+    },
+    {
+      "id": "oveja",
+      "label": "Oveja",
+      "habitat": "granja"
+    },
+    {
+      "id": "calamar",
+      "label": "Calamar",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "langosta",
+      "label": "Langosta",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "gamba",
+      "label": "Gamba",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "pez_globo",
+      "label": "Pez globo",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "pez_tropical",
+      "label": "Pez tropical",
+      "habitat": "agua"
+    },
+    {
+      "id": "nutria",
+      "label": "Nutria",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "cisne",
+      "label": "Cisne",
+      "habitat": "agua",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "bufalo",
+      "label": "Búfalo",
+      "habitat": "sabana",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "orangutan",
+      "label": "Orangután",
+      "habitat": "selva",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "perezoso",
+      "label": "Perezoso",
+      "habitat": "selva",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "anaconda",
+      "label": "Anaconda",
+      "habitat": "selva",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "jaguar",
+      "label": "Jaguar",
+      "habitat": "selva",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "pavo_real",
+      "label": "Pavo real",
+      "habitat": "selva",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "lobo",
+      "label": "Lobo",
+      "habitat": "bosque"
+    },
+    {
+      "id": "ciervo",
+      "label": "Ciervo",
+      "habitat": "bosque"
+    },
+    {
+      "id": "jabali",
+      "label": "Jabalí",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "erizo",
+      "label": "Erizo",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "mapache",
+      "label": "Mapache",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "tejon",
+      "label": "Tejón",
+      "habitat": "bosque",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "buho",
+      "label": "Búho",
+      "habitat": "bosque"
+    },
+    {
+      "id": "gallo",
+      "label": "Gallo",
+      "habitat": "granja"
+    },
+    {
+      "id": "cabra",
+      "label": "Cabra",
+      "habitat": "granja"
+    },
+    {
+      "id": "pavo",
+      "label": "Pavo",
+      "habitat": "granja",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "toro",
+      "label": "Toro",
+      "habitat": "granja"
+    },
+    {
+      "id": "pollito",
+      "label": "Pollito",
+      "habitat": "granja"
+    },
+    {
+      "id": "zorro_artico",
+      "label": "Zorro ártico",
+      "habitat": "polo",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "buho_nival",
+      "label": "Búho nival",
+      "habitat": "polo",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "lobo_artico",
+      "label": "Lobo ártico",
+      "habitat": "polo",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "reno",
+      "label": "Reno",
+      "habitat": "polo",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "fenec",
+      "label": "Fénec",
+      "habitat": "desierto",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "vibora_cornuda",
+      "label": "Víbora cornuda",
+      "habitat": "desierto",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "jerbo",
+      "label": "Jerbo",
+      "habitat": "desierto",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "diablo_espinoso",
+      "label": "Diablo espinoso",
+      "habitat": "desierto",
+      "courses": [
+        "p4"
+      ]
+    }
+  ],
+  "roundTemplates": [
+    {
+      "id": "guess_habitat",
+      "prompt": "¿Donde vive {article} {label}?",
+      "say": "¿Donde vive {article} {label}?",
+      "explanation": "{article} {label} vive en {habitat_label}.",
+      "optionsFrom": "habitats"
+    }
+  ]
+}

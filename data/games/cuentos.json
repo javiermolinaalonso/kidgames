@@ -1,0 +1,1619 @@
+{
+  "version": "1.0",
+  "id": "cuentos",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "El niño tiene sueño. ¿Qué hace después?",
+      "say": "El niño tiene mucho sueño. ¿Qué hace después?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">Ir a la cama</span>",
+          "aria": "Ir a la cama",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Jugar al fútbol</span>",
+          "aria": "Jugar al fútbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/plate}</span><span class=\"opt-label\">Comer</span>",
+          "aria": "Comer"
+        }
+      ],
+      "explanation": "Cuando tenemos sueño, lo mejor es ir a dormir para descansar.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sleeping}</span>"
+    },
+    {
+      "prompt": "La niña tiene hambre. ¿Qué necesita?",
+      "say": "La niña tiene hambre. ¿Qué necesita?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Comida</span>",
+          "aria": "Comida",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/teddy_bear}</span><span class=\"opt-label\">Un juguete</span>",
+          "aria": "Un juguete"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/book}</span><span class=\"opt-label\">Un libro</span>",
+          "aria": "Un libro"
+        }
+      ],
+      "explanation": "Cuando tenemos hambre, necesitamos comer alimentos.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/yum}</span>"
+    },
+    {
+      "prompt": "Está lloviendo. ¿Qué necesitas para salir?",
+      "say": "Está lloviendo fuera. ¿Qué necesitas para salir?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/umbrella}</span><span class=\"opt-label\">Un paraguas</span>",
+          "aria": "Un paraguas",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/swimsuit}</span><span class=\"opt-label\">Un bañador</span>",
+          "aria": "Un bañador"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/sunglasses}</span><span class=\"opt-label\">Gafas de sol</span>",
+          "aria": "Gafas de sol"
+        }
+      ],
+      "explanation": "Con lluvia usamos paraguas para no mojarnos.",
+      "visual": "<span class=\"big-emoji\">{img:nature/rain}</span>"
+    },
+    {
+      "prompt": "El perro ve un hueso. ¿Qué hace?",
+      "say": "El perro ve un hueso. ¿Qué hace?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yum}</span><span class=\"opt-label\">Lo come</span>",
+          "aria": "Lo come",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/running}</span><span class=\"opt-label\">Sale corriendo</span>",
+          "aria": "Sale corriendo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/sleeping}</span><span class=\"opt-label\">Se duerme</span>",
+          "aria": "Se duerme"
+        }
+      ],
+      "explanation": "A los perros les encantan los huesos y les gusta roerlos.",
+      "visual": "<span class=\"big-emoji\">{img:nature/dog}{img:nature/bone}</span>"
+    },
+    {
+      "prompt": "Es de noche. ¿Qué aparece en el cielo?",
+      "say": "Es de noche. ¿Qué aparece en el cielo?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Estrellas</span>",
+          "aria": "Estrellas",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">El sol</span>",
+          "aria": "El sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rainbow}</span><span class=\"opt-label\">Un arcoíris</span>",
+          "aria": "Un arcoíris"
+        }
+      ],
+      "explanation": "Por la noche vemos la luna y las estrellas en el cielo.",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span>"
+    },
+    {
+      "prompt": "La semilla recibe agua y sol. ¿En qué se convierte?",
+      "say": "Una semilla recibe agua y sol. ¿En qué se convierte?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sunflower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/rock}</span><span class=\"opt-label\">Una piedra</span>",
+          "aria": "Una piedra"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/caterpillar}</span><span class=\"opt-label\">Un gusano</span>",
+          "aria": "Un gusano"
+        }
+      ],
+      "explanation": "Las semillas crecen y se convierten en plantas y flores con agua y sol.",
+      "visual": "<span class=\"big-emoji\">{img:nature/seedling}</span>"
+    },
+    {
+      "prompt": "Hace mucho frío. ¿Qué se pone el niño?",
+      "say": "Hace mucho frío. ¿Qué se pone el niño?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/coat}</span><span class=\"opt-label\">Un abrigo</span>",
+          "aria": "Un abrigo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/swimsuit}</span><span class=\"opt-label\">Un bañador</span>",
+          "aria": "Un bañador"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/sunglasses}</span><span class=\"opt-label\">Gafas de sol</span>",
+          "aria": "Gafas de sol"
+        }
+      ],
+      "explanation": "Con el frío nos ponemos un abrigo para no pasar frío.",
+      "visual": "<span class=\"big-emoji\">{img:nature/snowflake}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hace mucho sol. ¿Qué se pone la niña en los ojos?",
+      "say": "Hace mucho sol. ¿Qué se pone la niña en los ojos?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/sunglasses}</span><span class=\"opt-label\">Gafas de sol</span>",
+          "aria": "Gafas de sol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/scarf}</span><span class=\"opt-label\">Una bufanda</span>",
+          "aria": "Una bufanda"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/gloves}</span><span class=\"opt-label\">Unos guantes</span>",
+          "aria": "Unos guantes"
+        }
+      ],
+      "explanation": "Las gafas de sol protegen los ojos del sol.",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña tiene sed. ¿Qué bebe?",
+      "say": "La niña tiene sed. ¿Qué bebe?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/water_drop}</span><span class=\"opt-label\">Agua</span>",
+          "aria": "Agua",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/book}</span><span class=\"opt-label\">Un libro</span>",
+          "aria": "Un libro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        }
+      ],
+      "explanation": "Cuando tenemos sed, bebemos agua.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño se lava los dientes. ¿Qué usa?",
+      "say": "El niño se lava los dientes. ¿Qué usa?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/toothbrush}</span><span class=\"opt-label\">Un cepillo</span>",
+          "aria": "Un cepillo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/spoon}</span><span class=\"opt-label\">Una cuchara</span>",
+          "aria": "Una cuchara"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">Un zapato</span>",
+          "aria": "Un zapato"
+        }
+      ],
+      "explanation": "Los dientes se lavan con un cepillo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Antes de comer, la niña se lava las manos. ¿Con qué?",
+      "say": "Antes de comer, la niña se lava las manos. ¿Con qué?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soap}</span><span class=\"opt-label\">Con jabón</span>",
+          "aria": "Con jabón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Con una pelota</span>",
+          "aria": "Con una pelota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/teddy_bear}</span><span class=\"opt-label\">Con un osito</span>",
+          "aria": "Con un osito"
+        }
+      ],
+      "explanation": "Las manos se lavan con agua y jabón.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Es de noche y el niño se va a dormir. ¿Dónde duerme?",
+      "say": "Es de noche y el niño se va a dormir. ¿Dónde duerme?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">En la cama</span>",
+          "aria": "En la cama",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/chair}</span><span class=\"opt-label\">En la silla</span>",
+          "aria": "En la silla"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bathtub}</span><span class=\"opt-label\">En la bañera</span>",
+          "aria": "En la bañera"
+        }
+      ],
+      "explanation": "Dormimos en la cama.",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El gato tiene hambre. ¿Qué quiere comer?",
+      "say": "El gato tiene hambre. ¿Qué quiere comer?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Pescado</span>",
+          "aria": "Pescado",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/book}</span><span class=\"opt-label\">Un libro</span>",
+          "aria": "Un libro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">Un zapato</span>",
+          "aria": "Un zapato"
+        }
+      ],
+      "explanation": "A los gatos les gusta el pescado.",
+      "visual": "<span class=\"big-emoji\">{img:nature/cat}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El conejo tiene hambre. ¿Qué quiere comer?",
+      "say": "El conejo tiene hambre. ¿Qué quiere comer?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/carrot}</span><span class=\"opt-label\">Una zanahoria</span>",
+          "aria": "Una zanahoria",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">Un zapato</span>",
+          "aria": "Un zapato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/key}</span><span class=\"opt-label\">Una llave</span>",
+          "aria": "Una llave"
+        }
+      ],
+      "explanation": "Los conejos comen zanahorias.",
+      "visual": "<span class=\"big-emoji\">{img:nature/rabbit}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De dónde sale el pollito?",
+      "say": "¿De dónde sale el pollito?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/egg}</span><span class=\"opt-label\">De un huevo</span>",
+          "aria": "De un huevo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">De una manzana</span>",
+          "aria": "De una manzana"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">De un zapato</span>",
+          "aria": "De un zapato"
+        }
+      ],
+      "explanation": "Los pollitos nacen de los huevos.",
+      "visual": "<span class=\"big-emoji\">{img:nature/chick}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La abeja trabaja mucho. ¿Qué hace para nosotros?",
+      "say": "La abeja trabaja mucho. ¿Qué hace para nosotros?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/honey}</span><span class=\"opt-label\">Miel</span>",
+          "aria": "Miel",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cheese}</span><span class=\"opt-label\">Queso</span>",
+          "aria": "Queso"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/milk}</span><span class=\"opt-label\">Leche</span>",
+          "aria": "Leche"
+        }
+      ],
+      "explanation": "Las abejas hacen la miel.",
+      "visual": "<span class=\"big-emoji\">{img:nature/bee}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Es el cumpleaños de la niña. ¿Qué hay en la fiesta?",
+      "say": "Es el cumpleaños de la niña. ¿Qué hay en la fiesta?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cake}</span><span class=\"opt-label\">Una tarta</span>",
+          "aria": "Una tarta",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/umbrella}</span><span class=\"opt-label\">Un paraguas</span>",
+          "aria": "Un paraguas"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/swimsuit}</span><span class=\"opt-label\">Un bañador</span>",
+          "aria": "Un bañador"
+        }
+      ],
+      "explanation": "En los cumpleaños hay tarta, globos y regalos.",
+      "visual": "<span class=\"big-emoji\">{img:objects/balloon}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño quiere leer un cuento. ¿Qué coge?",
+      "say": "El niño quiere leer un cuento. ¿Qué coge?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/book}</span><span class=\"opt-label\">Un libro</span>",
+          "aria": "Un libro",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Una pelota</span>",
+          "aria": "Una pelota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">Un zapato</span>",
+          "aria": "Un zapato"
+        }
+      ],
+      "explanation": "Los cuentos están en los libros.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hace mucho calor en la playa. ¿Qué se pone el niño?",
+      "say": "Hace mucho calor en la playa. ¿Qué se pone el niño?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/swimsuit}</span><span class=\"opt-label\">El bañador</span>",
+          "aria": "El bañador",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/coat}</span><span class=\"opt-label\">Un abrigo</span>",
+          "aria": "Un abrigo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/gloves}</span><span class=\"opt-label\">Unos guantes</span>",
+          "aria": "Unos guantes"
+        }
+      ],
+      "explanation": "En la playa hace calor y nos ponemos el bañador.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Nieva y hace frío. ¿Qué se pone la niña en las manos?",
+      "say": "Nieva y hace frío. ¿Qué se pone la niña en las manos?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/gloves}</span><span class=\"opt-label\">Guantes</span>",
+          "aria": "Guantes",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/sunglasses}</span><span class=\"opt-label\">Gafas de sol</span>",
+          "aria": "Gafas de sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/swimsuit}</span><span class=\"opt-label\">Un bañador</span>",
+          "aria": "Un bañador"
+        }
+      ],
+      "explanation": "Los guantes calientan las manos.",
+      "visual": "<span class=\"big-emoji\">{img:nature/snowflake}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño quiere pintar un dibujo. ¿Qué usa?",
+      "say": "El niño quiere pintar un dibujo. ¿Qué usa?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/crayon}</span><span class=\"opt-label\">Ceras de colores</span>",
+          "aria": "Ceras de colores",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/spoon}</span><span class=\"opt-label\">Una cuchara</span>",
+          "aria": "Una cuchara"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/key}</span><span class=\"opt-label\">Una llave</span>",
+          "aria": "Una llave"
+        }
+      ],
+      "explanation": "Para pintar usamos ceras o lápices de colores.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña quiere cortar un papel. ¿Qué usa?",
+      "say": "La niña quiere cortar un papel. ¿Qué usa?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/scissors}</span><span class=\"opt-label\">Unas tijeras</span>",
+          "aria": "Unas tijeras",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/spoon}</span><span class=\"opt-label\">Una cuchara</span>",
+          "aria": "Una cuchara"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/teddy_bear}</span><span class=\"opt-label\">Un osito</span>",
+          "aria": "Un osito"
+        }
+      ],
+      "explanation": "El papel se corta con tijeras.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Suena el timbre de casa. ¿Qué abre la niña?",
+      "say": "Suena el timbre de casa. ¿Qué abre la niña?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/door}</span><span class=\"opt-label\">La puerta</span>",
+          "aria": "La puerta",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">La cama</span>",
+          "aria": "La cama"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">El árbol</span>",
+          "aria": "El árbol"
+        }
+      ],
+      "explanation": "Cuando llaman al timbre, abrimos la puerta.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña se hace una herida. ¿Qué le ponen?",
+      "say": "La niña se hace una herida. ¿Qué le ponen?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bandage}</span><span class=\"opt-label\">Una tirita</span>",
+          "aria": "Una tirita",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/kite}</span><span class=\"opt-label\">Una cometa</span>",
+          "aria": "Una cometa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/balloon}</span><span class=\"opt-label\">Un globo</span>",
+          "aria": "Un globo"
+        }
+      ],
+      "explanation": "Las tiritas cubren las heridas pequeñas.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño va a aprender con su profe. ¿A dónde va?",
+      "say": "El niño va a aprender con su profe. ¿A dónde va?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/school}</span><span class=\"opt-label\">Al colegio</span>",
+          "aria": "Al colegio",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/hospital}</span><span class=\"opt-label\">Al hospital</span>",
+          "aria": "Al hospital"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/wave}</span><span class=\"opt-label\">Al mar</span>",
+          "aria": "Al mar"
+        }
+      ],
+      "explanation": "En el colegio aprendemos con los profes.",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Es de día y hace sol. ¿Qué vemos en el cielo?",
+      "say": "Es de día y hace sol. ¿Qué vemos en el cielo?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">El sol</span>",
+          "aria": "El sol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">La luna</span>",
+          "aria": "La luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/snowflake}</span><span class=\"opt-label\">La nieve</span>",
+          "aria": "La nieve"
+        }
+      ],
+      "explanation": "De día vemos el sol en el cielo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño abraza algo suave para dormir. ¿Qué es?",
+      "say": "El niño abraza algo suave para dormir. ¿Qué es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/teddy_bear}</span><span class=\"opt-label\">Un osito</span>",
+          "aria": "Un osito",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/key}</span><span class=\"opt-label\">Una llave</span>",
+          "aria": "Una llave"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/spoon}</span><span class=\"opt-label\">Una cuchara</span>",
+          "aria": "Una cuchara"
+        }
+      ],
+      "explanation": "Muchos niños duermen abrazados a su osito.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sleeping}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño se baña. ¿Dónde está?",
+      "say": "El niño se baña. ¿Dónde está?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bathtub}</span><span class=\"opt-label\">En la bañera</span>",
+          "aria": "En la bañera",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">En la cama</span>",
+          "aria": "En la cama"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/chair}</span><span class=\"opt-label\">En la silla</span>",
+          "aria": "En la silla"
+        }
+      ],
+      "explanation": "Nos bañamos en la bañera.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El pez nada. ¿Dónde vive?",
+      "say": "El pez nada. ¿Dónde vive?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/wave}</span><span class=\"opt-label\">En el mar</span>",
+          "aria": "En el mar",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">En la cama</span>",
+          "aria": "En la cama"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">En un árbol</span>",
+          "aria": "En un árbol"
+        }
+      ],
+      "explanation": "Los peces viven en el agua.",
+      "visual": "<span class=\"big-emoji\">{img:nature/fish}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El pájaro canta. ¿Dónde está?",
+      "say": "El pájaro canta. ¿Dónde está?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">En el árbol</span>",
+          "aria": "En el árbol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bathtub}</span><span class=\"opt-label\">En la bañera</span>",
+          "aria": "En la bañera"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">En la cama</span>",
+          "aria": "En la cama"
+        }
+      ],
+      "explanation": "Muchos pájaros viven y cantan en los árboles.",
+      "visual": "<span class=\"big-emoji\">{img:animals/pajaro}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La vaca da algo blanco para beber. ¿Qué es?",
+      "say": "La vaca da algo blanco para beber. ¿Qué es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/milk}</span><span class=\"opt-label\">Leche</span>",
+          "aria": "Leche",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/juice_box}</span><span class=\"opt-label\">Zumo</span>",
+          "aria": "Zumo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/bread}</span><span class=\"opt-label\">Pan</span>",
+          "aria": "Pan"
+        }
+      ],
+      "explanation": "La vaca nos da leche.",
+      "visual": "<span class=\"big-emoji\">{img:animals/vaca}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La gallina pone algo. ¿Qué es?",
+      "say": "La gallina pone algo. ¿Qué es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/egg}</span><span class=\"opt-label\">Un huevo</span>",
+          "aria": "Un huevo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cheese}</span><span class=\"opt-label\">Queso</span>",
+          "aria": "Queso"
+        }
+      ],
+      "explanation": "Las gallinas ponen huevos.",
+      "visual": "<span class=\"big-emoji\">{img:animals/gallina}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño juega en el parque con algo que vuela alto. ¿Qué es?",
+      "say": "El niño juega en el parque con algo que vuela alto. ¿Qué es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/kite}</span><span class=\"opt-label\">Una cometa</span>",
+          "aria": "Una cometa",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/rock}</span><span class=\"opt-label\">Una piedra</span>",
+          "aria": "Una piedra"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/chair}</span><span class=\"opt-label\">Una silla</span>",
+          "aria": "Una silla"
+        }
+      ],
+      "explanation": "Las cometas vuelan con el viento.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hace sol. ¿Qué se pone el niño en la cabeza?",
+      "say": "Hace sol. ¿Qué se pone el niño en la cabeza?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/hat}</span><span class=\"opt-label\">Un sombrero</span>",
+          "aria": "Un sombrero",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">Un zapato</span>",
+          "aria": "Un zapato"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/gloves}</span><span class=\"opt-label\">Unos guantes</span>",
+          "aria": "Unos guantes"
+        }
+      ],
+      "explanation": "El sombrero protege la cabeza del sol.",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño tiene frío en el cuello. ¿Qué se pone?",
+      "say": "El niño tiene frío en el cuello. ¿Qué se pone?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/scarf}</span><span class=\"opt-label\">Una bufanda</span>",
+          "aria": "Una bufanda",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/swimsuit}</span><span class=\"opt-label\">Un bañador</span>",
+          "aria": "Un bañador"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/sunglasses}</span><span class=\"opt-label\">Gafas de sol</span>",
+          "aria": "Gafas de sol"
+        }
+      ],
+      "explanation": "La bufanda abriga el cuello.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Hace calor y el niño toma algo fresco. ¿Qué es?",
+      "say": "Hace calor y el niño toma algo fresco. ¿Qué es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/icecream}</span><span class=\"opt-label\">Un helado</span>",
+          "aria": "Un helado",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cooking}</span><span class=\"opt-label\">Una sopa caliente</span>",
+          "aria": "Una sopa caliente"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">El fuego</span>",
+          "aria": "El fuego"
+        }
+      ],
+      "explanation": "Con calor apetece un helado fresquito.",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña suelta el globo. ¿Qué pasa?",
+      "say": "La niña suelta el globo. ¿Qué pasa?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/cloud}</span><span class=\"opt-label\">Sube al cielo</span>",
+          "aria": "Sube al cielo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/rock}</span><span class=\"opt-label\">Cae como una piedra</span>",
+          "aria": "Cae como una piedra"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">Se va a dormir</span>",
+          "aria": "Se va a dormir"
+        }
+      ],
+      "explanation": "Los globos con gas son ligeros y suben al cielo.",
+      "visual": "<span class=\"big-emoji\">{img:objects/balloon}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El muñeco de nieve se queda al sol. ¿Qué le pasa?",
+      "say": "El muñeco de nieve se queda al sol. ¿Qué le pasa?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/water_drop}</span><span class=\"opt-label\">Se derrite</span>",
+          "aria": "Se derrite",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/snowflake}</span><span class=\"opt-label\">Se hace más grande</span>",
+          "aria": "Se hace más grande"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rainbow}</span><span class=\"opt-label\">Se vuelve un arcoíris</span>",
+          "aria": "Se vuelve un arcoíris"
+        }
+      ],
+      "explanation": "El calor derrite la nieve y se convierte en agua.",
+      "visual": "<span class=\"big-emoji\">{img:nature/snowman}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La oruga come muchas hojas. ¿En qué se convierte?",
+      "say": "La oruga come muchas hojas. ¿En qué se convierte?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">En mariposa</span>",
+          "aria": "En mariposa",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">En pez</span>",
+          "aria": "En pez"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/lion}</span><span class=\"opt-label\">En león</span>",
+          "aria": "En león"
+        }
+      ],
+      "explanation": "La oruga se convierte en mariposa.",
+      "visual": "<span class=\"big-emoji\">{img:nature/caterpillar}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Plantamos una semilla de girasol y la regamos. ¿Qué crece?",
+      "say": "Plantamos una semilla de girasol y la regamos. ¿Qué crece?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sunflower}</span><span class=\"opt-label\">Un girasol</span>",
+          "aria": "Un girasol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fish}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/rock}</span><span class=\"opt-label\">Una piedra</span>",
+          "aria": "Una piedra"
+        }
+      ],
+      "explanation": "De una semilla de girasol crece un girasol.",
+      "visual": "<span class=\"big-emoji\">{img:nature/seedling}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Ha llovido y sale el sol. ¿Qué aparece en el cielo?",
+      "say": "Ha llovido y sale el sol. ¿Qué aparece en el cielo?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rainbow}</span><span class=\"opt-label\">Un arcoíris</span>",
+          "aria": "Un arcoíris",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/snowman}</span><span class=\"opt-label\">Un muñeco de nieve</span>",
+          "aria": "Un muñeco de nieve"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cake}</span><span class=\"opt-label\">Una tarta</span>",
+          "aria": "Una tarta"
+        }
+      ],
+      "explanation": "El arcoíris sale cuando hay lluvia y sol a la vez.",
+      "visual": "<span class=\"big-emoji\">{img:nature/rain}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña cruza la calle. ¿Qué mira antes?",
+      "say": "La niña cruza la calle. ¿Qué mira antes?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/traffic_light}</span><span class=\"opt-label\">El semáforo</span>",
+          "aria": "El semáforo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cake}</span><span class=\"opt-label\">La tarta</span>",
+          "aria": "La tarta"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/balloon}</span><span class=\"opt-label\">El globo</span>",
+          "aria": "El globo"
+        }
+      ],
+      "explanation": "Antes de cruzar miramos el semáforo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "En el cuento, la liebre se duerme. ¿Quién gana la carrera?",
+      "say": "En el cuento, la liebre se duerme. ¿Quién gana la carrera?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/tortuga}</span><span class=\"opt-label\">La tortuga</span>",
+          "aria": "La tortuga",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/conejo}</span><span class=\"opt-label\">La liebre</span>",
+          "aria": "La liebre"
+        }
+      ],
+      "explanation": "La tortuga no para y gana la carrera.",
+      "visual": "<span class=\"big-emoji\">{img:animals/tortuga}{img:animals/conejo}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Caperucita lleva comida a su abuela. ¿A dónde va?",
+      "say": "Caperucita lleva comida a su abuela. ¿A dónde va?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/house}</span><span class=\"opt-label\">A casa de su abuela</span>",
+          "aria": "A casa de su abuela",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/school}</span><span class=\"opt-label\">Al colegio</span>",
+          "aria": "Al colegio"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/hospital}</span><span class=\"opt-label\">Al hospital</span>",
+          "aria": "Al hospital"
+        }
+      ],
+      "explanation": "Caperucita va a visitar a su abuela.",
+      "visual": "<span class=\"big-emoji\">{img:people/old_woman}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Cenicienta se va corriendo del baile. ¿Qué se le cae?",
+      "say": "Cenicienta se va corriendo del baile. ¿Qué se le cae?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/shoe}</span><span class=\"opt-label\">Un zapato</span>",
+          "aria": "Un zapato",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/key}</span><span class=\"opt-label\">Una llave</span>",
+          "aria": "Una llave"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/hat}</span><span class=\"opt-label\">Un sombrero</span>",
+          "aria": "Un sombrero"
+        }
+      ],
+      "explanation": "A Cenicienta se le cae un zapato en la escalera.",
+      "visual": "<span class=\"big-emoji\">{img:people/woman}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Los Reyes Magos traen algo a los niños. ¿Qué es?",
+      "say": "Los Reyes Magos traen algo a los niños. ¿Qué es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/gift}</span><span class=\"opt-label\">Regalos</span>",
+          "aria": "Regalos",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bus}</span><span class=\"opt-label\">Un autobús</span>",
+          "aria": "Un autobús"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol"
+        }
+      ],
+      "explanation": "Los Reyes Magos traen regalos.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Pinocho dice mentiras. ¿Qué le crece?",
+      "say": "Pinocho dice mentiras. ¿Qué le crece?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/nose}</span><span class=\"opt-label\">La nariz</span>",
+          "aria": "La nariz",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/ear}</span><span class=\"opt-label\">La oreja</span>",
+          "aria": "La oreja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/foot}</span><span class=\"opt-label\">El pie</span>",
+          "aria": "El pie"
+        }
+      ],
+      "explanation": "A Pinocho le crece la nariz cuando miente.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Blancanieves muerde una fruta roja y se duerme. ¿Qué fruta es?",
+      "say": "Blancanieves muerde una fruta roja y se duerme. ¿Qué fruta es?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Una manzana</span>",
+          "aria": "Una manzana",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Un plátano</span>",
+          "aria": "Un plátano"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/blueberries}</span><span class=\"opt-label\">Arándanos</span>",
+          "aria": "Arándanos"
+        }
+      ],
+      "explanation": "La bruja le da una manzana envenenada.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño quiere algo dulce. ¿Qué elige?",
+      "say": "El niño quiere algo dulce. ¿Qué elige?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/candy}</span><span class=\"opt-label\">Un caramelo</span>",
+          "aria": "Un caramelo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/lemon}</span><span class=\"opt-label\">Un limón</span>",
+          "aria": "Un limón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/broccoli}</span><span class=\"opt-label\">Brócoli</span>",
+          "aria": "Brócoli"
+        }
+      ],
+      "explanation": "Los caramelos son dulces; el limón es ácido.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Primero es un huevo, luego un pollito. ¿Y al final?",
+      "say": "Primero es un huevo, luego un pollito. ¿Y al final?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/gallina}</span><span class=\"opt-label\">Una gallina</span>",
+          "aria": "Una gallina",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/perro}</span><span class=\"opt-label\">Un perro</span>",
+          "aria": "Un perro"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/pez}</span><span class=\"opt-label\">Un pez</span>",
+          "aria": "Un pez"
+        }
+      ],
+      "explanation": "El pollito crece y se convierte en gallina o gallo.",
+      "visual": "<span class=\"big-emoji\">{img:food/egg}{img:nature/chick}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño se cae y se hace daño en la rodilla. ¿Quién le ayuda?",
+      "say": "El niño se cae y se hace daño en la rodilla. ¿Quién le ayuda?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/woman}</span><span class=\"opt-label\">Su mamá o su papá</span>",
+          "aria": "Su mamá o su papá",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/elephant}</span><span class=\"opt-label\">Un elefante</span>",
+          "aria": "Un elefante"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/chair}</span><span class=\"opt-label\">Una silla</span>",
+          "aria": "Una silla"
+        }
+      ],
+      "explanation": "Cuando nos hacemos daño, un adulto nos ayuda.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Los bomberos llegan con su camión. ¿Qué apagan?",
+      "say": "Los bomberos llegan con su camión. ¿Qué apagan?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">El fuego</span>",
+          "aria": "El fuego",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/snowflake}</span><span class=\"opt-label\">La nieve</span>",
+          "aria": "La nieve"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Una flor</span>",
+          "aria": "Una flor"
+        }
+      ],
+      "explanation": "Los bomberos apagan los incendios.",
+      "visual": "<span class=\"big-emoji\">{img:places/fire_truck}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño tiene fiebre y está malito. ¿A dónde va?",
+      "say": "El niño tiene fiebre y está malito. ¿A dónde va?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/hospital}</span><span class=\"opt-label\">Al hospital</span>",
+          "aria": "Al hospital",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/school}</span><span class=\"opt-label\">Al colegio</span>",
+          "aria": "Al colegio"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/castle}</span><span class=\"opt-label\">Al castillo</span>",
+          "aria": "Al castillo"
+        }
+      ],
+      "explanation": "Cuando estamos malos, vamos al médico o al hospital.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sick}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Un pirata viaja por el mar. ¿En qué va?",
+      "say": "Un pirata viaja por el mar. ¿En qué va?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/boat}</span><span class=\"opt-label\">En barco</span>",
+          "aria": "En barco",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bicycle}</span><span class=\"opt-label\">En bici</span>",
+          "aria": "En bici"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bus}</span><span class=\"opt-label\">En autobús</span>",
+          "aria": "En autobús"
+        }
+      ],
+      "explanation": "Los piratas navegan en barco.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña viaja por el aire. ¿En qué va?",
+      "say": "La niña viaja por el aire. ¿En qué va?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/airplane}</span><span class=\"opt-label\">En avión</span>",
+          "aria": "En avión",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/boat}</span><span class=\"opt-label\">En barco</span>",
+          "aria": "En barco"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bicycle}</span><span class=\"opt-label\">En bici</span>",
+          "aria": "En bici"
+        }
+      ],
+      "explanation": "El avión vuela por el aire.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño quiere saber qué hora es. ¿Qué mira?",
+      "say": "El niño quiere saber qué hora es. ¿Qué mira?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/clock}</span><span class=\"opt-label\">El reloj</span>",
+          "aria": "El reloj",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/spoon}</span><span class=\"opt-label\">La cuchara</span>",
+          "aria": "La cuchara"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/hat}</span><span class=\"opt-label\">El sombrero</span>",
+          "aria": "El sombrero"
+        }
+      ],
+      "explanation": "El reloj nos dice la hora.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Está muy oscuro en la cueva. ¿Qué enciende el niño?",
+      "say": "Está muy oscuro en la cueva. ¿Qué enciende el niño?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/flashlight}</span><span class=\"opt-label\">Una linterna</span>",
+          "aria": "Una linterna",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/umbrella}</span><span class=\"opt-label\">Un paraguas</span>",
+          "aria": "Un paraguas"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/book}</span><span class=\"opt-label\">Un libro</span>",
+          "aria": "Un libro"
+        }
+      ],
+      "explanation": "La linterna da luz en la oscuridad.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño quiere hablar con su abuela, que está lejos. ¿Qué usa?",
+      "say": "El niño quiere hablar con su abuela, que está lejos. ¿Qué usa?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/telephone}</span><span class=\"opt-label\">El teléfono</span>",
+          "aria": "El teléfono",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/spoon}</span><span class=\"opt-label\">Una cuchara</span>",
+          "aria": "Una cuchara"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/chair}</span><span class=\"opt-label\">Una silla</span>",
+          "aria": "Una silla"
+        }
+      ],
+      "explanation": "El teléfono sirve para hablar con quien está lejos.",
+      "visual": "<span class=\"big-emoji\">{img:people/old_woman}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "La niña espera el autobús. ¿Dónde espera?",
+      "say": "La niña espera el autobús. ¿Dónde espera?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/bus_stop}</span><span class=\"opt-label\">En la parada</span>",
+          "aria": "En la parada",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">En la cama</span>",
+          "aria": "En la cama"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bathtub}</span><span class=\"opt-label\">En la bañera</span>",
+          "aria": "En la bañera"
+        }
+      ],
+      "explanation": "El autobús se espera en la parada.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bus}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Ana se pone muy mala y necesita ayuda rápido. ¿Cómo va al hospital?",
+      "say": "Ana se pone muy mala y necesita ayuda rápido. ¿Cómo va al hospital?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/ambulance}</span><span class=\"opt-label\">En ambulancia</span>",
+          "aria": "En ambulancia",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/boat}</span><span class=\"opt-label\">En barco</span>",
+          "aria": "En barco"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bicycle}</span><span class=\"opt-label\">En bici</span>",
+          "aria": "En bici"
+        }
+      ],
+      "explanation": "La ambulancia lleva rápido a los enfermos.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño ve a su amigo llorar. ¿Qué hace?",
+      "say": "El niño ve a su amigo llorar. ¿Qué hace?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/hug}</span><span class=\"opt-label\">Le da un abrazo</span>",
+          "aria": "Le da un abrazo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/laugh}</span><span class=\"opt-label\">Se ríe de él</span>",
+          "aria": "Se ríe de él"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/running}</span><span class=\"opt-label\">Se va corriendo</span>",
+          "aria": "Se va corriendo"
+        }
+      ],
+      "explanation": "Consolar a un amigo triste es lo bueno.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El niño tiene dos galletas y su hermana ninguna. ¿Qué hace?",
+      "say": "El niño tiene dos galletas y su hermana ninguna. ¿Qué hace?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cookie}</span><span class=\"opt-label\">Le da una galleta</span>",
+          "aria": "Le da una galleta",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/plate}</span><span class=\"opt-label\">Se las come todas</span>",
+          "aria": "Se las come todas"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/chair}</span><span class=\"opt-label\">Se sienta sin hacer nada</span>",
+          "aria": "Se sienta sin hacer nada"
+        }
+      ],
+      "explanation": "Compartir hace felices a los demás.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Los tres amigos quieren la misma pelota. ¿Qué hacen?",
+      "say": "Los tres amigos quieren la misma pelota. ¿Qué hacen?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soccer_ball}</span><span class=\"opt-label\">Juegan por turnos</span>",
+          "aria": "Juegan por turnos",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:people/running}</span><span class=\"opt-label\">Se la quitan</span>",
+          "aria": "Se la quitan"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/angry}</span><span class=\"opt-label\">Se pelean</span>",
+          "aria": "Se pelean"
+        }
+      ],
+      "explanation": "Por turnos todos pueden jugar.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "El perro ve su comida y mueve la cola. ¿Cómo está?",
+      "say": "El perro ve su comida y mueve la cola. ¿Cómo está?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/happy}</span><span class=\"opt-label\">Contento</span>",
+          "aria": "Contento",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/crying}</span><span class=\"opt-label\">Triste</span>",
+          "aria": "Triste"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/angry}</span><span class=\"opt-label\">Enfadado</span>",
+          "aria": "Enfadado"
+        }
+      ],
+      "explanation": "Mover la cola es señal de alegría.",
+      "visual": "<span class=\"big-emoji\">{img:nature/dog}{img:food/plate}</span>",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Es de noche y el cielo brilla. ¿Qué vemos?",
+      "say": "Es de noche y el cielo brilla. ¿Qué vemos?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/star_sky}</span><span class=\"opt-label\">Estrellas</span>",
+          "aria": "Estrellas",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rainbow}</span><span class=\"opt-label\">Un arcoíris</span>",
+          "aria": "Un arcoíris"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">El sol</span>",
+          "aria": "El sol"
+        }
+      ],
+      "explanation": "De noche vemos la luna y las estrellas.",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span>",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Una semilla pequeña crece y da sombra. ¿Qué es ahora?",
+      "say": "Una semilla pequeña crece y da sombra. ¿Qué es ahora?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Un árbol</span>",
+          "aria": "Un árbol",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/cake}</span><span class=\"opt-label\">Una tarta</span>",
+          "aria": "Una tarta"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/bed}</span><span class=\"opt-label\">Una cama</span>",
+          "aria": "Una cama"
+        }
+      ],
+      "explanation": "Las semillas de árbol crecen mucho y dan sombra.",
+      "visual": "<span class=\"big-emoji\">{img:nature/seedling}</span>",
+      "courses": [
+        "inf5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/music/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "guitar": {
+      "emoji": "🎸",
+      "status": "ready"
+    },
+    "violin": {
+      "emoji": "🎻",
+      "status": "ready"
+    },
+    "drum": {
+      "emoji": "🥁",
+      "status": "ready"
+    }
+  }
+}

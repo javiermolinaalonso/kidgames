@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/toys/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "kite": {
+      "emoji": "🪁",
+      "status": "ready"
+    },
+    "robot": {
+      "emoji": "🤖",
+      "status": "ready"
+    },
+    "yoyo": {
+      "emoji": "🪀",
+      "status": "ready"
+    },
+    "unicorn": {
+      "emoji": "🦄",
+      "status": "ready"
+    }
+  }
+}

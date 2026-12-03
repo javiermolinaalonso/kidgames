@@ -1,0 +1,2082 @@
+{
+  "version": "1.0",
+  "id": "formas",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Dónde hay un círculo?",
+      "say": "¿Dónde hay un círculo? Toca el círculo.",
+      "options": [
+        {
+          "html": "{shape:circle:#FF6B6B}",
+          "aria": "Círculo rojo",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        },
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde"
+        }
+      ],
+      "explanation": "El círculo es redondo, como una pelota.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay un cuadrado?",
+      "say": "¿Dónde hay un cuadrado? Toca el cuadrado.",
+      "options": [
+        {
+          "html": "{shape:triangle:#6C5CE7}",
+          "aria": "Triángulo morado"
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        },
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        }
+      ],
+      "explanation": "El cuadrado tiene cuatro lados iguales.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el triángulo?",
+      "say": "¿Cuál es el triángulo? Toca el triángulo.",
+      "options": [
+        {
+          "html": "{shape:star:#FFC93C}",
+          "aria": "Estrella amarilla"
+        },
+        {
+          "html": "{shape:triangle:#FF6B6B}",
+          "aria": "Triángulo rojo",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado"
+        }
+      ],
+      "explanation": "El triángulo tiene tres lados.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el objeto ROJO",
+      "say": "Toca el objeto rojo.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Manzana</span>",
+          "aria": "Manzana roja",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/blueberries}</span><span class=\"opt-label\">Arándanos</span>",
+          "aria": "Arándanos azules"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/broccoli}</span><span class=\"opt-label\">Brócoli</span>",
+          "aria": "Brócoli verde"
+        }
+      ],
+      "explanation": "La manzana es roja.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el objeto AZUL",
+      "say": "Toca el objeto azul.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/lemon}</span><span class=\"opt-label\">Limón</span>",
+          "aria": "Limón amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/strawberry}</span><span class=\"opt-label\">Fresa</span>",
+          "aria": "Fresa roja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/blueberries}</span><span class=\"opt-label\">Arándanos</span>",
+          "aria": "Arándanos azules",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/kiwi}</span><span class=\"opt-label\">Kiwi</span>",
+          "aria": "Kiwi verde"
+        }
+      ],
+      "explanation": "Los arándanos son azules.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta ventana?",
+      "say": "Mira la ventana. ¿Qué forma tiene?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Ventana cuadrada\"><rect x=\"12\" y=\"12\" width=\"76\" height=\"76\" rx=\"5\" fill=\"#BFE3FF\" stroke=\"#3D8BFF\" stroke-width=\"5\"/><path d=\"M50 12v76M12 50h76\" stroke=\"#3D8BFF\" stroke-width=\"4\"/></svg>",
+      "options": [
+        {
+          "label": "Cuadrado",
+          "correct": true
+        },
+        {
+          "label": "Círculo"
+        },
+        {
+          "label": "Triángulo"
+        }
+      ],
+      "explanation": "La ventana tiene cuatro lados: es un cuadrado.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el círculo",
+      "say": "Toca el círculo.",
+      "options": [
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde"
+        },
+        {
+          "html": "{shape:triangle:#3D8BFF}",
+          "aria": "Triángulo azul"
+        },
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        }
+      ],
+      "explanation": "El círculo es redondo y no tiene esquinas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el círculo?",
+      "say": "¿Cuál es el círculo? Toca el círculo.",
+      "options": [
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "{shape:star:#FF6B6B}",
+          "aria": "Estrella roja"
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja",
+          "correct": true
+        }
+      ],
+      "explanation": "El círculo es redondo y no tiene esquinas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Busca el círculo",
+      "say": "Busca el círculo y tócalo.",
+      "options": [
+        {
+          "html": "{shape:triangle:#E84A8A}",
+          "aria": "Triángulo rosa"
+        },
+        {
+          "html": "{shape:star:#6C5CE7}",
+          "aria": "Estrella morada"
+        },
+        {
+          "html": "{shape:circle:#3D8BFF}",
+          "aria": "Círculo azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        }
+      ],
+      "explanation": "El círculo es redondo y no tiene esquinas.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el cuadrado",
+      "say": "Toca el cuadrado.",
+      "options": [
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        },
+        {
+          "html": "{shape:triangle:#18B99A}",
+          "aria": "Triángulo verde"
+        }
+      ],
+      "explanation": "El cuadrado tiene cuatro lados iguales.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es el cuadrado?",
+      "say": "¿Cuál es el cuadrado? Toca el cuadrado.",
+      "options": [
+        {
+          "html": "{shape:square:#FFA62B}",
+          "aria": "Cuadrado naranja",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#FF6B6B}",
+          "aria": "Estrella roja"
+        },
+        {
+          "html": "{shape:triangle:#18B99A}",
+          "aria": "Triángulo verde"
+        },
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado"
+        }
+      ],
+      "explanation": "El cuadrado tiene cuatro lados iguales.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Busca el cuadrado",
+      "say": "Busca el cuadrado y tócalo.",
+      "options": [
+        {
+          "html": "{shape:triangle:#6C5CE7}",
+          "aria": "Triángulo morado"
+        },
+        {
+          "html": "{shape:circle:#FFC93C}",
+          "aria": "Círculo amarillo"
+        },
+        {
+          "html": "{shape:star:#FF6B6B}",
+          "aria": "Estrella roja"
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul",
+          "correct": true
+        }
+      ],
+      "explanation": "El cuadrado tiene cuatro lados iguales.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay un triángulo?",
+      "say": "¿Dónde hay un triángulo? Toca el triángulo.",
+      "options": [
+        {
+          "html": "{shape:star:#FFA62B}",
+          "aria": "Estrella naranja"
+        },
+        {
+          "html": "{shape:circle:#E84A8A}",
+          "aria": "Círculo rosa"
+        },
+        {
+          "html": "{shape:triangle:#3D8BFF}",
+          "aria": "Triángulo azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        }
+      ],
+      "explanation": "El triángulo tiene tres lados y tres esquinas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Toca el triángulo",
+      "say": "Toca el triángulo.",
+      "options": [
+        {
+          "html": "{shape:star:#FF6B6B}",
+          "aria": "Estrella roja"
+        },
+        {
+          "html": "{shape:triangle:#18B99A}",
+          "aria": "Triángulo verde",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#6C5CE7}",
+          "aria": "Cuadrado morado"
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        }
+      ],
+      "explanation": "El triángulo tiene tres lados y tres esquinas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Busca el triángulo",
+      "say": "Busca el triángulo y tócalo.",
+      "options": [
+        {
+          "html": "{shape:circle:#FF6B6B}",
+          "aria": "Círculo rojo"
+        },
+        {
+          "html": "{shape:triangle:#FFA62B}",
+          "aria": "Triángulo naranja",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul"
+        }
+      ],
+      "explanation": "El triángulo tiene tres lados y tres esquinas.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Dónde hay una estrella?",
+      "say": "¿Dónde hay una estrella? Toca la estrella.",
+      "options": [
+        {
+          "html": "{shape:circle:#E84A8A}",
+          "aria": "Círculo rosa"
+        },
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde"
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        },
+        {
+          "html": "{shape:star:#FF6B6B}",
+          "aria": "Estrella roja",
+          "correct": true
+        }
+      ],
+      "explanation": "La estrella tiene cinco puntas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Toca la estrella",
+      "say": "Toca la estrella.",
+      "options": [
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        }
+      ],
+      "explanation": "La estrella tiene cinco puntas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la estrella?",
+      "say": "¿Cuál es la estrella? Toca la estrella.",
+      "options": [
+        {
+          "html": "{shape:triangle:#18B99A}",
+          "aria": "Triángulo verde"
+        },
+        {
+          "html": "{shape:circle:#3D8BFF}",
+          "aria": "Círculo azul"
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        },
+        {
+          "html": "{shape:star:#6C5CE7}",
+          "aria": "Estrella morada",
+          "correct": true
+        }
+      ],
+      "explanation": "La estrella tiene cinco puntas.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Busca la estrella",
+      "say": "Busca la estrella y tócala.",
+      "options": [
+        {
+          "html": "{shape:triangle:#FF6B6B}",
+          "aria": "Triángulo rojo"
+        },
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde"
+        },
+        {
+          "html": "{shape:star:#3D8BFF}",
+          "aria": "Estrella azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#E84A8A}",
+          "aria": "Círculo rosa"
+        }
+      ],
+      "explanation": "La estrella tiene cinco puntas.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el cuadrado ROJO",
+      "say": "Toca el cuadrado rojo.",
+      "options": [
+        {
+          "html": "{shape:triangle:#FF6B6B}",
+          "aria": "Triángulo rojo"
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#6C5CE7}",
+          "aria": "Cuadrado morado"
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        }
+      ],
+      "explanation": "Buscamos el cuadrado y de color rojo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el círculo MORADO",
+      "say": "Toca el círculo morado.",
+      "options": [
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        },
+        {
+          "html": "{shape:square:#6C5CE7}",
+          "aria": "Cuadrado morado"
+        }
+      ],
+      "explanation": "Buscamos el círculo y de color morado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca la estrella ROSA",
+      "say": "Toca la estrella rosa.",
+      "options": [
+        {
+          "html": "{shape:square:#E84A8A}",
+          "aria": "Cuadrado rosa"
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa",
+          "correct": true
+        },
+        {
+          "html": "{shape:triangle:#3D8BFF}",
+          "aria": "Triángulo azul"
+        },
+        {
+          "html": "{shape:star:#FFC93C}",
+          "aria": "Estrella amarilla"
+        }
+      ],
+      "explanation": "Buscamos la estrella y de color rosa.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el cuadrado ROSA",
+      "say": "Toca el cuadrado rosa.",
+      "options": [
+        {
+          "html": "{shape:star:#FFC93C}",
+          "aria": "Estrella amarilla"
+        },
+        {
+          "html": "{shape:triangle:#E84A8A}",
+          "aria": "Triángulo rosa"
+        },
+        {
+          "html": "{shape:square:#FFC93C}",
+          "aria": "Cuadrado amarillo"
+        },
+        {
+          "html": "{shape:square:#E84A8A}",
+          "aria": "Cuadrado rosa",
+          "correct": true
+        }
+      ],
+      "explanation": "Buscamos el cuadrado y de color rosa.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el cuadrado AMARILLO",
+      "say": "Toca el cuadrado amarillo.",
+      "options": [
+        {
+          "html": "{shape:square:#E84A8A}",
+          "aria": "Cuadrado rosa"
+        },
+        {
+          "html": "{shape:star:#FFC93C}",
+          "aria": "Estrella amarilla"
+        },
+        {
+          "html": "{shape:square:#FFC93C}",
+          "aria": "Cuadrado amarillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Buscamos el cuadrado y de color amarillo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el triángulo MORADO",
+      "say": "Toca el triángulo morado.",
+      "options": [
+        {
+          "html": "{shape:triangle:#6C5CE7}",
+          "aria": "Triángulo morado",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#6C5CE7}",
+          "aria": "Cuadrado morado"
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        }
+      ],
+      "explanation": "Buscamos el triángulo y de color morado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el cuadrado VERDE",
+      "say": "Toca el cuadrado verde.",
+      "options": [
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde"
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        }
+      ],
+      "explanation": "Buscamos el cuadrado y de color verde.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el círculo NARANJA",
+      "say": "Toca el círculo naranja.",
+      "options": [
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#3D8BFF}",
+          "aria": "Círculo azul"
+        },
+        {
+          "html": "{shape:triangle:#FFA62B}",
+          "aria": "Triángulo naranja"
+        }
+      ],
+      "explanation": "Buscamos el círculo y de color naranja.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el triángulo ROJO",
+      "say": "Toca el triángulo rojo.",
+      "options": [
+        {
+          "html": "{shape:triangle:#3D8BFF}",
+          "aria": "Triángulo azul"
+        },
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado"
+        },
+        {
+          "html": "{shape:triangle:#FF6B6B}",
+          "aria": "Triángulo rojo",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        }
+      ],
+      "explanation": "Buscamos el triángulo y de color rojo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el cuadrado AZUL",
+      "say": "Toca el cuadrado azul.",
+      "options": [
+        {
+          "html": "{shape:square:#FFA62B}",
+          "aria": "Cuadrado naranja"
+        },
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:triangle:#3D8BFF}",
+          "aria": "Triángulo azul"
+        }
+      ],
+      "explanation": "Buscamos el cuadrado y de color azul.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca la estrella AMARILLA",
+      "say": "Toca la estrella amarilla.",
+      "options": [
+        {
+          "html": "{shape:star:#6C5CE7}",
+          "aria": "Estrella morada"
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        },
+        {
+          "html": "{shape:star:#FFC93C}",
+          "aria": "Estrella amarilla",
+          "correct": true
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        }
+      ],
+      "explanation": "Buscamos la estrella y de color amarilla.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca la estrella MORADA",
+      "say": "Toca la estrella morada.",
+      "options": [
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado"
+        },
+        {
+          "html": "{shape:star:#6C5CE7}",
+          "aria": "Estrella morada",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde"
+        }
+      ],
+      "explanation": "Buscamos la estrella y de color morada.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el triángulo ROSA",
+      "say": "Toca el triángulo rosa.",
+      "options": [
+        {
+          "html": "{shape:square:#E84A8A}",
+          "aria": "Cuadrado rosa"
+        },
+        {
+          "html": "{shape:triangle:#E84A8A}",
+          "aria": "Triángulo rosa",
+          "correct": true
+        },
+        {
+          "html": "{shape:triangle:#FFA62B}",
+          "aria": "Triángulo naranja"
+        }
+      ],
+      "explanation": "Buscamos el triángulo y de color rosa.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca la estrella NARANJA",
+      "say": "Toca la estrella naranja.",
+      "options": [
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        },
+        {
+          "html": "{shape:star:#FFA62B}",
+          "aria": "Estrella naranja",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#FFA62B}",
+          "aria": "Círculo naranja"
+        }
+      ],
+      "explanation": "Buscamos la estrella y de color naranja.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos lados tiene un triángulo?",
+      "say": "¿Cuántos lados tiene un triángulo?",
+      "visual": "{shape:triangle:#3D8BFF}",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Un triángulo tiene 3 lados.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos lados tiene un triángulo?",
+      "say": "¿Cuántos lados tiene un triángulo?",
+      "visual": "{shape:triangle:#FFC93C}",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3",
+          "correct": true
+        }
+      ],
+      "explanation": "Un triángulo tiene 3 lados.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos lados tiene un cuadrado?",
+      "say": "¿Cuántos lados tiene un cuadrado?",
+      "visual": "{shape:square:#FFA62B}",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "Un cuadrado tiene 4 lados iguales.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos lados tiene un cuadrado?",
+      "say": "¿Cuántos lados tiene un cuadrado?",
+      "visual": "{shape:square:#E84A8A}",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "Un cuadrado tiene 4 lados iguales.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas puntas tiene una estrella como esta?",
+      "say": "¿Cuántas puntas tiene una estrella como esta?",
+      "visual": "{shape:star:#FFA62B}",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "Esta estrella tiene 5 puntas.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas puntas tiene una estrella como esta?",
+      "say": "¿Cuántas puntas tiene una estrella como esta?",
+      "visual": "{shape:star:#FF6B6B}",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "Esta estrella tiene 5 puntas.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas esquinas tiene un triángulo?",
+      "say": "¿Cuántas esquinas tiene un triángulo?",
+      "visual": "{shape:triangle:#E84A8A}",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "Un triángulo tiene 3 esquinas, igual que lados.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas esquinas tiene un triángulo?",
+      "say": "¿Cuántas esquinas tiene un triángulo?",
+      "visual": "{shape:triangle:#FF6B6B}",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Un triángulo tiene 3 esquinas, igual que lados.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas esquinas tiene un cuadrado?",
+      "say": "¿Cuántas esquinas tiene un cuadrado?",
+      "visual": "{shape:square:#FFA62B}",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Un cuadrado tiene 4 esquinas.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas esquinas tiene un cuadrado?",
+      "say": "¿Cuántas esquinas tiene un cuadrado?",
+      "visual": "{shape:square:#3D8BFF}",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Un cuadrado tiene 4 esquinas.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma es redonda y no tiene esquinas?",
+      "say": "¿Qué forma es redonda y no tiene esquinas?",
+      "options": [
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        },
+        {
+          "html": "{shape:square:#FF6B6B}",
+          "aria": "Cuadrado rojo"
+        }
+      ],
+      "explanation": "El círculo es redondo y no tiene esquinas.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene tres lados?",
+      "say": "¿Qué forma tiene tres lados?",
+      "options": [
+        {
+          "html": "{shape:square:#3D8BFF}",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "{shape:triangle:#E84A8A}",
+          "aria": "Triángulo rosa",
+          "correct": true
+        },
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde"
+        },
+        {
+          "html": "{shape:circle:#6C5CE7}",
+          "aria": "Círculo morado"
+        }
+      ],
+      "explanation": "El triángulo tiene tres lados.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene cuatro lados iguales?",
+      "say": "¿Qué forma tiene cuatro lados iguales?",
+      "options": [
+        {
+          "html": "{shape:star:#FFA62B}",
+          "aria": "Estrella naranja"
+        },
+        {
+          "html": "{shape:triangle:#FF6B6B}",
+          "aria": "Triángulo rojo"
+        },
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#E84A8A}",
+          "aria": "Círculo rosa"
+        }
+      ],
+      "explanation": "El cuadrado tiene cuatro lados iguales.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene cinco puntas?",
+      "say": "¿Qué forma tiene cinco puntas?",
+      "options": [
+        {
+          "html": "{shape:circle:#FF6B6B}",
+          "aria": "Círculo rojo"
+        },
+        {
+          "html": "{shape:triangle:#E84A8A}",
+          "aria": "Triángulo rosa"
+        },
+        {
+          "html": "{shape:star:#FFA62B}",
+          "aria": "Estrella naranja",
+          "correct": true
+        },
+        {
+          "html": "{shape:square:#FFC93C}",
+          "aria": "Cuadrado amarillo"
+        }
+      ],
+      "explanation": "La estrella tiene cinco puntas.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma rueda como una pelota?",
+      "say": "¿Qué forma rueda como una pelota?",
+      "options": [
+        {
+          "html": "{shape:square:#18B99A}",
+          "aria": "Cuadrado verde"
+        },
+        {
+          "html": "{shape:star:#E84A8A}",
+          "aria": "Estrella rosa"
+        },
+        {
+          "html": "{shape:circle:#3D8BFF}",
+          "aria": "Círculo azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:triangle:#6C5CE7}",
+          "aria": "Triángulo morado"
+        }
+      ],
+      "explanation": "El círculo es redondo y por eso rueda.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma NO tiene esquinas?",
+      "say": "¿Qué forma NO tiene esquinas?",
+      "options": [
+        {
+          "html": "{shape:square:#FFA62B}",
+          "aria": "Cuadrado naranja"
+        },
+        {
+          "html": "{shape:circle:#3D8BFF}",
+          "aria": "Círculo azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:triangle:#FFC93C}",
+          "aria": "Triángulo amarillo"
+        },
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde"
+        }
+      ],
+      "explanation": "El círculo no tiene esquinas.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esquinas y tres lados?",
+      "say": "¿Qué forma tiene esquinas y tres lados?",
+      "options": [
+        {
+          "html": "{shape:star:#18B99A}",
+          "aria": "Estrella verde"
+        },
+        {
+          "html": "{shape:triangle:#3D8BFF}",
+          "aria": "Triángulo azul",
+          "correct": true
+        },
+        {
+          "html": "{shape:circle:#FFC93C}",
+          "aria": "Círculo amarillo"
+        },
+        {
+          "html": "{shape:square:#6C5CE7}",
+          "aria": "Cuadrado morado"
+        }
+      ],
+      "explanation": "El triángulo tiene tres esquinas y tres lados.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "Toca el objeto AMARILLO",
+      "say": "Toca el objeto amarillo.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano amarillo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/strawberry}</span><span class=\"opt-label\">Fresa</span>",
+          "aria": "Fresa roja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/blueberries}</span><span class=\"opt-label\">Arándanos</span>",
+          "aria": "Arándanos azules"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/leaf}</span><span class=\"opt-label\">Hoja</span>",
+          "aria": "Hoja verde"
+        }
+      ],
+      "explanation": "Plátano amarillo. Es de color amarillo.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Toca el objeto VERDE",
+      "say": "Toca el objeto verde.",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/blueberries}</span><span class=\"opt-label\">Arándanos</span>",
+          "aria": "Arándanos azules"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/broccoli}</span><span class=\"opt-label\">Brócoli</span>",
+          "aria": "Brócoli verde",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:places/car}</span><span class=\"opt-label\">Coche</span>",
+          "aria": "Coche rojo"
+        }
+      ],
+      "explanation": "Brócoli verde. Es de color verde.",
+      "courses": [
+        "inf3",
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#FF6B6B\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Rojo",
+          "correct": true
+        },
+        {
+          "label": "Verde"
+        }
+      ],
+      "explanation": "Es de color rojo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#FF6B6B\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Rojo",
+          "correct": true
+        },
+        {
+          "label": "Azul"
+        }
+      ],
+      "explanation": "Es de color rojo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#3D8BFF\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Azul",
+          "correct": true
+        }
+      ],
+      "explanation": "Es de color azul.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#3D8BFF\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Azul",
+          "correct": true
+        }
+      ],
+      "explanation": "Es de color azul.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#FFC93C\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Amarillo",
+          "correct": true
+        }
+      ],
+      "explanation": "Es de color amarillo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#FFC93C\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Amarillo",
+          "correct": true
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Azul"
+        }
+      ],
+      "explanation": "Es de color amarillo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#18B99A\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Verde",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Morado"
+        }
+      ],
+      "explanation": "Es de color verde.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#18B99A\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Verde",
+          "correct": true
+        },
+        {
+          "label": "Naranja"
+        }
+      ],
+      "explanation": "Es de color verde.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#6C5CE7\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Morado",
+          "correct": true
+        },
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Verde"
+        }
+      ],
+      "explanation": "Es de color morado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#6C5CE7\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Morado",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        }
+      ],
+      "explanation": "Es de color morado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#FFA62B\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Naranja",
+          "correct": true
+        },
+        {
+          "label": "Verde"
+        }
+      ],
+      "explanation": "Es de color naranja.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#FFA62B\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Morado"
+        },
+        {
+          "label": "Naranja",
+          "correct": true
+        }
+      ],
+      "explanation": "Es de color naranja.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esto?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#E84A8A\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Rosa",
+          "correct": true
+        },
+        {
+          "label": "Azul"
+        }
+      ],
+      "explanation": "Es de color rosa.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿De qué color es esta mancha?",
+      "say": "Mira el color. ¿De qué color es?",
+      "visual": "<span class=\"swatch\" style=\"background:#E84A8A\" aria-hidden=\"true\"></span>",
+      "options": [
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Rosa",
+          "correct": true
+        }
+      ],
+      "explanation": "Es de color rosa.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale al mezclar estos dos colores?",
+      "say": "Si mezclamos rojo y amarillo, ¿qué color sale?",
+      "visual": "{mix:#E53935:#FFC93C}",
+      "options": [
+        {
+          "label": "Morado"
+        },
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Naranja",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo y amarillo mezclados dan naranja.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale al mezclar estos dos colores?",
+      "say": "Si mezclamos azul y amarillo, ¿qué color sale?",
+      "visual": "{mix:#3D8BFF:#FFC93C}",
+      "options": [
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Verde",
+          "correct": true
+        }
+      ],
+      "explanation": "Azul y amarillo mezclados dan verde.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué color sale al mezclar estos dos colores?",
+      "say": "Si mezclamos rojo y azul, ¿qué color sale?",
+      "visual": "{mix:#E53935:#3D8BFF}",
+      "options": [
+        {
+          "label": "Marrón"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Rosa"
+        },
+        {
+          "label": "Morado",
+          "correct": true
+        }
+      ],
+      "explanation": "Rojo y azul mezclados dan morado.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este reloj?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este reloj?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Reloj redondo\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"#FFFFFF\" stroke=\"#3D8BFF\" stroke-width=\"5\"/><path d=\"M50 50V26M50 50l16 10\" stroke=\"#3D8BFF\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+      "options": [
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Círculo",
+          "correct": true
+        }
+      ],
+      "explanation": "El reloj tiene forma redonda: es un círculo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este plato?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este plato?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Plato redondo\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"#FFE8C2\" stroke=\"#FFA62B\" stroke-width=\"5\"/><circle cx=\"50\" cy=\"50\" r=\"22\" fill=\"none\" stroke=\"#FFA62B\" stroke-width=\"3\"/></svg>",
+      "options": [
+        {
+          "label": "Círculo",
+          "correct": true
+        },
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Cuadrado"
+        }
+      ],
+      "explanation": "El plato es redondo: es un círculo.",
+      "courses": [
+        "inf3",
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta galleta?",
+      "say": "Mira el dibujo. ¿Qué forma tiene esta galleta?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Galleta redonda\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"#D9A066\" stroke=\"#A9692F\" stroke-width=\"4\"/><circle cx=\"38\" cy=\"40\" r=\"5\" fill=\"#6B3E1B\"/><circle cx=\"60\" cy=\"38\" r=\"5\" fill=\"#6B3E1B\"/><circle cx=\"52\" cy=\"60\" r=\"5\" fill=\"#6B3E1B\"/><circle cx=\"35\" cy=\"62\" r=\"4\" fill=\"#6B3E1B\"/></svg>",
+      "options": [
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Círculo",
+          "correct": true
+        }
+      ],
+      "explanation": "La galleta es redonda: es un círculo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta moneda?",
+      "say": "Mira el dibujo. ¿Qué forma tiene esta moneda?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Moneda redonda\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"#FFC93C\" stroke=\"#E0A800\" stroke-width=\"5\"/><text x=\"50\" y=\"62\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"bold\" fill=\"#E0A800\">1</text></svg>",
+      "options": [
+        {
+          "label": "Círculo",
+          "correct": true
+        },
+        {
+          "label": "Cuadrado"
+        },
+        {
+          "label": "Estrella"
+        }
+      ],
+      "explanation": "La moneda es redonda: es un círculo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este pañuelo?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este pañuelo?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Pañuelo cuadrado\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" rx=\"4\" fill=\"#FFB3C7\" stroke=\"#E84A8A\" stroke-width=\"5\"/><path d=\"M14 14l72 72M86 14L14 86\" stroke=\"#E84A8A\" stroke-width=\"3\" opacity=\".5\"/></svg>",
+      "options": [
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Cuadrado",
+          "correct": true
+        },
+        {
+          "label": "Estrella"
+        }
+      ],
+      "explanation": "El pañuelo tiene cuatro lados iguales: es un cuadrado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este cuadro?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este cuadro?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Cuadro cuadrado\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"#B88A5A\" stroke=\"#7A5530\" stroke-width=\"4\"/><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" fill=\"#CFEFD8\"/><circle cx=\"50\" cy=\"46\" r=\"10\" fill=\"#FFC93C\"/></svg>",
+      "options": [
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Cuadrado",
+          "correct": true
+        },
+        {
+          "label": "Estrella"
+        }
+      ],
+      "explanation": "El cuadro tiene cuatro lados iguales: es un cuadrado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta pegatina?",
+      "say": "Mira el dibujo. ¿Qué forma tiene esta pegatina?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Pegatina cuadrada\"><rect x=\"16\" y=\"16\" width=\"68\" height=\"68\" rx=\"6\" fill=\"#18B99A\" stroke=\"#0E8B73\" stroke-width=\"5\"/><path d=\"M34 52l12 12 22-26\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Círculo"
+        },
+        {
+          "label": "Cuadrado",
+          "correct": true
+        }
+      ],
+      "explanation": "La pegatina tiene cuatro lados iguales: es un cuadrado.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta señal?",
+      "say": "Mira el dibujo. ¿Qué forma tiene esta señal?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Señal triangular\"><polygon points=\"50,10 92,86 8,86\" fill=\"#FFC93C\" stroke=\"#E53935\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 36v26\" stroke=\"#222\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"73\" r=\"4.5\" fill=\"#222\"/></svg>",
+      "options": [
+        {
+          "label": "Círculo"
+        },
+        {
+          "label": "Triángulo",
+          "correct": true
+        },
+        {
+          "label": "Estrella"
+        }
+      ],
+      "explanation": "La señal tiene tres lados: es un triángulo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este tejado?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este tejado?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Tejado triangular\"><polygon points=\"50,14 92,60 8,60\" fill=\"#E53935\" stroke=\"#A82820\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"60\" width=\"60\" height=\"26\" fill=\"#FFE8C2\" stroke=\"#A9692F\" stroke-width=\"4\"/></svg>",
+      "options": [
+        {
+          "label": "Estrella"
+        },
+        {
+          "label": "Cuadrado"
+        },
+        {
+          "label": "Triángulo",
+          "correct": true
+        }
+      ],
+      "explanation": "El tejado de esta casa tiene tres lados: es un triángulo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este banderín?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este banderín?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Banderín triangular\"><path d=\"M16 12v78\" stroke=\"#7A5530\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"18,14 88,34 18,56\" fill=\"#6C5CE7\" stroke=\"#4B3FB8\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "label": "Círculo"
+        },
+        {
+          "label": "Triángulo",
+          "correct": true
+        },
+        {
+          "label": "Cuadrado"
+        }
+      ],
+      "explanation": "El banderín tiene tres lados: es un triángulo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene este trozo de pizza?",
+      "say": "Mira el dibujo. ¿Qué forma tiene este trozo de pizza?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Trozo de pizza triangular\"><polygon points=\"50,88 10,16 90,16\" fill=\"#FFC93C\" stroke=\"#E0A800\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"30\" r=\"6\" fill=\"#E53935\"/><circle cx=\"62\" cy=\"30\" r=\"6\" fill=\"#E53935\"/><circle cx=\"50\" cy=\"52\" r=\"6\" fill=\"#E53935\"/></svg>",
+      "options": [
+        {
+          "label": "Cuadrado"
+        },
+        {
+          "label": "Triángulo",
+          "correct": true
+        },
+        {
+          "label": "Estrella"
+        }
+      ],
+      "explanation": "El trozo de pizza tiene tres lados: es un triángulo.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta estrella de mar?",
+      "say": "Mira el dibujo. ¿Qué forma tiene esta estrella de mar?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Estrella de mar\"><polygon points=\"50,8 61,38 93,38 67,57 77,88 50,69 23,88 33,57 7,38 39,38\" fill=\"#FF8A5B\" stroke=\"#E0623A\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"48\" r=\"4\" fill=\"#FFE8C2\"/></svg>",
+      "options": [
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Cuadrado"
+        },
+        {
+          "label": "Estrella",
+          "correct": true
+        },
+        {
+          "label": "Círculo"
+        }
+      ],
+      "explanation": "La estrella de mar tiene cinco puntas: es una estrella.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué forma tiene esta estrella?",
+      "say": "Mira el dibujo. ¿Qué forma tiene esta estrella?",
+      "visual": "<svg class=\"shape-svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Estrella del cielo\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" rx=\"10\" fill=\"#1F2A5C\"/><polygon points=\"50,14 60,40 88,40 66,56 74,84 50,68 26,84 34,56 12,40 40,40\" fill=\"#FFC93C\"/></svg>",
+      "options": [
+        {
+          "label": "Estrella",
+          "correct": true
+        },
+        {
+          "label": "Círculo"
+        },
+        {
+          "label": "Triángulo"
+        },
+        {
+          "label": "Cuadrado"
+        }
+      ],
+      "explanation": "Tiene cinco puntas: es una estrella.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1400 @@
+{
+  "version": "1.0",
+  "id": "lectura",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "\"Ana fue al parque con su perro. Jugaron con una pelota roja.\" ¿Con quién fue Ana?",
+      "say": "Ana fue al parque con su perro. Jugaron con una pelota roja. ¿Con quién fue Ana al parque?",
+      "options": [
+        {
+          "label": "Con su perro",
+          "correct": true
+        },
+        {
+          "label": "Con su gato"
+        },
+        {
+          "label": "Sola"
+        },
+        {
+          "label": "Con su hermano"
+        }
+      ],
+      "explanation": "El texto dice que Ana fue al parque con su perro."
+    },
+    {
+      "prompt": "\"Pablo se despertó temprano. Desayunó leche con galletas y fue al colegio.\" ¿Qué desayunó Pablo?",
+      "say": "Pablo se despertó temprano. Desayunó leche con galletas y fue al colegio. ¿Qué desayunó Pablo?",
+      "options": [
+        {
+          "label": "Leche con galletas",
+          "correct": true
+        },
+        {
+          "label": "Tostadas"
+        },
+        {
+          "label": "Fruta"
+        },
+        {
+          "label": "Cereales"
+        }
+      ],
+      "explanation": "El texto dice que Pablo desayunó leche con galletas."
+    },
+    {
+      "prompt": "\"Era un día de lluvia. Sara cogió su paraguas amarillo y salió a pasear.\" ¿Cómo estaba el tiempo?",
+      "say": "Era un día de lluvia. Sara cogió su paraguas amarillo y salió a pasear. ¿Cómo estaba el tiempo?",
+      "options": [
+        {
+          "label": "Llovía",
+          "correct": true
+        },
+        {
+          "label": "Hacía sol"
+        },
+        {
+          "label": "Nevaba"
+        },
+        {
+          "label": "Hacía viento"
+        }
+      ],
+      "explanation": "El texto empieza diciendo que era un día de lluvia."
+    },
+    {
+      "prompt": "\"El abuelo de Lucía tiene una granja. En ella hay gallinas, conejos y una vaca.\" ¿Quién tiene la granja?",
+      "say": "El abuelo de Lucía tiene una granja. En ella hay gallinas, conejos y una vaca. ¿Quién tiene la granja?",
+      "options": [
+        {
+          "label": "El abuelo de Lucía",
+          "correct": true
+        },
+        {
+          "label": "Lucía"
+        },
+        {
+          "label": "El padre de Lucía"
+        },
+        {
+          "label": "La abuela"
+        }
+      ],
+      "explanation": "El texto dice que el abuelo de Lucía tiene la granja."
+    },
+    {
+      "prompt": "\"Mi hermana cumple 7 años mañana. Le vamos a hacer una tarta de chocolate.\" ¿Cuándo es el cumpleaños?",
+      "say": "Mi hermana cumple siete años mañana. Le vamos a hacer una tarta de chocolate. ¿Cuándo es el cumpleaños?",
+      "options": [
+        {
+          "label": "Mañana",
+          "correct": true
+        },
+        {
+          "label": "Hoy"
+        },
+        {
+          "label": "La próxima semana"
+        },
+        {
+          "label": "Ayer"
+        }
+      ],
+      "explanation": "El texto dice que el cumpleaños es mañana."
+    },
+    {
+      "prompt": "\"Los bomberos llegaron rápido. Apagaron el fuego y salvaron al gatito.\" ¿Qué hicieron los bomberos?",
+      "say": "Los bomberos llegaron rápido. Apagaron el fuego y salvaron al gatito. ¿Qué hicieron los bomberos?",
+      "options": [
+        {
+          "label": "Apagar el fuego y salvar al gatito",
+          "correct": true
+        },
+        {
+          "label": "Solo apagar el fuego"
+        },
+        {
+          "label": "Llamar a la policía"
+        },
+        {
+          "label": "Ir al hospital"
+        }
+      ],
+      "explanation": "Los bomberos hicieron dos cosas: apagar el fuego y salvar al gatito."
+    },
+    {
+      "prompt": "\"Marta tiene un gato negro. Se llama Luna.\" ¿Cómo se llama el gato?",
+      "say": "Marta tiene un gato negro. Se llama Luna. ¿Cómo se llama el gato?",
+      "options": [
+        {
+          "label": "Luna",
+          "correct": true
+        },
+        {
+          "label": "Marta"
+        },
+        {
+          "label": "Negro"
+        },
+        {
+          "label": "Gatito"
+        }
+      ],
+      "explanation": "El texto dice que el gato se llama Luna.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Hoy es sábado. Iván juega al fútbol con sus primos.\" ¿Con quién juega Iván?",
+      "say": "Hoy es sábado. Iván juega al fútbol con sus primos. ¿Con quién juega Iván?",
+      "options": [
+        {
+          "label": "Con sus primos",
+          "correct": true
+        },
+        {
+          "label": "Con sus abuelos"
+        },
+        {
+          "label": "Con su profesora"
+        },
+        {
+          "label": "Solo"
+        }
+      ],
+      "explanation": "Iván juega con sus primos.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En la mochila de Sara hay un libro, dos lápices y una goma.\" ¿Cuántos lápices hay en la mochila?",
+      "say": "En la mochila de Sara hay un libro, dos lápices y una goma. ¿Cuántos lápices hay en la mochila?",
+      "options": [
+        {
+          "label": "Dos",
+          "correct": true
+        },
+        {
+          "label": "Uno"
+        },
+        {
+          "label": "Tres"
+        },
+        {
+          "label": "Cuatro"
+        }
+      ],
+      "explanation": "El texto dice que hay dos lápices.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"El sol sale por la mañana. Por la noche se ve la luna.\" ¿Cuándo se ve la luna?",
+      "say": "El sol sale por la mañana. Por la noche se ve la luna. ¿Cuándo se ve la luna?",
+      "options": [
+        {
+          "label": "Por la noche",
+          "correct": true
+        },
+        {
+          "label": "Por la mañana"
+        },
+        {
+          "label": "Al mediodía"
+        },
+        {
+          "label": "Por la tarde"
+        }
+      ],
+      "explanation": "La luna se ve por la noche.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Los patos nadan en el lago. Las gallinas están en el corral.\" ¿Dónde nadan los patos?",
+      "say": "Los patos nadan en el lago. Las gallinas están en el corral. ¿Dónde nadan los patos?",
+      "options": [
+        {
+          "label": "En el lago",
+          "correct": true
+        },
+        {
+          "label": "En el corral"
+        },
+        {
+          "label": "En la calle"
+        },
+        {
+          "label": "En el río"
+        }
+      ],
+      "explanation": "Los patos nadan en el lago.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Lola come una naranja en el recreo. Después juega con sus amigas.\" ¿Qué come Lola en el recreo?",
+      "say": "Lola come una naranja en el recreo. Después juega con sus amigas. ¿Qué come Lola en el recreo?",
+      "options": [
+        {
+          "label": "Una naranja",
+          "correct": true
+        },
+        {
+          "label": "Un bocadillo"
+        },
+        {
+          "label": "Una manzana"
+        },
+        {
+          "label": "Un yogur"
+        }
+      ],
+      "explanation": "Lola come una naranja.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Mi tío Pedro es panadero. Todos los días hace pan muy temprano.\" ¿Qué hace el tío Pedro?",
+      "say": "Mi tío Pedro es panadero. Todos los días hace pan muy temprano. ¿Qué hace el tío Pedro?",
+      "options": [
+        {
+          "label": "Pan",
+          "correct": true
+        },
+        {
+          "label": "Tartas"
+        },
+        {
+          "label": "Zapatos"
+        },
+        {
+          "label": "Helados"
+        }
+      ],
+      "explanation": "El texto dice que hace pan.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Hoy hace viento. Alba y su padre hacen volar una cometa roja.\" ¿De qué color es la cometa?",
+      "say": "Hoy hace viento. Alba y su padre hacen volar una cometa roja. ¿De qué color es la cometa?",
+      "options": [
+        {
+          "label": "Roja",
+          "correct": true
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Amarilla"
+        }
+      ],
+      "explanation": "La cometa es roja.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Carlos se ha hecho daño en la rodilla. Su madre le pone una tirita.\" ¿Qué le pone su madre?",
+      "say": "Carlos se ha hecho daño en la rodilla. Su madre le pone una tirita. ¿Qué le pone su madre?",
+      "options": [
+        {
+          "label": "Una tirita",
+          "correct": true
+        },
+        {
+          "label": "Un calcetín"
+        },
+        {
+          "label": "Un gorro"
+        },
+        {
+          "label": "Una venda en el brazo"
+        }
+      ],
+      "explanation": "Le pone una tirita en la rodilla.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"La clase de Elena visita el zoo. Ven monos, elefantes y jirafas.\" ¿Qué animales ven en el zoo?",
+      "say": "La clase de Elena visita el zoo. Ven monos, elefantes y jirafas. ¿Qué animales ven en el zoo?",
+      "options": [
+        {
+          "label": "Monos, elefantes y jirafas",
+          "correct": true
+        },
+        {
+          "label": "Perros y gatos"
+        },
+        {
+          "label": "Vacas y ovejas"
+        },
+        {
+          "label": "Peces y ballenas"
+        }
+      ],
+      "explanation": "El texto nombra monos, elefantes y jirafas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Pepe se levanta a las ocho. Se lava los dientes y se viste.\" ¿A qué hora se levanta Pepe?",
+      "say": "Pepe se levanta a las ocho. Se lava los dientes y se viste. ¿A qué hora se levanta Pepe?",
+      "options": [
+        {
+          "label": "A las ocho",
+          "correct": true
+        },
+        {
+          "label": "A las siete"
+        },
+        {
+          "label": "A las nueve"
+        },
+        {
+          "label": "A las diez"
+        }
+      ],
+      "explanation": "Pepe se levanta a las ocho.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En otoño las hojas de los árboles se caen. El suelo se llena de hojas secas.\" ¿Qué pasa en otoño?",
+      "say": "En otoño las hojas de los árboles se caen. El suelo se llena de hojas secas. ¿Qué pasa en otoño?",
+      "options": [
+        {
+          "label": "Se caen las hojas",
+          "correct": true
+        },
+        {
+          "label": "Salen las flores"
+        },
+        {
+          "label": "Hace mucho calor"
+        },
+        {
+          "label": "Nieva todos los días"
+        }
+      ],
+      "explanation": "En otoño caen las hojas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Noa tiene dos hermanos. Uno se llama Leo y el otro, Hugo.\" ¿Cuántos hermanos tiene Noa?",
+      "say": "Noa tiene dos hermanos. Uno se llama Leo y el otro, Hugo. ¿Cuántos hermanos tiene Noa?",
+      "options": [
+        {
+          "label": "Dos",
+          "correct": true
+        },
+        {
+          "label": "Uno"
+        },
+        {
+          "label": "Tres"
+        },
+        {
+          "label": "Ninguno"
+        }
+      ],
+      "explanation": "Tiene dos hermanos: Leo y Hugo.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"El abuelo Tomás riega las plantas del jardín cada tarde.\" ¿Quién riega las plantas?",
+      "say": "El abuelo Tomás riega las plantas del jardín cada tarde. ¿Quién riega las plantas?",
+      "options": [
+        {
+          "label": "El abuelo Tomás",
+          "correct": true
+        },
+        {
+          "label": "El papá de Tomás"
+        },
+        {
+          "label": "La abuela"
+        },
+        {
+          "label": "Un vecino"
+        }
+      ],
+      "explanation": "El abuelo Tomás riega las plantas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Hay tres peces en la pecera: uno rojo, uno naranja y uno blanco.\" ¿De qué color es el tercer pez?",
+      "say": "Hay tres peces en la pecera: uno rojo, uno naranja y uno blanco. ¿De qué color es el tercer pez?",
+      "options": [
+        {
+          "label": "Blanco",
+          "correct": true
+        },
+        {
+          "label": "Rojo"
+        },
+        {
+          "label": "Naranja"
+        },
+        {
+          "label": "Negro"
+        }
+      ],
+      "explanation": "El tercero es blanco.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Teresa va al colegio en autobús. Su hermano va andando.\" ¿Cómo va Teresa al colegio?",
+      "say": "Teresa va al colegio en autobús. Su hermano va andando. ¿Cómo va Teresa al colegio?",
+      "options": [
+        {
+          "label": "En autobús",
+          "correct": true
+        },
+        {
+          "label": "Andando"
+        },
+        {
+          "label": "En coche"
+        },
+        {
+          "label": "En bici"
+        }
+      ],
+      "explanation": "Teresa va en autobús.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Ayer llovió mucho. Hoy hay charcos en la calle y Pablo salta en ellos con sus botas.\" ¿Qué lleva puesto Pablo?",
+      "say": "Ayer llovió mucho. Hoy hay charcos en la calle y Pablo salta en ellos con sus botas. ¿Qué lleva puesto Pablo?",
+      "options": [
+        {
+          "label": "Botas",
+          "correct": true
+        },
+        {
+          "label": "Zapatillas"
+        },
+        {
+          "label": "Chanclas"
+        },
+        {
+          "label": "Un abrigo de nieve"
+        }
+      ],
+      "explanation": "Pablo salta en los charcos con sus botas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"A Rosa le gusta dibujar. Hoy ha dibujado un barco con velas blancas.\" ¿Qué ha dibujado Rosa?",
+      "say": "A Rosa le gusta dibujar. Hoy ha dibujado un barco con velas blancas. ¿Qué ha dibujado Rosa?",
+      "options": [
+        {
+          "label": "Un barco",
+          "correct": true
+        },
+        {
+          "label": "Un avión"
+        },
+        {
+          "label": "Una casa"
+        },
+        {
+          "label": "Un coche"
+        }
+      ],
+      "explanation": "Rosa ha dibujado un barco.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En la biblioteca hay que hablar bajito. Nadie grita ni corre.\" ¿Cómo hay que hablar en la biblioteca?",
+      "say": "En la biblioteca hay que hablar bajito. Nadie grita ni corre. ¿Cómo hay que hablar en la biblioteca?",
+      "options": [
+        {
+          "label": "Bajito",
+          "correct": true
+        },
+        {
+          "label": "Muy alto"
+        },
+        {
+          "label": "Cantando"
+        },
+        {
+          "label": "A gritos"
+        }
+      ],
+      "explanation": "Se debe hablar bajito.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Un conejo salta por el prado. Busca zanahorias para comer.\" ¿Qué busca el conejo?",
+      "say": "Un conejo salta por el prado. Busca zanahorias para comer. ¿Qué busca el conejo?",
+      "options": [
+        {
+          "label": "Zanahorias",
+          "correct": true
+        },
+        {
+          "label": "Peces"
+        },
+        {
+          "label": "Queso"
+        },
+        {
+          "label": "Hojas de papel"
+        }
+      ],
+      "explanation": "El conejo busca zanahorias.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Daniel guarda sus juguetes en una caja azul debajo de la cama.\" ¿Dónde guarda Daniel sus juguetes?",
+      "say": "Daniel guarda sus juguetes en una caja azul debajo de la cama. ¿Dónde guarda Daniel sus juguetes?",
+      "options": [
+        {
+          "label": "En una caja debajo de la cama",
+          "correct": true
+        },
+        {
+          "label": "En el armario"
+        },
+        {
+          "label": "En la mochila"
+        },
+        {
+          "label": "En el jardín"
+        }
+      ],
+      "explanation": "Los guarda en una caja azul bajo la cama.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Mi escuela tiene un huerto. Allí plantamos tomates y lechugas.\" ¿Qué plantan en el huerto?",
+      "say": "Mi escuela tiene un huerto. Allí plantamos tomates y lechugas. ¿Qué plantan en el huerto?",
+      "options": [
+        {
+          "label": "Tomates y lechugas",
+          "correct": true
+        },
+        {
+          "label": "Flores y árboles"
+        },
+        {
+          "label": "Patatas y maíz"
+        },
+        {
+          "label": "Fresas y uvas"
+        }
+      ],
+      "explanation": "Plantan tomates y lechugas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Es el cumpleaños de Gala. Sopla las velas y pide un deseo.\" ¿Qué hace Gala con las velas?",
+      "say": "Es el cumpleaños de Gala. Sopla las velas y pide un deseo. ¿Qué hace Gala con las velas?",
+      "options": [
+        {
+          "label": "Las sopla",
+          "correct": true
+        },
+        {
+          "label": "Las guarda"
+        },
+        {
+          "label": "Las apaga con agua"
+        },
+        {
+          "label": "Las come"
+        }
+      ],
+      "explanation": "Gala sopla las velas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"El perro de Nico se llama Rayo. Corre muy deprisa y siempre trae la pelota.\" ¿Qué trae el perro?",
+      "say": "El perro de Nico se llama Rayo. Corre muy deprisa y siempre trae la pelota. ¿Qué trae el perro?",
+      "options": [
+        {
+          "label": "La pelota",
+          "correct": true
+        },
+        {
+          "label": "Un palo"
+        },
+        {
+          "label": "Un hueso"
+        },
+        {
+          "label": "Las zapatillas"
+        }
+      ],
+      "explanation": "Rayo siempre trae la pelota.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Cuando llega el invierno, el oso duerme en su cueva hasta la primavera.\" ¿Dónde duerme el oso?",
+      "say": "Cuando llega el invierno, el oso duerme en su cueva hasta la primavera. ¿Dónde duerme el oso?",
+      "options": [
+        {
+          "label": "En su cueva",
+          "correct": true
+        },
+        {
+          "label": "En un árbol"
+        },
+        {
+          "label": "En un nido"
+        },
+        {
+          "label": "En el río"
+        }
+      ],
+      "explanation": "El oso duerme en su cueva.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Inés se pone el pijama, se lava los dientes y se mete en la cama.\" ¿Qué hace Inés antes de meterse en la cama?",
+      "say": "Inés se pone el pijama, se lava los dientes y se mete en la cama. ¿Qué hace Inés antes de meterse en la cama?",
+      "options": [
+        {
+          "label": "Se lava los dientes",
+          "correct": true
+        },
+        {
+          "label": "Se pone el abrigo"
+        },
+        {
+          "label": "Desayuna"
+        },
+        {
+          "label": "Va al colegio"
+        }
+      ],
+      "explanation": "Se pone el pijama y se lava los dientes.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En la playa, Hugo y su hermana construyen un castillo de arena.\" ¿Qué construyen Hugo y su hermana?",
+      "say": "En la playa, Hugo y su hermana construyen un castillo de arena. ¿Qué construyen Hugo y su hermana?",
+      "options": [
+        {
+          "label": "Un castillo de arena",
+          "correct": true
+        },
+        {
+          "label": "Una casa de madera"
+        },
+        {
+          "label": "Un barco"
+        },
+        {
+          "label": "Un muñeco de nieve"
+        }
+      ],
+      "explanation": "Construyen un castillo de arena.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Luis tiene seis años. Su hermana Eva tiene nueve.\" ¿Quién es mayor?",
+      "say": "Luis tiene seis años. Su hermana Eva tiene nueve. ¿Quién es mayor?",
+      "options": [
+        {
+          "label": "Eva",
+          "correct": true
+        },
+        {
+          "label": "Luis"
+        },
+        {
+          "label": "Los dos igual"
+        },
+        {
+          "label": "No se sabe"
+        }
+      ],
+      "explanation": "Eva tiene nueve años y Luis, seis.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"El lunes toca gimnasia. El martes, música. El miércoles, dibujo.\" ¿Qué clase toca el martes?",
+      "say": "El lunes toca gimnasia. El martes, música. El miércoles, dibujo. ¿Qué clase toca el martes?",
+      "options": [
+        {
+          "label": "Música",
+          "correct": true
+        },
+        {
+          "label": "Gimnasia"
+        },
+        {
+          "label": "Dibujo"
+        },
+        {
+          "label": "Lengua"
+        }
+      ],
+      "explanation": "El martes toca música.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Antón ha salido sin paraguas y de pronto empiezan a caer gotas. Corre hacia un portal para no mojarse.\" ¿Qué tiempo hace?",
+      "say": "Antón ha salido sin paraguas y de pronto empiezan a caer gotas. Corre hacia un portal para no mojarse. ¿Qué tiempo hace?",
+      "options": [
+        {
+          "label": "Llueve",
+          "correct": true
+        },
+        {
+          "label": "Hace sol"
+        },
+        {
+          "label": "Nieva"
+        },
+        {
+          "label": "Hace niebla"
+        }
+      ],
+      "explanation": "Las gotas que caen indican que llueve.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Mía abre la nevera y coge una botella. Sirve un vaso de leche y lo bebe despacio.\" ¿Qué bebe Mía?",
+      "say": "Mía abre la nevera y coge una botella. Sirve un vaso de leche y lo bebe despacio. ¿Qué bebe Mía?",
+      "options": [
+        {
+          "label": "Leche",
+          "correct": true
+        },
+        {
+          "label": "Zumo"
+        },
+        {
+          "label": "Agua"
+        },
+        {
+          "label": "Refresco"
+        }
+      ],
+      "explanation": "Se sirve un vaso de leche.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Jaime estudia mucho para el examen de mates. Cuando le dan la nota, salta de alegría.\" ¿Cómo se siente Jaime con la nota?",
+      "say": "Jaime estudia mucho para el examen de mates. Cuando le dan la nota, salta de alegría. ¿Cómo se siente Jaime con la nota?",
+      "options": [
+        {
+          "label": "Contento",
+          "correct": true
+        },
+        {
+          "label": "Triste"
+        },
+        {
+          "label": "Enfadado"
+        },
+        {
+          "label": "Asustado"
+        }
+      ],
+      "explanation": "Salta de alegría, así que está contento.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Olga entra en casa temblando de frío. Se quita el abrigo mojado y se sienta junto a la chimenea.\" ¿Por qué se sienta junto a la chimenea?",
+      "say": "Olga entra en casa temblando de frío. Se quita el abrigo mojado y se sienta junto a la chimenea. ¿Por qué se sienta junto a la chimenea?",
+      "options": [
+        {
+          "label": "Para entrar en calor",
+          "correct": true
+        },
+        {
+          "label": "Para leer un cuento"
+        },
+        {
+          "label": "Para jugar"
+        },
+        {
+          "label": "Para dormir"
+        }
+      ],
+      "explanation": "Tiene frío y busca calor.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Bruno encuentra un pájaro con el ala herida. Lo lleva a casa y su madre llama al veterinario.\" ¿Para qué llama la madre al veterinario?",
+      "say": "Bruno encuentra un pájaro con el ala herida. Lo lleva a casa y su madre llama al veterinario. ¿Para qué llama la madre al veterinario?",
+      "options": [
+        {
+          "label": "Para curar al pájaro",
+          "correct": true
+        },
+        {
+          "label": "Para vender el pájaro"
+        },
+        {
+          "label": "Para pasear al pájaro"
+        },
+        {
+          "label": "Para enseñarle a cantar"
+        }
+      ],
+      "explanation": "El pájaro está herido y necesita curación.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En el pueblo de Rita hay una fuente en la plaza. Los vecinos llenan allí sus botellas de agua los domingos.\" ¿Qué hacen los vecinos los domingos?",
+      "say": "En el pueblo de Rita hay una fuente en la plaza. Los vecinos llenan allí sus botellas de agua los domingos. ¿Qué hacen los vecinos los domingos?",
+      "options": [
+        {
+          "label": "Llenan botellas en la fuente",
+          "correct": true
+        },
+        {
+          "label": "Pintan la plaza"
+        },
+        {
+          "label": "Venden agua"
+        },
+        {
+          "label": "Lavan la fuente"
+        }
+      ],
+      "explanation": "Llenan sus botellas de agua los domingos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"La maestra reparte pinturas y folios. Cada niño tiene que dibujar su animal favorito.\" ¿Qué tienen que dibujar los niños?",
+      "say": "La maestra reparte pinturas y folios. Cada niño tiene que dibujar su animal favorito. ¿Qué tienen que dibujar los niños?",
+      "options": [
+        {
+          "label": "Su animal favorito",
+          "correct": true
+        },
+        {
+          "label": "Su comida favorita"
+        },
+        {
+          "label": "Su casa"
+        },
+        {
+          "label": "Su familia"
+        }
+      ],
+      "explanation": "Tienen que dibujar su animal favorito.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Cuando Álex llega al parque, ve que sus amigos ya están allí. Todos juegan al escondite menos Sofía, que lee sentada en un banco.\" ¿Qué hace Sofía?",
+      "say": "Cuando Álex llega al parque, ve que sus amigos ya están allí. Todos juegan al escondite menos Sofía, que lee sentada en un banco. ¿Qué hace Sofía?",
+      "options": [
+        {
+          "label": "Lee en un banco",
+          "correct": true
+        },
+        {
+          "label": "Juega al escondite"
+        },
+        {
+          "label": "Corre"
+        },
+        {
+          "label": "Duerme"
+        }
+      ],
+      "explanation": "Sofía lee sentada en un banco.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Aitana ahorra monedas en una hucha. Cuando la llena, compra un regalo para su madre.\" ¿Para qué ahorra Aitana?",
+      "say": "Aitana ahorra monedas en una hucha. Cuando la llena, compra un regalo para su madre. ¿Para qué ahorra Aitana?",
+      "options": [
+        {
+          "label": "Para comprar un regalo",
+          "correct": true
+        },
+        {
+          "label": "Para comprar un coche"
+        },
+        {
+          "label": "Para viajar"
+        },
+        {
+          "label": "Para pagar el colegio"
+        }
+      ],
+      "explanation": "Ahorra para comprar un regalo para su madre.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Por la noche, Gonzalo oye un ruido en el jardín. Se asoma a la ventana y ve a un erizo comiendo manzanas caídas.\" ¿Qué hacía el ruido?",
+      "say": "Por la noche, Gonzalo oye un ruido en el jardín. Se asoma a la ventana y ve a un erizo comiendo manzanas caídas. ¿Qué hacía el ruido?",
+      "options": [
+        {
+          "label": "Un erizo",
+          "correct": true
+        },
+        {
+          "label": "Un gato"
+        },
+        {
+          "label": "Un ladrón"
+        },
+        {
+          "label": "Un perro"
+        }
+      ],
+      "explanation": "El erizo comía manzanas caídas.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Lucía está feliz porque hoy empieza las vacaciones. Ha hecho la maleta y espera con ganas que llegue el coche.\" ¿Qué va a hacer Lucía?",
+      "say": "Lucía está feliz porque hoy empieza las vacaciones. Ha hecho la maleta y espera con ganas que llegue el coche. ¿Qué va a hacer Lucía?",
+      "options": [
+        {
+          "label": "Irse de vacaciones",
+          "correct": true
+        },
+        {
+          "label": "Ir al colegio"
+        },
+        {
+          "label": "Ir al médico"
+        },
+        {
+          "label": "Quedarse en casa castigada"
+        }
+      ],
+      "explanation": "Hizo la maleta para irse de vacaciones.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Mi abuela hace croquetas los domingos. Mientras ella cocina, yo pongo la mesa y mi abuelo corta el pan.\" ¿Quién pone la mesa?",
+      "say": "Mi abuela hace croquetas los domingos. Mientras ella cocina, yo pongo la mesa y mi abuelo corta el pan. ¿Quién pone la mesa?",
+      "options": [
+        {
+          "label": "El niño que cuenta la historia",
+          "correct": true
+        },
+        {
+          "label": "La abuela"
+        },
+        {
+          "label": "El abuelo"
+        },
+        {
+          "label": "Un vecino"
+        }
+      ],
+      "explanation": "Lo dice el narrador: 'yo pongo la mesa'.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En la estación hay mucha gente. Un tren sale hacia Madrid y otro llega de Sevilla. Carmen espera a su tía, que viene en el segundo.\" ¿De dónde viene la tía de Carmen?",
+      "say": "En la estación hay mucha gente. Un tren sale hacia Madrid y otro llega de Sevilla. Carmen espera a su tía, que viene en el segundo. ¿De dónde viene la tía de Carmen?",
+      "options": [
+        {
+          "label": "De Sevilla",
+          "correct": true
+        },
+        {
+          "label": "De Madrid"
+        },
+        {
+          "label": "De Valencia"
+        },
+        {
+          "label": "De Bilbao"
+        }
+      ],
+      "explanation": "La tía llega en el tren que viene de Sevilla.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Nuria echa agua a la planta cada día y la pone junto a la ventana. Al cabo de una semana, la planta tiene flores nuevas.\" ¿Por qué crece bien la planta?",
+      "say": "Nuria echa agua a la planta cada día y la pone junto a la ventana. Al cabo de una semana, la planta tiene flores nuevas. ¿Por qué crece bien la planta?",
+      "options": [
+        {
+          "label": "Porque recibe agua y luz",
+          "correct": true
+        },
+        {
+          "label": "Porque la cambian de maceta"
+        },
+        {
+          "label": "Porque la cantan"
+        },
+        {
+          "label": "Porque la tapan"
+        }
+      ],
+      "explanation": "Recibe agua cada día y luz de la ventana.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Sergio tiene un hámster y todas las noches le pone comida y agua fresca. Dice que cuidarlo es una responsabilidad.\" ¿Qué hace Sergio por las noches?",
+      "say": "Sergio tiene un hámster y todas las noches le pone comida y agua fresca. Dice que cuidarlo es una responsabilidad. ¿Qué hace Sergio por las noches?",
+      "options": [
+        {
+          "label": "Pone comida y agua al hámster",
+          "correct": true
+        },
+        {
+          "label": "Saca al hámster al parque"
+        },
+        {
+          "label": "Juega con él en la cama"
+        },
+        {
+          "label": "Lo lleva al colegio"
+        }
+      ],
+      "explanation": "Todas las noches le pone comida y agua.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Clara no encuentra su bufanda. La busca en el armario, en la mochila y debajo del sofá. Al final está en el perchero de la entrada.\" ¿Dónde estaba la bufanda?",
+      "say": "Clara no encuentra su bufanda. La busca en el armario, en la mochila y debajo del sofá. Al final está en el perchero de la entrada. ¿Dónde estaba la bufanda?",
+      "options": [
+        {
+          "label": "En el perchero",
+          "correct": true
+        },
+        {
+          "label": "En el armario"
+        },
+        {
+          "label": "En la mochila"
+        },
+        {
+          "label": "Debajo del sofá"
+        }
+      ],
+      "explanation": "Estaba en el perchero de la entrada.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Los niños de la clase van de excursión al museo. Antes de entrar, la profesora les recuerda que no deben tocar las obras.\" ¿Qué no deben hacer en el museo?",
+      "say": "Los niños de la clase van de excursión al museo. Antes de entrar, la profesora les recuerda que no deben tocar las obras. ¿Qué no deben hacer en el museo?",
+      "options": [
+        {
+          "label": "Tocar las obras",
+          "correct": true
+        },
+        {
+          "label": "Hablar con la profesora"
+        },
+        {
+          "label": "Mirar los cuadros"
+        },
+        {
+          "label": "Caminar"
+        }
+      ],
+      "explanation": "La profesora les dice que no toquen las obras.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Ana juega a la rayuela. Salta con un pie, recoge la piedra y vuelve. Sus amigas aplauden.\" ¿Por qué aplauden sus amigas?",
+      "say": "Ana juega a la rayuela. Salta con un pie, recoge la piedra y vuelve. Sus amigas aplauden. ¿Por qué aplauden sus amigas?",
+      "options": [
+        {
+          "label": "Porque lo hace muy bien",
+          "correct": true
+        },
+        {
+          "label": "Porque se ha caído"
+        },
+        {
+          "label": "Porque se va a casa"
+        },
+        {
+          "label": "Porque ha perdido"
+        }
+      ],
+      "explanation": "Ana completa el juego y sus amigas la aplauden.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"En la cocina huele a pan recién hecho. Samuel corta una rebanada y le pone aceite.\" ¿Qué hace Samuel con el pan?",
+      "say": "En la cocina huele a pan recién hecho. Samuel corta una rebanada y le pone aceite. ¿Qué hace Samuel con el pan?",
+      "options": [
+        {
+          "label": "Le pone aceite",
+          "correct": true
+        },
+        {
+          "label": "Lo tira"
+        },
+        {
+          "label": "Lo guarda"
+        },
+        {
+          "label": "Lo moja en leche"
+        }
+      ],
+      "explanation": "Corta una rebanada y le pone aceite.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"El faro guía a los barcos de noche. Su luz gira y avisa de las rocas cercanas.\" ¿Para qué sirve el faro?",
+      "say": "El faro guía a los barcos de noche. Su luz gira y avisa de las rocas cercanas. ¿Para qué sirve el faro?",
+      "options": [
+        {
+          "label": "Para guiar a los barcos",
+          "correct": true
+        },
+        {
+          "label": "Para pescar"
+        },
+        {
+          "label": "Para vender peces"
+        },
+        {
+          "label": "Para nadar"
+        }
+      ],
+      "explanation": "La luz del faro guía y avisa a los barcos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Camila vio un charco con aceite en la acera. Avisó a su padre y pusieron un cartel para que nadie se resbalase.\" ¿Por qué pusieron un cartel?",
+      "say": "Camila vio un charco con aceite en la acera. Avisó a su padre y pusieron un cartel para que nadie se resbalase. ¿Por qué pusieron un cartel?",
+      "options": [
+        {
+          "label": "Para evitar que alguien resbale",
+          "correct": true
+        },
+        {
+          "label": "Para vender aceite"
+        },
+        {
+          "label": "Para pedir comida"
+        },
+        {
+          "label": "Para decorar la acera"
+        }
+      ],
+      "explanation": "El cartel avisaba del aceite en el suelo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Cuando Dani termina los deberes, ayuda a su hermano pequeño con las letras. Los dos se sientan juntos y leen un cuento.\" ¿Qué hace Dani después de los deberes?",
+      "say": "Cuando Dani termina los deberes, ayuda a su hermano pequeño con las letras. Los dos se sientan juntos y leen un cuento. ¿Qué hace Dani después de los deberes?",
+      "options": [
+        {
+          "label": "Ayuda a su hermano pequeño",
+          "correct": true
+        },
+        {
+          "label": "Se va a dormir"
+        },
+        {
+          "label": "Sale a la calle"
+        },
+        {
+          "label": "Mira la tele solo"
+        }
+      ],
+      "explanation": "Ayuda a su hermano con las letras.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"La rana salta de hoja en hoja en la charca. De pronto ve una mosca y la atrapa con la lengua.\" ¿Cómo atrapa la rana a la mosca?",
+      "say": "La rana salta de hoja en hoja en la charca. De pronto ve una mosca y la atrapa con la lengua. ¿Cómo atrapa la rana a la mosca?",
+      "options": [
+        {
+          "label": "Con la lengua",
+          "correct": true
+        },
+        {
+          "label": "Con las patas"
+        },
+        {
+          "label": "Con la boca cerrada"
+        },
+        {
+          "label": "Con una red"
+        }
+      ],
+      "explanation": "La rana atrapa la mosca con la lengua.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Es verano y hace mucho calor. Rodrigo y su prima se ponen el bañador y corren hacia la piscina.\" ¿Qué estación del año es?",
+      "say": "Es verano y hace mucho calor. Rodrigo y su prima se ponen el bañador y corren hacia la piscina. ¿Qué estación del año es?",
+      "options": [
+        {
+          "label": "Verano",
+          "correct": true
+        },
+        {
+          "label": "Invierno"
+        },
+        {
+          "label": "Otoño"
+        },
+        {
+          "label": "Primavera"
+        }
+      ],
+      "explanation": "El texto dice que es verano.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "\"Elisa lleva una caja grande. Dentro hay galletas que ha horneado para sus compañeros. Las reparte entre todos, también entre los que no conoce bien.\" ¿Qué hace Elisa con las galletas?",
+      "say": "Elisa lleva una caja grande. Dentro hay galletas que ha horneado para sus compañeros. Las reparte entre todos, también entre los que no conoce bien. ¿Qué hace Elisa con las galletas?",
+      "options": [
+        {
+          "label": "Las comparte con todos",
+          "correct": true
+        },
+        {
+          "label": "Se las come ella sola"
+        },
+        {
+          "label": "Las vende"
+        },
+        {
+          "label": "Las guarda en casa"
+        }
+      ],
+      "explanation": "Elisa las reparte entre todos.",
+      "courses": [
+        "p3"
+      ]
+    }
+  ]
+}

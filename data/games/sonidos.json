@@ -1,0 +1,1761 @@
+{
+  "version": "1.0",
+  "id": "sonidos",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Con qué letra empieza «gato»?",
+      "say": "Gato. ¿Con qué letra empieza gato?",
+      "visual": "<span class=\"big-emoji\">{img:nature/cat}</span><span class=\"word-chip\">gato</span>",
+      "options": [
+        {
+          "label": "G",
+          "correct": true
+        },
+        {
+          "label": "P"
+        },
+        {
+          "label": "L"
+        }
+      ],
+      "explanation": "Gato empieza por G: ga-to."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «león»?",
+      "say": "León. ¿Con qué letra empieza león?",
+      "visual": "<span class=\"big-emoji\">{img:nature/lion}</span><span class=\"word-chip\">león</span>",
+      "options": [
+        {
+          "label": "M"
+        },
+        {
+          "label": "L",
+          "correct": true
+        },
+        {
+          "label": "S"
+        }
+      ],
+      "explanation": "León empieza por L: le-ón."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «pez»?",
+      "say": "Pez. ¿Con qué letra empieza pez?",
+      "visual": "<span class=\"big-emoji\">{img:nature/fish}</span><span class=\"word-chip\">pez</span>",
+      "options": [
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "D"
+        },
+        {
+          "label": "T"
+        }
+      ],
+      "explanation": "Pez empieza por P: pez."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «sol»?",
+      "say": "Sol. ¿Con qué letra empieza sol?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span><span class=\"word-chip\">sol</span>",
+      "options": [
+        {
+          "label": "R"
+        },
+        {
+          "label": "S",
+          "correct": true
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "Sol empieza por S: sol."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «manzana»?",
+      "say": "Manzana. ¿Con qué letra empieza manzana?",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}</span><span class=\"word-chip\">manzana</span>",
+      "options": [
+        {
+          "label": "N"
+        },
+        {
+          "label": "M",
+          "correct": true
+        },
+        {
+          "label": "B"
+        }
+      ],
+      "explanation": "Manzana empieza por M: man-za-na."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «elefante»?",
+      "say": "Elefante. ¿Con qué letra empieza elefante?",
+      "visual": "<span class=\"big-emoji\">{img:nature/elephant}</span><span class=\"word-chip\">elefante</span>",
+      "options": [
+        {
+          "label": "E",
+          "correct": true
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "I"
+        }
+      ],
+      "explanation": "Elefante empieza por E: e-le-fan-te."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «abeja»?",
+      "say": "Abeja. ¿Con qué letra empieza abeja?",
+      "visual": "<span class=\"big-emoji\">{img:animals/abeja}</span><span class=\"word-chip\">abeja</span>",
+      "options": [
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "T"
+        },
+        {
+          "label": "I"
+        }
+      ],
+      "explanation": "Abeja empieza por A."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «araña»?",
+      "say": "Araña. ¿Con qué letra empieza araña?",
+      "visual": "<span class=\"big-emoji\">{img:animals/arana}</span><span class=\"word-chip\">araña</span>",
+      "options": [
+        {
+          "label": "E"
+        },
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "T"
+        }
+      ],
+      "explanation": "Araña empieza por A."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «avión»?",
+      "say": "Avión. ¿Con qué letra empieza avión?",
+      "visual": "<span class=\"big-emoji\">{img:transport/plane}</span><span class=\"word-chip\">avión</span>",
+      "options": [
+        {
+          "label": "F"
+        },
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "E"
+        }
+      ],
+      "explanation": "Avión empieza por A."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «árbol»?",
+      "say": "Árbol. ¿Con qué letra empieza árbol?",
+      "visual": "<span class=\"big-emoji\">{img:nature/tree}</span><span class=\"word-chip\">árbol</span>",
+      "options": [
+        {
+          "label": "A",
+          "correct": true
+        },
+        {
+          "label": "V"
+        },
+        {
+          "label": "E"
+        }
+      ],
+      "explanation": "Árbol empieza por A."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «ballena»?",
+      "say": "Ballena. ¿Con qué letra empieza ballena?",
+      "visual": "<span class=\"big-emoji\">{img:animals/ballena}</span><span class=\"word-chip\">ballena</span>",
+      "options": [
+        {
+          "label": "B",
+          "correct": true
+        },
+        {
+          "label": "Z"
+        },
+        {
+          "label": "L"
+        }
+      ],
+      "explanation": "Ballena empieza por B."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «barco»?",
+      "say": "Barco. ¿Con qué letra empieza barco?",
+      "visual": "<span class=\"big-emoji\">{img:transport/boat}</span><span class=\"word-chip\">barco</span>",
+      "options": [
+        {
+          "label": "P"
+        },
+        {
+          "label": "B",
+          "correct": true
+        },
+        {
+          "label": "S"
+        }
+      ],
+      "explanation": "Barco empieza por B."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «bufanda»?",
+      "say": "Bufanda. ¿Con qué letra empieza bufanda?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/scarf}</span><span class=\"word-chip\">bufanda</span>",
+      "options": [
+        {
+          "label": "B",
+          "correct": true
+        },
+        {
+          "label": "L"
+        },
+        {
+          "label": "Z"
+        }
+      ],
+      "explanation": "Bufanda empieza por B."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «caballo»?",
+      "say": "Caballo. ¿Con qué letra empieza caballo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/caballo}</span><span class=\"word-chip\">caballo</span>",
+      "options": [
+        {
+          "label": "U"
+        },
+        {
+          "label": "L"
+        },
+        {
+          "label": "C",
+          "correct": true
+        }
+      ],
+      "explanation": "Caballo empieza por C."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «camello»?",
+      "say": "Camello. ¿Con qué letra empieza camello?",
+      "visual": "<span class=\"big-emoji\">{img:animals/camello}</span><span class=\"word-chip\">camello</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "C",
+          "correct": true
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "Camello empieza por C."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «casa»?",
+      "say": "Casa. ¿Con qué letra empieza casa?",
+      "visual": "<span class=\"big-emoji\">{img:places/house}</span><span class=\"word-chip\">casa</span>",
+      "options": [
+        {
+          "label": "P"
+        },
+        {
+          "label": "C",
+          "correct": true
+        },
+        {
+          "label": "U"
+        }
+      ],
+      "explanation": "Casa empieza por C."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «cangrejo»?",
+      "say": "Cangrejo. ¿Con qué letra empieza cangrejo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/cangrejo}</span><span class=\"word-chip\">cangrejo</span>",
+      "options": [
+        {
+          "label": "C",
+          "correct": true
+        },
+        {
+          "label": "D"
+        },
+        {
+          "label": "A"
+        }
+      ],
+      "explanation": "Cangrejo empieza por C."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «camiseta»?",
+      "say": "Camiseta. ¿Con qué letra empieza camiseta?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/tshirt}</span><span class=\"word-chip\">camiseta</span>",
+      "options": [
+        {
+          "label": "F"
+        },
+        {
+          "label": "C",
+          "correct": true
+        },
+        {
+          "label": "G"
+        }
+      ],
+      "explanation": "Camiseta empieza por C."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «dado»?",
+      "say": "Dado. ¿Con qué letra empieza dado?",
+      "visual": "<span class=\"big-emoji\">{img:objects/dice}</span><span class=\"word-chip\">dado</span>",
+      "options": [
+        {
+          "label": "U"
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "D",
+          "correct": true
+        }
+      ],
+      "explanation": "Dado empieza por D."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «delfín»?",
+      "say": "Delfín. ¿Con qué letra empieza delfín?",
+      "visual": "<span class=\"big-emoji\">{img:animals/delfin}</span><span class=\"word-chip\">delfín</span>",
+      "options": [
+        {
+          "label": "G"
+        },
+        {
+          "label": "D",
+          "correct": true
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "Delfín empieza por D."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «diente»?",
+      "say": "Diente. ¿Con qué letra empieza diente?",
+      "visual": "<span class=\"big-emoji\">{img:body/tooth}</span><span class=\"word-chip\">diente</span>",
+      "options": [
+        {
+          "label": "D",
+          "correct": true
+        },
+        {
+          "label": "C"
+        },
+        {
+          "label": "N"
+        }
+      ],
+      "explanation": "Diente empieza por D."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «escuela»?",
+      "say": "Escuela. ¿Con qué letra empieza escuela?",
+      "visual": "<span class=\"big-emoji\">{img:school/school}</span><span class=\"word-chip\">escuela</span>",
+      "options": [
+        {
+          "label": "E",
+          "correct": true
+        },
+        {
+          "label": "V"
+        },
+        {
+          "label": "M"
+        }
+      ],
+      "explanation": "Escuela empieza por E."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «escoba»?",
+      "say": "Escoba. ¿Con qué letra empieza escoba?",
+      "visual": "<span class=\"big-emoji\">{img:objects/broom}</span><span class=\"word-chip\">escoba</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "E",
+          "correct": true
+        }
+      ],
+      "explanation": "Escoba empieza por E."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «estrella»?",
+      "say": "Estrella. ¿Con qué letra empieza estrella?",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}</span><span class=\"word-chip\">estrella</span>",
+      "options": [
+        {
+          "label": "Z"
+        },
+        {
+          "label": "I"
+        },
+        {
+          "label": "E",
+          "correct": true
+        }
+      ],
+      "explanation": "Estrella empieza por E."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «flor»?",
+      "say": "Flor. ¿Con qué letra empieza flor?",
+      "visual": "<span class=\"big-emoji\">{img:nature/flower}</span><span class=\"word-chip\">flor</span>",
+      "options": [
+        {
+          "label": "S"
+        },
+        {
+          "label": "F",
+          "correct": true
+        },
+        {
+          "label": "O"
+        }
+      ],
+      "explanation": "Flor empieza por F."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «fresa»?",
+      "say": "Fresa. ¿Con qué letra empieza fresa?",
+      "visual": "<span class=\"big-emoji\">{img:food/strawberry}</span><span class=\"word-chip\">fresa</span>",
+      "options": [
+        {
+          "label": "O"
+        },
+        {
+          "label": "F",
+          "correct": true
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "Fresa empieza por F."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «foca»?",
+      "say": "Foca. ¿Con qué letra empieza foca?",
+      "visual": "<span class=\"big-emoji\">{img:animals/foca}</span><span class=\"word-chip\">foca</span>",
+      "options": [
+        {
+          "label": "F",
+          "correct": true
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "U"
+        }
+      ],
+      "explanation": "Foca empieza por F."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «fuego»?",
+      "say": "Fuego. ¿Con qué letra empieza fuego?",
+      "visual": "<span class=\"big-emoji\">{img:nature/fire}</span><span class=\"word-chip\">fuego</span>",
+      "options": [
+        {
+          "label": "F",
+          "correct": true
+        },
+        {
+          "label": "R"
+        },
+        {
+          "label": "B"
+        }
+      ],
+      "explanation": "Fuego empieza por F."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «globo»?",
+      "say": "Globo. ¿Con qué letra empieza globo?",
+      "visual": "<span class=\"big-emoji\">{img:objects/balloon}</span><span class=\"word-chip\">globo</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "G",
+          "correct": true
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "Globo empieza por G."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «guitarra»?",
+      "say": "Guitarra. ¿Con qué letra empieza guitarra?",
+      "visual": "<span class=\"big-emoji\">{img:music/guitar}</span><span class=\"word-chip\">guitarra</span>",
+      "options": [
+        {
+          "label": "N"
+        },
+        {
+          "label": "Z"
+        },
+        {
+          "label": "G",
+          "correct": true
+        }
+      ],
+      "explanation": "Guitarra empieza por G."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «gorra»?",
+      "say": "Gorra. ¿Con qué letra empieza gorra?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/cap}</span><span class=\"word-chip\">gorra</span>",
+      "options": [
+        {
+          "label": "G",
+          "correct": true
+        },
+        {
+          "label": "N"
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "Gorra empieza por G."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «gallina»?",
+      "say": "Gallina. ¿Con qué letra empieza gallina?",
+      "visual": "<span class=\"big-emoji\">{img:animals/gallina}</span><span class=\"word-chip\">gallina</span>",
+      "options": [
+        {
+          "label": "G",
+          "correct": true
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "T"
+        }
+      ],
+      "explanation": "Gallina empieza por G."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «isla»?",
+      "say": "Isla. ¿Con qué letra empieza isla?",
+      "visual": "<span class=\"big-emoji\">{img:nature/island}</span><span class=\"word-chip\">isla</span>",
+      "options": [
+        {
+          "label": "G"
+        },
+        {
+          "label": "I",
+          "correct": true
+        },
+        {
+          "label": "M"
+        }
+      ],
+      "explanation": "Isla empieza por I."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «imán»?",
+      "say": "Imán. ¿Con qué letra empieza imán?",
+      "visual": "<span class=\"big-emoji\">{img:objects/magnet}</span><span class=\"word-chip\">imán</span>",
+      "options": [
+        {
+          "label": "I",
+          "correct": true
+        },
+        {
+          "label": "E"
+        },
+        {
+          "label": "B"
+        }
+      ],
+      "explanation": "Imán empieza por I."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «jirafa»?",
+      "say": "Jirafa. ¿Con qué letra empieza jirafa?",
+      "visual": "<span class=\"big-emoji\">{img:animals/jirafa}</span><span class=\"word-chip\">jirafa</span>",
+      "options": [
+        {
+          "label": "J",
+          "correct": true
+        },
+        {
+          "label": "D"
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "Jirafa empieza por J."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «jabón»?",
+      "say": "Jabón. ¿Con qué letra empieza jabón?",
+      "visual": "<span class=\"big-emoji\">{img:objects/soap}</span><span class=\"word-chip\">jabón</span>",
+      "options": [
+        {
+          "label": "O"
+        },
+        {
+          "label": "J",
+          "correct": true
+        },
+        {
+          "label": "E"
+        }
+      ],
+      "explanation": "Jabón empieza por J."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «kiwi»?",
+      "say": "Kiwi. ¿Con qué letra empieza kiwi?",
+      "visual": "<span class=\"big-emoji\">{img:food/kiwi}</span><span class=\"word-chip\">kiwi</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "N"
+        },
+        {
+          "label": "K",
+          "correct": true
+        }
+      ],
+      "explanation": "Kiwi empieza por K."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «koala»?",
+      "say": "Koala. ¿Con qué letra empieza koala?",
+      "visual": "<span class=\"big-emoji\">{img:animals/koala}</span><span class=\"word-chip\">koala</span>",
+      "options": [
+        {
+          "label": "K",
+          "correct": true
+        },
+        {
+          "label": "E"
+        },
+        {
+          "label": "V"
+        }
+      ],
+      "explanation": "Koala empieza por K."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «luna»?",
+      "say": "Luna. ¿Con qué letra empieza luna?",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span><span class=\"word-chip\">luna</span>",
+      "options": [
+        {
+          "label": "L",
+          "correct": true
+        },
+        {
+          "label": "U"
+        },
+        {
+          "label": "M"
+        }
+      ],
+      "explanation": "Luna empieza por L."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «limón»?",
+      "say": "Limón. ¿Con qué letra empieza limón?",
+      "visual": "<span class=\"big-emoji\">{img:food/lemon}</span><span class=\"word-chip\">limón</span>",
+      "options": [
+        {
+          "label": "L",
+          "correct": true
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "U"
+        }
+      ],
+      "explanation": "Limón empieza por L."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «lápiz»?",
+      "say": "Lápiz. ¿Con qué letra empieza lápiz?",
+      "visual": "<span class=\"big-emoji\">{img:school/pencil}</span><span class=\"word-chip\">lápiz</span>",
+      "options": [
+        {
+          "label": "N"
+        },
+        {
+          "label": "L",
+          "correct": true
+        },
+        {
+          "label": "Z"
+        }
+      ],
+      "explanation": "Lápiz empieza por L."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «lobo»?",
+      "say": "Lobo. ¿Con qué letra empieza lobo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/lobo}</span><span class=\"word-chip\">lobo</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "L",
+          "correct": true
+        },
+        {
+          "label": "Z"
+        }
+      ],
+      "explanation": "Lobo empieza por L."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «mano»?",
+      "say": "Mano. ¿Con qué letra empieza mano?",
+      "visual": "<span class=\"big-emoji\">{img:people/hand}</span><span class=\"word-chip\">mano</span>",
+      "options": [
+        {
+          "label": "D"
+        },
+        {
+          "label": "M",
+          "correct": true
+        },
+        {
+          "label": "T"
+        }
+      ],
+      "explanation": "Mano empieza por M."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «mono»?",
+      "say": "Mono. ¿Con qué letra empieza mono?",
+      "visual": "<span class=\"big-emoji\">{img:animals/mono}</span><span class=\"word-chip\">mono</span>",
+      "options": [
+        {
+          "label": "D"
+        },
+        {
+          "label": "M",
+          "correct": true
+        },
+        {
+          "label": "B"
+        }
+      ],
+      "explanation": "Mono empieza por M."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «moto»?",
+      "say": "Moto. ¿Con qué letra empieza moto?",
+      "visual": "<span class=\"big-emoji\">{img:transport/motorbike}</span><span class=\"word-chip\">moto</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "M",
+          "correct": true
+        },
+        {
+          "label": "F"
+        }
+      ],
+      "explanation": "Moto empieza por M."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «mochila»?",
+      "say": "Mochila. ¿Con qué letra empieza mochila?",
+      "visual": "<span class=\"big-emoji\">{img:school/backpack}</span><span class=\"word-chip\">mochila</span>",
+      "options": [
+        {
+          "label": "E"
+        },
+        {
+          "label": "N"
+        },
+        {
+          "label": "M",
+          "correct": true
+        }
+      ],
+      "explanation": "Mochila empieza por M."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «mariposa»?",
+      "say": "Mariposa. ¿Con qué letra empieza mariposa?",
+      "visual": "<span class=\"big-emoji\">{img:nature/butterfly}</span><span class=\"word-chip\">mariposa</span>",
+      "options": [
+        {
+          "label": "R"
+        },
+        {
+          "label": "G"
+        },
+        {
+          "label": "M",
+          "correct": true
+        }
+      ],
+      "explanation": "Mariposa empieza por M."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «nube»?",
+      "say": "Nube. ¿Con qué letra empieza nube?",
+      "visual": "<span class=\"big-emoji\">{img:nature/cloud}</span><span class=\"word-chip\">nube</span>",
+      "options": [
+        {
+          "label": "N",
+          "correct": true
+        },
+        {
+          "label": "R"
+        },
+        {
+          "label": "B"
+        }
+      ],
+      "explanation": "Nube empieza por N."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «naranja»?",
+      "say": "Naranja. ¿Con qué letra empieza naranja?",
+      "visual": "<span class=\"big-emoji\">{img:food/orange}</span><span class=\"word-chip\">naranja</span>",
+      "options": [
+        {
+          "label": "U"
+        },
+        {
+          "label": "F"
+        },
+        {
+          "label": "N",
+          "correct": true
+        }
+      ],
+      "explanation": "Naranja empieza por N."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «nariz»?",
+      "say": "Nariz. ¿Con qué letra empieza nariz?",
+      "visual": "<span class=\"big-emoji\">{img:body/nose}</span><span class=\"word-chip\">nariz</span>",
+      "options": [
+        {
+          "label": "N",
+          "correct": true
+        },
+        {
+          "label": "G"
+        },
+        {
+          "label": "U"
+        }
+      ],
+      "explanation": "Nariz empieza por N."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «ojo»?",
+      "say": "Ojo. ¿Con qué letra empieza ojo?",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span><span class=\"word-chip\">ojo</span>",
+      "options": [
+        {
+          "label": "O",
+          "correct": true
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "Ojo empieza por O."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «oso»?",
+      "say": "Oso. ¿Con qué letra empieza oso?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oso}</span><span class=\"word-chip\">oso</span>",
+      "options": [
+        {
+          "label": "O",
+          "correct": true
+        },
+        {
+          "label": "T"
+        },
+        {
+          "label": "F"
+        }
+      ],
+      "explanation": "Oso empieza por O."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «oveja»?",
+      "say": "Oveja. ¿Con qué letra empieza oveja?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oveja}</span><span class=\"word-chip\">oveja</span>",
+      "options": [
+        {
+          "label": "I"
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "O",
+          "correct": true
+        }
+      ],
+      "explanation": "Oveja empieza por O."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «oreja»?",
+      "say": "Oreja. ¿Con qué letra empieza oreja?",
+      "visual": "<span class=\"big-emoji\">{img:body/ear}</span><span class=\"word-chip\">oreja</span>",
+      "options": [
+        {
+          "label": "G"
+        },
+        {
+          "label": "O",
+          "correct": true
+        },
+        {
+          "label": "S"
+        }
+      ],
+      "explanation": "Oreja empieza por O."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «pato»?",
+      "say": "Pato. ¿Con qué letra empieza pato?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pato}</span><span class=\"word-chip\">pato</span>",
+      "options": [
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "O"
+        },
+        {
+          "label": "S"
+        }
+      ],
+      "explanation": "Pato empieza por P."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «pera»?",
+      "say": "Pera. ¿Con qué letra empieza pera?",
+      "visual": "<span class=\"big-emoji\">{img:food/pear}</span><span class=\"word-chip\">pera</span>",
+      "options": [
+        {
+          "label": "C"
+        },
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "A"
+        }
+      ],
+      "explanation": "Pera empieza por P."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «perro»?",
+      "say": "Perro. ¿Con qué letra empieza perro?",
+      "visual": "<span class=\"big-emoji\">{img:animals/perro}</span><span class=\"word-chip\">perro</span>",
+      "options": [
+        {
+          "label": "N"
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "P",
+          "correct": true
+        }
+      ],
+      "explanation": "Perro empieza por P."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «pizza»?",
+      "say": "Pizza. ¿Con qué letra empieza pizza?",
+      "visual": "<span class=\"big-emoji\">{img:food/pizza}</span><span class=\"word-chip\">pizza</span>",
+      "options": [
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "S"
+        }
+      ],
+      "explanation": "Pizza empieza por P."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «pulpo»?",
+      "say": "Pulpo. ¿Con qué letra empieza pulpo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pulpo}</span><span class=\"word-chip\">pulpo</span>",
+      "options": [
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "N"
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "Pulpo empieza por P."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «payaso»?",
+      "say": "Payaso. ¿Con qué letra empieza payaso?",
+      "visual": "<span class=\"big-emoji\">{img:people/clown}</span><span class=\"word-chip\">payaso</span>",
+      "options": [
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "D"
+        },
+        {
+          "label": "Z"
+        }
+      ],
+      "explanation": "Payaso empieza por P."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «queso»?",
+      "say": "Queso. ¿Con qué letra empieza queso?",
+      "visual": "<span class=\"big-emoji\">{img:food/cheese}</span><span class=\"word-chip\">queso</span>",
+      "options": [
+        {
+          "label": "G"
+        },
+        {
+          "label": "N"
+        },
+        {
+          "label": "Q",
+          "correct": true
+        }
+      ],
+      "explanation": "Queso empieza por Q."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «rana»?",
+      "say": "Rana. ¿Con qué letra empieza rana?",
+      "visual": "<span class=\"big-emoji\">{img:animals/rana}</span><span class=\"word-chip\">rana</span>",
+      "options": [
+        {
+          "label": "D"
+        },
+        {
+          "label": "P"
+        },
+        {
+          "label": "R",
+          "correct": true
+        }
+      ],
+      "explanation": "Rana empieza por R."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «ratón»?",
+      "say": "Ratón. ¿Con qué letra empieza ratón?",
+      "visual": "<span class=\"big-emoji\">{img:animals/raton}</span><span class=\"word-chip\">ratón</span>",
+      "options": [
+        {
+          "label": "F"
+        },
+        {
+          "label": "R",
+          "correct": true
+        },
+        {
+          "label": "Z"
+        }
+      ],
+      "explanation": "Ratón empieza por R."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «reloj»?",
+      "say": "Reloj. ¿Con qué letra empieza reloj?",
+      "visual": "<span class=\"big-emoji\">{img:home/clock}</span><span class=\"word-chip\">reloj</span>",
+      "options": [
+        {
+          "label": "D"
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "R",
+          "correct": true
+        }
+      ],
+      "explanation": "Reloj empieza por R."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «rosa»?",
+      "say": "Rosa. ¿Con qué letra empieza rosa?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rose}</span><span class=\"word-chip\">rosa</span>",
+      "options": [
+        {
+          "label": "R",
+          "correct": true
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "Rosa empieza por R."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «silla»?",
+      "say": "Silla. ¿Con qué letra empieza silla?",
+      "visual": "<span class=\"big-emoji\">{img:objects/chair}</span><span class=\"word-chip\">silla</span>",
+      "options": [
+        {
+          "label": "S",
+          "correct": true
+        },
+        {
+          "label": "V"
+        },
+        {
+          "label": "D"
+        }
+      ],
+      "explanation": "Silla empieza por S."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «serpiente»?",
+      "say": "Serpiente. ¿Con qué letra empieza serpiente?",
+      "visual": "<span class=\"big-emoji\">{img:animals/serpiente}</span><span class=\"word-chip\">serpiente</span>",
+      "options": [
+        {
+          "label": "R"
+        },
+        {
+          "label": "S",
+          "correct": true
+        },
+        {
+          "label": "A"
+        }
+      ],
+      "explanation": "Serpiente empieza por S."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «sandía»?",
+      "say": "Sandía. ¿Con qué letra empieza sandía?",
+      "visual": "<span class=\"big-emoji\">{img:food/watermelon}</span><span class=\"word-chip\">sandía</span>",
+      "options": [
+        {
+          "label": "F"
+        },
+        {
+          "label": "S",
+          "correct": true
+        },
+        {
+          "label": "V"
+        }
+      ],
+      "explanation": "Sandía empieza por S."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «tomate»?",
+      "say": "Tomate. ¿Con qué letra empieza tomate?",
+      "visual": "<span class=\"big-emoji\">{img:food/tomato}</span><span class=\"word-chip\">tomate</span>",
+      "options": [
+        {
+          "label": "T",
+          "correct": true
+        },
+        {
+          "label": "C"
+        },
+        {
+          "label": "E"
+        }
+      ],
+      "explanation": "Tomate empieza por T."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «tren»?",
+      "say": "Tren. ¿Con qué letra empieza tren?",
+      "visual": "<span class=\"big-emoji\">{img:transport/train}</span><span class=\"word-chip\">tren</span>",
+      "options": [
+        {
+          "label": "E"
+        },
+        {
+          "label": "S"
+        },
+        {
+          "label": "T",
+          "correct": true
+        }
+      ],
+      "explanation": "Tren empieza por T."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «tigre»?",
+      "say": "Tigre. ¿Con qué letra empieza tigre?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tigre}</span><span class=\"word-chip\">tigre</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "T",
+          "correct": true
+        }
+      ],
+      "explanation": "Tigre empieza por T."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «taza»?",
+      "say": "Taza. ¿Con qué letra empieza taza?",
+      "visual": "<span class=\"big-emoji\">{img:objects/cup}</span><span class=\"word-chip\">taza</span>",
+      "options": [
+        {
+          "label": "C"
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "T",
+          "correct": true
+        }
+      ],
+      "explanation": "Taza empieza por T."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «tijeras»?",
+      "say": "Tijeras. ¿Con qué letra empieza tijeras?",
+      "visual": "<span class=\"big-emoji\">{img:school/scissors}</span><span class=\"word-chip\">tijeras</span>",
+      "options": [
+        {
+          "label": "T",
+          "correct": true
+        },
+        {
+          "label": "O"
+        },
+        {
+          "label": "F"
+        }
+      ],
+      "explanation": "Tijeras empieza por T."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «tambor»?",
+      "say": "Tambor. ¿Con qué letra empieza tambor?",
+      "visual": "<span class=\"big-emoji\">{img:music/drum}</span><span class=\"word-chip\">tambor</span>",
+      "options": [
+        {
+          "label": "R"
+        },
+        {
+          "label": "I"
+        },
+        {
+          "label": "T",
+          "correct": true
+        }
+      ],
+      "explanation": "Tambor empieza por T."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «uva»?",
+      "say": "Uva. ¿Con qué letra empieza uva?",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span><span class=\"word-chip\">uva</span>",
+      "options": [
+        {
+          "label": "U",
+          "correct": true
+        },
+        {
+          "label": "R"
+        },
+        {
+          "label": "F"
+        }
+      ],
+      "explanation": "Uva empieza por U."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «unicornio»?",
+      "say": "Unicornio. ¿Con qué letra empieza unicornio?",
+      "visual": "<span class=\"big-emoji\">{img:toys/unicorn}</span><span class=\"word-chip\">unicornio</span>",
+      "options": [
+        {
+          "label": "B"
+        },
+        {
+          "label": "C"
+        },
+        {
+          "label": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "Unicornio empieza por U."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «vaca»?",
+      "say": "Vaca. ¿Con qué letra empieza vaca?",
+      "visual": "<span class=\"big-emoji\">{img:animals/vaca}</span><span class=\"word-chip\">vaca</span>",
+      "options": [
+        {
+          "label": "Z"
+        },
+        {
+          "label": "D"
+        },
+        {
+          "label": "V",
+          "correct": true
+        }
+      ],
+      "explanation": "Vaca empieza por V."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «vela»?",
+      "say": "Vela. ¿Con qué letra empieza vela?",
+      "visual": "<span class=\"big-emoji\">{img:objects/candle}</span><span class=\"word-chip\">vela</span>",
+      "options": [
+        {
+          "label": "V",
+          "correct": true
+        },
+        {
+          "label": "T"
+        },
+        {
+          "label": "U"
+        }
+      ],
+      "explanation": "Vela empieza por V."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «volcán»?",
+      "say": "Volcán. ¿Con qué letra empieza volcán?",
+      "visual": "<span class=\"big-emoji\">{img:nature/volcano}</span><span class=\"word-chip\">volcán</span>",
+      "options": [
+        {
+          "label": "S"
+        },
+        {
+          "label": "V",
+          "correct": true
+        },
+        {
+          "label": "A"
+        }
+      ],
+      "explanation": "Volcán empieza por V."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «violín»?",
+      "say": "Violín. ¿Con qué letra empieza violín?",
+      "visual": "<span class=\"big-emoji\">{img:music/violin}</span><span class=\"word-chip\">violín</span>",
+      "options": [
+        {
+          "label": "C"
+        },
+        {
+          "label": "E"
+        },
+        {
+          "label": "V",
+          "correct": true
+        }
+      ],
+      "explanation": "Violín empieza por V."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «yoyó»?",
+      "say": "Yoyó. ¿Con qué letra empieza yoyó?",
+      "visual": "<span class=\"big-emoji\">{img:toys/yoyo}</span><span class=\"word-chip\">yoyó</span>",
+      "options": [
+        {
+          "label": "R"
+        },
+        {
+          "label": "N"
+        },
+        {
+          "label": "Y",
+          "correct": true
+        }
+      ],
+      "explanation": "Yoyó empieza por Y."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «zapato»?",
+      "say": "Zapato. ¿Con qué letra empieza zapato?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/shoe}</span><span class=\"word-chip\">zapato</span>",
+      "options": [
+        {
+          "label": "I"
+        },
+        {
+          "label": "Z",
+          "correct": true
+        },
+        {
+          "label": "R"
+        }
+      ],
+      "explanation": "Zapato empieza por Z."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «zanahoria»?",
+      "say": "Zanahoria. ¿Con qué letra empieza zanahoria?",
+      "visual": "<span class=\"big-emoji\">{img:food/carrot}</span><span class=\"word-chip\">zanahoria</span>",
+      "options": [
+        {
+          "label": "L"
+        },
+        {
+          "label": "B"
+        },
+        {
+          "label": "Z",
+          "correct": true
+        }
+      ],
+      "explanation": "Zanahoria empieza por Z."
+    },
+    {
+      "prompt": "¿Con qué letra empieza «zorro»?",
+      "say": "Zorro. ¿Con qué letra empieza zorro?",
+      "visual": "<span class=\"big-emoji\">{img:animals/zorro}</span><span class=\"word-chip\">zorro</span>",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "O"
+        },
+        {
+          "label": "Z",
+          "correct": true
+        }
+      ],
+      "explanation": "Zorro empieza por Z."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra A?",
+      "say": "¿Qué dibujo empieza por la letra A?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Sol</span>",
+          "aria": "Sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/abeja}</span><span class=\"opt-label\">Abeja</span>",
+          "aria": "Abeja",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:toys/unicorn}</span><span class=\"opt-label\">Unicornio</span>",
+          "aria": "Unicornio"
+        }
+      ],
+      "explanation": "Abeja empieza por A."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra C?",
+      "say": "¿Qué dibujo empieza por la letra C?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:transport/motorbike}</span><span class=\"opt-label\">Moto</span>",
+          "aria": "Moto"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/orange}</span><span class=\"opt-label\">Naranja</span>",
+          "aria": "Naranja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/caballo}</span><span class=\"opt-label\">Caballo</span>",
+          "aria": "Caballo",
+          "correct": true
+        }
+      ],
+      "explanation": "Caballo empieza por C."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra E?",
+      "say": "¿Qué dibujo empieza por la letra E?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/jirafa}</span><span class=\"opt-label\">Jirafa</span>",
+          "aria": "Jirafa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/balloon}</span><span class=\"opt-label\">Globo</span>",
+          "aria": "Globo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/elefante}</span><span class=\"opt-label\">Elefante</span>",
+          "aria": "Elefante",
+          "correct": true
+        }
+      ],
+      "explanation": "Elefante empieza por E."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra G?",
+      "say": "¿Qué dibujo empieza por la letra G?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/watermelon}</span><span class=\"opt-label\">Sandía</span>",
+          "aria": "Sandía"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:clothes/cap}</span><span class=\"opt-label\">Gorra</span>",
+          "aria": "Gorra",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:clothes/scarf}</span><span class=\"opt-label\">Bufanda</span>",
+          "aria": "Bufanda"
+        }
+      ],
+      "explanation": "Gorra empieza por G."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra J?",
+      "say": "¿Qué dibujo empieza por la letra J?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rose}</span><span class=\"opt-label\">Rosa</span>",
+          "aria": "Rosa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:transport/motorbike}</span><span class=\"opt-label\">Moto</span>",
+          "aria": "Moto"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/soap}</span><span class=\"opt-label\">Jabón</span>",
+          "aria": "Jabón",
+          "correct": true
+        }
+      ],
+      "explanation": "Jabón empieza por J."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra L?",
+      "say": "¿Qué dibujo empieza por la letra L?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/raton}</span><span class=\"opt-label\">Ratón</span>",
+          "aria": "Ratón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/lemon}</span><span class=\"opt-label\">Limón</span>",
+          "aria": "Limón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/elefante}</span><span class=\"opt-label\">Elefante</span>",
+          "aria": "Elefante"
+        }
+      ],
+      "explanation": "Limón empieza por L."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra N?",
+      "say": "¿Qué dibujo empieza por la letra N?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:body/nose}</span><span class=\"opt-label\">Nariz</span>",
+          "aria": "Nariz",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/tree}</span><span class=\"opt-label\">Árbol</span>",
+          "aria": "Árbol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:toys/yoyo}</span><span class=\"opt-label\">Yoyó</span>",
+          "aria": "Yoyó"
+        }
+      ],
+      "explanation": "Nariz empieza por N."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra P?",
+      "say": "¿Qué dibujo empieza por la letra P?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/island}</span><span class=\"opt-label\">Isla</span>",
+          "aria": "Isla"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/perro}</span><span class=\"opt-label\">Perro</span>",
+          "aria": "Perro",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/lobo}</span><span class=\"opt-label\">Lobo</span>",
+          "aria": "Lobo"
+        }
+      ],
+      "explanation": "Perro empieza por P."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra R?",
+      "say": "¿Qué dibujo empieza por la letra R?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rose}</span><span class=\"opt-label\">Rosa</span>",
+          "aria": "Rosa",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/koala}</span><span class=\"opt-label\">Koala</span>",
+          "aria": "Koala"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Manzana</span>",
+          "aria": "Manzana"
+        }
+      ],
+      "explanation": "Rosa empieza por R."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra T?",
+      "say": "¿Qué dibujo empieza por la letra T?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:school/scissors}</span><span class=\"opt-label\">Tijeras</span>",
+          "aria": "Tijeras",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/lemon}</span><span class=\"opt-label\">Limón</span>",
+          "aria": "Limón"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Estrella</span>",
+          "aria": "Estrella"
+        }
+      ],
+      "explanation": "Tijeras empieza por T."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra V?",
+      "say": "¿Qué dibujo empieza por la letra V?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/foca}</span><span class=\"opt-label\">Foca</span>",
+          "aria": "Foca"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:music/violin}</span><span class=\"opt-label\">Violín</span>",
+          "aria": "Violín",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:toys/unicorn}</span><span class=\"opt-label\">Unicornio</span>",
+          "aria": "Unicornio"
+        }
+      ],
+      "explanation": "Violín empieza por V."
+    },
+    {
+      "prompt": "¿Qué dibujo empieza por la letra Z?",
+      "say": "¿Qué dibujo empieza por la letra Z?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:body/tooth}</span><span class=\"opt-label\">Diente</span>",
+          "aria": "Diente"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:music/guitar}</span><span class=\"opt-label\">Guitarra</span>",
+          "aria": "Guitarra"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:animals/zorro}</span><span class=\"opt-label\">Zorro</span>",
+          "aria": "Zorro",
+          "correct": true
+        }
+      ],
+      "explanation": "Zorro empieza por Z."
+    }
+  ]
+}

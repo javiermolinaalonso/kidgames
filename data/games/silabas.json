@@ -1,0 +1,865 @@
+{
+  "version": "1.0",
+  "id": "silabas",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "word": "sol",
+      "syllables": 1,
+      "explanation": "Sol tiene 1 sílaba: sol.",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "luna",
+      "syllables": 2,
+      "explanation": "Luna tiene 2 sílabas: lu-na.",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pelota",
+      "syllables": 3,
+      "explanation": "Pelota tiene 3 sílabas: pe-lo-ta.",
+      "visual": "<span class=\"big-emoji\">{img:objects/soccer_ball}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "mariposa",
+      "syllables": 4,
+      "explanation": "Mariposa tiene 4 sílabas: ma-ri-po-sa.",
+      "visual": "<span class=\"big-emoji\">{img:nature/butterfly}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "pan",
+      "syllables": 1,
+      "explanation": "Pan tiene 1 sílaba: pan.",
+      "visual": "<span class=\"big-emoji\">{img:food/bread}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "ventana",
+      "syllables": 3,
+      "explanation": "Ventana tiene 3 sílabas: ven-ta-na.",
+      "visual": "<span class=\"big-emoji\">{img:objects/window}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "mar",
+      "syllables": 1,
+      "explanation": "Mar tiene 1 sílaba: mar.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "flor",
+      "syllables": 1,
+      "explanation": "Flor tiene 1 sílaba: flor.",
+      "visual": "<span class=\"big-emoji\">{img:nature/flower}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pez",
+      "syllables": 1,
+      "explanation": "Pez tiene 1 sílaba: pez.",
+      "visual": "<span class=\"big-emoji\">{img:nature/fish}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "tren",
+      "syllables": 1,
+      "explanation": "Tren tiene 1 sílaba: tren.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "luz",
+      "syllables": 1,
+      "explanation": "Luz tiene 1 sílaba: luz.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "sal",
+      "syllables": 1,
+      "explanation": "Sal tiene 1 sílaba: sal.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pie",
+      "syllables": 1,
+      "explanation": "Pie tiene 1 sílaba: pie.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "dos",
+      "syllables": 1,
+      "explanation": "Dos tiene 1 sílaba: dos.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "cruz",
+      "syllables": 1,
+      "explanation": "Cruz tiene 1 sílaba: cruz.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "rey",
+      "syllables": 1,
+      "explanation": "Rey tiene 1 sílaba: rey.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "mes",
+      "syllables": 1,
+      "explanation": "Mes tiene 1 sílaba: mes.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "ron",
+      "syllables": 1,
+      "explanation": "Ron tiene 1 sílaba: ron.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "casa",
+      "syllables": 2,
+      "explanation": "Casa tiene 2 sílabas: ca-sa.",
+      "visual": "<span class=\"big-emoji\">{img:places/house}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "gato",
+      "syllables": 2,
+      "explanation": "Gato tiene 2 sílabas: ga-to.",
+      "visual": "<span class=\"big-emoji\">{img:nature/cat}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "perro",
+      "syllables": 2,
+      "explanation": "Perro tiene 2 sílabas: pe-rro.",
+      "visual": "<span class=\"big-emoji\">{img:nature/dog}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "mesa",
+      "syllables": 2,
+      "explanation": "Mesa tiene 2 sílabas: me-sa.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "libro",
+      "syllables": 2,
+      "explanation": "Libro tiene 2 sílabas: li-bro.",
+      "visual": "<span class=\"big-emoji\">{img:objects/book}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "silla",
+      "syllables": 2,
+      "explanation": "Silla tiene 2 sílabas: si-lla.",
+      "visual": "<span class=\"big-emoji\">{img:objects/chair}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "leche",
+      "syllables": 2,
+      "explanation": "Leche tiene 2 sílabas: le-che.",
+      "visual": "<span class=\"big-emoji\">{img:food/milk}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "queso",
+      "syllables": 2,
+      "explanation": "Queso tiene 2 sílabas: que-so.",
+      "visual": "<span class=\"big-emoji\">{img:food/cheese}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "agua",
+      "syllables": 2,
+      "explanation": "Agua tiene 2 sílabas: a-gua.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "boca",
+      "syllables": 2,
+      "explanation": "Boca tiene 2 sílabas: bo-ca.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "rana",
+      "syllables": 2,
+      "explanation": "Rana tiene 2 sílabas: ra-na.",
+      "visual": "<span class=\"big-emoji\">{img:animals/rana}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pato",
+      "syllables": 2,
+      "explanation": "Pato tiene 2 sílabas: pa-to.",
+      "visual": "<span class=\"big-emoji\">{img:animals/pato}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "vaca",
+      "syllables": 2,
+      "explanation": "Vaca tiene 2 sílabas: va-ca.",
+      "visual": "<span class=\"big-emoji\">{img:animals/vaca}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "nube",
+      "syllables": 2,
+      "explanation": "Nube tiene 2 sílabas: nu-be.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "huevo",
+      "syllables": 2,
+      "explanation": "Huevo tiene 2 sílabas: hue-vo.",
+      "visual": "<span class=\"big-emoji\">{img:food/egg}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "plato",
+      "syllables": 2,
+      "explanation": "Plato tiene 2 sílabas: pla-to.",
+      "visual": "<span class=\"big-emoji\">{img:food/plate}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "tigre",
+      "syllables": 2,
+      "explanation": "Tigre tiene 2 sílabas: ti-gre.",
+      "visual": "<span class=\"big-emoji\">{img:animals/tigre}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "mono",
+      "syllables": 2,
+      "explanation": "Mono tiene 2 sílabas: mo-no.",
+      "visual": "<span class=\"big-emoji\">{img:animals/mono}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "coche",
+      "syllables": 2,
+      "explanation": "Coche tiene 2 sílabas: co-che.",
+      "visual": "<span class=\"big-emoji\">{img:places/car}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pera",
+      "syllables": 2,
+      "explanation": "Pera tiene 2 sílabas: pe-ra.",
+      "visual": "<span class=\"big-emoji\">{img:food/pear}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "uva",
+      "syllables": 2,
+      "explanation": "Uva tiene 2 sílabas: u-va.",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "cama",
+      "syllables": 2,
+      "explanation": "Cama tiene 2 sílabas: ca-ma.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bed}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "gafas",
+      "syllables": 2,
+      "explanation": "Gafas tiene 2 sílabas: ga-fas.",
+      "visual": "<span class=\"big-emoji\">{img:objects/sunglasses}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "fresa",
+      "syllables": 2,
+      "explanation": "Fresa tiene 2 sílabas: fre-sa.",
+      "visual": "<span class=\"big-emoji\">{img:food/strawberry}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "lluvia",
+      "syllables": 2,
+      "explanation": "Lluvia tiene 2 sílabas: llu-via.",
+      "visual": "<span class=\"big-emoji\">{img:nature/rain}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "kiwi",
+      "syllables": 2,
+      "explanation": "Kiwi tiene 2 sílabas: ki-wi.",
+      "visual": "<span class=\"big-emoji\">{img:food/kiwi}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "limón",
+      "syllables": 2,
+      "explanation": "Limón tiene 2 sílabas: li-món.",
+      "visual": "<span class=\"big-emoji\">{img:food/lemon}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "sandía",
+      "syllables": 3,
+      "explanation": "Sandía tiene 3 sílabas: san-dí-a.",
+      "visual": "<span class=\"big-emoji\">{img:food/watermelon}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "oso",
+      "syllables": 2,
+      "explanation": "Oso tiene 2 sílabas: o-so.",
+      "visual": "<span class=\"big-emoji\">{img:animals/oso}</span>",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "camisa",
+      "syllables": 3,
+      "explanation": "Camisa tiene 3 sílabas: ca-mi-sa.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "zapato",
+      "syllables": 3,
+      "explanation": "Zapato tiene 3 sílabas: za-pa-to.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "conejo",
+      "syllables": 3,
+      "explanation": "Conejo tiene 3 sílabas: co-ne-jo.",
+      "visual": "<span class=\"big-emoji\">{img:nature/rabbit}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "tomate",
+      "syllables": 3,
+      "explanation": "Tomate tiene 3 sílabas: to-ma-te.",
+      "visual": "<span class=\"big-emoji\">{img:food/tomato}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "manzana",
+      "syllables": 3,
+      "explanation": "Manzana tiene 3 sílabas: man-za-na.",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "naranja",
+      "syllables": 3,
+      "explanation": "Naranja tiene 3 sílabas: na-ran-ja.",
+      "visual": "<span class=\"big-emoji\">{img:food/orange}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "jirafa",
+      "syllables": 3,
+      "explanation": "Jirafa tiene 3 sílabas: ji-ra-fa.",
+      "visual": "<span class=\"big-emoji\">{img:animals/jirafa}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "galleta",
+      "syllables": 3,
+      "explanation": "Galleta tiene 3 sílabas: ga-lle-ta.",
+      "visual": "<span class=\"big-emoji\">{img:food/cookie}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "cocina",
+      "syllables": 3,
+      "explanation": "Cocina tiene 3 sílabas: co-ci-na.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "cuaderno",
+      "syllables": 3,
+      "explanation": "Cuaderno tiene 3 sílabas: cua-der-no.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "familia",
+      "syllables": 3,
+      "explanation": "Familia tiene 3 sílabas: fa-mi-lia.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tortuga",
+      "syllables": 3,
+      "explanation": "Tortuga tiene 3 sílabas: tor-tu-ga.",
+      "visual": "<span class=\"big-emoji\">{img:animals/tortuga}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "caballo",
+      "syllables": 3,
+      "explanation": "Caballo tiene 3 sílabas: ca-ba-llo.",
+      "visual": "<span class=\"big-emoji\">{img:animals/caballo}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "gallina",
+      "syllables": 3,
+      "explanation": "Gallina tiene 3 sílabas: ga-lli-na.",
+      "visual": "<span class=\"big-emoji\">{img:animals/gallina}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "abuelo",
+      "syllables": 3,
+      "explanation": "Abuelo tiene 3 sílabas: a-bue-lo.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "escuela",
+      "syllables": 3,
+      "explanation": "Escuela tiene 3 sílabas: es-cue-la.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "patata",
+      "syllables": 3,
+      "explanation": "Patata tiene 3 sílabas: pa-ta-ta.",
+      "visual": "<span class=\"big-emoji\">{img:food/potato}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "lechuga",
+      "syllables": 3,
+      "explanation": "Lechuga tiene 3 sílabas: le-chu-ga.",
+      "visual": "<span class=\"big-emoji\">{img:food/lettuce}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "canguro",
+      "syllables": 3,
+      "explanation": "Canguro tiene 3 sílabas: can-gu-ro.",
+      "visual": "<span class=\"big-emoji\">{img:animals/canguro}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "mochila",
+      "syllables": 3,
+      "explanation": "Mochila tiene 3 sílabas: mo-chi-la.",
+      "visual": "<span class=\"big-emoji\">{img:objects/backpack}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "helado",
+      "syllables": 3,
+      "explanation": "Helado tiene 3 sílabas: he-la-do.",
+      "visual": "<span class=\"big-emoji\">{img:food/ice_cream}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "cebolla",
+      "syllables": 3,
+      "explanation": "Cebolla tiene 3 sílabas: ce-bo-lla.",
+      "visual": "<span class=\"big-emoji\">{img:food/onion}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "oruga",
+      "syllables": 3,
+      "explanation": "Oruga tiene 3 sílabas: o-ru-ga.",
+      "visual": "<span class=\"big-emoji\">{img:nature/caterpillar}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "estrella",
+      "syllables": 3,
+      "explanation": "Estrella tiene 3 sílabas: es-tre-lla.",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "girasol",
+      "syllables": 3,
+      "explanation": "Girasol tiene 3 sílabas: gi-ra-sol.",
+      "visual": "<span class=\"big-emoji\">{img:nature/sunflower}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "paraguas",
+      "syllables": 3,
+      "explanation": "Paraguas tiene 3 sílabas: pa-ra-guas.",
+      "visual": "<span class=\"big-emoji\">{img:objects/umbrella}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "plátano",
+      "syllables": 3,
+      "explanation": "Plátano tiene 3 sílabas: plá-ta-no.",
+      "visual": "<span class=\"big-emoji\">{img:food/banana}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "brócoli",
+      "syllables": 3,
+      "explanation": "Brócoli tiene 3 sílabas: bró-co-li.",
+      "visual": "<span class=\"big-emoji\">{img:food/broccoli}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cangrejo",
+      "syllables": 3,
+      "explanation": "Cangrejo tiene 3 sílabas: can-gre-jo.",
+      "visual": "<span class=\"big-emoji\">{img:nature/crab}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cebra",
+      "syllables": 2,
+      "explanation": "Cebra tiene 2 sílabas: ce-bra.",
+      "visual": "<span class=\"big-emoji\">{img:animals/cebra}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "bicicleta",
+      "syllables": 4,
+      "explanation": "Bicicleta tiene 4 sílabas: bi-ci-cle-ta.",
+      "visual": "<span class=\"big-emoji\">{img:objects/bicycle}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "ordenador",
+      "syllables": 4,
+      "explanation": "Ordenador tiene 4 sílabas: or-de-na-dor.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "mariquita",
+      "syllables": 4,
+      "explanation": "Mariquita tiene 4 sílabas: ma-ri-qui-ta.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "zanahoria",
+      "syllables": 4,
+      "explanation": "Zanahoria tiene 4 sílabas: za-na-ho-ria.",
+      "visual": "<span class=\"big-emoji\">{img:food/carrot}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "calabaza",
+      "syllables": 4,
+      "explanation": "Calabaza tiene 4 sílabas: ca-la-ba-za.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "chocolate",
+      "syllables": 4,
+      "explanation": "Chocolate tiene 4 sílabas: cho-co-la-te.",
+      "visual": "<span class=\"big-emoji\">{img:food/chocolate}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cocodrilo",
+      "syllables": 4,
+      "explanation": "Cocodrilo tiene 4 sílabas: co-co-dri-lo.",
+      "visual": "<span class=\"big-emoji\">{img:animals/cocodrilo}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "escaleras",
+      "syllables": 4,
+      "explanation": "Escaleras tiene 4 sílabas: es-ca-le-ras.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "televisión",
+      "syllables": 4,
+      "explanation": "Televisión tiene 4 sílabas: te-le-vi-sión.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "caramelo",
+      "syllables": 4,
+      "explanation": "Caramelo tiene 4 sílabas: ca-ra-me-lo.",
+      "visual": "<span class=\"big-emoji\">{img:food/candy}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "dinosaurio",
+      "syllables": 4,
+      "explanation": "Dinosaurio tiene 4 sílabas: di-no-sau-rio.",
+      "visual": "<span class=\"big-emoji\">{img:animals/dinosaurio}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "mermelada",
+      "syllables": 4,
+      "explanation": "Mermelada tiene 4 sílabas: mer-me-la-da.",
+      "visual": "<span class=\"big-emoji\">{img:food/jar}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "murciélago",
+      "syllables": 4,
+      "explanation": "Murciélago tiene 4 sílabas: mur-cié-la-go.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "elefante",
+      "syllables": 4,
+      "explanation": "Elefante tiene 4 sílabas: e-le-fan-te.",
+      "visual": "<span class=\"big-emoji\">{img:nature/elephant}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "arcoíris",
+      "syllables": 4,
+      "explanation": "Arcoíris tiene 4 sílabas: ar-co-í-ris.",
+      "visual": "<span class=\"big-emoji\">{img:nature/rainbow}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "hormiga",
+      "syllables": 3,
+      "explanation": "Hormiga tiene 3 sílabas: hor-mi-ga.",
+      "visual": "<span class=\"big-emoji\">{img:animals/hormiga}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "word": "palomitas",
+      "syllables": 4,
+      "explanation": "Palomitas tiene 4 sílabas: pa-lo-mi-tas.",
+      "visual": "<span class=\"big-emoji\">{img:food/popcorn}</span>",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cumpleaños",
+      "syllables": 4,
+      "explanation": "Cumpleaños tiene 4 sílabas: cum-ple-a-ños.",
+      "courses": [
+        "p2"
+      ]
+    }
+  ]
+}

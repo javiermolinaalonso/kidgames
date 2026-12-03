@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juegos por curso · ColeJuegos</title>
+  <meta name="description" content="Elige un juego por área y curso. Juegos de Infantil y Primaria alineados con la LOMLOE.">
+  <meta name="theme-color" content="#FFF7EA">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎒</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-lobby">
+  <a class="skip-link" href="#lobby">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="ColeJuegos, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">🎒</span>
+        <span class="brand-name">Cole<span>Juegos</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="contenido.html">Contenido</a>
+        <a href="index.html#como-funciona">Cómo funciona</a>
+        <a href="index.html#curriculo">Currículo</a>
+      </nav>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="true" aria-label="Silenciar sonidos y voz">
+        <span aria-hidden="true">🔊</span><span class="sound-label">Sonido</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="lobby" id="lobby">
+    <div class="container">
+      <section class="lobby-hero" id="lobby-hero" aria-label="Resumen del curso"></section>
+
+      <div class="lobby-toolbar">
+        <div class="lobby-toolbar__head">
+          <h2>Elige un juego</h2>
+          <p class="lobby-toolbar__sub">Juegos de <strong data-course-name>tu curso</strong> · filtra por área o pulsa el dado.</p>
+        </div>
+        <div class="lobby-toolbar__actions">
+          <div class="area-filters" id="area-filters" role="group" aria-label="Filtrar juegos por área"></div>
+          <button class="btn btn-ghost random-btn" type="button" id="random-game">
+            <span aria-hidden="true">🎲</span> Juego al azar
+          </button>
+        </div>
+      </div>
+
+      <div class="game-grid" id="game-grid" aria-live="polite"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <strong>No hay juegos en esta área para este curso</strong>
+        <p>Prueba con otra área o elige «Todas» para ver la colección completa.</p>
+      </div>
+
+      <noscript>
+        <div class="empty-state">
+          <strong>Activa JavaScript para cargar los juegos</strong>
+          <p>ColeJuegos necesita JavaScript para mostrar la ludoteca y guardar tu progreso.</p>
+        </div>
+      </noscript>
+
+      <div class="lobby-foot">
+        <span><strong>⭐ Tu progreso:</strong> las estrellas se guardan solo en este navegador.</span>
+        <span>Las fichas <strong>ⓘ</strong> muestran qué se aprende en cada juego.</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer-brand">
+        <span aria-hidden="true">🎒</span>
+        <span>ColeJuegos</span>
+      </div>
+      <p class="footer-note">
+        Juegos educativos alineados con el currículo LOMLOE.
+        <a href="contenido.html">Catálogo para familias</a> ·
+        <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Ver fuente oficial</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- build:scripts -->
+  <script src="js/data/paths.js" defer></script>
+  <script src="js/data/courses.js" defer></script>
+  <script src="js/data/areas.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/games/GameRegistry.js" defer></script>
+  <script src="js/games/acentos.game.js" defer></script>
+  <script src="js/games/animales.game.js" defer></script>
+  <script src="js/games/casa-animal.game.js" defer></script>
+  <script src="js/games/colores.game.js" defer></script>
+  <script src="js/games/contar.game.js" defer></script>
+  <script src="js/games/coordenadas.game.js" defer></script>
+  <script src="js/games/cuentos.game.js" defer></script>
+  <script src="js/games/cuerpo.game.js" defer></script>
+  <script src="js/games/emociones.game.js" defer></script>
+  <script src="js/games/english.game.js" defer></script>
+  <script src="js/games/formas.game.js" defer></script>
+  <script src="js/games/habitats.game.js" defer></script>
+  <script src="js/games/historia.game.js" defer></script>
+  <script src="js/games/lectura.game.js" defer></script>
+  <script src="js/games/mercado.game.js" defer></script>
+  <script src="js/games/move.game.js" defer></script>
+  <script src="js/games/ortografia.game.js" defer></script>
+  <script src="js/games/phonics.game.js" defer></script>
+  <script src="js/games/pizza.game.js" defer></script>
+  <script src="js/games/problemas.game.js" defer></script>
+  <script src="js/games/reciclaje.game.js" defer></script>
+  <script src="js/games/ritmo.game.js" defer></script>
+  <script src="js/games/silabas.game.js" defer></script>
+  <script src="js/games/simetria.game.js" defer></script>
+  <script src="js/games/sonidos.game.js" defer></script>
+  <script src="js/games/tablas.game.js" defer></script>
+  <script src="js/games/valores.game.js" defer></script>
+  <script src="js/games/vial.game.js" defer></script>
+  <script src="js/games/vocabulario.game.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <!-- /build:scripts -->
+</body>
+</html>

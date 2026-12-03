@@ -1,0 +1,3059 @@
+{
+  "version": "1.0",
+  "id": "pizza",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:4:3}",
+      "options": [
+        {
+          "label": "3/4",
+          "correct": true
+        },
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "2/4"
+        },
+        {
+          "label": "4/3"
+        }
+      ],
+      "explanation": "Hay 4 porciones y 3 están tomadas: 3/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:2:1}",
+      "options": [
+        {
+          "label": "1/2",
+          "correct": true
+        },
+        {
+          "label": "2/1"
+        },
+        {
+          "label": "1/3"
+        },
+        {
+          "label": "2/3"
+        }
+      ],
+      "explanation": "Hay 2 porciones y 1 está tomada: 1/2.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:6:2}",
+      "options": [
+        {
+          "label": "2/6",
+          "correct": true
+        },
+        {
+          "label": "4/6"
+        },
+        {
+          "label": "2/4"
+        },
+        {
+          "label": "6/2"
+        }
+      ],
+      "explanation": "Hay 6 porciones y 2 están tomadas: 2/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:8:5}",
+      "options": [
+        {
+          "label": "5/8",
+          "correct": true
+        },
+        {
+          "label": "3/8"
+        },
+        {
+          "label": "5/3"
+        },
+        {
+          "label": "8/5"
+        }
+      ],
+      "explanation": "Hay 8 porciones y 5 están tomadas: 5/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:12:3}",
+      "options": [
+        {
+          "label": "3/12",
+          "correct": true
+        },
+        {
+          "label": "9/12"
+        },
+        {
+          "label": "3/9"
+        },
+        {
+          "label": "12/3"
+        }
+      ],
+      "explanation": "Hay 12 porciones y 3 están tomadas: 3/12.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:6:4}",
+      "options": [
+        {
+          "label": "4/6",
+          "correct": true
+        },
+        {
+          "label": "2/6"
+        },
+        {
+          "label": "4/2"
+        },
+        {
+          "label": "6/4"
+        }
+      ],
+      "explanation": "Hay 6 porciones y 4 están tomadas: 4/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:3:1}",
+      "options": [
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "3/1"
+        },
+        {
+          "label": "1/3",
+          "correct": true
+        },
+        {
+          "label": "2/3"
+        }
+      ],
+      "explanation": "Hay 3 porciones y 1 está tomada: 1/3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:3:2}",
+      "options": [
+        {
+          "label": "3/2"
+        },
+        {
+          "label": "2/1"
+        },
+        {
+          "label": "2/2"
+        },
+        {
+          "label": "2/3",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 3 porciones y 2 están tomadas: 2/3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:4:2}",
+      "options": [
+        {
+          "label": "2/2"
+        },
+        {
+          "label": "2/5"
+        },
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "2/4",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 4 porciones y 2 están tomadas: 2/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:5:2}",
+      "options": [
+        {
+          "label": "2/5",
+          "correct": true
+        },
+        {
+          "label": "2/3"
+        },
+        {
+          "label": "3/5"
+        },
+        {
+          "label": "1/5"
+        }
+      ],
+      "explanation": "Hay 5 porciones y 2 están tomadas: 2/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:5:3}",
+      "options": [
+        {
+          "label": "2/5"
+        },
+        {
+          "label": "4/5"
+        },
+        {
+          "label": "3/2"
+        },
+        {
+          "label": "3/5",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 5 porciones y 3 están tomadas: 3/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:6:3}",
+      "options": [
+        {
+          "label": "3/3"
+        },
+        {
+          "label": "3/6",
+          "correct": true
+        },
+        {
+          "label": "4/6"
+        },
+        {
+          "label": "6/3"
+        }
+      ],
+      "explanation": "Hay 6 porciones y 3 están tomadas: 3/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:6:5}",
+      "options": [
+        {
+          "label": "1/6"
+        },
+        {
+          "label": "5/7"
+        },
+        {
+          "label": "5/1"
+        },
+        {
+          "label": "5/6",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 6 porciones y 5 están tomadas: 5/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:8:1}",
+      "options": [
+        {
+          "label": "2/8"
+        },
+        {
+          "label": "1/8",
+          "correct": true
+        },
+        {
+          "label": "1/7"
+        },
+        {
+          "label": "1/9"
+        }
+      ],
+      "explanation": "Hay 8 porciones y 1 está tomada: 1/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:8:3}",
+      "options": [
+        {
+          "label": "3/8",
+          "correct": true
+        },
+        {
+          "label": "3/7"
+        },
+        {
+          "label": "3/5"
+        },
+        {
+          "label": "8/3"
+        }
+      ],
+      "explanation": "Hay 8 porciones y 3 están tomadas: 3/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:8:6}",
+      "options": [
+        {
+          "label": "2/8"
+        },
+        {
+          "label": "6/7"
+        },
+        {
+          "label": "6/9"
+        },
+        {
+          "label": "6/8",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 8 porciones y 6 están tomadas: 6/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:8:7}",
+      "options": [
+        {
+          "label": "7/9"
+        },
+        {
+          "label": "8/7"
+        },
+        {
+          "label": "7/8",
+          "correct": true
+        },
+        {
+          "label": "7/7"
+        }
+      ],
+      "explanation": "Hay 8 porciones y 7 están tomadas: 7/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:10:2}",
+      "options": [
+        {
+          "label": "2/9"
+        },
+        {
+          "label": "3/10"
+        },
+        {
+          "label": "2/8"
+        },
+        {
+          "label": "2/10",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 10 porciones y 2 están tomadas: 2/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:10:3}",
+      "options": [
+        {
+          "label": "2/10"
+        },
+        {
+          "label": "3/10",
+          "correct": true
+        },
+        {
+          "label": "7/10"
+        },
+        {
+          "label": "3/11"
+        }
+      ],
+      "explanation": "Hay 10 porciones y 3 están tomadas: 3/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:10:5}",
+      "options": [
+        {
+          "label": "4/10"
+        },
+        {
+          "label": "5/5"
+        },
+        {
+          "label": "5/11"
+        },
+        {
+          "label": "5/10",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 10 porciones y 5 están tomadas: 5/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:10:6}",
+      "options": [
+        {
+          "label": "6/10",
+          "correct": true
+        },
+        {
+          "label": "6/9"
+        },
+        {
+          "label": "10/6"
+        },
+        {
+          "label": "5/10"
+        }
+      ],
+      "explanation": "Hay 10 porciones y 6 están tomadas: 6/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:10:9}",
+      "options": [
+        {
+          "label": "9/10",
+          "correct": true
+        },
+        {
+          "label": "10/9"
+        },
+        {
+          "label": "8/10"
+        },
+        {
+          "label": "9/1"
+        }
+      ],
+      "explanation": "Hay 10 porciones y 9 están tomadas: 9/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:12:1}",
+      "options": [
+        {
+          "label": "1/11"
+        },
+        {
+          "label": "1/13"
+        },
+        {
+          "label": "1/12",
+          "correct": true
+        },
+        {
+          "label": "11/12"
+        }
+      ],
+      "explanation": "Hay 12 porciones y 1 está tomada: 1/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:12:5}",
+      "options": [
+        {
+          "label": "5/12",
+          "correct": true
+        },
+        {
+          "label": "5/7"
+        },
+        {
+          "label": "5/13"
+        },
+        {
+          "label": "5/11"
+        }
+      ],
+      "explanation": "Hay 12 porciones y 5 están tomadas: 5/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción está tomada?",
+      "visual": "{pizza:12:11}",
+      "options": [
+        {
+          "label": "1/12"
+        },
+        {
+          "label": "11/1"
+        },
+        {
+          "label": "11/13"
+        },
+        {
+          "label": "11/12",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 12 porciones y 11 están tomadas: 11/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:3:2}",
+      "options": [
+        {
+          "label": "3/1"
+        },
+        {
+          "label": "1/3",
+          "correct": true
+        },
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "2/1"
+        }
+      ],
+      "explanation": "Hay 3 porciones y 2 están tomadas. Sin tomar quedan 1: 1/3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:3:1}",
+      "options": [
+        {
+          "label": "2/3",
+          "correct": true
+        },
+        {
+          "label": "1/3"
+        },
+        {
+          "label": "1/2"
+        },
+        {
+          "label": "2/1"
+        }
+      ],
+      "explanation": "Hay 3 porciones y 1 están tomadas. Sin tomar quedan 2: 2/3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:4:2}",
+      "options": [
+        {
+          "label": "4/2"
+        },
+        {
+          "label": "2/4",
+          "correct": true
+        },
+        {
+          "label": "2/2"
+        },
+        {
+          "label": "3/4"
+        }
+      ],
+      "explanation": "Hay 4 porciones y 2 están tomadas. Sin tomar quedan 2: 2/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:5:2}",
+      "options": [
+        {
+          "label": "4/5"
+        },
+        {
+          "label": "3/2"
+        },
+        {
+          "label": "3/5",
+          "correct": true
+        },
+        {
+          "label": "2/3"
+        }
+      ],
+      "explanation": "Hay 5 porciones y 2 están tomadas. Sin tomar quedan 3: 3/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:5:1}",
+      "options": [
+        {
+          "label": "4/6"
+        },
+        {
+          "label": "4/5",
+          "correct": true
+        },
+        {
+          "label": "3/5"
+        },
+        {
+          "label": "5/4"
+        }
+      ],
+      "explanation": "Hay 5 porciones y 1 están tomadas. Sin tomar quedan 4: 4/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:6:1}",
+      "options": [
+        {
+          "label": "5/6",
+          "correct": true
+        },
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "4/6"
+        },
+        {
+          "label": "5/1"
+        }
+      ],
+      "explanation": "Hay 6 porciones y 1 están tomadas. Sin tomar quedan 5: 5/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:6:2}",
+      "options": [
+        {
+          "label": "2/4"
+        },
+        {
+          "label": "2/6"
+        },
+        {
+          "label": "4/7"
+        },
+        {
+          "label": "4/6",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 6 porciones y 2 están tomadas. Sin tomar quedan 4: 4/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:8:5}",
+      "options": [
+        {
+          "label": "5/3"
+        },
+        {
+          "label": "8/3"
+        },
+        {
+          "label": "5/8"
+        },
+        {
+          "label": "3/8",
+          "correct": true
+        }
+      ],
+      "explanation": "Hay 8 porciones y 5 están tomadas. Sin tomar quedan 3: 3/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:8:4}",
+      "options": [
+        {
+          "label": "4/8",
+          "correct": true
+        },
+        {
+          "label": "4/9"
+        },
+        {
+          "label": "5/8"
+        },
+        {
+          "label": "4/4"
+        }
+      ],
+      "explanation": "Hay 8 porciones y 4 están tomadas. Sin tomar quedan 4: 4/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:10:4}",
+      "options": [
+        {
+          "label": "4/6"
+        },
+        {
+          "label": "6/10",
+          "correct": true
+        },
+        {
+          "label": "6/4"
+        },
+        {
+          "label": "10/6"
+        }
+      ],
+      "explanation": "Hay 10 porciones y 4 están tomadas. Sin tomar quedan 6: 6/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:10:7}",
+      "options": [
+        {
+          "label": "10/3"
+        },
+        {
+          "label": "3/10",
+          "correct": true
+        },
+        {
+          "label": "3/7"
+        },
+        {
+          "label": "7/3"
+        }
+      ],
+      "explanation": "Hay 10 porciones y 7 están tomadas. Sin tomar quedan 3: 3/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:12:8}",
+      "options": [
+        {
+          "label": "4/12",
+          "correct": true
+        },
+        {
+          "label": "4/8"
+        },
+        {
+          "label": "8/12"
+        },
+        {
+          "label": "12/4"
+        }
+      ],
+      "explanation": "Hay 12 porciones y 8 están tomadas. Sin tomar quedan 4: 4/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción de la pizza NO está tomada?",
+      "say": "Mira la pizza. ¿Qué fracción no está tomada?",
+      "visual": "{pizza:12:9}",
+      "options": [
+        {
+          "label": "9/12"
+        },
+        {
+          "label": "3/12",
+          "correct": true
+        },
+        {
+          "label": "9/3"
+        },
+        {
+          "label": "3/13"
+        }
+      ],
+      "explanation": "Hay 12 porciones y 9 están tomadas. Sin tomar quedan 3: 3/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:2:1}",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "La pizza tiene 2 porciones iguales. El denominador, 2, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:2:1}",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1",
+          "correct": true
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 1. El numerador, 1, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:3:2}",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "La pizza tiene 3 porciones iguales. El denominador, 3, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:3:2}",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 2. El numerador, 2, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:3:1}",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "La pizza tiene 3 porciones iguales. El denominador, 3, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:3:1}",
+      "options": [
+        {
+          "label": "1",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 1. El numerador, 1, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:4:3}",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "La pizza tiene 4 porciones iguales. El denominador, 4, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:4:3}",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 3. El numerador, 3, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:4:1}",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "La pizza tiene 4 porciones iguales. El denominador, 4, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:4:1}",
+      "options": [
+        {
+          "label": "1",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 1. El numerador, 1, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:5:2}",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "La pizza tiene 5 porciones iguales. El denominador, 5, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:5:2}",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 2. El numerador, 2, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:5:4}",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "La pizza tiene 5 porciones iguales. El denominador, 5, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:5:4}",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 4. El numerador, 4, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:6:1}",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "12"
+        }
+      ],
+      "explanation": "La pizza tiene 6 porciones iguales. El denominador, 6, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:6:1}",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "1",
+          "correct": true
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 1. El numerador, 1, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:6:4}",
+      "options": [
+        {
+          "label": "8"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "12"
+        }
+      ],
+      "explanation": "La pizza tiene 6 porciones iguales. El denominador, 6, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:6:4}",
+      "options": [
+        {
+          "label": "7"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 4. El numerador, 4, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:8:2}",
+      "options": [
+        {
+          "label": "11"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "La pizza tiene 8 porciones iguales. El denominador, 8, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:8:2}",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 2. El numerador, 2, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿En cuántas partes iguales está dividida la pizza?",
+      "say": "Mira la pizza. ¿En cuántas partes iguales está dividida?",
+      "visual": "{pizza:8:1}",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "La pizza tiene 8 porciones iguales. El denominador, 8, indica en cuántas partes se divide.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántas porciones están tomadas?",
+      "say": "Mira la pizza. ¿Cuántas porciones están tomadas?",
+      "visual": "{pizza:8:1}",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1",
+          "correct": true
+        }
+      ],
+      "explanation": "Las porciones más oscuras son 1. El numerador, 1, indica cuántas se toman.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 2 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 2 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "2/2"
+        },
+        {
+          "label": "1/2",
+          "correct": true
+        },
+        {
+          "label": "1/3"
+        },
+        {
+          "label": "1/1"
+        }
+      ],
+      "explanation": "Si la pizza tiene 2 partes iguales, cada porción es 1/2.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 3 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 3 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "2/3"
+        },
+        {
+          "label": "1/3",
+          "correct": true
+        },
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "1/2"
+        }
+      ],
+      "explanation": "Si la pizza tiene 3 partes iguales, cada porción es 1/3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 4 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 4 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "4/1"
+        },
+        {
+          "label": "1/4",
+          "correct": true
+        },
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "3/4"
+        }
+      ],
+      "explanation": "Si la pizza tiene 4 partes iguales, cada porción es 1/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 5 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 5 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "1/6"
+        },
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "1/5",
+          "correct": true
+        },
+        {
+          "label": "4/5"
+        }
+      ],
+      "explanation": "Si la pizza tiene 5 partes iguales, cada porción es 1/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 6 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 6 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "1/7"
+        },
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "1/6",
+          "correct": true
+        },
+        {
+          "label": "6/1"
+        }
+      ],
+      "explanation": "Si la pizza tiene 6 partes iguales, cada porción es 1/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 8 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 8 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "1/7"
+        },
+        {
+          "label": "1/8",
+          "correct": true
+        },
+        {
+          "label": "2/8"
+        },
+        {
+          "label": "1/9"
+        }
+      ],
+      "explanation": "Si la pizza tiene 8 partes iguales, cada porción es 1/8.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 10 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 10 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "1/11"
+        },
+        {
+          "label": "10/1"
+        },
+        {
+          "label": "1/10",
+          "correct": true
+        },
+        {
+          "label": "9/10"
+        }
+      ],
+      "explanation": "Si la pizza tiene 10 partes iguales, cada porción es 1/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza se corta en 12 partes iguales. ¿Qué fracción es una porción?",
+      "say": "Una pizza se corta en 12 partes iguales. ¿Qué fracción es una porción?",
+      "options": [
+        {
+          "label": "1/11"
+        },
+        {
+          "label": "1/13"
+        },
+        {
+          "label": "12/1"
+        },
+        {
+          "label": "1/12",
+          "correct": true
+        }
+      ],
+      "explanation": "Si la pizza tiene 12 partes iguales, cada porción es 1/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 8 porciones y se comen 3. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 8 porciones y se comen 3. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "3/8",
+          "correct": true
+        },
+        {
+          "label": "3/9"
+        },
+        {
+          "label": "3/5"
+        },
+        {
+          "label": "8/3"
+        }
+      ],
+      "explanation": "Se comen 3 de 8 porciones: 3/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 8 porciones y se comen 5. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 8 porciones y se comen 5. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "5/8",
+          "correct": true
+        },
+        {
+          "label": "5/9"
+        },
+        {
+          "label": "5/3"
+        },
+        {
+          "label": "3/8"
+        }
+      ],
+      "explanation": "Se comen 5 de 8 porciones: 5/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 6 porciones y se comen 5. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 6 porciones y se comen 5. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "5/7"
+        },
+        {
+          "label": "5/6",
+          "correct": true
+        },
+        {
+          "label": "1/6"
+        },
+        {
+          "label": "6/5"
+        }
+      ],
+      "explanation": "Se comen 5 de 6 porciones: 5/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 6 porciones y se comen 1. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 6 porciones y se comen 1. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "6/1"
+        },
+        {
+          "label": "1/6",
+          "correct": true
+        },
+        {
+          "label": "1/7"
+        }
+      ],
+      "explanation": "Se comen 1 de 6 porciones: 1/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 10 porciones y se comen 7. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 10 porciones y se comen 7. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "7/3"
+        },
+        {
+          "label": "7/11"
+        },
+        {
+          "label": "10/7"
+        },
+        {
+          "label": "7/10",
+          "correct": true
+        }
+      ],
+      "explanation": "Se comen 7 de 10 porciones: 7/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 10 porciones y se comen 3. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 10 porciones y se comen 3. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "3/11"
+        },
+        {
+          "label": "3/7"
+        },
+        {
+          "label": "3/10",
+          "correct": true
+        },
+        {
+          "label": "7/10"
+        }
+      ],
+      "explanation": "Se comen 3 de 10 porciones: 3/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 12 porciones y se comen 5. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 12 porciones y se comen 5. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "5/13"
+        },
+        {
+          "label": "5/7"
+        },
+        {
+          "label": "12/5"
+        },
+        {
+          "label": "5/12",
+          "correct": true
+        }
+      ],
+      "explanation": "Se comen 5 de 12 porciones: 5/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 12 porciones y se comen 7. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 12 porciones y se comen 7. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "12/7"
+        },
+        {
+          "label": "7/12",
+          "correct": true
+        },
+        {
+          "label": "7/5"
+        },
+        {
+          "label": "7/13"
+        }
+      ],
+      "explanation": "Se comen 7 de 12 porciones: 7/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 4 porciones y se comen 1. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 4 porciones y se comen 1. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "1/4",
+          "correct": true
+        },
+        {
+          "label": "4/1"
+        },
+        {
+          "label": "3/4"
+        },
+        {
+          "label": "1/3"
+        }
+      ],
+      "explanation": "Se comen 1 de 4 porciones: 1/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 5 porciones y se comen 2. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 5 porciones y se comen 2. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "3/5"
+        },
+        {
+          "label": "5/2"
+        },
+        {
+          "label": "2/5",
+          "correct": true
+        },
+        {
+          "label": "2/6"
+        }
+      ],
+      "explanation": "Se comen 2 de 5 porciones: 2/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 5 porciones y se comen 4. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 5 porciones y se comen 4. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "4/5",
+          "correct": true
+        },
+        {
+          "label": "5/4"
+        },
+        {
+          "label": "4/1"
+        },
+        {
+          "label": "4/6"
+        }
+      ],
+      "explanation": "Se comen 4 de 5 porciones: 4/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 3 porciones y se comen 2. ¿Qué fracción se ha comido?",
+      "say": "Una pizza tiene 3 porciones y se comen 2. ¿Qué fracción se ha comido?",
+      "options": [
+        {
+          "label": "3/2"
+        },
+        {
+          "label": "2/1"
+        },
+        {
+          "label": "2/4"
+        },
+        {
+          "label": "2/3",
+          "correct": true
+        }
+      ],
+      "explanation": "Se comen 2 de 3 porciones: 2/3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 8 porciones y se comen 3. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 8 porciones y se comen 3. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "3/8"
+        },
+        {
+          "label": "5/9"
+        },
+        {
+          "label": "8/5"
+        },
+        {
+          "label": "5/8",
+          "correct": true
+        }
+      ],
+      "explanation": "Quedan 8 - 3 = 5 porciones: 5/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 6 porciones y se comen 2. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 6 porciones y se comen 2. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "6/4"
+        },
+        {
+          "label": "4/6",
+          "correct": true
+        },
+        {
+          "label": "2/6"
+        },
+        {
+          "label": "4/2"
+        }
+      ],
+      "explanation": "Quedan 6 - 2 = 4 porciones: 4/6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 4 porciones y se comen 3. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 4 porciones y se comen 3. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "3/4"
+        },
+        {
+          "label": "1/3"
+        },
+        {
+          "label": "4/1"
+        },
+        {
+          "label": "1/4",
+          "correct": true
+        }
+      ],
+      "explanation": "Quedan 4 - 3 = 1 porciones: 1/4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 10 porciones y se comen 4. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 10 porciones y se comen 4. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "6/10",
+          "correct": true
+        },
+        {
+          "label": "10/6"
+        },
+        {
+          "label": "6/4"
+        },
+        {
+          "label": "6/11"
+        }
+      ],
+      "explanation": "Quedan 10 - 4 = 6 porciones: 6/10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 12 porciones y se comen 9. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 12 porciones y se comen 9. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "3/12",
+          "correct": true
+        },
+        {
+          "label": "3/9"
+        },
+        {
+          "label": "3/13"
+        },
+        {
+          "label": "9/12"
+        }
+      ],
+      "explanation": "Quedan 12 - 9 = 3 porciones: 3/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 5 porciones y se comen 1. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 5 porciones y se comen 1. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "5/4"
+        },
+        {
+          "label": "4/1"
+        },
+        {
+          "label": "4/5",
+          "correct": true
+        },
+        {
+          "label": "4/6"
+        }
+      ],
+      "explanation": "Quedan 5 - 1 = 4 porciones: 4/5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 8 porciones y se comen 6. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 8 porciones y se comen 6. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "6/8"
+        },
+        {
+          "label": "2/6"
+        },
+        {
+          "label": "2/9"
+        },
+        {
+          "label": "2/8",
+          "correct": true
+        }
+      ],
+      "explanation": "Quedan 8 - 6 = 2 porciones: 2/8.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "Una pizza tiene 12 porciones y se comen 2. ¿Qué fracción queda?",
+      "say": "Una pizza tiene 12 porciones y se comen 2. ¿Qué fracción queda?",
+      "options": [
+        {
+          "label": "12/10"
+        },
+        {
+          "label": "10/13"
+        },
+        {
+          "label": "10/12",
+          "correct": true
+        },
+        {
+          "label": "2/12"
+        }
+      ],
+      "explanation": "Quedan 12 - 2 = 10 porciones: 10/12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 5/8 o 7/8?",
+      "say": "¿Qué fracción es mayor: 5 de 8 partes o 7 de 8 partes?",
+      "options": [
+        {
+          "label": "5/8"
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "7/8",
+          "correct": true
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 7/8 es mayor.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 3/8 o 5/8?",
+      "say": "¿Qué fracción es mayor: 3 de 8 partes o 5 de 8 partes?",
+      "options": [
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "5/8",
+          "correct": true
+        },
+        {
+          "label": "3/8"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 5/8 es mayor.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 3/6 o 4/6?",
+      "say": "¿Qué fracción es mayor: 3 de 6 partes o 4 de 6 partes?",
+      "options": [
+        {
+          "label": "4/6",
+          "correct": true
+        },
+        {
+          "label": "3/6"
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 4/6 es mayor.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 2/8 o 3/8?",
+      "say": "¿Qué fracción es mayor: 2 de 8 partes o 3 de 8 partes?",
+      "options": [
+        {
+          "label": "3/8",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "2/8"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 3/8 es mayor.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 8/10 o 1/10?",
+      "say": "¿Qué fracción es mayor: 8 de 10 partes o 1 de 10 partes?",
+      "options": [
+        {
+          "label": "1/10"
+        },
+        {
+          "label": "8/10",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 8/10 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 1/6 o 3/6?",
+      "say": "¿Qué fracción es mayor: 1 de 6 partes o 3 de 6 partes?",
+      "options": [
+        {
+          "label": "1/6"
+        },
+        {
+          "label": "3/6",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 3/6 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 2/5 o 1/5?",
+      "say": "¿Qué fracción es mayor: 2 de 5 partes o 1 de 5 partes?",
+      "options": [
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "2/5",
+          "correct": true
+        },
+        {
+          "label": "1/5"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 2/5 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 4/5 o 1/5?",
+      "say": "¿Qué fracción es mayor: 4 de 5 partes o 1 de 5 partes?",
+      "options": [
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "4/5",
+          "correct": true
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 4/5 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 9/12 o 3/12?",
+      "say": "¿Qué fracción es mayor: 9 de 12 partes o 3 de 12 partes?",
+      "options": [
+        {
+          "label": "9/12",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "3/12"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 9/12 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción es mayor: 1/5 o 3/5?",
+      "say": "¿Qué fracción es mayor: 1 de 5 partes o 3 de 5 partes?",
+      "options": [
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "3/5",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Con el mismo denominador, es mayor la que tiene más porciones: 3/5 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/2 o 1/4?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 2 o uno entre 4?",
+      "options": [
+        {
+          "label": "1/4"
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/2",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/2 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/3 o 1/6?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 3 o uno entre 6?",
+      "options": [
+        {
+          "label": "1/6"
+        },
+        {
+          "label": "1/3",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/3 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/4 o 1/8?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 4 o uno entre 8?",
+      "options": [
+        {
+          "label": "1/8"
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/4",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/4 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/2 o 1/3?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 2 o uno entre 3?",
+      "options": [
+        {
+          "label": "1/2",
+          "correct": true
+        },
+        {
+          "label": "1/3"
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/2 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/5 o 1/10?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 5 o uno entre 10?",
+      "options": [
+        {
+          "label": "1/5",
+          "correct": true
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/10"
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/5 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/3 o 1/4?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 3 o uno entre 4?",
+      "options": [
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/3",
+          "correct": true
+        },
+        {
+          "label": "1/4"
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/3 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/6 o 1/12?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 6 o uno entre 12?",
+      "options": [
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/12"
+        },
+        {
+          "label": "1/6",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/6 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/4 o 1/6?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 4 o uno entre 6?",
+      "options": [
+        {
+          "label": "1/6"
+        },
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/4",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/4 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/2 o 1/8?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 2 o uno entre 8?",
+      "options": [
+        {
+          "label": "1/2",
+          "correct": true
+        },
+        {
+          "label": "1/8"
+        },
+        {
+          "label": "Son iguales"
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/2 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué porción de pizza es más grande: 1/3 o 1/12?",
+      "say": "¿Qué porción de pizza es más grande: uno entre 3 o uno entre 12?",
+      "options": [
+        {
+          "label": "Son iguales"
+        },
+        {
+          "label": "1/12"
+        },
+        {
+          "label": "1/3",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuantas menos partes se hacen, más grande es cada una: 1/3 es mayor.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 1/2?",
+      "say": "¿Qué fracción vale lo mismo que 1 de 2 partes?",
+      "visual": "{pizza:2:1}",
+      "options": [
+        {
+          "label": "3/4"
+        },
+        {
+          "label": "2/4",
+          "correct": true
+        },
+        {
+          "label": "1/3"
+        },
+        {
+          "label": "1/4"
+        }
+      ],
+      "explanation": "1/2 = 2/4: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 1/3?",
+      "say": "¿Qué fracción vale lo mismo que 1 de 3 partes?",
+      "visual": "{pizza:3:1}",
+      "options": [
+        {
+          "label": "2/6",
+          "correct": true
+        },
+        {
+          "label": "3/1"
+        },
+        {
+          "label": "3/6"
+        },
+        {
+          "label": "1/4"
+        }
+      ],
+      "explanation": "1/3 = 2/6: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 1/4?",
+      "say": "¿Qué fracción vale lo mismo que 1 de 4 partes?",
+      "visual": "{pizza:4:1}",
+      "options": [
+        {
+          "label": "2/4"
+        },
+        {
+          "label": "1/5"
+        },
+        {
+          "label": "2/8",
+          "correct": true
+        },
+        {
+          "label": "3/8"
+        }
+      ],
+      "explanation": "1/4 = 2/8: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 2/3?",
+      "say": "¿Qué fracción vale lo mismo que 2 de 3 partes?",
+      "visual": "{pizza:3:2}",
+      "options": [
+        {
+          "label": "4/6",
+          "correct": true
+        },
+        {
+          "label": "3/6"
+        },
+        {
+          "label": "5/6"
+        },
+        {
+          "label": "2/6"
+        }
+      ],
+      "explanation": "2/3 = 4/6: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 3/4?",
+      "say": "¿Qué fracción vale lo mismo que 3 de 4 partes?",
+      "visual": "{pizza:4:3}",
+      "options": [
+        {
+          "label": "6/8",
+          "correct": true
+        },
+        {
+          "label": "3/5"
+        },
+        {
+          "label": "3/8"
+        },
+        {
+          "label": "4/8"
+        }
+      ],
+      "explanation": "3/4 = 6/8: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 1/5?",
+      "say": "¿Qué fracción vale lo mismo que 1 de 5 partes?",
+      "visual": "{pizza:5:1}",
+      "options": [
+        {
+          "label": "2/5"
+        },
+        {
+          "label": "3/10"
+        },
+        {
+          "label": "1/10"
+        },
+        {
+          "label": "2/10",
+          "correct": true
+        }
+      ],
+      "explanation": "1/5 = 2/10: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 1/6?",
+      "say": "¿Qué fracción vale lo mismo que 1 de 6 partes?",
+      "visual": "{pizza:6:1}",
+      "options": [
+        {
+          "label": "6/1"
+        },
+        {
+          "label": "2/12",
+          "correct": true
+        },
+        {
+          "label": "2/6"
+        },
+        {
+          "label": "1/7"
+        }
+      ],
+      "explanation": "1/6 = 2/12: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Qué fracción vale lo mismo que 2/5?",
+      "say": "¿Qué fracción vale lo mismo que 2 de 5 partes?",
+      "visual": "{pizza:5:2}",
+      "options": [
+        {
+          "label": "4/10",
+          "correct": true
+        },
+        {
+          "label": "3/10"
+        },
+        {
+          "label": "5/10"
+        },
+        {
+          "label": "2/6"
+        }
+      ],
+      "explanation": "2/5 = 4/10: son la misma parte de la pizza.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 1/4 de 12 porciones?",
+      "say": "¿Cuánto es 1 entre 4 de 12 porciones?",
+      "options": [
+        {
+          "label": "9"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "12 ÷ 4 = 3 y 3 × 1 = 3. Entonces 1/4 de 12 es 3.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 1/3 de 12 porciones?",
+      "say": "¿Cuánto es 1 entre 3 de 12 porciones?",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "12 ÷ 3 = 4 y 4 × 1 = 4. Entonces 1/3 de 12 es 4.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 3/4 de 8 porciones?",
+      "say": "¿Cuánto es 3 entre 4 de 8 porciones?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "8 ÷ 4 = 2 y 2 × 3 = 6. Entonces 3/4 de 8 es 6.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 2/5 de 10 porciones?",
+      "say": "¿Cuánto es 2 entre 5 de 10 porciones?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "10 ÷ 5 = 2 y 2 × 2 = 4. Entonces 2/5 de 10 es 4.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 1/4 de 20 porciones?",
+      "say": "¿Cuánto es 1 entre 4 de 20 porciones?",
+      "options": [
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "5",
+          "correct": true
+        }
+      ],
+      "explanation": "20 ÷ 4 = 5 y 5 × 1 = 5. Entonces 1/4 de 20 es 5.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 2/3 de 18 porciones?",
+      "say": "¿Cuánto es 2 entre 3 de 18 porciones?",
+      "options": [
+        {
+          "label": "13"
+        },
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "18 ÷ 3 = 6 y 6 × 2 = 12. Entonces 2/3 de 18 es 12.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 1/6 de 24 porciones?",
+      "say": "¿Cuánto es 1 entre 6 de 24 porciones?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "4",
+          "correct": true
+        }
+      ],
+      "explanation": "24 ÷ 6 = 4 y 4 × 1 = 4. Entonces 1/6 de 24 es 4.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 3/5 de 15 porciones?",
+      "say": "¿Cuánto es 3 entre 5 de 15 porciones?",
+      "options": [
+        {
+          "label": "15"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "9",
+          "correct": true
+        }
+      ],
+      "explanation": "15 ÷ 5 = 3 y 3 × 3 = 9. Entonces 3/5 de 15 es 9.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 5/6 de 12 porciones?",
+      "say": "¿Cuánto es 5 entre 6 de 12 porciones?",
+      "options": [
+        {
+          "label": "12"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "30"
+        }
+      ],
+      "explanation": "12 ÷ 6 = 2 y 2 × 5 = 10. Entonces 5/6 de 12 es 10.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 3/8 de 16 porciones?",
+      "say": "¿Cuánto es 3 entre 8 de 16 porciones?",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "16 ÷ 8 = 2 y 2 × 3 = 6. Entonces 3/8 de 16 es 6.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 7/10 de 20 porciones?",
+      "say": "¿Cuánto es 7 entre 10 de 20 porciones?",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "16"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "20 ÷ 10 = 2 y 2 × 7 = 14. Entonces 7/10 de 20 es 14.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 5/6 de 30 porciones?",
+      "say": "¿Cuánto es 5 entre 6 de 30 porciones?",
+      "options": [
+        {
+          "label": "26"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "25",
+          "correct": true
+        },
+        {
+          "label": "30"
+        }
+      ],
+      "explanation": "30 ÷ 6 = 5 y 5 × 5 = 25. Entonces 5/6 de 30 es 25.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 1/2 de 12 porciones?",
+      "say": "¿Cuánto es 1 entre 2 de 12 porciones?",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "12 ÷ 2 = 6 y 6 × 1 = 6. Entonces 1/2 de 12 es 6.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "prompt": "¿Cuánto es 3/4 de 16 porciones?",
+      "say": "¿Cuánto es 3 entre 4 de 16 porciones?",
+      "options": [
+        {
+          "label": "11"
+        },
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "16 ÷ 4 = 4 y 4 × 3 = 12. Entonces 3/4 de 16 es 12.",
+      "courses": [
+        "p4"
+      ]
+    }
+  ]
+}

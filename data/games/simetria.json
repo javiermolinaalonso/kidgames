@@ -1,0 +1,2403 @@
+{
+  "version": "1.0",
+  "id": "simetria",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Cuál completa la mariposa de forma simétrica?",
+      "say": "Mira la mariposa. ¿Qué parte falta para que sea simétrica?",
+      "visual": "<div class=\"symmetry-visual\"><span>{img:nature/butterfly}</span><span class=\"half-hidden\">?</span></div>",
+      "options": [
+        {
+          "label": "La misma ala",
+          "correct": true
+        },
+        {
+          "label": "Un ala más grande"
+        },
+        {
+          "label": "Sin ala"
+        }
+      ],
+      "explanation": "Las mariposas tienen alas simétricas: iguales en ambos lados.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: rojo, azul, rojo, azul, rojo. ¿Qué sigue?",
+      "options": [
+        {
+          "correct": true,
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_circle}</span><span class=\"opt-label\">Azul</span>",
+          "aria": "Azul"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/red_circle}</span><span class=\"opt-label\">Rojo</span>",
+          "aria": "Rojo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_circle}</span><span class=\"opt-label\">Verde</span>",
+          "aria": "Verde"
+        }
+      ],
+      "explanation": "El patrón alterna rojo y azul, así que sigue azul.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}{img:symbols/blue_circle}{img:symbols/red_circle}{img:symbols/blue_circle}{img:symbols/red_circle}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: estrella, estrella, luna. ¿Qué sigue?",
+      "options": [
+        {
+          "correct": true,
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Estrella</span>",
+          "aria": "Estrella"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Luna</span>",
+          "aria": "Luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Sol</span>",
+          "aria": "Sol"
+        }
+      ],
+      "explanation": "El patrón es: dos estrellas, una luna. Vuelve a empezar con estrella.",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}{img:objects/star}{img:nature/moon_crescent}{img:objects/star}{img:objects/star}{img:nature/moon_crescent}</span>",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas formas es simétrica?",
+      "say": "¿Cuál de estas formas tiene simetría?",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/white_square}</span><span class=\"opt-label\">Cuadrado</span>",
+          "aria": "Cuadrado",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/triangular_ruler}</span><span class=\"opt-label\">Escaleno</span>",
+          "aria": "Triángulo escaleno"
+        }
+      ],
+      "explanation": "El cuadrado tiene varios ejes de simetría: se puede dividir en partes iguales.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue? 1, 2, 3, 1, 2, 3, 1",
+      "say": "Mira la secuencia: uno, dos, tres, uno, dos, tres, uno. ¿Qué número sigue?",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "El patrón 1-2-3 se repite. Después de 1 viene 2.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Si doblas un papel por la mitad y recortas un corazón, ¿qué obtienes?",
+      "say": "Si doblas un papel y recortas medio corazón, ¿qué obtienes al abrir?",
+      "options": [
+        {
+          "label": "Un corazón simétrico",
+          "correct": true
+        },
+        {
+          "label": "Medio corazón"
+        },
+        {
+          "label": "Dos corazones"
+        }
+      ],
+      "explanation": "Al doblar y recortar, obtienes una figura simétrica: igual en ambos lados.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: sol, rojo, sol, rojo, sol. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}{img:symbols/red_circle}{img:nature/sun}{img:symbols/red_circle}{img:nature/sun}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/red_circle}</span><span class=\"opt-label\">Rojo</span>",
+          "aria": "Rojo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/orange_circle}</span><span class=\"opt-label\">Naranja</span>",
+          "aria": "Naranja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Corazón</span>",
+          "aria": "Corazón"
+        }
+      ],
+      "explanation": "El patrón alterna: sol, rojo. Sigue rojo.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: naranja, fuego, naranja, fuego, naranja. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/orange_circle}{img:nature/fire}{img:symbols/orange_circle}{img:nature/fire}{img:symbols/orange_circle}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/leaf}</span><span class=\"opt-label\">Hoja</span>",
+          "aria": "Hoja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_square}</span><span class=\"opt-label\">Cuadrado verde</span>",
+          "aria": "Cuadrado verde"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego",
+          "correct": true
+        }
+      ],
+      "explanation": "El patrón alterna: naranja, fuego. Sigue fuego.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: sol, corazón, sol, corazón, sol. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:nature/sun}{img:symbols/heart}{img:nature/sun}{img:symbols/heart}{img:nature/sun}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Corazón</span>",
+          "aria": "Corazón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_square}</span><span class=\"opt-label\">Cuadrado azul</span>",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego"
+        }
+      ],
+      "explanation": "El patrón alterna: sol, corazón. Sigue corazón.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: rojo, mariposa, rojo, mariposa, rojo, mariposa. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}{img:nature/butterfly}{img:symbols/red_circle}{img:nature/butterfly}{img:symbols/red_circle}{img:nature/butterfly}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_circle}</span><span class=\"opt-label\">Verde</span>",
+          "aria": "Verde"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Flor</span>",
+          "aria": "Flor"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/red_circle}</span><span class=\"opt-label\">Rojo</span>",
+          "aria": "Rojo",
+          "correct": true
+        }
+      ],
+      "explanation": "El patrón alterna: rojo, mariposa. Sigue rojo.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: estrella, estrella, fuego, estrella, estrella, fuego, estrella. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}{img:objects/star}{img:nature/fire}{img:objects/star}{img:objects/star}{img:nature/fire}{img:objects/star}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}</span><span class=\"opt-label\">Estrella</span>",
+          "aria": "Estrella",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/purple_circle}</span><span class=\"opt-label\">Morado</span>",
+          "aria": "Morado"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_square}</span><span class=\"opt-label\">Cuadrado amarillo</span>",
+          "aria": "Cuadrado amarillo"
+        }
+      ],
+      "explanation": "El patrón se repite: estrella, estrella, fuego. Sigue estrella.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué elemento falta en el patrón?",
+      "say": "Mira el patrón: hoja, hoja, arcoíris, hoja, hueco, arcoíris, hoja. ¿Qué elemento falta?",
+      "visual": "<span class=\"big-emoji\">{img:nature/leaf}{img:nature/leaf}{img:nature/rainbow}{img:nature/leaf}</span><span class=\"word-chip\">?</span><span class=\"big-emoji\">{img:nature/rainbow}{img:nature/leaf}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/leaf}</span><span class=\"opt-label\">Hoja</span>",
+          "aria": "Hoja",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/purple_circle}</span><span class=\"opt-label\">Morado</span>",
+          "aria": "Morado"
+        }
+      ],
+      "explanation": "El patrón se repite: hoja, hoja, arcoíris. Sigue hoja.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: rojo, manzana, manzana, rojo, manzana, manzana, rojo. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}{img:food/apple}{img:food/apple}{img:symbols/red_circle}{img:food/apple}{img:food/apple}{img:symbols/red_circle}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_circle}</span><span class=\"opt-label\">Amarillo</span>",
+          "aria": "Amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Sol</span>",
+          "aria": "Sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Manzana</span>",
+          "aria": "Manzana",
+          "correct": true
+        }
+      ],
+      "explanation": "El patrón se repite: rojo, manzana, manzana. Sigue manzana.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: manzana, cuadrado amarillo, cuadrado amarillo, manzana, cuadrado amarillo, cuadrado amarillo, manzana. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}{img:symbols/yellow_square}{img:symbols/yellow_square}{img:food/apple}{img:symbols/yellow_square}{img:symbols/yellow_square}{img:food/apple}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_square}</span><span class=\"opt-label\">Cuadrado azul</span>",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_square}</span><span class=\"opt-label\">Cuadrado amarillo</span>",
+          "aria": "Cuadrado amarillo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/purple_circle}</span><span class=\"opt-label\">Morado</span>",
+          "aria": "Morado"
+        }
+      ],
+      "explanation": "El patrón se repite: manzana, cuadrado amarillo, cuadrado amarillo. Sigue cuadrado amarillo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué elemento falta en el patrón?",
+      "say": "Mira el patrón: mariposa, corazón, naranja, mariposa, hueco, naranja, mariposa. ¿Qué elemento falta?",
+      "visual": "<span class=\"big-emoji\">{img:nature/butterfly}{img:symbols/heart}{img:symbols/orange_circle}{img:nature/butterfly}</span><span class=\"word-chip\">?</span><span class=\"big-emoji\">{img:symbols/orange_circle}{img:nature/butterfly}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/orange_circle}</span><span class=\"opt-label\">Naranja</span>",
+          "aria": "Naranja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Corazón</span>",
+          "aria": "Corazón",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano"
+        }
+      ],
+      "explanation": "El patrón se repite: mariposa, corazón, naranja. Sigue corazón.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: arcoíris, azul, estrella, arcoíris, azul, estrella, arcoíris. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rainbow}{img:symbols/blue_circle}{img:objects/star}{img:nature/rainbow}{img:symbols/blue_circle}{img:objects/star}{img:nature/rainbow}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_circle}</span><span class=\"opt-label\">Azul</span>",
+          "aria": "Azul",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Luna</span>",
+          "aria": "Luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_square}</span><span class=\"opt-label\">Cuadrado azul</span>",
+          "aria": "Cuadrado azul"
+        }
+      ],
+      "explanation": "El patrón se repite: arcoíris, azul, estrella. Sigue azul.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: cuadrado azul, fuego, luna, cuadrado azul, fuego, luna, cuadrado azul, fuego. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/blue_square}{img:nature/fire}{img:nature/moon_crescent}{img:symbols/blue_square}{img:nature/fire}{img:nature/moon_crescent}{img:symbols/blue_square}{img:nature/fire}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_circle}</span><span class=\"opt-label\">Amarillo</span>",
+          "aria": "Amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Luna</span>",
+          "aria": "Luna",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego"
+        }
+      ],
+      "explanation": "El patrón se repite: cuadrado azul, fuego, luna. Sigue luna.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué elemento falta en el patrón?",
+      "say": "Mira el patrón: amarillo, amarillo, manzana, manzana, amarillo, amarillo, hueco, manzana, amarillo. ¿Qué elemento falta?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/yellow_circle}{img:symbols/yellow_circle}{img:food/apple}{img:food/apple}{img:symbols/yellow_circle}{img:symbols/yellow_circle}</span><span class=\"word-chip\">?</span><span class=\"big-emoji\">{img:food/apple}{img:symbols/yellow_circle}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Manzana</span>",
+          "aria": "Manzana",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego"
+        }
+      ],
+      "explanation": "El patrón se repite: amarillo, amarillo, manzana, manzana. Sigue manzana.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: cuadrado verde, cuadrado verde, rojo, rojo, cuadrado verde, cuadrado verde, rojo, rojo, cuadrado verde. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/green_square}{img:symbols/green_square}{img:symbols/red_circle}{img:symbols/red_circle}{img:symbols/green_square}{img:symbols/green_square}{img:symbols/red_circle}{img:symbols/red_circle}{img:symbols/green_square}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_square}</span><span class=\"opt-label\">Cuadrado verde</span>",
+          "aria": "Cuadrado verde",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_circle}</span><span class=\"opt-label\">Azul</span>",
+          "aria": "Azul"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/water}</span><span class=\"opt-label\">Gota</span>",
+          "aria": "Gota"
+        }
+      ],
+      "explanation": "El patrón se repite: cuadrado verde, cuadrado verde, rojo, rojo. Sigue cuadrado verde.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: rojo, naranja, rojo, hoja, rojo, naranja, rojo, hoja, rojo. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}{img:symbols/orange_circle}{img:symbols/red_circle}{img:nature/leaf}{img:symbols/red_circle}{img:symbols/orange_circle}{img:symbols/red_circle}{img:nature/leaf}{img:symbols/red_circle}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/red_square}</span><span class=\"opt-label\">Cuadrado rojo</span>",
+          "aria": "Cuadrado rojo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/orange_circle}</span><span class=\"opt-label\">Naranja</span>",
+          "aria": "Naranja",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}</span><span class=\"opt-label\">Corazón</span>",
+          "aria": "Corazón"
+        }
+      ],
+      "explanation": "El patrón se repite: rojo, naranja, rojo, hoja. Sigue naranja.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué elemento falta en el patrón?",
+      "say": "Mira el patrón: naranja, gota, manzana, rojo, naranja, gota, hueco, rojo, naranja. ¿Qué elemento falta?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/orange_circle}{img:nature/water}{img:food/apple}{img:symbols/red_circle}{img:symbols/orange_circle}{img:nature/water}</span><span class=\"word-chip\">?</span><span class=\"big-emoji\">{img:symbols/red_circle}{img:symbols/orange_circle}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}</span><span class=\"opt-label\">Sol</span>",
+          "aria": "Sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}</span><span class=\"opt-label\">Manzana</span>",
+          "aria": "Manzana",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/water}</span><span class=\"opt-label\">Gota</span>",
+          "aria": "Gota"
+        }
+      ],
+      "explanation": "El patrón se repite: naranja, gota, manzana, rojo. Sigue manzana.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: hoja, fuego, gota, naranja, hoja, fuego, gota, naranja, hoja. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:nature/leaf}{img:nature/fire}{img:nature/water}{img:symbols/orange_circle}{img:nature/leaf}{img:nature/fire}{img:nature/water}{img:symbols/orange_circle}{img:nature/leaf}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_square}</span><span class=\"opt-label\">Cuadrado azul</span>",
+          "aria": "Cuadrado azul"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}</span><span class=\"opt-label\">Flor</span>",
+          "aria": "Flor"
+        }
+      ],
+      "explanation": "El patrón se repite: hoja, fuego, gota, naranja. Sigue fuego.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: plátano, plátano, mariposa, estrella, plátano, plátano, mariposa, estrella, plátano. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:food/banana}{img:food/banana}{img:nature/butterfly}{img:objects/star}{img:food/banana}{img:food/banana}{img:nature/butterfly}{img:objects/star}{img:food/banana}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/butterfly}</span><span class=\"opt-label\">Mariposa</span>",
+          "aria": "Mariposa"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Luna</span>",
+          "aria": "Luna"
+        }
+      ],
+      "explanation": "El patrón se repite: plátano, plátano, mariposa, estrella. Sigue plátano.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué elemento falta en el patrón?",
+      "say": "Mira el patrón: cuadrado verde, cuadrado amarillo, cuadrado amarillo, hoja, cuadrado verde, cuadrado amarillo, hueco, hoja, cuadrado verde. ¿Qué elemento falta?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/green_square}{img:symbols/yellow_square}{img:symbols/yellow_square}{img:nature/leaf}{img:symbols/green_square}{img:symbols/yellow_square}</span><span class=\"word-chip\">?</span><span class=\"big-emoji\">{img:nature/leaf}{img:symbols/green_square}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_square}</span><span class=\"opt-label\">Cuadrado amarillo</span>",
+          "aria": "Cuadrado amarillo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/fire}</span><span class=\"opt-label\">Fuego</span>",
+          "aria": "Fuego"
+        }
+      ],
+      "explanation": "El patrón se repite: cuadrado verde, cuadrado amarillo, cuadrado amarillo, hoja. Sigue cuadrado amarillo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: arcoíris, arcoíris, arcoíris, hoja, arcoíris, arcoíris, arcoíris, hoja, arcoíris. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rainbow}{img:nature/rainbow}{img:nature/rainbow}{img:nature/leaf}{img:nature/rainbow}{img:nature/rainbow}{img:nature/rainbow}{img:nature/leaf}{img:nature/rainbow}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/rainbow}</span><span class=\"opt-label\">Arcoíris</span>",
+          "aria": "Arcoíris",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/orange_circle}</span><span class=\"opt-label\">Naranja</span>",
+          "aria": "Naranja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}</span><span class=\"opt-label\">Plátano</span>",
+          "aria": "Plátano"
+        }
+      ],
+      "explanation": "El patrón se repite: arcoíris, arcoíris, arcoíris, hoja. Sigue arcoíris.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué sigue en este patrón?",
+      "say": "Mira el patrón: arcoíris, luna, cuadrado amarillo, cuadrado amarillo, arcoíris, luna, cuadrado amarillo, cuadrado amarillo, arcoíris. ¿Qué sigue?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rainbow}{img:nature/moon_crescent}{img:symbols/yellow_square}{img:symbols/yellow_square}{img:nature/rainbow}{img:nature/moon_crescent}{img:symbols/yellow_square}{img:symbols/yellow_square}{img:nature/rainbow}</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}</span><span class=\"opt-label\">Luna</span>",
+          "aria": "Luna",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/leaf}</span><span class=\"opt-label\">Hoja</span>",
+          "aria": "Hoja"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_circle}</span><span class=\"opt-label\">Amarillo</span>",
+          "aria": "Amarillo"
+        }
+      ],
+      "explanation": "El patrón se repite: arcoíris, luna, cuadrado amarillo, cuadrado amarillo. Sigue luna.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 2, 4, 6, 8, ?",
+      "say": "Completa la serie: 2, 4, 6, 8, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "12"
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "10",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuenta de 2 en 2. Sigue 10.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 1, 3, 5, 7, ?",
+      "say": "Completa la serie: 1, 3, 5, 7, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "Son los números impares: se suma 2. Sigue 9.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 5, 10, 15, 20, ?",
+      "say": "Completa la serie: 5, 10, 15, 20, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "30"
+        },
+        {
+          "label": "21"
+        },
+        {
+          "label": "22"
+        },
+        {
+          "label": "25",
+          "correct": true
+        }
+      ],
+      "explanation": "Cuenta de 5 en 5. Sigue 25.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 10, 20, 30, 40, ?",
+      "say": "Completa la serie: 10, 20, 30, 40, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "45"
+        },
+        {
+          "label": "41"
+        },
+        {
+          "label": "50",
+          "correct": true
+        },
+        {
+          "label": "60"
+        }
+      ],
+      "explanation": "Cuenta de 10 en 10. Sigue 50.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 1, 2, 1, 2, 1, ?",
+      "say": "Completa la serie: 1, 2, 1, 2, 1, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "0"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "Se repite 1, 2. Sigue 2.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 3, 6, 9, 12, ?",
+      "say": "Completa la serie: 3, 6, 9, 12, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "16"
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "Cuenta de 3 en 3. Sigue 15.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 20, 18, 16, 14, ?",
+      "say": "Completa la serie: 20, 18, 16, 14, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "15"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "13"
+        }
+      ],
+      "explanation": "Cada vez se resta 2. Sigue 12.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 30, 25, 20, 15, ?",
+      "say": "Completa la serie: 30, 25, 20, 15, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "5"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "Cada vez se restan 5. Sigue 10.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 1, 2, 4, 8, ?",
+      "say": "Completa la serie: 1, 2, 4, 8, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "16",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "Cada número es el doble del anterior. Sigue 16.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 1, 2, 4, 5, 7, ?",
+      "say": "Completa la serie: 1, 2, 4, 5, 7, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "10"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8",
+          "correct": true
+        }
+      ],
+      "explanation": "Se suma 1 y luego 2, y así siempre. Sigue 8.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 1, 3, 6, 10, ?",
+      "say": "Completa la serie: 1, 3, 6, 10, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "13"
+        },
+        {
+          "label": "16"
+        },
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "14"
+        }
+      ],
+      "explanation": "Se suma 2, luego 3, luego 4 y ahora 5. Sigue 15.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 100, 90, 80, 70, ?",
+      "say": "Completa la serie: 100, 90, 80, 70, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "50"
+        },
+        {
+          "label": "75"
+        },
+        {
+          "label": "60",
+          "correct": true
+        },
+        {
+          "label": "65"
+        }
+      ],
+      "explanation": "Cada vez se restan 10. Sigue 60.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 4, 8, 12, 16, ?",
+      "say": "Completa la serie: 4, 8, 12, 16, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "22"
+        },
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "24"
+        }
+      ],
+      "explanation": "Cuenta de 4 en 4. Sigue 20.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Completa la serie: 2, 5, 8, 11, ?",
+      "say": "Completa la serie: 2, 5, 8, 11, ¿cuál sigue?",
+      "options": [
+        {
+          "label": "16"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "13"
+        }
+      ],
+      "explanation": "Cada vez se suman 3. Sigue 14.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">M  N  J</span>",
+      "options": [
+        {
+          "label": "J"
+        },
+        {
+          "label": "M",
+          "correct": true
+        },
+        {
+          "label": "N"
+        }
+      ],
+      "explanation": "La M se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">H  L  J  S</span>",
+      "options": [
+        {
+          "label": "H",
+          "correct": true
+        },
+        {
+          "label": "L"
+        },
+        {
+          "label": "S"
+        },
+        {
+          "label": "J"
+        }
+      ],
+      "explanation": "La H se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">L  W  R</span>",
+      "options": [
+        {
+          "label": "W",
+          "correct": true
+        },
+        {
+          "label": "R"
+        },
+        {
+          "label": "L"
+        }
+      ],
+      "explanation": "La W se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">N  F  V  L</span>",
+      "options": [
+        {
+          "label": "N"
+        },
+        {
+          "label": "L"
+        },
+        {
+          "label": "F"
+        },
+        {
+          "label": "V",
+          "correct": true
+        }
+      ],
+      "explanation": "La V se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">Z  Y  P</span>",
+      "options": [
+        {
+          "label": "P"
+        },
+        {
+          "label": "Z"
+        },
+        {
+          "label": "Y",
+          "correct": true
+        }
+      ],
+      "explanation": "La Y se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">P  U  Z  F</span>",
+      "options": [
+        {
+          "label": "U",
+          "correct": true
+        },
+        {
+          "label": "F"
+        },
+        {
+          "label": "Z"
+        },
+        {
+          "label": "P"
+        }
+      ],
+      "explanation": "La U se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">X  L  F</span>",
+      "options": [
+        {
+          "label": "L"
+        },
+        {
+          "label": "X",
+          "correct": true
+        },
+        {
+          "label": "F"
+        }
+      ],
+      "explanation": "La X se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "say": "¿Cuál de estas letras es simétrica? Imagina una línea vertical en el centro.",
+      "visual": "<span class=\"word-chip\">J  L  R  T</span>",
+      "options": [
+        {
+          "label": "R"
+        },
+        {
+          "label": "J"
+        },
+        {
+          "label": "T",
+          "correct": true
+        },
+        {
+          "label": "L"
+        }
+      ],
+      "explanation": "La T se puede doblar por la mitad y las dos partes coinciden.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras NO es simétrica respecto a una línea vertical?",
+      "say": "¿Cuál de estas letras no es simétrica respecto a una línea vertical?",
+      "options": [
+        {
+          "label": "U"
+        },
+        {
+          "label": "H"
+        },
+        {
+          "label": "W"
+        },
+        {
+          "label": "G",
+          "correct": true
+        }
+      ],
+      "explanation": "La G no tiene dos mitades iguales al doblarla por el centro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras NO es simétrica respecto a una línea vertical?",
+      "say": "¿Cuál de estas letras no es simétrica respecto a una línea vertical?",
+      "options": [
+        {
+          "label": "P",
+          "correct": true
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "O"
+        },
+        {
+          "label": "V"
+        }
+      ],
+      "explanation": "La P no tiene dos mitades iguales al doblarla por el centro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras NO es simétrica respecto a una línea vertical?",
+      "say": "¿Cuál de estas letras no es simétrica respecto a una línea vertical?",
+      "options": [
+        {
+          "label": "V"
+        },
+        {
+          "label": "R",
+          "correct": true
+        },
+        {
+          "label": "M"
+        },
+        {
+          "label": "O"
+        }
+      ],
+      "explanation": "La R no tiene dos mitades iguales al doblarla por el centro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras NO es simétrica respecto a una línea vertical?",
+      "say": "¿Cuál de estas letras no es simétrica respecto a una línea vertical?",
+      "options": [
+        {
+          "label": "T"
+        },
+        {
+          "label": "H"
+        },
+        {
+          "label": "U"
+        },
+        {
+          "label": "L",
+          "correct": true
+        }
+      ],
+      "explanation": "La L no tiene dos mitades iguales al doblarla por el centro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas palabras se lee igual de izquierda a derecha que de derecha a izquierda?",
+      "say": "¿Cuál de estas palabras se lee igual del derecho que del revés?",
+      "options": [
+        {
+          "label": "MESA"
+        },
+        {
+          "label": "SOL"
+        },
+        {
+          "label": "OSO",
+          "correct": true
+        },
+        {
+          "label": "GATO"
+        }
+      ],
+      "explanation": "OSO es simétrica: se lee igual al revés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas palabras se lee igual de izquierda a derecha que de derecha a izquierda?",
+      "say": "¿Cuál de estas palabras se lee igual del derecho que del revés?",
+      "options": [
+        {
+          "label": "ANA",
+          "correct": true
+        },
+        {
+          "label": "PATO"
+        },
+        {
+          "label": "LUNA"
+        },
+        {
+          "label": "RANA"
+        }
+      ],
+      "explanation": "ANA es simétrica: se lee igual al revés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas palabras se lee igual de izquierda a derecha que de derecha a izquierda?",
+      "say": "¿Cuál de estas palabras se lee igual del derecho que del revés?",
+      "options": [
+        {
+          "label": "ALTO"
+        },
+        {
+          "label": "ALA",
+          "correct": true
+        },
+        {
+          "label": "LAGO"
+        },
+        {
+          "label": "OLA"
+        }
+      ],
+      "explanation": "ALA es simétrica: se lee igual al revés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas palabras se lee igual de izquierda a derecha que de derecha a izquierda?",
+      "say": "¿Cuál de estas palabras se lee igual del derecho que del revés?",
+      "options": [
+        {
+          "label": "OJO",
+          "correct": true
+        },
+        {
+          "label": "ODA"
+        },
+        {
+          "label": "OREJA"
+        },
+        {
+          "label": "OVEJA"
+        }
+      ],
+      "explanation": "OJO es simétrica: se lee igual al revés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas palabras se lee igual de izquierda a derecha que de derecha a izquierda?",
+      "say": "¿Cuál de estas palabras se lee igual del derecho que del revés?",
+      "options": [
+        {
+          "label": "ROSA"
+        },
+        {
+          "label": "RADIO"
+        },
+        {
+          "label": "RATÓN"
+        },
+        {
+          "label": "RADAR",
+          "correct": true
+        }
+      ],
+      "explanation": "RADAR es simétrica: se lee igual al revés.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos números es simétrico, es decir, se lee igual al revés?",
+      "say": "¿Cuál de estos números es simétrico? ¿Cuál se lee igual al revés?",
+      "options": [
+        {
+          "label": "211"
+        },
+        {
+          "label": "121",
+          "correct": true
+        },
+        {
+          "label": "112"
+        },
+        {
+          "label": "123"
+        }
+      ],
+      "explanation": "El 121 se lee igual de izquierda a derecha y de derecha a izquierda.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos números es simétrico, es decir, se lee igual al revés?",
+      "say": "¿Cuál de estos números es simétrico? ¿Cuál se lee igual al revés?",
+      "options": [
+        {
+          "label": "455"
+        },
+        {
+          "label": "454",
+          "correct": true
+        },
+        {
+          "label": "544"
+        },
+        {
+          "label": "445"
+        }
+      ],
+      "explanation": "El 454 se lee igual de izquierda a derecha y de derecha a izquierda.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos números es simétrico, es decir, se lee igual al revés?",
+      "say": "¿Cuál de estos números es simétrico? ¿Cuál se lee igual al revés?",
+      "options": [
+        {
+          "label": "3113"
+        },
+        {
+          "label": "1331",
+          "correct": true
+        },
+        {
+          "label": "1313"
+        },
+        {
+          "label": "1233"
+        }
+      ],
+      "explanation": "El 1331 se lee igual de izquierda a derecha y de derecha a izquierda.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos números es simétrico, es decir, se lee igual al revés?",
+      "say": "¿Cuál de estos números es simétrico? ¿Cuál se lee igual al revés?",
+      "options": [
+        {
+          "label": "7070"
+        },
+        {
+          "label": "7007",
+          "correct": true
+        },
+        {
+          "label": "7700"
+        },
+        {
+          "label": "7077"
+        }
+      ],
+      "explanation": "El 7007 se lee igual de izquierda a derecha y de derecha a izquierda.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Colocas un espejo vertical a la derecha de la flecha →. ¿Cómo se ve el reflejo?",
+      "say": "Colocas un espejo vertical a la derecha de la flecha →. ¿Cómo se ve el reflejo?",
+      "options": [
+        {
+          "label": "↓"
+        },
+        {
+          "label": "→"
+        },
+        {
+          "label": "←",
+          "correct": true
+        },
+        {
+          "label": "↑"
+        }
+      ],
+      "explanation": "La flecha y su reflejo se apuntan de frente, como en un espejo: el reflejo es ←.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Pones un espejo vertical a la izquierda de la flecha ←. ¿Cómo se ve el reflejo?",
+      "say": "Pones un espejo vertical a la izquierda de la flecha ←. ¿Cómo se ve el reflejo?",
+      "options": [
+        {
+          "label": "←"
+        },
+        {
+          "label": "↓"
+        },
+        {
+          "label": "→",
+          "correct": true
+        },
+        {
+          "label": "↑"
+        }
+      ],
+      "explanation": "El espejo da la vuelta a la dirección horizontal: el reflejo es →.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Colocas un espejo horizontal debajo de la flecha ↑. ¿Cómo se ve el reflejo?",
+      "say": "Colocas un espejo horizontal debajo de la flecha ↑. ¿Cómo se ve el reflejo?",
+      "options": [
+        {
+          "label": "↓",
+          "correct": true
+        },
+        {
+          "label": "←"
+        },
+        {
+          "label": "↑"
+        },
+        {
+          "label": "→"
+        }
+      ],
+      "explanation": "Un espejo horizontal da la vuelta a lo de arriba y abajo: el reflejo es ↓.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Pones un espejo horizontal encima de la flecha ↓. ¿Cómo se ve el reflejo?",
+      "say": "Pones un espejo horizontal encima de la flecha ↓. ¿Cómo se ve el reflejo?",
+      "options": [
+        {
+          "label": "→"
+        },
+        {
+          "label": "←"
+        },
+        {
+          "label": "↓"
+        },
+        {
+          "label": "↑",
+          "correct": true
+        }
+      ],
+      "explanation": "El reflejo en un espejo horizontal de ↓ es ↑.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Reflejas la letra b en un espejo vertical colocado a su derecha. ¿Qué letra ves?",
+      "say": "Reflejas la letra b en un espejo vertical colocado a su derecha. ¿Qué letra ves?",
+      "options": [
+        {
+          "label": "q"
+        },
+        {
+          "label": "b"
+        },
+        {
+          "label": "p"
+        },
+        {
+          "label": "d",
+          "correct": true
+        }
+      ],
+      "explanation": "La b reflejada en vertical se convierte en d.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Reflejas la letra p en un espejo vertical. ¿Qué letra ves?",
+      "say": "Reflejas la letra p en un espejo vertical. ¿Qué letra ves?",
+      "options": [
+        {
+          "label": "q",
+          "correct": true
+        },
+        {
+          "label": "p"
+        },
+        {
+          "label": "d"
+        },
+        {
+          "label": "b"
+        }
+      ],
+      "explanation": "La p reflejada en vertical se convierte en q.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Reflejas la letra b en un espejo horizontal colocado debajo. ¿Qué letra ves?",
+      "say": "Reflejas la letra b en un espejo horizontal colocado debajo. ¿Qué letra ves?",
+      "options": [
+        {
+          "label": "q"
+        },
+        {
+          "label": "d"
+        },
+        {
+          "label": "b"
+        },
+        {
+          "label": "p",
+          "correct": true
+        }
+      ],
+      "explanation": "La b reflejada hacia abajo se convierte en p.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Reflejas la letra d en un espejo vertical. ¿Qué letra ves?",
+      "say": "Reflejas la letra d en un espejo vertical. ¿Qué letra ves?",
+      "options": [
+        {
+          "label": "d"
+        },
+        {
+          "label": "q"
+        },
+        {
+          "label": "b",
+          "correct": true
+        },
+        {
+          "label": "p"
+        }
+      ],
+      "explanation": "La d reflejada en vertical se convierte en b.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: rojo, azul, verde. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}{img:symbols/blue_circle}{img:symbols/green_circle}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/red_circle}{img:symbols/blue_circle}{img:symbols/green_circle}</span>",
+          "aria": "rojo, azul, verde"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_circle}{img:symbols/blue_circle}{img:symbols/red_circle}</span>",
+          "aria": "verde, azul, rojo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_circle}{img:symbols/green_circle}{img:symbols/red_circle}</span>",
+          "aria": "azul, verde, rojo"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: verde, azul, rojo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: estrella, corazón, sol. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}{img:symbols/heart}{img:nature/sun}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}{img:symbols/heart}{img:nature/sun}</span>",
+          "aria": "estrella, corazón, sol"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}{img:symbols/heart}{img:objects/star}</span>",
+          "aria": "sol, corazón, estrella",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}{img:nature/sun}{img:objects/star}</span>",
+          "aria": "corazón, sol, estrella"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: sol, corazón, estrella.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: manzana, plátano, flor. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:food/apple}{img:food/banana}{img:nature/flower}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/apple}{img:food/banana}{img:nature/flower}</span>",
+          "aria": "manzana, plátano, flor"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}{img:food/banana}{img:food/apple}</span>",
+          "aria": "flor, plátano, manzana",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:food/banana}{img:nature/flower}{img:food/apple}</span>",
+          "aria": "plátano, flor, manzana"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: flor, plátano, manzana.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: amarillo, morado, naranja. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/yellow_circle}{img:symbols/purple_circle}{img:symbols/orange_circle}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/orange_circle}{img:symbols/purple_circle}{img:symbols/yellow_circle}</span>",
+          "aria": "naranja, morado, amarillo",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/purple_circle}{img:symbols/orange_circle}{img:symbols/yellow_circle}</span>",
+          "aria": "morado, naranja, amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_circle}{img:symbols/purple_circle}{img:symbols/orange_circle}</span>",
+          "aria": "amarillo, morado, naranja"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: naranja, morado, amarillo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: cuadrado azul, cuadrado verde, cuadrado amarillo. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/blue_square}{img:symbols/green_square}{img:symbols/yellow_square}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_square}{img:symbols/green_square}{img:symbols/blue_square}</span>",
+          "aria": "cuadrado amarillo, cuadrado verde, cuadrado azul",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_square}{img:symbols/green_square}{img:symbols/yellow_square}</span>",
+          "aria": "cuadrado azul, cuadrado verde, cuadrado amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_square}{img:symbols/yellow_square}{img:symbols/blue_square}</span>",
+          "aria": "cuadrado verde, cuadrado amarillo, cuadrado azul"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: cuadrado amarillo, cuadrado verde, cuadrado azul.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: luna, hoja, gota. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:nature/moon_crescent}{img:nature/leaf}{img:nature/water}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/moon_crescent}{img:nature/leaf}{img:nature/water}</span>",
+          "aria": "luna, hoja, gota"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/leaf}{img:nature/water}{img:nature/moon_crescent}</span>",
+          "aria": "hoja, gota, luna"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/water}{img:nature/leaf}{img:nature/moon_crescent}</span>",
+          "aria": "gota, hoja, luna",
+          "correct": true
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: gota, hoja, luna.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: rojo, azul. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/red_circle}{img:symbols/blue_circle}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/red_circle}{img:symbols/blue_circle}</span>",
+          "aria": "rojo, azul"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/blue_circle}{img:symbols/red_circle}</span>",
+          "aria": "azul, rojo",
+          "correct": true
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: azul, rojo.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: estrella, corazón. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}{img:symbols/heart}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/heart}{img:objects/star}</span>",
+          "aria": "corazón, estrella",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:objects/star}{img:symbols/heart}</span>",
+          "aria": "estrella, corazón"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: corazón, estrella.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: verde, amarillo. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/green_circle}{img:symbols/yellow_circle}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/green_circle}{img:symbols/yellow_circle}</span>",
+          "aria": "verde, amarillo"
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:symbols/yellow_circle}{img:symbols/green_circle}</span>",
+          "aria": "amarillo, verde",
+          "correct": true
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: amarillo, verde.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Hay un espejo en el centro. ¿Cómo se ve la fila reflejada?",
+      "say": "Hay un espejo en el centro. A la izquierda hay: flor, sol. ¿Cómo se ve el reflejo?",
+      "visual": "<span class=\"big-emoji\">{img:nature/flower}{img:nature/sun}</span><span class=\"word-chip\">|</span><span class=\"word-chip\">?</span>",
+      "options": [
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/sun}{img:nature/flower}</span>",
+          "aria": "sol, flor",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"opt-emoji\">{img:nature/flower}{img:nature/sun}</span>",
+          "aria": "flor, sol"
+        }
+      ],
+      "explanation": "El reflejo invierte el orden: sol, flor.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Qué es un eje de simetría?",
+      "say": "¿Qué es un eje de simetría?",
+      "options": [
+        {
+          "label": "Una línea que divide la figura en dos mitades iguales",
+          "correct": true
+        },
+        {
+          "label": "El borde de la figura"
+        },
+        {
+          "label": "Un color que se repite"
+        },
+        {
+          "label": "Una línea que une dos puntos cualesquiera"
+        }
+      ],
+      "explanation": "Si doblas la figura por el eje de simetría, las dos mitades coinciden.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Si doblas una figura simétrica por su eje, ¿qué pasa con las dos mitades?",
+      "say": "Si doblas una figura simétrica por su eje, ¿qué pasa con las dos mitades?",
+      "options": [
+        {
+          "label": "Coinciden exactamente",
+          "correct": true
+        },
+        {
+          "label": "Se separan"
+        },
+        {
+          "label": "Son totalmente distintas"
+        },
+        {
+          "label": "Una es más grande"
+        }
+      ],
+      "explanation": "Las dos mitades de una figura simétrica son iguales y coinciden al doblar.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ejes de simetría tiene un cuadrado?",
+      "say": "¿Cuántos ejes de simetría tiene un cuadrado?",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "El cuadrado tiene 4 ejes: 2 por los lados y 2 por las diagonales.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ejes de simetría tiene un rectángulo (que no es cuadrado)?",
+      "say": "¿Cuántos ejes de simetría tiene un rectángulo (que no es cuadrado)?",
+      "options": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "2",
+          "correct": true
+        }
+      ],
+      "explanation": "El rectángulo tiene 2 ejes: uno vertical y otro horizontal.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ejes de simetría tiene un triángulo equilátero?",
+      "say": "¿Cuántos ejes de simetría tiene un triángulo equilátero?",
+      "options": [
+        {
+          "label": "6"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "El triángulo equilátero tiene un eje por cada vértice: 3.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ejes de simetría tiene un círculo?",
+      "say": "¿Cuántos ejes de simetría tiene un círculo?",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "Infinitos",
+          "correct": true
+        }
+      ],
+      "explanation": "Cualquier línea que pasa por el centro del círculo es un eje de simetría.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ejes de simetría tiene un triángulo isósceles (con dos lados iguales)?",
+      "say": "¿Cuántos ejes de simetría tiene un triángulo isósceles (con dos lados iguales)?",
+      "options": [
+        {
+          "label": "2"
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "1",
+          "correct": true
+        }
+      ],
+      "explanation": "Solo tiene un eje: el que pasa por el vértice entre los lados iguales.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuántos ejes de simetría tiene un hexágono regular?",
+      "say": "¿Cuántos ejes de simetría tiene un hexágono regular?",
+      "options": [
+        {
+          "label": "3"
+        },
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "El hexágono regular tiene 6 ejes de simetría.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas figuras NO tiene ningún eje de simetría?",
+      "say": "¿Cuál de estas figuras NO tiene ningún eje de simetría?",
+      "options": [
+        {
+          "label": "Rectángulo"
+        },
+        {
+          "label": "Romboide",
+          "correct": true
+        },
+        {
+          "label": "Cuadrado"
+        },
+        {
+          "label": "Círculo"
+        }
+      ],
+      "explanation": "El romboide (paralelogramo con ángulos no rectos) no se puede doblar en dos mitades iguales.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas figuras tiene simetría?",
+      "say": "¿Cuál de estas figuras tiene simetría?",
+      "options": [
+        {
+          "label": "Romboide"
+        },
+        {
+          "label": "Figura torcida sin forma"
+        },
+        {
+          "label": "Triángulo escaleno"
+        },
+        {
+          "label": "Círculo",
+          "correct": true
+        }
+      ],
+      "explanation": "El círculo es simétrico por cualquier línea que pase por su centro.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas figuras tiene simetría?",
+      "say": "¿Cuál de estas figuras tiene simetría?",
+      "options": [
+        {
+          "label": "Romboide"
+        },
+        {
+          "label": "Rectángulo",
+          "correct": true
+        },
+        {
+          "label": "Garabato"
+        },
+        {
+          "label": "Triángulo escaleno"
+        }
+      ],
+      "explanation": "El rectángulo se dobla en dos mitades iguales de dos formas distintas.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está el eje de simetría de una mariposa con las alas abiertas?",
+      "say": "¿Dónde está el eje de simetría de una mariposa con las alas abiertas?",
+      "options": [
+        {
+          "label": "No tiene"
+        },
+        {
+          "label": "En el centro, entre las dos alas",
+          "correct": true
+        },
+        {
+          "label": "En la punta de un ala"
+        },
+        {
+          "label": "Fuera de la mariposa"
+        }
+      ],
+      "explanation": "El eje pasa por el cuerpo: el ala izquierda es igual que la derecha.",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas cosas es simétrica?",
+      "say": "¿Cuál de estas cosas es simétrica?",
+      "options": [
+        {
+          "label": "Un corazón de San Valentín bien dibujado",
+          "correct": true
+        },
+        {
+          "label": "Una nube"
+        },
+        {
+          "label": "Una piedra del camino"
+        },
+        {
+          "label": "Una mano abierta con un dedo roto"
+        }
+      ],
+      "explanation": "El corazón tiene dos mitades iguales a ambos lados de un eje vertical.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estos objetos tiene simetría?",
+      "say": "¿Cuál de estos objetos tiene simetría?",
+      "options": [
+        {
+          "label": "Una hoja arrugada"
+        },
+        {
+          "label": "Un zapato izquierdo sin su pareja"
+        },
+        {
+          "label": "Un trozo de pan mordido"
+        },
+        {
+          "label": "Unas gafas",
+          "correct": true
+        }
+      ],
+      "explanation": "Las gafas tienen dos lados iguales: son simétricas.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Dibujas la mitad de un árbol y quieres hacerlo simétrico. ¿Qué debes dibujar al otro lado?",
+      "say": "Dibujas la mitad de un árbol y quieres hacerlo simétrico. ¿Qué debes dibujar al otro lado?",
+      "options": [
+        {
+          "label": "Una mitad de otro árbol"
+        },
+        {
+          "label": "Una mitad más grande"
+        },
+        {
+          "label": "La misma mitad, como en un espejo",
+          "correct": true
+        },
+        {
+          "label": "Nada"
+        }
+      ],
+      "explanation": "Para que sea simétrico, la otra mitad debe ser igual pero reflejada.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Una cara de payaso tiene un ojo a cada lado de la nariz. ¿La cara es simétrica?",
+      "say": "Una cara de payaso tiene un ojo a cada lado de la nariz. ¿La cara es simétrica?",
+      "options": [
+        {
+          "label": "Solo si lleva sombrero"
+        },
+        {
+          "label": "No, nunca"
+        },
+        {
+          "label": "Solo si lleva nariz roja"
+        },
+        {
+          "label": "Sí, si los dos lados son iguales",
+          "correct": true
+        }
+      ],
+      "explanation": "Una cara con ojos, cejas y mejillas iguales a cada lado tiene un eje vertical de simetría.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "prompt": "Un copo de nieve suele tener...",
+      "say": "Un copo de nieve suele tener...",
+      "options": [
+        {
+          "label": "6 ejes de simetría",
+          "correct": true
+        },
+        {
+          "label": "1 eje de simetría"
+        },
+        {
+          "label": "100 ejes de simetría"
+        },
+        {
+          "label": "Ningún eje de simetría"
+        }
+      ],
+      "explanation": "Los copos de nieve tienen forma de estrella de 6 puntas con 6 ejes de simetría.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas letras tiene simetría horizontal (se dobla por una línea horizontal)?",
+      "say": "¿Cuál de estas letras tiene simetría horizontal (se dobla por una línea horizontal)?",
+      "options": [
+        {
+          "label": "F"
+        },
+        {
+          "label": "R"
+        },
+        {
+          "label": "L"
+        },
+        {
+          "label": "E",
+          "correct": true
+        }
+      ],
+      "explanation": "La E tiene dos mitades iguales arriba y abajo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "¿Cuál de estas figuras se puede formar doblando un papel y recortando la mitad?",
+      "say": "¿Cuál de estas figuras se puede formar doblando un papel y recortando la mitad?",
+      "options": [
+        {
+          "label": "Una mano con 7 dedos"
+        },
+        {
+          "label": "Una letra F"
+        },
+        {
+          "label": "Un corazón simétrico",
+          "correct": true
+        },
+        {
+          "label": "Una cometa torcida"
+        }
+      ],
+      "explanation": "Al abrir el papel doblado, la figura es igual a ambos lados.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "prompt": "Si el patrón es ● ■ ● ■ ● ■, ¿qué forma está en la posición 6?",
+      "say": "Si el patrón es      , ¿qué forma está en la posición 6? círculo, cuadrado, círculo, cuadrado...",
+      "options": [
+        {
+          "label": "●"
+        },
+        {
+          "label": "◆"
+        },
+        {
+          "label": "■",
+          "correct": true
+        },
+        {
+          "label": "▲"
+        }
+      ],
+      "explanation": "Las posiciones pares (2, 4, 6) son cuadrados.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "prompt": "En el patrón rojo, rojo, azul, rojo, rojo, azul… ¿qué color tiene el 7º elemento?",
+      "say": "En el patrón rojo, rojo, azul, rojo, rojo, azul… ¿qué color tiene el 7º elemento?",
+      "options": [
+        {
+          "label": "Amarillo"
+        },
+        {
+          "label": "Azul"
+        },
+        {
+          "label": "Verde"
+        },
+        {
+          "label": "Rojo",
+          "correct": true
+        }
+      ],
+      "explanation": "El patrón se repite cada tres: el 7º coincide con el 1º, que es rojo.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En el patrón A, B, C, A, B, C… ¿qué letra ocupa la posición 9?",
+      "say": "En el patrón A, B, C, A, B, C… ¿qué letra ocupa la posición 9?",
+      "options": [
+        {
+          "label": "C",
+          "correct": true
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "D"
+        },
+        {
+          "label": "B"
+        }
+      ],
+      "explanation": "Cada tres elementos se repite: el 9º coincide con el 3º, que es C.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "prompt": "En el patrón A, B, A, B… ¿qué letra ocupa la posición 10?",
+      "say": "En el patrón A, B, A, B… ¿qué letra ocupa la posición 10?",
+      "options": [
+        {
+          "label": "No se sabe"
+        },
+        {
+          "label": "A"
+        },
+        {
+          "label": "B",
+          "correct": true
+        },
+        {
+          "label": "C"
+        }
+      ],
+      "explanation": "Las posiciones pares son B.",
+      "courses": [
+        "p2",
+        "p3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "version": "1.0",
+  "id": "reciclaje",
+  "bins": [
+    {
+      "id": "organico",
+      "label": "Orgánico",
+      "emoji": "{img:nature/leaf}",
+      "color": "#8B5E3C"
+    },
+    {
+      "id": "envases",
+      "label": "Envases",
+      "emoji": "{img:symbols/recycle}",
+      "color": "#D9A400"
+    },
+    {
+      "id": "papel",
+      "label": "Papel",
+      "emoji": "{img:objects/paper}",
+      "color": "#3D8BFF"
+    },
+    {
+      "id": "vidrio",
+      "label": "Vidrio",
+      "emoji": "{img:food/wine_bottle}",
+      "color": "#159B57"
+    }
+  ],
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "item": "{img:food/banana}",
+      "name": "Plátano",
+      "bin": "organico",
+      "explanation": "El plátano es orgánico: va al contenedor marrón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/plastic_bottle}",
+      "name": "Botella de plástico",
+      "bin": "envases",
+      "explanation": "La botella de plástico va al contenedor amarillo de envases.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/newspaper}",
+      "name": "Periódico",
+      "bin": "papel",
+      "explanation": "El periódico va al contenedor azul de papel y cartón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/wine_bottle}",
+      "name": "Botella de vidrio",
+      "bin": "vidrio",
+      "explanation": "La botella de vidrio va al contenedor verde.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/apple}",
+      "name": "Manzana",
+      "bin": "organico",
+      "explanation": "La manzana es orgánica: va al contenedor marrón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/cardboard_box}",
+      "name": "Caja de cartón",
+      "bin": "papel",
+      "explanation": "La caja de cartón va al contenedor azul.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/canned_food}",
+      "name": "Lata",
+      "bin": "envases",
+      "explanation": "Las latas van al contenedor amarillo de envases.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/pear}",
+      "name": "Pera",
+      "bin": "organico",
+      "explanation": "Pera es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/orange}",
+      "name": "Cáscara de naranja",
+      "bin": "organico",
+      "explanation": "Cáscara de naranja es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/potato}",
+      "name": "Patata",
+      "bin": "organico",
+      "explanation": "Patata es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/carrot}",
+      "name": "Zanahoria",
+      "bin": "organico",
+      "explanation": "Zanahoria es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/egg}",
+      "name": "Cáscara de huevo",
+      "bin": "organico",
+      "explanation": "Cáscara de huevo es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/corn}",
+      "name": "Mazorca de maíz",
+      "bin": "organico",
+      "explanation": "Mazorca de maíz es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/cherries}",
+      "name": "Cerezas",
+      "bin": "organico",
+      "explanation": "Cerezas es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/grapes}",
+      "name": "Uvas",
+      "bin": "organico",
+      "explanation": "Uvas es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/watermelon}",
+      "name": "Sandía",
+      "bin": "organico",
+      "explanation": "Sandía es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/tomato}",
+      "name": "Tomate",
+      "bin": "organico",
+      "explanation": "Tomate es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/pineapple}",
+      "name": "Piña",
+      "bin": "organico",
+      "explanation": "Piña es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/peach}",
+      "name": "Melocotón",
+      "bin": "organico",
+      "explanation": "Melocotón es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/lettuce}",
+      "name": "Lechuga",
+      "bin": "organico",
+      "explanation": "Lechuga es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/onion}",
+      "name": "Cebolla",
+      "bin": "organico",
+      "explanation": "Cebolla es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/cucumber}",
+      "name": "Pepino",
+      "bin": "organico",
+      "explanation": "Pepino es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:nature/fallen_leaf}",
+      "name": "Hojas secas",
+      "bin": "organico",
+      "explanation": "Hojas secas es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/strawberry}",
+      "name": "Fresa",
+      "bin": "organico",
+      "explanation": "Fresa es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/lemon}",
+      "name": "Cáscara de limón",
+      "bin": "organico",
+      "explanation": "Cáscara de limón es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/kiwi}",
+      "name": "Kiwi",
+      "bin": "organico",
+      "explanation": "Kiwi es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/broccoli}",
+      "name": "Brócoli",
+      "bin": "organico",
+      "explanation": "Brócoli es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/bread}",
+      "name": "Pan duro",
+      "bin": "organico",
+      "explanation": "Pan duro es un resto de comida o de naturaleza: va a el contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/juice_box}",
+      "name": "Brik de zumo",
+      "bin": "envases",
+      "explanation": "Brik de zumo es un envase de plástico o de brik: va a el contenedor amarillo de envases.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/cup_straw}",
+      "name": "Vaso de plástico",
+      "bin": "envases",
+      "explanation": "Vaso de plástico es un envase de plástico o de brik: va a el contenedor amarillo de envases.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/lotion_bottle}",
+      "name": "Bote de champú",
+      "bin": "envases",
+      "explanation": "Bote de champú es un envase de plástico o de brik: va a el contenedor amarillo de envases.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/shopping_bags}",
+      "name": "Bolsa de plástico",
+      "bin": "envases",
+      "explanation": "Bolsa de plástico es un envase de plástico o de brik: va a el contenedor amarillo de envases.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/butter}",
+      "name": "Tarrina de mantequilla",
+      "bin": "envases",
+      "explanation": "Tarrina de mantequilla es un envase de plástico o de brik: va a el contenedor amarillo de envases.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/paper}",
+      "name": "Hoja de papel",
+      "bin": "papel",
+      "explanation": "Hoja de papel es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/book}",
+      "name": "Libro viejo",
+      "bin": "papel",
+      "explanation": "Libro viejo es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/envelope}",
+      "name": "Sobre",
+      "bin": "papel",
+      "explanation": "Sobre es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/notebook}",
+      "name": "Cuaderno usado",
+      "bin": "papel",
+      "explanation": "Cuaderno usado es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/rolled_newspaper}",
+      "name": "Revista",
+      "bin": "papel",
+      "explanation": "Revista es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/toilet_paper}",
+      "name": "Tubo de cartón",
+      "bin": "papel",
+      "explanation": "Tubo de cartón es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/calendar}",
+      "name": "Calendario de papel",
+      "bin": "papel",
+      "explanation": "Calendario de papel es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/notepad}",
+      "name": "Bloc de notas",
+      "bin": "papel",
+      "explanation": "Bloc de notas es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/page}",
+      "name": "Folio usado",
+      "bin": "papel",
+      "explanation": "Folio usado es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/closed_book}",
+      "name": "Libreta",
+      "bin": "papel",
+      "explanation": "Libreta es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:objects/books}",
+      "name": "Libros de lectura",
+      "bin": "papel",
+      "explanation": "Libros de lectura es de papel o cartón: va a el contenedor azul de papel y cartón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/champagne}",
+      "name": "Botella de cava",
+      "bin": "vidrio",
+      "explanation": "Botella de cava es de vidrio: va a el contenedor verde de vidrio. Si tiene tapa, se quita antes.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/jar}",
+      "name": "Tarro de mermelada",
+      "bin": "vidrio",
+      "explanation": "Tarro de mermelada es de vidrio: va a el contenedor verde de vidrio. Si tiene tapa, se quita antes.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/honey_pot}",
+      "name": "Tarro de miel",
+      "bin": "vidrio",
+      "explanation": "Tarro de miel es de vidrio: va a el contenedor verde de vidrio. Si tiene tapa, se quita antes.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/bubble_tea}",
+      "name": "Vaso de batido con tapa",
+      "bin": "envases",
+      "explanation": "El vaso de batido es de plástico: es un envase y va al contenedor amarillo de envases.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/mushroom}",
+      "name": "Champiñón",
+      "bin": "organico",
+      "explanation": "El champiñón es un resto de comida: va al contenedor marrón de orgánico.",
+      "courses": [
+        "inf4",
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/avocado}",
+      "name": "Piel de aguacate",
+      "bin": "organico",
+      "explanation": "La piel de aguacate es un resto de comida: va al contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "item": "{img:food/eggplant}",
+      "name": "Berenjena",
+      "bin": "organico",
+      "explanation": "La berenjena es un resto de comida: va al contenedor marrón de orgánico.",
+      "courses": [
+        "inf5"
+      ]
+    }
+  ]
+}

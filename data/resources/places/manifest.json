@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "basePath": "data/resources/places/",
+  "format": "png",
+  "size": "72x72",
+  "fallback": "none",
+  "assets": {
+    "car": {
+      "emoji": "🚗",
+      "status": "ready"
+    },
+    "house": {
+      "emoji": "🏠",
+      "status": "ready"
+    },
+    "school": {
+      "emoji": "🏫",
+      "status": "ready"
+    },
+    "hospital": {
+      "emoji": "🏥",
+      "status": "ready"
+    },
+    "bus_stop": {
+      "emoji": "🚏",
+      "status": "ready"
+    },
+    "traffic_light": {
+      "emoji": "🚦",
+      "status": "ready"
+    },
+    "police_car": {
+      "emoji": "🚓",
+      "status": "ready"
+    },
+    "ambulance": {
+      "emoji": "🚑",
+      "status": "ready"
+    },
+    "fire_truck": {
+      "emoji": "🚒",
+      "status": "ready"
+    },
+    "motorcycle": {
+      "emoji": "🏍️",
+      "status": "ready"
+    },
+    "bike_lane": {
+      "emoji": "🚲",
+      "status": "ready"
+    },
+    "train": {
+      "emoji": "🚆",
+      "status": "ready"
+    },
+    "ship": {
+      "emoji": "🚢",
+      "status": "ready"
+    },
+    "castle": {
+      "emoji": "🏰",
+      "status": "ready"
+    }
+  }
+}
