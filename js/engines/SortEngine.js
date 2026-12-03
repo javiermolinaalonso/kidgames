@@ -26,9 +26,12 @@ class SortEngine extends GameEngine {
 
     const round = this.game.rounds[this.roundIndex];
 
-    const say = `¿Dónde va este residuo? ${round.name}.`;
+    // Textos configurables desde el JSON (config.sort); por defecto, los de reciclaje
+    const cfg = (this.game.data && this.game.data.config && this.game.data.config.sort) || {};
+    const say = (cfg.say || '¿Dónde va {name}?').split('{name}').join(round.name);
+    const binAria = bin => (cfg.binAria || 'Contenedor de {label}').split('{label}').join(bin.label);
     this.mountRound(this.roundShell({
-      prompt: '¿Dónde va este residuo?',
+      prompt: cfg.prompt || '¿Dónde va este residuo?',
       say,
       body: `<div class="waste-card">
           <span class="waste-emoji" aria-hidden="true">${round.item}</span>
@@ -36,12 +39,12 @@ class SortEngine extends GameEngine {
         </div>
         <div class="bins-grid" id="bins">
           ${this.game.bins.map(bin => `
-            <button class="bin" type="button" data-bin="${bin.id}" style="--bin:${bin.color}" aria-label="Contenedor de ${bin.label}">
+            <button class="bin" type="button" data-bin="${bin.id}" style="--bin:${bin.color}" aria-label="${binAria(bin)}">
               <span class="bin-emoji" aria-hidden="true">${bin.emoji}</span>
               <span class="bin-label">${bin.label}</span>
             </button>`).join('')}
         </div>`
-    }), { say: `¿Dónde va ${round.name}?` });
+    }), { say });
 
     this.stage().querySelectorAll('[data-bin]').forEach(button => {
       button.addEventListener('click', () => this.handleBinClick(button, round));
@@ -68,7 +71,8 @@ class SortEngine extends GameEngine {
       bins.forEach(btn => { btn.disabled = true; });
       this.revealRound(round.explanation);
     } else {
-      this.showHint('Casi... fíjate en el color del contenedor y prueba otra vez.', 'Casi. Prueba con otro contenedor.');
+      const cfg = (this.game.data && this.game.data.config && this.game.data.config.sort) || {};
+      this.showHint(cfg.hint || 'Casi... fíjate en el color del contenedor y prueba otra vez.', 'Casi. Prueba con otro contenedor.');
     }
   }
 }

@@ -71,3 +71,37 @@ function mixHTML(a, b) {
 function swatch(color, label) {
   return `<span class="swatch" style="background:${color}" aria-hidden="true"></span><span>${label}</span>`;
 }
+
+/**
+ * Genera un reloj analógico SVG (esfera con números, aguja corta de horas y larga de minutos).
+ * La etiqueta accesible no revela la hora (es lo que el niño debe averiguar).
+ * @param {number} hours - Hora (1-12)
+ * @param {number} minutes - Minutos (0-59)
+ * @returns {string} Markup SVG
+ */
+function clockHTML(hours, minutes) {
+  const hourAngle = ((hours % 12) + minutes / 60) * 30;
+  const minuteAngle = minutes * 6;
+  const point = (angle, radius) => {
+    const rad = (angle - 90) * Math.PI / 180;
+    return [50 + radius * Math.cos(rad), 50 + radius * Math.sin(rad)];
+  };
+  const ticks = Array.from({ length: 60 }, (_, i) => {
+    const major = i % 5 === 0;
+    const [x1, y1] = point(i * 6, major ? 41 : 44);
+    const [x2, y2] = point(i * 6, 46);
+    return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#28243D" stroke-width="${major ? 1.4 : .6}" stroke-linecap="round"/>`;
+  }).join('');
+  const numbers = Array.from({ length: 12 }, (_, i) => {
+    const [x, y] = point((i + 1) * 30, 34);
+    return `<text x="${x.toFixed(1)}" y="${(y + 3.2).toFixed(1)}" text-anchor="middle" font-size="9" font-weight="800" fill="#28243D">${i + 1}</text>`;
+  }).join('');
+  const [hx, hy] = point(hourAngle, 22);
+  const [mx, my] = point(minuteAngle, 33);
+  return `<svg class="clock-svg" viewBox="0 0 100 100" role="img" aria-label="Reloj con agujas">
+    <circle cx="50" cy="50" r="48" fill="#FFFDF8" stroke="#28243D" stroke-width="2.5"/>${ticks}${numbers}
+    <line x1="50" y1="50" x2="${hx.toFixed(1)}" y2="${hy.toFixed(1)}" stroke="#28243D" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="50" y1="50" x2="${mx.toFixed(1)}" y2="${my.toFixed(1)}" stroke="#E84A8A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="50" cy="50" r="2.6" fill="#28243D"/>
+  </svg>`;
+}

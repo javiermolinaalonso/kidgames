@@ -236,6 +236,54 @@
     "pumpkin": {
       "emoji": "🎃",
       "status": "ready"
+    },
+    "french_fries": {
+      "emoji": "🍟",
+      "status": "ready"
+    },
+    "hot_dog": {
+      "emoji": "🌭",
+      "status": "ready"
+    },
+    "lollipop": {
+      "emoji": "🍭",
+      "status": "ready"
+    },
+    "poultry_leg": {
+      "emoji": "🍗",
+      "status": "ready"
+    },
+    "pasta": {
+      "emoji": "🍝",
+      "status": "ready"
+    },
+    "shrimp": {
+      "emoji": "🍤",
+      "status": "ready"
+    },
+    "bacon": {
+      "emoji": "🥓",
+      "status": "ready"
+    },
+    "steak": {
+      "emoji": "🥩",
+      "status": "ready"
+    },
+    "beans": {
+      "emoji": "🫘",
+      "status": "ready"
+    },
+    "squid": {
+      "emoji": "🦑",
+      "status": "ready"
+    },
+    "pretzel": {
+      "emoji": "🥨",
+      "status": "ready"
+    },
+    "sandwich": {
+      "emoji": "🥪",
+      "status": "ready"
     }
   }
 }

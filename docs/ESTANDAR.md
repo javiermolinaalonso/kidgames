@@ -14,7 +14,7 @@ Cada capa tiene un único sitio y no se mezcla con las demás.
 
 1. **Imágenes** solo como tokens: `{img:categoria/id}`, `{shape:...}`, `{swatch:...}`, `{mix:...}`, `{pizza:...}`. Nuevas con `scripts/fetch-emoji.sh`.
 2. **HTML en datos**: solo `<span>` con clases del CSS (`opt-emoji`, `opt-label`, `big-emoji`, y las de cada motor, p. ej. `size-item size-3`, `order-num`). Nunca estilos en línea.
-3. **Dificultad** = `courses: [...]` en cada elemento, o `config.<modo>.byCourse` en juegos generados. Cada curso del juego tiene pool suficiente (≥ 2 × `roundCount`) y mínimo 50 elementos, salvo los juegos generativos de ordenar: `numbers` declara su rango por curso, `sizes` necesita ≥ 12 objetos y `words` ≥ 50 palabras.
+3. **Dificultad** = `courses: [...]` en cada elemento, o `config.<modo>.byCourse` en juegos generados. Cada curso del juego tiene pool suficiente (≥ 2 × `roundCount`) y mínimo 50 elementos, salvo los juegos generativos de ordenar: `numbers` declara su rango por curso, `sizes` necesita ≥ 12 objetos y `words` ≥ 50 palabras; `clock` declara los minutos posibles por curso (≥ 2 × `roundCount` horas distintas) y `oddOneOut` ≥ 50 miembros en categorías de ≥ 4.
 4. **Aleatoriedad**: las rondas se eligen al azar al empezar la partida (`selectRounds` o un generador de `js/data/rounds.js`).
 5. **Motores**: un archivo por motor, que termina en `registerEngine('modo', Clase)` y usa los ayudantes de `GameEngine` (`roundShell`, `mountRound`, `completeRound`, `registerMistake`, `showHint`, `revealRound`). Se crea con `npm run new:engine`.
 6. **Tildes y signos** (¿ ¡) en todos los textos visibles; `lang` en rondas con voz en inglés.

@@ -37,6 +37,52 @@ for (const dataId of targets) {
   if (/\sstyle=|<script|<img|\son[a-z]+=/i.test(raw)) err('estándar: HTML no permitido en datos (style=, <script>, <img>, on...=)');
   if (game.dataSource && game.rounds && game.rounds.length) err('estándar: el .game.js no debe contener rondas (viven en el JSON)');
   const roundCount = (d.config && d.config.roundCount) || 6;
+  if (game.mode === 'match' && d.config && d.config.match && d.config.match.kind === 'pairs') {
+    const m = d.config.match;
+    const modes = Object.keys(m.modes || {});
+    if (!modes.length) err('config.match.modes vacío');
+    const ids = new Set();
+    (d.pairs || []).forEach((p, i) => {
+      if (!p.id || !p.item || !p.target) err(`pairs #${i} sin id/item/target`);
+      if (ids.has(p.id)) err(`pairs: id duplicado ${p.id}`); ids.add(p.id);
+      if (!modes.includes(p.mode)) err(`pairs ${p.id}: modo desconocido ${p.mode}`);
+      (p.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`pairs ${p.id}: curso ${c} no pertenece al juego`); });
+    });
+    if ((d.pairs || []).length < MIN_POOL) err(`solo ${(d.pairs || []).length} pares (mínimo ${MIN_POOL})`);
+    for (const c of game.courses) {
+      const lvl = (m.byCourse && m.byCourse[c]) || m.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (lvl.targets < lvl.items) err(`${c}: targets < items`);
+      for (const mode of lvl.modes || []) {
+        if (!modes.includes(mode)) { err(`${c}: modo desconocido ${mode}`); continue; }
+        const av = (d.pairs || []).filter(p => p.mode === mode && (!p.courses || p.courses.includes(c)));
+        const distinct = new Set(av.map(p => p.target)).size;
+        if (distinct < lvl.targets) err(`${c}/${mode}: solo ${distinct} destinos distintos (necesita ${lvl.targets})`);
+        if (av.length < lvl.items * 2) err(`${c}/${mode}: pocos pares (${av.length}, mínimo ${lvl.items * 2})`);
+        info.push(`${c}/${mode}:${av.length}`);
+      }
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [pares:${d.pairs.length} ${info.join(' ')}]`);
+    continue;
+  }
+  if (game.mode === 'quiz' && d.config && d.config.clock) {
+    const o = d.config.clock, w = o.words || {};
+    for (const k of ['hour', 'hourOne', 'oclock', 'half', 'quarter', 'quarterTo', 'plus', 'minus']) if (!w[k]) err(`config.clock.words.${k} falta`);
+    for (const n of ['5', '10', '20', '25']) if (!(w.numbers || {})[n]) err(`config.clock.words.numbers.${n} falta`);
+    if (!o.prompt || !o.explain) err('config.clock necesita prompt y explain');
+    for (const c of game.courses) {
+      const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (![3, 4].includes(lvl.options)) err(`${c}: options debe ser 3 o 4`);
+      if (!Array.isArray(lvl.minutes) || !lvl.minutes.length || lvl.minutes.some(m => !Number.isInteger(m) || m < 0 || m > 55 || m % 5)) err(`${c}: minutes debe ser múltiplos de 5 entre 0 y 55`);
+      else if (lvl.minutes.length * 12 < roundCount * 2) err(`${c}: pocas horas posibles (${lvl.minutes.length * 12})`);
+      info.push(`${c}:${(lvl.minutes || []).length * 12}horas`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'quiz' && d.config && d.config.oddOneOut) {
     const o = d.config.oddOneOut;
     const cats = d.categories || [];

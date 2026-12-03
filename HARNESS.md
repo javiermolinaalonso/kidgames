@@ -91,7 +91,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 |---|---|---|
 | `quiz` | QuizEngine | Preguntas con opciones (incluye sílabas, acentos, colores en inglés) |
 | `coins` | CoinsEngine | Pagar importes con monedas de 1, 2 y billete de 5 € |
-| `sort` | SortEngine | Clasificar en contenedores |
+| `sort` | SortEngine | Clasificar en contenedores; textos configurables con `config.sort` (`prompt`, `say`, `binAria`, `hint`) |
 | `move` | MoveEngine | Pausas activas con temporizador |
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
