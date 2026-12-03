@@ -1,0 +1,709 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "comida-sana",
+  "config": {
+    "roundCount": 6,
+    "sort": {
+      "prompt": "¿Cada cuánto tiempo comemos esto?",
+      "say": "¿Cada cuánto tiempo comemos {name}?",
+      "binAria": "Cesta: {label}",
+      "hint": "Casi... piensa si es fruta o verdura, o si lleva mucho azúcar o grasa, y prueba otra vez."
+    }
+  },
+  "bins": [
+    {
+      "id": "diario",
+      "label": "Todos los días",
+      "emoji": "{shape:circle:#2E9E5B}",
+      "color": "#2E9E5B"
+    },
+    {
+      "id": "aveces",
+      "label": "A veces",
+      "emoji": "{shape:triangle:#E0A100}",
+      "color": "#C98F00"
+    },
+    {
+      "id": "ocasional",
+      "label": "De vez en cuando",
+      "emoji": "{shape:square:#D64545}",
+      "color": "#D64545"
+    }
+  ],
+  "rounds": [
+    {
+      "item": "{img:food/apple}",
+      "name": "Manzana",
+      "bin": "diario",
+      "explanation": "Manzana: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/banana}",
+      "name": "Plátano",
+      "bin": "diario",
+      "explanation": "Plátano: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/orange}",
+      "name": "Naranja",
+      "bin": "diario",
+      "explanation": "Naranja: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pear}",
+      "name": "Pera",
+      "bin": "diario",
+      "explanation": "Pera: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/grapes}",
+      "name": "Uvas",
+      "bin": "diario",
+      "explanation": "Uvas: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/strawberry}",
+      "name": "Fresas",
+      "bin": "diario",
+      "explanation": "Fresas: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/watermelon}",
+      "name": "Sandía",
+      "bin": "diario",
+      "explanation": "Sandía: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/cherries}",
+      "name": "Cerezas",
+      "bin": "diario",
+      "explanation": "Cerezas: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/kiwi}",
+      "name": "Kiwi",
+      "bin": "diario",
+      "explanation": "Kiwi: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/peach}",
+      "name": "Melocotón",
+      "bin": "diario",
+      "explanation": "Melocotón: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pineapple}",
+      "name": "Piña",
+      "bin": "diario",
+      "explanation": "Piña: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/blueberries}",
+      "name": "Arándanos",
+      "bin": "diario",
+      "explanation": "Arándanos: fruta con vitaminas y fibra. Se puede tomar todos los días.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/carrot}",
+      "name": "Zanahoria",
+      "bin": "diario",
+      "explanation": "Zanahoria: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/tomato}",
+      "name": "Tomate",
+      "bin": "diario",
+      "explanation": "Tomate: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/lettuce}",
+      "name": "Lechuga",
+      "bin": "diario",
+      "explanation": "Lechuga: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/broccoli}",
+      "name": "Brócoli",
+      "bin": "diario",
+      "explanation": "Brócoli: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/cucumber}",
+      "name": "Pepino",
+      "bin": "diario",
+      "explanation": "Pepino: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/corn}",
+      "name": "Maíz",
+      "bin": "diario",
+      "explanation": "Maíz: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/onion}",
+      "name": "Cebolla",
+      "bin": "diario",
+      "explanation": "Cebolla: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pumpkin}",
+      "name": "Calabaza",
+      "bin": "diario",
+      "explanation": "Calabaza: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/eggplant}",
+      "name": "Berenjena",
+      "bin": "diario",
+      "explanation": "Berenjena: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/mushroom}",
+      "name": "Champiñones",
+      "bin": "diario",
+      "explanation": "Champiñones: verdura con vitaminas y fibra. Conviene tomarla casi todos los días.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/potato}",
+      "name": "Patata",
+      "bin": "diario",
+      "explanation": "Patata: da energía y es mejor cocida o asada que frita. Se puede tomar a menudo.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/bread}",
+      "name": "Pan",
+      "bin": "diario",
+      "explanation": "Pan: cereal que da energía. Forma la base de lo que comemos cada día.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/baguette}",
+      "name": "Barra de pan",
+      "bin": "diario",
+      "explanation": "Barra de pan: cereal que da energía. Forma la base de lo que comemos cada día.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/rice}",
+      "name": "Arroz",
+      "bin": "diario",
+      "explanation": "Arroz: cereal que da energía. Forma la base de lo que comemos cada día.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pasta}",
+      "name": "Pasta",
+      "bin": "diario",
+      "explanation": "Pasta: cereal que da energía. Forma la base de lo que comemos cada día.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/milk}",
+      "name": "Leche",
+      "bin": "diario",
+      "explanation": "Leche: aporta calcio para tener huesos fuertes. Se puede tomar todos los días.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/egg}",
+      "name": "Huevo",
+      "bin": "aveces",
+      "explanation": "Huevo: aporta proteínas. Se toma unas veces por semana, alternando con otros alimentos.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:nature/fish}",
+      "name": "Pescado",
+      "bin": "aveces",
+      "explanation": "Pescado: aporta proteínas. Se toma unas veces por semana, alternando con otros alimentos.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/poultry_leg}",
+      "name": "Pollo",
+      "bin": "aveces",
+      "explanation": "Pollo: aporta proteínas. Se toma unas veces por semana, alternando con otros alimentos.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/shrimp}",
+      "name": "Gambas",
+      "bin": "aveces",
+      "explanation": "Gambas: aporta proteínas. Se toma unas veces por semana, alternando con otros alimentos.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/steak}",
+      "name": "Filete de ternera",
+      "bin": "aveces",
+      "explanation": "Filete de ternera: es carne roja y aporta proteínas. Se toma pocas veces por semana.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/peanuts}",
+      "name": "Cacahuetes",
+      "bin": "aveces",
+      "explanation": "Cacahuetes: fruto seco con grasas buenas, pero en poca cantidad y sin sal.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/beans}",
+      "name": "Alubias",
+      "bin": "aveces",
+      "explanation": "Alubias: legumbre con proteínas y fibra. Se toma varias veces por semana.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/icecream}",
+      "name": "Helado",
+      "bin": "ocasional",
+      "explanation": "Helado: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/candy}",
+      "name": "Caramelo",
+      "bin": "ocasional",
+      "explanation": "Caramelo: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/lollipop}",
+      "name": "Piruleta",
+      "bin": "ocasional",
+      "explanation": "Piruleta: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/cookie}",
+      "name": "Galleta",
+      "bin": "ocasional",
+      "explanation": "Galleta: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/cake}",
+      "name": "Tarta",
+      "bin": "ocasional",
+      "explanation": "Tarta: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/cupcake}",
+      "name": "Cupcake",
+      "bin": "ocasional",
+      "explanation": "Cupcake: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/donut}",
+      "name": "Dónut",
+      "bin": "ocasional",
+      "explanation": "Dónut: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/chocolate}",
+      "name": "Chocolate",
+      "bin": "ocasional",
+      "explanation": "Chocolate: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/popcorn}",
+      "name": "Palomitas de cine",
+      "bin": "ocasional",
+      "explanation": "Palomitas de cine: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/french_fries}",
+      "name": "Patatas fritas de bolsa",
+      "bin": "ocasional",
+      "explanation": "Patatas fritas de bolsa: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/hamburger}",
+      "name": "Hamburguesa",
+      "bin": "ocasional",
+      "explanation": "Hamburguesa: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pizza}",
+      "name": "Pizza",
+      "bin": "ocasional",
+      "explanation": "Pizza: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/hot_dog}",
+      "name": "Perrito caliente",
+      "bin": "ocasional",
+      "explanation": "Perrito caliente: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/bacon}",
+      "name": "Beicon",
+      "bin": "ocasional",
+      "explanation": "Beicon: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/croissant}",
+      "name": "Cruasán",
+      "bin": "ocasional",
+      "explanation": "Cruasán: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pancakes}",
+      "name": "Tortitas con sirope",
+      "bin": "ocasional",
+      "explanation": "Tortitas con sirope: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/cup_straw}",
+      "name": "Refresco",
+      "bin": "ocasional",
+      "explanation": "Refresco: lleva mucho azúcar. Mejor beber agua y tomarlo solo de vez en cuando.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/juice_box}",
+      "name": "Zumo de brik",
+      "bin": "ocasional",
+      "explanation": "Zumo de brik: muchos llevan azúcar añadido. Mejor la fruta entera, y el zumo solo de vez en cuando.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/bubble_tea}",
+      "name": "Té con burbujas",
+      "bin": "ocasional",
+      "explanation": "Té con burbujas: lleva mucho azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/butter}",
+      "name": "Mantequilla",
+      "bin": "ocasional",
+      "explanation": "Mantequilla: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/honey}",
+      "name": "Miel",
+      "bin": "ocasional",
+      "explanation": "Miel: es azúcar natural, pero sigue siendo azúcar. Mejor solo de vez en cuando.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pretzel}",
+      "name": "Pretzel salado",
+      "bin": "ocasional",
+      "explanation": "Pretzel salado: lleva mucha grasa y sal. Mejor solo de vez en cuando.",
+      "courses": [
+        "p3",
+        "p4"
+      ]
+    }
+  ]
+}
