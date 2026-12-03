@@ -48,6 +48,26 @@
     "van": {
       "emoji": "🚐",
       "status": "ready"
+    },
+    "rocket": {
+      "emoji": "🚀",
+      "status": "ready"
+    },
+    "small_airplane": {
+      "emoji": "🛩️",
+      "status": "ready"
+    },
+    "sailboat": {
+      "emoji": "⛵",
+      "status": "ready"
+    },
+    "speedboat": {
+      "emoji": "🚤",
+      "status": "ready"
+    },
+    "canoe": {
+      "emoji": "🛶",
+      "status": "ready"
     }
   }
 }

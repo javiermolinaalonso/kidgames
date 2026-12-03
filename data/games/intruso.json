@@ -1,0 +1,799 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "id": "intruso",
+  "config": {
+    "roundCount": 6,
+    "oddOneOut": {
+      "prompts": [
+        "¿Cuál es el intruso?",
+        "¿Cuál no es como los demás?",
+        "Toca el que no pertenece al grupo"
+      ],
+      "explain": "El intruso es {odd}: {others} son {category} ({list}).",
+      "byCourse": {
+        "inf4": {
+          "options": 3,
+          "distance": "far"
+        },
+        "inf5": {
+          "options": 4,
+          "distance": "far"
+        },
+        "p1": {
+          "options": 4,
+          "distance": "mixed"
+        },
+        "p2": {
+          "options": 4,
+          "distance": "near"
+        }
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "granja",
+      "label": "animales de granja",
+      "group": "animal",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Vaca",
+          "img": "{img:animals/vaca}"
+        },
+        {
+          "label": "Cerdo",
+          "img": "{img:animals/cerdo}"
+        },
+        {
+          "label": "Oveja",
+          "img": "{img:animals/oveja}"
+        },
+        {
+          "label": "Cabra",
+          "img": "{img:animals/cabra}"
+        }
+      ]
+    },
+    {
+      "id": "selva",
+      "label": "animales de la selva y la sabana",
+      "group": "animal",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "León",
+          "img": "{img:animals/leon}"
+        },
+        {
+          "label": "Elefante",
+          "img": "{img:animals/elefante}"
+        },
+        {
+          "label": "Jirafa",
+          "img": "{img:animals/jirafa}"
+        },
+        {
+          "label": "Tigre",
+          "img": "{img:animals/tigre}"
+        },
+        {
+          "label": "Cebra",
+          "img": "{img:animals/cebra}"
+        },
+        {
+          "label": "Hipopótamo",
+          "img": "{img:animals/hipopotamo}"
+        },
+        {
+          "label": "Rinoceronte",
+          "img": "{img:animals/rinoceronte}"
+        },
+        {
+          "label": "Mono",
+          "img": "{img:animals/mono}"
+        }
+      ]
+    },
+    {
+      "id": "mar",
+      "label": "animales del mar",
+      "group": "animal",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Delfín",
+          "img": "{img:animals/delfin}"
+        },
+        {
+          "label": "Ballena",
+          "img": "{img:animals/ballena}"
+        },
+        {
+          "label": "Tiburón",
+          "img": "{img:animals/tiburon}"
+        },
+        {
+          "label": "Pulpo",
+          "img": "{img:animals/pulpo}"
+        },
+        {
+          "label": "Cangrejo",
+          "img": "{img:animals/cangrejo}"
+        },
+        {
+          "label": "Foca",
+          "img": "{img:animals/foca}"
+        }
+      ]
+    },
+    {
+      "id": "aves",
+      "label": "aves",
+      "group": "animal",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Loro",
+          "img": "{img:animals/loro}"
+        },
+        {
+          "label": "Águila",
+          "img": "{img:animals/aguila}"
+        },
+        {
+          "label": "Búho",
+          "img": "{img:animals/buho}"
+        },
+        {
+          "label": "Flamenco",
+          "img": "{img:animals/flamenco}"
+        },
+        {
+          "label": "Paloma",
+          "img": "{img:animals/paloma}"
+        },
+        {
+          "label": "Pájaro",
+          "img": "{img:animals/pajaro}"
+        }
+      ]
+    },
+    {
+      "id": "mascotas",
+      "label": "mascotas",
+      "group": "animal",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Gato",
+          "img": "{img:animals/gato}"
+        },
+        {
+          "label": "Perro",
+          "img": "{img:animals/perro}"
+        },
+        {
+          "label": "Conejo",
+          "img": "{img:animals/conejo}"
+        },
+        {
+          "label": "Hámster",
+          "img": "{img:animals/hamster}"
+        }
+      ]
+    },
+    {
+      "id": "frutas",
+      "label": "frutas",
+      "group": "comida",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Manzana",
+          "img": "{img:food/apple}"
+        },
+        {
+          "label": "Plátano",
+          "img": "{img:food/banana}"
+        },
+        {
+          "label": "Naranja",
+          "img": "{img:food/orange}"
+        },
+        {
+          "label": "Pera",
+          "img": "{img:food/pear}"
+        },
+        {
+          "label": "Uvas",
+          "img": "{img:food/grapes}"
+        },
+        {
+          "label": "Fresas",
+          "img": "{img:food/strawberry}"
+        },
+        {
+          "label": "Sandía",
+          "img": "{img:food/watermelon}"
+        },
+        {
+          "label": "Cerezas",
+          "img": "{img:food/cherries}"
+        },
+        {
+          "label": "Kiwi",
+          "img": "{img:food/kiwi}"
+        },
+        {
+          "label": "Melocotón",
+          "img": "{img:food/peach}"
+        },
+        {
+          "label": "Piña",
+          "img": "{img:food/pineapple}"
+        }
+      ]
+    },
+    {
+      "id": "verduras",
+      "label": "verduras",
+      "group": "comida",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Zanahoria",
+          "img": "{img:food/carrot}"
+        },
+        {
+          "label": "Lechuga",
+          "img": "{img:food/lettuce}"
+        },
+        {
+          "label": "Brócoli",
+          "img": "{img:food/broccoli}"
+        },
+        {
+          "label": "Pepino",
+          "img": "{img:food/cucumber}"
+        },
+        {
+          "label": "Cebolla",
+          "img": "{img:food/onion}"
+        },
+        {
+          "label": "Calabaza",
+          "img": "{img:food/pumpkin}"
+        },
+        {
+          "label": "Berenjena",
+          "img": "{img:food/eggplant}"
+        }
+      ]
+    },
+    {
+      "id": "dulces",
+      "label": "dulces",
+      "group": "comida",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Helado",
+          "img": "{img:food/icecream}"
+        },
+        {
+          "label": "Caramelo",
+          "img": "{img:food/candy}"
+        },
+        {
+          "label": "Galleta",
+          "img": "{img:food/cookie}"
+        },
+        {
+          "label": "Tarta",
+          "img": "{img:food/cake}"
+        },
+        {
+          "label": "Dónut",
+          "img": "{img:food/donut}"
+        },
+        {
+          "label": "Chocolate",
+          "img": "{img:food/chocolate}"
+        },
+        {
+          "label": "Cupcake",
+          "img": "{img:food/cupcake}"
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "label": "bebidas",
+      "group": "comida",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Leche",
+          "img": "{img:food/milk}"
+        },
+        {
+          "label": "Zumo",
+          "img": "{img:food/juice_box}"
+        },
+        {
+          "label": "Refresco",
+          "img": "{img:food/cup_straw}"
+        },
+        {
+          "label": "Té con burbujas",
+          "img": "{img:food/bubble_tea}"
+        }
+      ]
+    },
+    {
+      "id": "terrestres",
+      "label": "vehículos que van por tierra",
+      "group": "transporte",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Autobús",
+          "img": "{img:transport/bus}"
+        },
+        {
+          "label": "Taxi",
+          "img": "{img:transport/taxi}"
+        },
+        {
+          "label": "Tren",
+          "img": "{img:transport/train}"
+        },
+        {
+          "label": "Moto",
+          "img": "{img:transport/motorbike}"
+        },
+        {
+          "label": "Bicicleta",
+          "img": "{img:transport/bicycle}"
+        },
+        {
+          "label": "Tractor",
+          "img": "{img:transport/tractor}"
+        },
+        {
+          "label": "Furgoneta",
+          "img": "{img:transport/van}"
+        }
+      ]
+    },
+    {
+      "id": "aire",
+      "label": "vehículos que vuelan",
+      "group": "transporte",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Avión",
+          "img": "{img:transport/plane}"
+        },
+        {
+          "label": "Helicóptero",
+          "img": "{img:transport/helicopter}"
+        },
+        {
+          "label": "Cohete",
+          "img": "{img:transport/rocket}"
+        },
+        {
+          "label": "Avioneta",
+          "img": "{img:transport/small_airplane}"
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "label": "vehículos que van por el agua",
+      "group": "transporte",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Barco",
+          "img": "{img:transport/boat}"
+        },
+        {
+          "label": "Transatlántico",
+          "img": "{img:transport/ship}"
+        },
+        {
+          "label": "Velero",
+          "img": "{img:transport/sailboat}"
+        },
+        {
+          "label": "Lancha",
+          "img": "{img:transport/speedboat}"
+        },
+        {
+          "label": "Canoa",
+          "img": "{img:transport/canoe}"
+        }
+      ]
+    },
+    {
+      "id": "ropa",
+      "label": "prendas de ropa",
+      "group": "objetos",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Camiseta",
+          "img": "{img:clothes/tshirt}"
+        },
+        {
+          "label": "Pantalones vaqueros",
+          "img": "{img:clothes/jeans}"
+        },
+        {
+          "label": "Vestido",
+          "img": "{img:clothes/dress}"
+        },
+        {
+          "label": "Gorra",
+          "img": "{img:clothes/cap}"
+        },
+        {
+          "label": "Calcetines",
+          "img": "{img:clothes/socks}"
+        },
+        {
+          "label": "Zapato",
+          "img": "{img:clothes/shoe}"
+        },
+        {
+          "label": "Abrigo",
+          "img": "{img:clothes/coat}"
+        },
+        {
+          "label": "Guantes",
+          "img": "{img:clothes/gloves}"
+        },
+        {
+          "label": "Bufanda",
+          "img": "{img:clothes/scarf}"
+        }
+      ]
+    },
+    {
+      "id": "juguetes",
+      "label": "juguetes",
+      "group": "objetos",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Cometa",
+          "img": "{img:objects/kite}"
+        },
+        {
+          "label": "Robot",
+          "img": "{img:toys/robot}"
+        },
+        {
+          "label": "Yoyó",
+          "img": "{img:toys/yoyo}"
+        },
+        {
+          "label": "Unicornio de juguete",
+          "img": "{img:toys/unicorn}"
+        },
+        {
+          "label": "Osito de peluche",
+          "img": "{img:objects/teddy_bear}"
+        },
+        {
+          "label": "Balón",
+          "img": "{img:objects/soccer_ball}"
+        },
+        {
+          "label": "Puzle",
+          "img": "{img:objects/puzzle}"
+        }
+      ]
+    },
+    {
+      "id": "escuela",
+      "label": "material escolar",
+      "group": "objetos",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Lápiz",
+          "img": "{img:school/pencil}"
+        },
+        {
+          "label": "Mochila",
+          "img": "{img:school/backpack}"
+        },
+        {
+          "label": "Tijeras",
+          "img": "{img:school/scissors}"
+        },
+        {
+          "label": "Regla",
+          "img": "{img:school/ruler}"
+        },
+        {
+          "label": "Cuaderno",
+          "img": "{img:school/notebook}"
+        },
+        {
+          "label": "Pincel",
+          "img": "{img:school/paintbrush}"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "label": "cosas de casa",
+      "group": "objetos",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Sofá",
+          "img": "{img:home/sofa}"
+        },
+        {
+          "label": "Televisión",
+          "img": "{img:home/tv}"
+        },
+        {
+          "label": "Espejo",
+          "img": "{img:home/mirror}"
+        },
+        {
+          "label": "Inodoro",
+          "img": "{img:home/toilet}"
+        },
+        {
+          "label": "Ducha",
+          "img": "{img:home/shower}"
+        },
+        {
+          "label": "Cama",
+          "img": "{img:objects/bed}"
+        },
+        {
+          "label": "Silla",
+          "img": "{img:objects/chair}"
+        }
+      ]
+    },
+    {
+      "id": "instrumentos",
+      "label": "instrumentos musicales",
+      "group": "objetos",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Guitarra",
+          "img": "{img:music/guitar}"
+        },
+        {
+          "label": "Violín",
+          "img": "{img:music/violin}"
+        },
+        {
+          "label": "Tambor",
+          "img": "{img:music/drum}"
+        },
+        {
+          "label": "Trompeta",
+          "img": "{img:music/trumpet}"
+        },
+        {
+          "label": "Piano",
+          "img": "{img:music/piano}"
+        },
+        {
+          "label": "Saxofón",
+          "img": "{img:music/saxophone}"
+        }
+      ]
+    },
+    {
+      "id": "cielo",
+      "label": "cosas que se ven en el cielo",
+      "group": "naturaleza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Sol",
+          "img": "{img:nature/sun}"
+        },
+        {
+          "label": "Nube",
+          "img": "{img:nature/cloud}"
+        },
+        {
+          "label": "Estrellas",
+          "img": "{img:nature/star_sky}"
+        },
+        {
+          "label": "Luna",
+          "img": "{img:nature/moon_crescent}"
+        },
+        {
+          "label": "Arcoíris",
+          "img": "{img:nature/rainbow}"
+        }
+      ]
+    },
+    {
+      "id": "plantas",
+      "label": "plantas",
+      "group": "naturaleza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Árbol",
+          "img": "{img:nature/tree}"
+        },
+        {
+          "label": "Flor",
+          "img": "{img:nature/flower}"
+        },
+        {
+          "label": "Brote",
+          "img": "{img:nature/seedling}"
+        },
+        {
+          "label": "Cactus",
+          "img": "{img:nature/cactus}"
+        },
+        {
+          "label": "Palmera",
+          "img": "{img:nature/palm_tree}"
+        },
+        {
+          "label": "Rosa",
+          "img": "{img:nature/rose}"
+        },
+        {
+          "label": "Girasol",
+          "img": "{img:nature/sunflower}"
+        }
+      ]
+    },
+    {
+      "id": "cuerpo",
+      "label": "partes del cuerpo",
+      "group": "cuerpo",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ],
+      "members": [
+        {
+          "label": "Ojo",
+          "img": "{img:body/eye}"
+        },
+        {
+          "label": "Nariz",
+          "img": "{img:body/nose}"
+        },
+        {
+          "label": "Boca",
+          "img": "{img:body/mouth}"
+        },
+        {
+          "label": "Oreja",
+          "img": "{img:body/ear}"
+        },
+        {
+          "label": "Pie",
+          "img": "{img:body/foot}"
+        },
+        {
+          "label": "Pierna",
+          "img": "{img:body/leg}"
+        },
+        {
+          "label": "Diente",
+          "img": "{img:body/tooth}"
+        },
+        {
+          "label": "Brazo",
+          "img": "{img:body/arm}"
+        }
+      ]
+    }
+  ]
+}

@@ -381,3 +381,50 @@ function generateOrderRounds(data, count, courseId) {
   if (!level) throw new Error(`config.order sin nivel para el curso ${courseId}`);
   return Array.from({ length: count }, () => build(data, cfg, level, courseId));
 }
+
+/* ==========================================================================
+   El intruso (QuizEngine, config.oddOneOut). data.categories[] =
+   { id, label (plural), group, courses?, members: [{ label, img }] }.
+   Cada ronda: N-1 miembros de una categoría y 1 de otra. La dificultad por curso
+   está en config.oddOneOut.byCourse ({ options, distance: far|near|mixed }):
+   far = otra familia (group distinto), near = misma familia (group igual).
+   ========================================================================== */
+
+function generateOddRounds(data, count, courseId) {
+  const cfg = data.config.oddOneOut;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.oddOneOut sin nivel para el curso ${courseId}`);
+  const categories = (data.categories || []).filter(c => isAvailableFor(c, courseId) && c.members.length >= level.options - 1);
+  const option = (member, correct) => ({
+    html: `<span class="opt-emoji">${resolveTokens(member.img)}</span><span class="opt-label">${member.label}</span>`,
+    aria: member.label,
+    ...(correct ? { correct: true } : {})
+  });
+  const usedOdd = new Set();
+  const rounds = [];
+
+  for (let i = 0; i < count; i++) {
+    const distance = level.distance === 'mixed' ? (Math.random() < 0.5 ? 'near' : 'far') : level.distance;
+    const candidatesFor = category => categories.filter(other => other !== category && (distance === 'near') === (other.group === category.group));
+    const main = Cole.shuffle(categories).find(category => candidatesFor(category).length) || categories[0];
+    const candidates = candidatesFor(main);
+    const odd = Cole.shuffle(candidates.length ? candidates : categories.filter(other => other !== main))[0];
+    const oddMembers = Cole.shuffle(odd.members);
+    const oddMember = oddMembers.find(m => !usedOdd.has(`${odd.id}/${m.label}`)) || oddMembers[0];
+    usedOdd.add(`${odd.id}/${oddMember.label}`);
+    const same = Cole.shuffle(main.members).slice(0, level.options - 1);
+    const prompt = cfg.prompts[randomInt(0, cfg.prompts.length - 1)];
+    const lower = same.map(m => m.label.charAt(0).toLowerCase() + m.label.slice(1));
+    const list = lower.length > 1 ? `${lower.slice(0, -1).join(', ')} y ${lower[lower.length - 1]}` : lower[0];
+    const explanation = cfg.explain.split('{odd}').join(oddMember.label).split('{category}').join(main.label)
+      .split('{list}').join(list)
+      .split('{others}').join(level.options === 3 ? 'los otros dos' : 'los otros tres');
+    rounds.push({
+      prompt,
+      say: prompt,
+      options: Cole.shuffle([...same.map(m => option(m, false)), option(oddMember, true)]),
+      explanation
+    });
+  }
+  return rounds;
+}
