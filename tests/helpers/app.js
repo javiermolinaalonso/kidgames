@@ -24,6 +24,7 @@ function createApp({ extra = [] } = {}) {
     if (!file.startsWith(ROOT) || !fs.existsSync(file)) return { ok: false, status: 404, json: async () => { throw new Error('404'); } };
     return { ok: true, status: 200, json: async () => JSON.parse(fs.readFileSync(file, 'utf8')) };
   };
+  window.readGameData = id => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/games', `${id}.json`), 'utf8'));
   window.console = console;
   const context = dom.getInternalVMContext();
   const run = (file, source) => new vm.Script(source !== undefined ? source : fs.readFileSync(path.join(ROOT, file), 'utf8'), { filename: file }).runInContext(context);

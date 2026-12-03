@@ -3,6 +3,11 @@
  */
 
 describe('Contar hasta 10', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof ContarGame.dataSource).toBe('string');
+    expect(ContarGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(ContarGame.id).toBe('contar');
   });
@@ -10,17 +15,6 @@ describe('Contar hasta 10', () => {
   it('tiene título y subtítulo', () => {
     expect(ContarGame.title).toBe('Contar hasta 10');
     expect(ContarGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(ContarGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    ContarGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(10);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,17 +40,4 @@ describe('Contar hasta 10', () => {
     expect(ContarGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene opciones', () => {
-    ContarGame.rounds.forEach((round, i) => {
-      expect(round.options).toBeDefined();
-      expect(round.options.length).toBeGreaterThanOrEqual(2);
-    });
-  });
-
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    ContarGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

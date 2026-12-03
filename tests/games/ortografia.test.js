@@ -3,6 +3,11 @@
  */
 
 describe('Cazador de erratas', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof OrtografiaGame.dataSource).toBe('string');
+    expect(OrtografiaGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(OrtografiaGame.id).toBe('ortografia');
   });
@@ -10,17 +15,6 @@ describe('Cazador de erratas', () => {
   it('tiene título y subtítulo', () => {
     expect(OrtografiaGame.title).toBe('Cazador de erratas');
     expect(OrtografiaGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(OrtografiaGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    OrtografiaGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('Cazador de erratas', () => {
     expect(OrtografiaGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene al menos una respuesta correcta', () => {
-    OrtografiaGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBeGreaterThanOrEqual(1);
-    });
-  });
 });

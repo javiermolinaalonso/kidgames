@@ -22,19 +22,6 @@ describe('Patrulla del reciclaje', () => {
     expect(game.mode).toBe('sort');
   });
 
-  it('tiene contenedores definidos', () => {
-    expect(game.bins).toBeDefined();
-    expect(game.bins.length).toBeGreaterThanOrEqual(3);
-  });
-
-  it('cada contenedor tiene id, label y color', () => {
-    game.bins.forEach(bin => {
-      expect(bin.id).toBeDefined();
-      expect(bin.label).toBeDefined();
-      expect(bin.color).toBeDefined();
-    });
-  });
-
   it('tiene curriculum LOMLOE completo', () => {
     expect(game.curriculum).toBeDefined();
     expect(game.curriculum.source).toContain('educagob');

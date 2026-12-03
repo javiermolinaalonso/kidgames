@@ -3,6 +3,11 @@
  */
 
 describe('El termómetro de las emociones', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof EmocionesGame.dataSource).toBe('string');
+    expect(EmocionesGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(EmocionesGame.id).toBe('emociones');
   });
@@ -10,17 +15,6 @@ describe('El termómetro de las emociones', () => {
   it('tiene título y subtítulo', () => {
     expect(EmocionesGame.title).toBe('El termómetro de las emociones');
     expect(EmocionesGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(EmocionesGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    EmocionesGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(10);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('El termómetro de las emociones', () => {
     expect(EmocionesGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    EmocionesGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

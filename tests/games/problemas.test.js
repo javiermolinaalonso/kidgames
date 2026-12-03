@@ -3,6 +3,11 @@
  */
 
 describe('Problemas del día a día', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof ProblemasGame.dataSource).toBe('string');
+    expect(ProblemasGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(ProblemasGame.id).toBe('problemas');
   });
@@ -10,17 +15,6 @@ describe('Problemas del día a día', () => {
   it('tiene título y subtítulo', () => {
     expect(ProblemasGame.title).toBe('Problemas del día a día');
     expect(ProblemasGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(ProblemasGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    ProblemasGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('Problemas del día a día', () => {
     expect(ProblemasGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    ProblemasGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

@@ -3,6 +3,11 @@
  */
 
 describe('Línea del tiempo', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof HistoriaGame.dataSource).toBe('string');
+    expect(HistoriaGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(HistoriaGame.id).toBe('historia');
   });
@@ -10,17 +15,6 @@ describe('Línea del tiempo', () => {
   it('tiene título y subtítulo', () => {
     expect(HistoriaGame.title).toBe('Línea del tiempo');
     expect(HistoriaGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(HistoriaGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    HistoriaGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -45,10 +39,4 @@ describe('Línea del tiempo', () => {
     expect(HistoriaGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    HistoriaGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

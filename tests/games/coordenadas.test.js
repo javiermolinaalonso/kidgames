@@ -3,6 +3,11 @@
  */
 
 describe('Coordenadas y laberintos', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof CoordenadasGame.dataSource).toBe('string');
+    expect(CoordenadasGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(CoordenadasGame.id).toBe('coordenadas');
   });
@@ -10,17 +15,6 @@ describe('Coordenadas y laberintos', () => {
   it('tiene título y subtítulo', () => {
     expect(CoordenadasGame.title).toBe('Coordenadas y laberintos');
     expect(CoordenadasGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(CoordenadasGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    CoordenadasGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('Coordenadas y laberintos', () => {
     expect(CoordenadasGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    CoordenadasGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

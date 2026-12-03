@@ -3,6 +3,11 @@
  */
 
 describe('Ritmo y figuras musicales', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof RitmoGame.dataSource).toBe('string');
+    expect(RitmoGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(RitmoGame.id).toBe('ritmo');
   });
@@ -10,17 +15,6 @@ describe('Ritmo y figuras musicales', () => {
   it('tiene título y subtítulo', () => {
     expect(RitmoGame.title).toBe('Ritmo y figuras musicales');
     expect(RitmoGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(RitmoGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    RitmoGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('Ritmo y figuras musicales', () => {
     expect(RitmoGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    RitmoGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

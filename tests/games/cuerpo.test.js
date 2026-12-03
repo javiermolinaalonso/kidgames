@@ -3,6 +3,11 @@
  */
 
 describe('El cuerpo humano', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof CuerpoGame.dataSource).toBe('string');
+    expect(CuerpoGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(CuerpoGame.id).toBe('cuerpo');
   });
@@ -10,17 +15,6 @@ describe('El cuerpo humano', () => {
   it('tiene título y subtítulo', () => {
     expect(CuerpoGame.title).toBe('El cuerpo humano');
     expect(CuerpoGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(CuerpoGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    CuerpoGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -45,10 +39,4 @@ describe('El cuerpo humano', () => {
     expect(CuerpoGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    CuerpoGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

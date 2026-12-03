@@ -3,16 +3,7 @@
  */
 
 describe('sonidos-animales.json - Validacion de datos', () => {
-  let data = null;
-
-  const xhr = new XMLHttpRequest();
-  xhr.open('GET', '/data/games/sonidos-animales.json', false);
-  try {
-    xhr.send();
-    if (xhr.status === 200) {
-      data = JSON.parse(xhr.responseText);
-    }
-  } catch (e) {}
+  const data = readGameData('sonidos-animales');
 
   it('el archivo JSON existe y es valido', () => {
     expect(data).toBeDefined();

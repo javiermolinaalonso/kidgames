@@ -3,6 +3,11 @@
  */
 
 describe('Tablas de multiplicar', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof TablasGame.dataSource).toBe('string');
+    expect(TablasGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(TablasGame.id).toBe('tablas');
   });
@@ -10,17 +15,6 @@ describe('Tablas de multiplicar', () => {
   it('tiene título y subtítulo', () => {
     expect(TablasGame.title).toBe('Tablas de multiplicar');
     expect(TablasGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(TablasGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    TablasGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('Tablas de multiplicar', () => {
     expect(TablasGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    TablasGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

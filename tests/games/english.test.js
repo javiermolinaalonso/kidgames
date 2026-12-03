@@ -22,20 +22,6 @@ describe('Listen & Find: Colours', () => {
     expect(game.mode).toBe('quiz');
   });
 
-  it('tiene opciones de colores definidas', () => {
-    expect(game.colourOptions).toBeDefined();
-    expect(game.colourOptions.length).toBeGreaterThanOrEqual(6);
-  });
-
-  it('cada opción de color tiene id, label, es y hex', () => {
-    game.colourOptions.forEach(colour => {
-      expect(colour.id).toBeDefined();
-      expect(colour.label).toBeDefined();
-      expect(colour.es).toBeDefined();
-      expect(colour.hex).toMatch(/^#[0-9A-Fa-f]{6}$/);
-    });
-  });
-
   it('tiene curriculum de inglés', () => {
     expect(game.curriculum).toBeDefined();
     expect(game.curriculum.area).toContain('Inglés');

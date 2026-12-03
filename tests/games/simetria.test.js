@@ -3,6 +3,11 @@
  */
 
 describe('Simetría y patrones', () => {
+  it('carga sus rondas desde un JSON (dataSource)', () => {
+    expect(typeof SimetriaGame.dataSource).toBe('string');
+    expect(SimetriaGame.roundCount).toBeGreaterThanOrEqual(5);
+  });
+
   it('tiene ID único', () => {
     expect(SimetriaGame.id).toBe('simetria');
   });
@@ -10,17 +15,6 @@ describe('Simetría y patrones', () => {
   it('tiene título y subtítulo', () => {
     expect(SimetriaGame.title).toBe('Simetría y patrones');
     expect(SimetriaGame.subtitle).toBeDefined();
-  });
-
-  it('tiene al menos 5 rondas', () => {
-    expect(SimetriaGame.rounds.length).toBeGreaterThanOrEqual(5);
-  });
-
-  it('cada ronda tiene explicación', () => {
-    SimetriaGame.rounds.forEach((round, i) => {
-      expect(round.explanation).toBeDefined();
-      expect(round.explanation.length).toBeGreaterThan(5);
-    });
   });
 
   it('usa el motor quiz', () => {
@@ -46,10 +40,4 @@ describe('Simetría y patrones', () => {
     expect(SimetriaGame.curriculum.source).toContain('educagob');
   });
 
-  it('cada ronda tiene exactamente una respuesta correcta', () => {
-    SimetriaGame.rounds.forEach((round, i) => {
-      const correctCount = round.options.filter(o => o.correct).length;
-      expect(correctCount).toBe(1);
-    });
-  });
 });

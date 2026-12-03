@@ -1,75 +1,149 @@
 /**
- * Tests para QuizEngine
- * Valida que el motor de quiz maneje correctamente diferentes tipos de rondas
+ * Tests de motores de juego. Se instancian de verdad sobre un DOM (jsdom).
+ * Para un motor nuevo: añade aquí su describe con una ronda mínima.
  */
 
-describe('QuizEngine - Deteccion de tipos de ronda', () => {
+function startEngine(Engine, mode, rounds, extra = {}) {
+  document.getElementById('game-app').innerHTML = '';
+  const game = {
+    id: `fake-${mode}`, title: 'Juego', subtitle: 'sub', learn: 'x', area: 'med', courses: ['p3'],
+    duration: '1 min', level: 1, emoji: 'x', mode, instructions: ['uno', 'dos'],
+    curriculum: { area: 'Área', etapa: 'e', ciclo: 'c', competencias: [], criterios: [], saberes: [], clave: [] },
+    rounds, ...extra
+  };
+  const engine = new Engine(game, COURSE_BY_ID.p3);
+  engine.start();
+  document.getElementById('start-game').click();
+  return engine;
+}
+const $ = selector => document.querySelector(selector);
+const $$ = selector => Array.from(document.querySelectorAll(selector));
+const byLabel = label => $$('[data-option]').find(b => b.getAttribute('aria-label') === label);
 
-  it('rondas con type generico (sound/habitat) NO deben tratarse como acentos', () => {
-    // Simular una ronda de animales con type: "sound"
-    const roundWithGenericType = {
-      type: 'sound',
-      prompt: 'Quien dice muuu?',
-      answer: 'vaca',
-      distractors: ['gato', 'perro']
-    };
+const quizRounds = () => [
+  { prompt: 'P1', say: 'P1', options: [{ label: 'Bien', correct: true }, { label: 'Mal' }, { label: 'Peor' }], explanation: 'E1' },
+  { prompt: 'P2', say: 'P2', options: [{ label: 'Si', correct: true }, { label: 'No' }], explanation: 'E2' }
+];
 
-    // La condicion de acentos NO debe activarse para types genericos
-    const ACCENT_TYPES = ['Aguda', 'Llana', 'Esdrujula'];
-    const isAccentRound = roundWithGenericType.word && ACCENT_TYPES.includes(roundWithGenericType.type);
-
-    expect(isAccentRound).toBe(false);
+describe('QuizEngine', () => {
+  it('acertar a la primera cuenta como acierto y muestra feedback ok', () => {
+    const engine = startEngine(QuizEngine, 'quiz', quizRounds());
+    byLabel('Bien').click();
+    expect(engine.firstTryCorrect).toBe(1);
+    expect(!!$('.feedback--ok')).toBe(true);
+    expect($$('[data-option]').every(b => b.disabled)).toBe(true);
   });
 
-  it('rondas de acentos tienen type Aguda/Llana/Esdrujula Y word', () => {
-    const accentRound = {
-      word: 'arbol',
-      type: 'Llana',
-      explanation: 'Arbol es llana porque la silaba tonica es ar-'
-    };
-
-    const ACCENT_TYPES = ['Aguda', 'Llana', 'Esdrujula'];
-    const isAccentRound = accentRound.word && ACCENT_TYPES.includes(accentRound.type);
-
-    expect(isAccentRound).toBe(true);
+  it('un fallo da pista y permite reintentar sin perder la ronda', () => {
+    const engine = startEngine(QuizEngine, 'quiz', quizRounds());
+    byLabel('Mal').click();
+    expect(!!$('.feedback--hint')).toBe(true);
+    byLabel('Bien').click();
+    expect(!!$('.feedback--ok')).toBe(true);
+    expect(engine.firstTryCorrect).toBe(0);
   });
 
-  it('rondas data-driven con answer/distractors no deben confundirse con acentos', () => {
-    const dataDrivenRound = {
-      type: 'habitat',
-      prompt: 'Quien vive en el agua?',
-      answer: 'pez',
-      distractors: ['elefante', 'jirafa']
-    };
-
-    // Debe detectarse como data-driven, no como acentos
-    const isDataDriven = dataDrivenRound.answer && dataDrivenRound.distractors;
-    const ACCENT_TYPES = ['Aguda', 'Llana', 'Esdrujula'];
-    const isAccentRound = dataDrivenRound.word && ACCENT_TYPES.includes(dataDrivenRound.type);
-
-    expect(isDataDriven).toBe(true);
-    expect(isAccentRound).toBe(false);
+  it('dos fallos revelan la solución', () => {
+    startEngine(QuizEngine, 'quiz', quizRounds());
+    byLabel('Mal').click();
+    byLabel('Peor').click();
+    expect(!!$('.feedback--reveal')).toBe(true);
+    expect(byLabel('Bien').classList.contains('is-correct')).toBe(true);
   });
 
-  it('el prompt nunca debe contener undefined', () => {
-    // Rondas que podrian causar undefined si se detectan mal
-    const problematicRounds = [
-      { type: 'sound', prompt: 'Quien dice muuu?', answer: 'vaca' },
-      { type: 'habitat', prompt: 'Donde vive?', answer: 'pez' },
-      { prompt: 'Pregunta normal', options: [{ label: 'A' }] }
-    ];
+  it('avanza de ronda y muestra resultados al terminar', () => {
+    startEngine(QuizEngine, 'quiz', quizRounds());
+    byLabel('Bien').click();
+    $('#next-round').click();
+    expect($('.round-kicker').textContent).toContain('Reto 2 de 2');
+    byLabel('Si').click();
+    $('#next-round').click();
+    expect(!!$('.results-emoji')).toBe(true);
+  });
+});
 
-    problematicRounds.forEach(round => {
-      // Si no tiene word, no debe entrar en logica de acentos
-      if (!round.word) {
-        const ACCENT_TYPES = ['Aguda', 'Llana', 'Esdrujula'];
-        const wouldTriggerAccent = round.type && !ACCENT_TYPES.includes(round.type);
-        // Con el bug, esto seria true y causaria undefined
-        // Con el fix, debe ser false
-        const prompt = round.prompt || '';
-        expect(prompt.includes('undefined')).toBe(false);
-      }
-    });
+describe('SortEngine', () => {
+  const rounds = [{ item: 'X', name: 'Plátano', bin: 'a', explanation: 'va a A' }];
+  const bins = [
+    { id: 'a', label: 'A', emoji: '1', color: '#111' },
+    { id: 'b', label: 'B', emoji: '2', color: '#222' },
+    { id: 'c', label: 'C', emoji: '3', color: '#333' }
+  ];
+
+  it('el contenedor correcto completa la ronda', () => {
+    const engine = startEngine(SortEngine, 'sort', rounds, { bins });
+    $('[data-bin="a"]').click();
+    expect(!!$('.feedback--ok')).toBe(true);
+    expect(engine.firstTryCorrect).toBe(1);
   });
 
+  it('dos contenedores incorrectos revelan el correcto', () => {
+    startEngine(SortEngine, 'sort', rounds, { bins });
+    $('[data-bin="b"]').click();
+    $('[data-bin="c"]').click();
+    expect(!!$('.feedback--reveal')).toBe(true);
+    expect($('[data-bin="a"]').classList.contains('is-correct')).toBe(true);
+  });
+});
+
+describe('CoinsEngine', () => {
+  const rounds = [{ item: 'pan', article: 'El', emoji: 'p', price: 3, say: 'cuesta 3', explanation: '2+1' }];
+
+  it('pagar el importe exacto completa la ronda', () => {
+    startEngine(CoinsEngine, 'coins', rounds);
+    $('[data-coin="2"]').click();
+    $('[data-coin="1"]').click();
+    $('#pay').click();
+    expect(!!$('.feedback--ok')).toBe(true);
+  });
+
+  it('pagar de menos da una pista con la diferencia', () => {
+    startEngine(CoinsEngine, 'coins', rounds);
+    $('[data-coin="1"]').click();
+    $('#pay').click();
+    expect($('.feedback--hint').textContent).toContain('faltan 2');
+  });
+});
+
+describe('MatchEngine', () => {
+  const rounds = [{
+    prompt: 'Une', say: 'Une', explanation: 'Todo en su sitio',
+    items: [{ id: 'i1', html: 'Uno', aria: 'Uno', target: 't1' }, { id: 'i2', html: 'Dos', aria: 'Dos', target: 't2' }],
+    targets: [{ id: 't1', html: 'T1', aria: 'T1' }, { id: 't2', html: 'T2', aria: 'T2' }, { id: 't3', html: 'T3', aria: 'T3' }]
+  }];
+  const place = (item, target) => {
+    $(`[data-item="${item}"]`).click();
+    $(`[data-target="${target}"]`).click();
+  };
+
+  it('colocar todos bien a la primera completa la ronda', () => {
+    const engine = startEngine(MatchEngine, 'match', rounds);
+    place('i1', 't1');
+    place('i2', 't2');
+    expect(!!$('.feedback--ok')).toBe(true);
+    expect(engine.firstTryCorrect).toBe(1);
+  });
+
+  it('un fallo da pista y la ronda ya no cuenta como acierto', () => {
+    const engine = startEngine(MatchEngine, 'match', rounds);
+    place('i1', 't3');
+    expect(!!$('.feedback--hint')).toBe(true);
+    place('i1', 't1');
+    place('i2', 't2');
+    expect(!!$('.feedback--ok')).toBe(true);
+    expect(engine.firstTryCorrect).toBe(0);
+  });
+
+  it('tras dos fallos con el mismo elemento se coloca solo', () => {
+    startEngine(MatchEngine, 'match', rounds);
+    place('i1', 't3');
+    place('i1', 't2');
+    expect(!!$('[data-target="t1"] .match-slot [data-item="i1"]')).toBe(true);
+  });
+});
+
+describe('Registro de motores', () => {
+  it('cada modo usado por un juego tiene motor registrado', () => {
+    GameRegistry.all().forEach(game => expect(typeof ENGINES[game.mode]).toBe('function'));
+  });
 });

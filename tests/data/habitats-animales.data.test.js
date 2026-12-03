@@ -3,16 +3,7 @@
  */
 
 describe('habitats-animales.json - Validacion de datos', () => {
-  let data = null;
-
-  const xhr = new XMLHttpRequest();
-  xhr.open('GET', '/data/games/habitats-animales.json', false);
-  try {
-    xhr.send();
-    if (xhr.status === 200) {
-      data = JSON.parse(xhr.responseText);
-    }
-  } catch (e) {}
+  const data = readGameData('habitats-animales');
 
   it('el archivo JSON existe y es valido', () => {
     expect(data).toBeDefined();
