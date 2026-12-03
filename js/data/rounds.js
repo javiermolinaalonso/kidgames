@@ -244,6 +244,7 @@ function getArticle(word) {
  */
 function generateMatchRounds(data, count, courseId) {
   const cfg = (data.config && data.config.match) || {};
+  if (cfg.kind === 'pairs') return generatePairRounds(data, count, courseId);
   const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default || { items: 3, targets: 3 };
   const habitats = data.habitats || [];
   const manifest = data._manifest || null;
@@ -380,4 +381,64 @@ function generateOrderRounds(data, count, courseId) {
   const level = orderLevel(cfg, courseId);
   if (!level) throw new Error(`config.order sin nivel para el curso ${courseId}`);
   return Array.from({ length: count }, () => build(data, cfg, level, courseId));
+}
+
+/* ==========================================================================
+   Emparejar pares de texto (MatchEngine, config.match.kind = "pairs").
+   data.pairs[] = { id, mode, item, target, courses? }; cada modo tiene su
+   enunciado en config.match.modes y la dificultad por curso en byCourse
+   ({ items, targets, modes }). Los destinos de una ronda son siempre distintos.
+   ========================================================================== */
+
+function pairTargetId(target) {
+  return normalizeWord(target).replace(/[^a-z0-9]+/g, '_');
+}
+
+function generatePairRounds(data, count, courseId) {
+  const cfg = data.config.match;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.match sin nivel para el curso ${courseId}`);
+  const available = (data.pairs || []).filter(pair => isAvailableFor(pair, courseId));
+  const used = new Set();
+  const rounds = [];
+
+  for (let i = 0; i < count; i++) {
+    const mode = level.modes[randomInt(0, level.modes.length - 1)];
+    const pool = available.filter(pair => pair.mode === mode);
+    const chosen = [];
+    const targets = new Set();
+    const ordered = Cole.shuffle(pool).sort((a, b) => (used.has(a.id) ? 1 : 0) - (used.has(b.id) ? 1 : 0));
+    for (const pair of ordered) {
+      if (chosen.length === level.items) break;
+      if (targets.has(pair.target)) continue;
+      chosen.push(pair);
+      targets.add(pair.target);
+    }
+    chosen.forEach(pair => used.add(pair.id));
+    const extras = [];
+    for (const pair of Cole.shuffle(pool)) {
+      if (chosen.length + extras.length >= level.targets) break;
+      if (targets.has(pair.target)) continue;
+      extras.push(pair);
+      targets.add(pair.target);
+    }
+    const text = cfg.modes[mode];
+    rounds.push({
+      prompt: text.prompt,
+      say: text.say || text.prompt,
+      items: chosen.map(pair => ({
+        id: pair.id,
+        html: `<span class="opt-label">${pair.item}</span>`,
+        aria: pair.item,
+        target: pairTargetId(pair.target)
+      })),
+      targets: chosen.concat(extras).map(pair => ({
+        id: pairTargetId(pair.target),
+        html: `<span class="opt-label">${pair.target}</span>`,
+        aria: pair.target
+      })),
+      explanation: chosen.map(pair => `${pair.item}: ${pair.target}`).join('. ') + '.'
+    });
+  }
+  return rounds;
 }
