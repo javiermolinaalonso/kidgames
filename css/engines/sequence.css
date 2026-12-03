@@ -31,3 +31,14 @@
 @media (max-width: 480px) {
   .seq-n { min-width: 2.4rem; padding: .35rem .5rem; }
 }
+
+/* Las cuatro opciones numéricas caben en 2×2 sin hacer scroll en el móvil */
+.stage-card:has(.seq) .options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.stage-card:has(.seq) .option {
+  justify-content: center;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
