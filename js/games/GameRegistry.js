@@ -124,6 +124,10 @@ const GameRegistry = {
       else if (game.mode === 'order' && data.config && data.config.order) {
         game.rounds = generateOrderRounds(game.data, data.config.roundCount || 6, course.id);
       }
+      // Juegos de relojes (quiz con rondas generadas)
+      else if (data.config && data.config.clock) {
+        game.rounds = generateClockRounds(game.data, data.config.roundCount || 6, course.id);
+      }
       // Generar rondas dinamicamente si hay plantillas
       else if (data.roundTemplates && data.roundTemplates.length > 0) {
         const roundCount = (data.config && data.config.roundCount) || 10;
