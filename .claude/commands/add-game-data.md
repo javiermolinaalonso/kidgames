@@ -48,7 +48,7 @@ Cada ronda (o entidad, o plantilla) puede llevar `"courses": ["p1", "p2"]` con i
 
 ## Imágenes: nunca emojis Unicode en los JSON
 
-Los textos son JSON puro. Las imágenes se escriben con tokens que `resolveTokens()` (`js/data/helpers.js`) convierte en HTML:
+Los textos son JSON puro. Las imágenes se escriben con tokens que `resolveTokens()` (`js/data/tokens.js`) convierte en HTML:
 
 | Token | Resultado |
 |---|---|

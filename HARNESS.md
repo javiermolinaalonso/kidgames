@@ -15,199 +15,83 @@ ColeJuegos es una plataforma de juegos educativos alineados con el currículo LO
 ```
 primaria/
 ├── js/
-│   ├── core.js                      # Utilidades compartidas (Cole object)
+│   ├── core.js                 # Utilidades compartidas (objeto Cole): progreso, voz, sfx
+│   ├── DataProvider.js         # Carga data/games/*.json y manifests de imágenes
 │   ├── data/
-│   │   ├── courses.js               # Definiciones de cursos
-│   │   ├── areas.js                 # Áreas educativas
-│   │   └── helpers.js               # Funciones visuales (SVG, HTML)
+│   │   ├── paths.js            # APP_ROOT / appUrl(): rutas relativas, despliegue en cualquier carpeta
+│   │   ├── courses.js, areas.js
+│   │   ├── visuals.js          # SVG de formas, pizza, mezcla de colores
+│   │   ├── tokens.js           # resolveTokens(): {img:..}, {shape:..}, {swatch:..}...
+│   │   ├── rounds.js           # selección por curso y generadores de rondas aleatorias
+│   │   └── upcoming.js         # propuestas futuras (catálogo)
 │   ├── engines/
-│   │   ├── GameEngine.js            # Motor base abstracto
-│   │   ├── QuizEngine.js            # Motor para preguntas
-│   │   ├── CoinsEngine.js           # Motor para dinero
-│   │   ├── SortEngine.js            # Motor para clasificación
-│   │   └── MoveEngine.js            # Motor para movimiento
+│   │   ├── GameEngine.js       # Base: ciclo de ronda, feedback, resultados + registerEngine()
+│   │   └── {Nombre}Engine.js   # Un archivo por motor; termina con registerEngine('modo', Clase)
 │   └── games/
-│       ├── GameRegistry.js          # Registro central de juegos
-│       └── {id}.game.js             # Un archivo por juego
-├── games/                           # Organizado por nivel de edad
-│   ├── i3/                          # Infantil 3 años
-│   │   ├── formas.html
-│   │   └── animales.html
-│   ├── i4/                          # Infantil 4 años
-│   │   ├── formas.html
-│   │   ├── animales.html
-│   │   └── reciclaje.html
-│   ├── i5/                          # Infantil 5 años
-│   │   ├── formas.html
-│   │   ├── animales.html
-│   │   ├── reciclaje.html
-│   │   └── sonidos.html
-│   ├── p1/                          # 1º Primaria
-│   │   ├── mercado.html
-│   │   ├── silabas.html
-│   │   ├── english.html
-│   │   ├── colores.html
-│   │   └── move.html
-│   ├── p2/                          # 2º Primaria (mismo contenido que p1)
-│   ├── p3/                          # 3º Primaria
-│   │   ├── habitats.html
-│   │   ├── pizza.html
-│   │   └── move.html
-│   ├── p4/                          # 4º Primaria (mismo contenido que p3)
-│   ├── p5/                          # 5º Primaria
-│   │   ├── acentos.html
-│   │   ├── valores.html
-│   │   └── move.html
-│   └── p6/                          # 6º Primaria (mismo contenido que p5)
-├── tests/
-│   ├── test-framework.js            # Mini framework de tests
-│   ├── test-runner.html             # Runner en navegador
-│   └── games/
-│       └── {id}.test.js             # Tests por juego
-├── juego.html                       # Retrocompatibilidad (URL con parámetros)
-├── BRANDBOOK.md                     # Guía de estilo visual y lenguaje
-└── HARNESS.md                       # Este documento
+│       ├── GameRegistry.js     # Registro de juegos (usa ENGINES[game.mode])
+│       └── {id}.game.js        # Metadatos de un juego (sin rondas)
+├── data/games/{dataSource}.json  # Contenido de cada juego
+├── data/resources/              # Imágenes (Twemoji) + manifest por categoría
+├── games/{inf3|inf4|inf5|p1..p6}/{id}.html   # GENERADAS por scripts/build.js
+├── scripts/                     # build.js, serve.js, new-engine.js, fetch-emoji.sh
+└── tests/                       # run.js, validate-data.js, helpers/, engines/, games/, data/
 ```
 
-### URLs Limpias por Nivel
+### Qué se genera y qué se escribe a mano
 
-Los juegos están organizados por nivel de edad:
-- `/games/i3/formas.html` - Infantil 3 años
-- `/games/p1/mercado.html` - 1º Primaria
-- `/games/p5/acentos.html` - 5º Primaria
+Las páginas `games/*/*.html` y los bloques `<!-- build:scripts -->` de `index.html`,
+`juegos.html`, `contenido.html` y `juego.html` **no se editan**: salen de `npm run build`
+a partir de lo que exista en `js/engines/` y `js/games/`. `npm test` falla si están desactualizados.
 
-Para retrocompatibilidad, `juego.html?id=formas&curso=inf3` sigue funcionando.
+## Comandos
 
----
+| Comando | Qué hace |
+|---|---|
+| `npm start` | Servidor local sin caché (`--port N`) |
+| `npm run build` | Regenera páginas y listas de scripts |
+| `npm test` | Sintaxis, build, datos, tests unitarios y partida completa de cada juego×curso |
+| `npm run test:data` | Solo valida `data/games/*.json` |
+| `npm run smoke` | Navegador real (Chrome, `CHROME_PATH` si no está en la ruta típica) |
+| `npm run new:engine -- <modo> <Nombre>` | Crea motor + test y ejecuta build |
 
 ## Reglas de Desarrollo
 
-### Al crear un nuevo juego:
+### Nuevo juego (con un motor existente)
 
-1. **Crear archivo de juego**: `js/games/{id}.game.js`
-   - Usar la plantilla estándar (ver abajo)
-   - Registrar con `GameRegistry.add()`
+1. `js/games/{id}.game.js`: metadatos + `dataSource` + `roundCount`, `rounds: []`, y `GameRegistry.add()`.
+2. `data/games/{dataSource}.json` con **≥ 50** elementos (ver `/add-game-data`), `courses` por dificultad.
+3. `tests/games/{id}.test.js` con estructura y currículo.
+4. `npm run build && npm test`.
 
-2. **Crear HTML**: `games/{id}.html`
-   - Cargar solo el motor necesario
-   - URL limpia: `/games/{id}.html`
+### Nuevo motor (ordenar, puzzles…)
 
-3. **Crear tests**: `tests/games/{id}.test.js`
-   - Mínimo 10 assertions
-   - Cubrir estructura, contenido y curriculum
+1. `npm run new:engine -- order Order` genera `js/engines/OrderEngine.js` y `tests/engines/OrderEngine.test.js`.
+2. El motor extiende `GameEngine` y usa los ayudantes de la base en lugar de montar su propio feedback:
+   `roundShell()` (esqueleto), `mountRound()` (pintar + voz + foco), `completeRound()` (acierto),
+   `registerMistake()` + `showHint()` (fallo con pista), `revealRound()` (solución tras agotar intentos), `isLastRound()`.
+3. Termina el archivo con `registerEngine('order', OrderEngine);`. No hay que tocar `GameRegistry`.
+4. Añade su rama en `tests/helpers/player.js` (`playStep`) para que el contrato juegue sus partidas.
+5. Si necesita rondas generadas aleatoriamente, añade un generador en `js/data/rounds.js` y llámalo desde `GameRegistry` como hacen `generateRandomRounds` / `generateMatchRounds`.
+6. `npm run build && npm test`.
 
-4. **Verificar**:
-   - Ejecutar tests en `tests/test-runner.html`
-   - Probar manualmente en navegador
-   - Revisar con `/review-game {id}`
+### Checklist de cada juego
 
-### Checklist obligatorio para cada juego:
+- [ ] ID único (minúsculas, sin espacios) y título claro
+- [ ] Pool ≥ 50 elementos; `courses` válidos; ≥ 2×`roundCount` por curso
+- [ ] Cada ronda con `explanation` educativa; sin emojis Unicode en el JSON (usar `{img:...}`)
+- [ ] Ficha `curriculum` completa con fuente oficial
+- [ ] Textos con tildes y signos de apertura (¿ ¡)
+- [ ] `npm test` en verde
 
-- [ ] ID único y descriptivo (minúsculas, sin espacios)
-- [ ] Título claro y atractivo
-- [ ] Mínimo 5 rondas variadas
-- [ ] Cada ronda tiene `explanation` educativa
-- [ ] Usa motor existente (quiz/coins/sort/move)
-- [ ] Curriculum LOMLOE completo con:
-  - [ ] `etapa` (Infantil/Primaria)
-  - [ ] `ciclo` (1º, 2º o 3º)
-  - [ ] `area` (nombre oficial)
-  - [ ] `competencias` (array con code y text)
-  - [ ] `criterios` (array de strings)
-  - [ ] `saberes` (array de strings)
-  - [ ] `clave` (competencias clave)
-  - [ ] `source` (URL de Educagob)
-- [ ] Lenguaje formal-infantil (ver BRANDBOOK)
-- [ ] Instrucciones claras (3 pasos)
-- [ ] Tests pasan al 100%
+## Motores disponibles
 
----
-
-## Plantilla de Juego
-
-```javascript
-/**
- * @fileoverview Juego: [Título]
- * @description [Descripción breve]
- * @area [código_area] ([nombre del área])
- * @courses [lista de cursos]
- * @engine [Motor]Engine
- */
-
-const NombreGame = {
-  id: 'identificador',
-  title: 'Título del Juego',
-  subtitle: 'Subtítulo breve',
-  learn: 'Qué aprende el estudiante.',
-  area: 'codigo_area', // inf_de, inf_co, inf_ca, mat, len, eng, med, art, fis, val
-  courses: ['p1', 'p2'], // inf3, inf4, inf5, p1-p6
-  duration: '3 min',
-  level: 1, // 1=fácil, 2=medio, 3=avanzado
-  emoji: '🎯',
-  mode: 'quiz', // quiz, coins, sort, move
-  instructions: [
-    'Instrucción 1 en imperativo.',
-    'Instrucción 2 clara y breve.',
-    'Instrucción 3 sobre reintentos.'
-  ],
-  curriculum: {
-    etapa: 'Educación Primaria',
-    ciclo: 'Primer ciclo (1º-2º)',
-    area: 'Nombre oficial del área',
-    competencias: [
-      { code: 'CE1', text: 'Texto completo de la competencia...' }
-    ],
-    criterios: [
-      '1.1. Criterio de evaluación...'
-    ],
-    saberes: [
-      'A. Bloque de saberes básicos...'
-    ],
-    clave: ['STEM', 'CCL'],
-    source: 'https://educagob.educacionfpydeportes.gob.es/...'
-  },
-  rounds: [
-    {
-      prompt: 'Pregunta clara',
-      say: 'Versión para voz (opcional)',
-      options: [
-        { label: 'Opción A', correct: true },
-        { label: 'Opción B' },
-        { label: 'Opción C' }
-      ],
-      explanation: 'Explicación educativa breve.'
-    }
-    // ... más rondas (mínimo 5)
-  ]
-};
-
-GameRegistry.add(NombreGame);
-```
-
----
-
-## Motores Disponibles
-
-### QuizEngine
-Para preguntas con múltiples opciones.
-- 2 intentos máximo
-- Opciones se barajan automáticamente
-- Soporta: `options`, `syllables`, `colour`, `type`
-
-### CoinsEngine
-Para ejercicios de pago con dinero.
-- Monedas de 1€ y 2€, billete de 5€
-- Verificación de cantidad exacta
-
-### SortEngine
-Para clasificación en categorías.
-- Requiere `bins[]` con contenedores
-- Cada ronda tiene `item`, `name`, `bin`
-
-### MoveEngine
-Para pausas activas y ejercicio.
-- Temporizador configurable
-- Siempre otorga 3 estrellas
+| Modo | Clase | Uso |
+|---|---|---|
+| `quiz` | QuizEngine | Preguntas con opciones (incluye sílabas, acentos, colores en inglés) |
+| `coins` | CoinsEngine | Pagar importes con monedas de 1, 2 y billete de 5 € |
+| `sort` | SortEngine | Clasificar en contenedores |
+| `move` | MoveEngine | Pausas activas con temporizador |
+| `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 
 ---
 
@@ -248,7 +132,7 @@ Ejemplo incorrecto:
 Antes de hacer commit, ejecutar:
 
 1. **Tests automatizados**:
-   - Abrir `tests/test-runner.html`
+   - Ejecutar `npm test`
    - Verificar 100% tests pasan
 
 2. **Revisión manual**:
@@ -261,21 +145,6 @@ Antes de hacer commit, ejecutar:
    - Verificar URL de Educagob funciona
    - Confirmar competencias son del ciclo correcto
    - Validar saberes básicos corresponden
-
----
-
-## Comandos Útiles
-
-```bash
-# Servir localmente
-python -m http.server 8000
-
-# Abrir tests
-open tests/test-runner.html
-
-# Revisar un juego específico (Claude Code)
-/review-game {id}
-```
 
 ---
 

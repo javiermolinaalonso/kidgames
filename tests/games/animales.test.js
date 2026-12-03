@@ -1,9 +1,9 @@
 /**
- * Tests para el juego: Quien hace muuu?
+ * Tests para el juego: ¿Quién hace muuu?
  * Usa dataSource sonidos-animales para datos dinamicos.
  */
 
-describe('Quien hace muuu?', () => {
+describe('¿Quién hace muuu?', () => {
   const game = GameRegistry.get('animales');
 
   it('esta registrado en GameRegistry', () => {

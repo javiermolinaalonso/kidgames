@@ -1,5 +1,5 @@
 /**
- * @fileoverview Juego: Quien hace muuu?
+ * @fileoverview Juego: ¿Quién hace muuu?
  * @description Identifica animales por su sonido.
  * @area inf_de (Descubrimiento del entorno)
  * @courses inf3, inf4, inf5
@@ -9,7 +9,7 @@
 
 const AnimalesGame = {
   id: 'animales',
-  title: 'Quien hace muuu?',
+  title: '¿Quién hace muuu?',
   subtitle: 'Escucha y encuentra al animal',
   learn: 'Identifica animales por su sonido.',
   area: 'inf_de',
@@ -29,9 +29,9 @@ const AnimalesGame = {
     'Puedes escuchar la pregunta las veces que quieras.'
   ],
   curriculum: {
-    etapa: 'Educacion Infantil',
-    ciclo: 'Segundo ciclo (3-6 anos)',
-    area: 'Descubrimiento y exploracion del entorno',
+    etapa: 'Educación Infantil',
+    ciclo: 'Segundo ciclo (3-6 años)',
+    area: 'Descubrimiento y exploración del entorno',
     competencias: [
       { code: 'CE3', text: 'Reconocer elementos y fenomenos de la naturaleza, mostrando interes por los habitos que inciden sobre ella.' }
     ],

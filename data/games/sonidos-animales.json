@@ -463,8 +463,8 @@
   "roundTemplates": [
     {
       "id": "guess_sound",
-      "prompt": "¿Quien dice «{sound}»?",
-      "say": "¿Quien dice {sound}?",
+      "prompt": "¿Quién dice «{sound}»?",
+      "say": "¿Quién dice {sound}?",
       "explanation": "{article} {label} dice {sound}."
     }
   ]

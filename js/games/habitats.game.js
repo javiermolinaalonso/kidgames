@@ -1,5 +1,5 @@
 /**
- * @fileoverview Juego: Donde vivo?
+ * @fileoverview Juego: ¿Dónde vivo?
  * @description Relaciona cada animal con su ecosistema.
  * @area med (Conocimiento del Medio)
  * @courses p3, p4
@@ -9,7 +9,7 @@
 
 const HabitatsGame = {
   id: 'habitats',
-  title: 'Donde vivo?',
+  title: '¿Dónde vivo?',
   subtitle: 'Descubre el ecosistema de cada animal',
   learn: 'Relaciona cada animal con su ecosistema.',
   area: 'med',
@@ -26,21 +26,21 @@ const HabitatsGame = {
   instructions: [
     'Mira el animal y lee su nombre.',
     'Toca el ecosistema donde vive.',
-    'Fijate en como se ha adaptado a su medio.'
+    'Fíjate en cómo se ha adaptado a su medio.'
   ],
   curriculum: {
-    etapa: 'Educacion Primaria',
+    etapa: 'Educación Primaria',
     ciclo: 'Segundo ciclo (3-4)',
     area: 'Conocimiento del Medio natural, social y cultural',
     competencias: [
-      { code: 'CE5', text: 'Identificar las caracteristicas de los diferentes elementos o sistemas del medio natural, social y cultural.' }
+      { code: 'CE5', text: 'Identificar las características de los diferentes elementos o sistemas del medio natural, social y cultural.' }
     ],
     criterios: [
-      '5.1. Identificar las caracteristicas y propiedades de los elementos del medio natural.',
+      '5.1. Identificar las características y propiedades de los elementos del medio natural.',
       '5.2. Identificar conexiones entre diferentes elementos del medio natural.'
     ],
     saberes: [
-      'A.2. La vida en nuestro planeta: caracteristicas de los animales que permiten su clasificacion en relacion con su capacidad adaptativa al medio.'
+      'A.2. La vida en nuestro planeta: características de los animales que permiten su clasificación en relacion con su capacidad adaptativa al medio.'
     ],
     clave: ['STEM', 'CC'],
     source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/conocimiento-medio/criterios-evaluacion-segundociclo.html'

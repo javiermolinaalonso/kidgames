@@ -499,8 +499,8 @@
   "roundTemplates": [
     {
       "id": "guess_habitat",
-      "prompt": "¿Donde vive {article} {label}?",
-      "say": "¿Donde vive {article} {label}?",
+      "prompt": "¿Dónde vive {article} {label}?",
+      "say": "¿Dónde vive {article} {label}?",
       "explanation": "{article} {label} vive en {habitat_label}.",
       "optionsFrom": "habitats"
     }

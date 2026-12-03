@@ -79,7 +79,7 @@ Donde `{id}` es el identificador del juego (ej: `formas`, `animales`, `pizza`).
 
 - [ ] El archivo `tests/games/{id}.test.js` existe
 - [ ] Los tests cubren: registro, ID, modo, rondas, curriculum
-- [ ] Ejecutar `tests/test-runner.html` → 100% pasan
+- [ ] Ejecutar `npm test` → todo en verde
 
 ---
 

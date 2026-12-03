@@ -101,7 +101,7 @@ class QuizEngine extends GameEngine {
     const visual = round.visual || '';
     let prompt = round.prompt;
     let say = round.say || round.prompt;
-    let lang = 'es-ES';
+    let lang = round.lang || 'es-ES';
 
     // Rondas de sílabas
     if (round.word && typeof round.syllables === 'number') {

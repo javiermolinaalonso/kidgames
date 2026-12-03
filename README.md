@@ -38,22 +38,17 @@ Puedes hacer doble clic en `index.html`. La mayoría de funciones funcionan desd
 
 ```text
 primaria/
-├── index.html          Portada: presentación y selector de curso
-├── juegos.html         Ludoteca del curso: filtros, tarjetas y ficha curricular
-├── juego.html          Reproductor de un juego
-├── contenido.html      Catálogo público para familias (disponibles y próximos)
-├── css/
-│   └── styles.css      Sistema visual completo y diseño responsive
-├── js/
-│   ├── data.js         Cursos, áreas, juegos, rondas y fichas LOMLOE
-│   ├── core.js         Progreso, voz, sonidos, modal, confeti y utilidades
-│   ├── app.js          Portada y ludoteca
-│   ├── contenido.js    Render del catálogo público y versión imprimible
-│   └── game.js         Motor de los cuatro tipos de juego
-└── README.md
+├── index.html · juegos.html · juego.html · contenido.html   Páginas (listas de scripts generadas)
+├── games/<curso>/<juego>.html   Una página por juego y curso (generadas: npm run build)
+├── css/styles.css               Sistema visual
+├── js/                          core, DataProvider, data/, engines/, games/ (ver HARNESS.md)
+├── data/games/*.json            Contenido de cada juego
+├── data/resources/              Imágenes y manifests
+├── scripts/                     build, serve, new-engine, fetch-emoji
+└── tests/                       npm test
 ```
 
-Los scripts se cargan en este orden: `data.js` → `core.js` → `app.js`, `game.js` o `contenido.js`.
+Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.md`.
 
 ---
 
@@ -94,7 +89,7 @@ La sección **Contenido** está pensada para que las familias vean de un vistazo
 - Acceso a la **ficha curricular** de cada juego desde la propia tarjeta.
 - Botón **Imprimir o guardar en PDF**, con una versión de impresión limpia sin menús ni botones.
 
-Los datos de las propuestas viven en `UPCOMING_GAMES`, dentro de `js/data.js`. No son juegos jugables ni un compromiso de entrega: sirven para comunicar la hoja de ruta del mockup.
+Los datos de las propuestas viven en `UPCOMING_GAMES`, dentro de `js/data/upcoming.js`. No son juegos jugables ni un compromiso de entrega: sirven para comunicar la hoja de ruta del mockup.
 
 ---
 
@@ -171,11 +166,11 @@ No hay registro, cuentas, anuncios, analítica ni envío de datos a ningún serv
 
 ## Añadir o cambiar juegos
 
-Casi todo el contenido vive en `js/data.js`:
+Cada juego son dos archivos: `js/games/{id}.game.js` (metadatos y ficha curricular) y `data/games/{dataSource}.json` (rondas).
 
-1. Añade un objeto a `GAMES` con `id`, `title`, `subtitle`, `learn`, `area`, `courses`, `duration`, `mode`, `rounds` y `curriculum`.
-2. Usa uno de los modos existentes: `quiz`, `coins`, `sort` o `move`.
-3. Si el juego necesita una ilustración especial, añade un helper en `data.js` o usa HTML dentro de `round.visual`.
+1. Crea ambos siguiendo un juego existente y usa un motor registrado (`quiz`, `coins`, `sort`, `move`, `match`).
+2. Las imágenes van como tokens `{img:categoria/id}`; para nuevas, `scripts/fetch-emoji.sh`.
+3. Ejecuta `npm run build` (genera las páginas por curso) y `npm test`.
 4. Comprueba que el `source` de la ficha apunta a la página oficial correspondiente.
 5. Para anunciar un juego futuro sin implementarlo, añádelo a `UPCOMING_GAMES` con `title`, `subtitle`, `learn`, `area`, `courses`, `duration`, `emoji` y `status`.
 

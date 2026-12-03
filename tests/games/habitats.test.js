@@ -1,9 +1,9 @@
 /**
- * Tests para el juego: Donde vivo?
+ * Tests para el juego: ¿Dónde vivo?
  * Usa dataSource habitats-animales para datos dinamicos.
  */
 
-describe('Donde vivo?', () => {
+describe('¿Dónde vivo?', () => {
   const game = GameRegistry.get('habitats');
 
   it('esta registrado en GameRegistry', () => {
