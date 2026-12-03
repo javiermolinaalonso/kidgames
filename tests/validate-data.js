@@ -83,6 +83,41 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'quiz' && d.config && d.config.oddOneOut) {
+    const o = d.config.oddOneOut;
+    const cats = d.categories || [];
+    const labels = new Set(), ids = new Set();
+    let members = 0;
+    cats.forEach(c => {
+      if (!c.id || !c.label || !c.group) err(`categoría sin id/label/group: ${c.id}`);
+      if (ids.has(c.id)) err(`categoría duplicada ${c.id}`); ids.add(c.id);
+      (c.courses || []).forEach(x => { if (!game.courses.includes(x)) err(`${c.id}: curso ${x} no pertenece al juego`); });
+      if (!Array.isArray(c.members) || c.members.length < 4) err(`${c.id}: mínimo 4 miembros`);
+      (c.members || []).forEach(m => {
+        members++;
+        if (!m.label || !m.img) err(`${c.id}: miembro sin label/img`);
+        if (labels.has(m.label)) err(`miembro repetido en el juego: ${m.label}`); labels.add(m.label);
+      });
+    });
+    if (members < MIN_POOL) err(`solo ${members} miembros (mínimo ${MIN_POOL})`);
+    if (!Array.isArray(o.prompts) || !o.prompts.length || !o.explain) err('config.oddOneOut necesita prompts[] y explain');
+    for (const c of game.courses) {
+      const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (![3, 4].includes(lvl.options)) err(`${c}: options debe ser 3 o 4`);
+      if (!['far', 'near', 'mixed'].includes(lvl.distance)) err(`${c}: distance inválido`);
+      const av = cats.filter(x => (!x.courses || x.courses.includes(c)) && x.members.length >= lvl.options - 1);
+      const groups = {};
+      av.forEach(x => { groups[x.group] = (groups[x.group] || 0) + 1; });
+      if (av.length < 4) err(`${c}: pocas categorías (${av.length})`);
+      if (lvl.distance !== 'far' && !Object.values(groups).some(n => n >= 2)) err(`${c}: distance ${lvl.distance} necesita una familia con ≥ 2 categorías`);
+      if (lvl.distance !== 'near' && Object.keys(groups).length < 2) err(`${c}: distance ${lvl.distance} necesita ≥ 2 familias`);
+      info.push(`${c}:${av.length}cat`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [miembros:${members} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };

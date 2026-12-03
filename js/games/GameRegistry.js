@@ -124,6 +124,10 @@ const GameRegistry = {
       else if (game.mode === 'order' && data.config && data.config.order) {
         game.rounds = generateOrderRounds(game.data, data.config.roundCount || 6, course.id);
       }
+      // Juegos del intruso (quiz con rondas generadas desde categorías)
+      else if (data.config && data.config.oddOneOut) {
+        game.rounds = generateOddRounds(game.data, data.config.roundCount || 6, course.id);
+      }
       // Juegos de relojes (quiz con rondas generadas)
       else if (data.config && data.config.clock) {
         game.rounds = generateClockRounds(game.data, data.config.roundCount || 6, course.id);

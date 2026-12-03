@@ -16,6 +16,18 @@
     "drum": {
       "emoji": "🥁",
       "status": "ready"
+    },
+    "trumpet": {
+      "emoji": "🎺",
+      "status": "ready"
+    },
+    "piano": {
+      "emoji": "🎹",
+      "status": "ready"
+    },
+    "saxophone": {
+      "emoji": "🎷",
+      "status": "ready"
     }
   }
 }
