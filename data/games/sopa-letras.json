@@ -1,0 +1,4711 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-05",
+  "id": "sopa-letras",
+  "config": {
+    "roundCount": 3,
+    "wordsearch": {
+      "prompt": "{theme}: busca {count} palabras escondidas",
+      "say": "{theme}. Busca en la sopa de letras {count} palabras escondidas. Pulsa en la primera letra y arrastra hasta la última.",
+      "found": "¡Bien! Has encontrado {word}.",
+      "wrong": "Esas letras no forman ninguna palabra de la lista. Busca otra vez.",
+      "hint": "Mira la letra que brilla: ahí empieza una palabra.",
+      "explain": "Has encontrado {list}. {theme}",
+      "byCourse": {
+        "p1": {
+          "size": 6,
+          "words": 4,
+          "minLen": 3,
+          "maxLen": 5,
+          "directions": [
+            "E",
+            "S"
+          ]
+        },
+        "p2": {
+          "size": 7,
+          "words": 5,
+          "minLen": 4,
+          "maxLen": 6,
+          "directions": [
+            "E",
+            "S"
+          ]
+        },
+        "p3": {
+          "size": 8,
+          "words": 6,
+          "minLen": 4,
+          "maxLen": 7,
+          "directions": [
+            "E",
+            "S",
+            "SE"
+          ]
+        },
+        "p4": {
+          "size": 9,
+          "words": 7,
+          "minLen": 5,
+          "maxLen": 8,
+          "directions": [
+            "E",
+            "S",
+            "SE",
+            "NE"
+          ]
+        },
+        "p5": {
+          "size": 10,
+          "words": 8,
+          "minLen": 5,
+          "maxLen": 9,
+          "directions": [
+            "E",
+            "S",
+            "SE",
+            "NE",
+            "W",
+            "N",
+            "NW",
+            "SW"
+          ],
+          "enye": true
+        },
+        "p6": {
+          "size": 12,
+          "words": 10,
+          "minLen": 6,
+          "maxLen": 11,
+          "directions": [
+            "E",
+            "S",
+            "SE",
+            "NE",
+            "W",
+            "N",
+            "NW",
+            "SW"
+          ],
+          "enye": true
+        }
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "animales",
+      "title": "Animales",
+      "img": "{img:animals/gato}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas estas palabras nombran animales, seres vivos que se mueven por sí mismos y se alimentan de otros seres vivos.",
+      "words": [
+        {
+          "word": "gato",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "perro",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pato",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "oso",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "vaca",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "mono",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lobo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "rana",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "foca",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "toro",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "sapo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "mula",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "loro",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "puma",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "gallo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cerdo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "burro",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "conejo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "ardilla",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "caballo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "oveja",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tigre",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cebra",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "jirafa",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "ballena",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "delfín",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "elefante",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cocodrilo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tortuga",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "camello",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pingüino",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "canguro",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "mapache",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "murciélago",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "rinoceronte",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "araña",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "cigüeña",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "leopardo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "gorila",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "búho",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "águila",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "lagarto",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "serpiente",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pulpo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "zorro",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ciervo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cabra",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frutas",
+      "title": "Frutas",
+      "img": "{img:food/apple}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas son frutas: la parte de la planta que protege las semillas y que muchas veces podemos comer.",
+      "words": [
+        {
+          "word": "uva",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "pera",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "kiwi",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "coco",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "mora",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lima",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "limón",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "melón",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "sandía",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "fresa",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cereza",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "plátano",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "manzana",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "naranja",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ciruela",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "mango",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "papaya",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "frambuesa",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "melocotón",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "mandarina",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "granada",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "higo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "níspero",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "aguacate",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "arándano",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pomelo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "membrillo",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "chirimoya",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "dátil",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuerpo",
+      "title": "El cuerpo",
+      "img": "{img:people/hand}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas estas palabras nombran partes del cuerpo humano, por fuera o por dentro.",
+      "words": [
+        {
+          "word": "mano",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pie",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "boca",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "ojo",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "nariz",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cara",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pelo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "dedo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "codo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "oreja",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "rodilla",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cabeza",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cuello",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "hombro",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "espalda",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tobillo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "muñeca",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "pierna",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "brazo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "lengua",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "diente",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ceja",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pestaña",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "barriga",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cadera",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "talón",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "corazón",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pulmón",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "estómago",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "esqueleto",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "cerebro",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "músculo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "nuca",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colegio",
+      "title": "El colegio",
+      "img": "{img:school/school}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas son palabras del colegio: lugares, personas y materiales que usamos para aprender.",
+      "words": [
+        {
+          "word": "lápiz",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "goma",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "mesa",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "libro",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "aula",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tiza",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "regla",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "silla",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "patio",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "mochila",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cuaderno",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pizarra",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "estuche",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "recreo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "maestra",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tijeras",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pegamento",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "rotulador",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "ordenador",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "gimnasio",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "compás",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "carpeta",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "folio",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tarea",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pupitre",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "comedor",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "title": "La casa",
+      "img": "{img:places/house}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "explain": "Todas estas palabras nombran partes de una casa o cosas que hay dentro de ella.",
+      "words": [
+        {
+          "word": "sofá",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cama",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "puerta",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "ventana",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "cocina",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "salón",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "techo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "suelo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "pared",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "lámpara",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "armario",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "nevera",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "horno",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "ducha",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "espejo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "escalera",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "alfombra",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "cortina",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "balcón",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "jardín",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "garaje",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "sillón",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "almohada",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "cajón",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "sala",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lavabo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "tejado",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "mesa",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "taza",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cuna",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ropa",
+      "title": "La ropa",
+      "img": "{img:clothes/tshirt}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "explain": "Todas son prendas de ropa o complementos que nos ponemos para vestirnos y protegernos.",
+      "words": [
+        {
+          "word": "gorro",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "bota",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "falda",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "gafas",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "abrigo",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "camisa",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "jersey",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "bufanda",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "guantes",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "pijama",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "calcetín",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "zapato",
+          "courses": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "chaqueta",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "vestido",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "pantalón",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "camiseta",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "sudadera",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "cinturón",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "sandalia",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "corbata",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "chándal",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "boina",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "capa",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "bata",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lazo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "polo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tutú",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transportes",
+      "title": "Transportes",
+      "img": "{img:transport/bus}",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas son medios de transporte: sirven para llevar personas o cosas de un lugar a otro.",
+      "words": [
+        {
+          "word": "moto",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "taxi",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tren",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "barco",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "avión",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "coche",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "metro",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "bicicleta",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "autobús",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "camión",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tranvía",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "velero",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cohete",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "patinete",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "globo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "furgoneta",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "submarino",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "tractor",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "canoa",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "yate",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "grúa",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "caravana",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "carro",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "piragua",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colores",
+      "title": "Colores",
+      "img": "{img:objects/palette}",
+      "courses": [
+        "p3"
+      ],
+      "explain": "Todas estas palabras nombran colores, que vemos gracias a la luz que reflejan las cosas.",
+      "words": [
+        {
+          "word": "rojo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "azul",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "rosa",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "gris",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "verde",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "negro",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "blanco",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "morado",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "marrón",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "naranja",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "violeta",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "dorado",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "celeste",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "lila",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "granate",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "ocre",
+          "courses": [
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familia",
+      "title": "La familia",
+      "img": "{img:people/family}",
+      "courses": [
+        "p1",
+        "p3"
+      ],
+      "explain": "Todas estas palabras nombran a personas de una familia y la relación que tienen entre ellas.",
+      "words": [
+        {
+          "word": "papá",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "mamá",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "tío",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "tía",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "bebé",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "hijo",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "hija",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "nieto",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "nieta",
+          "courses": [
+            "p1",
+            "p3"
+          ]
+        },
+        {
+          "word": "abuelo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "abuela",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "primo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "prima",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "hermano",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "hermana",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "sobrino",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "sobrina",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "padre",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "madre",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "familia",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "padrino",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "madrina",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "gemelos",
+          "courses": [
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juguetes",
+      "title": "Juguetes",
+      "img": "{img:objects/teddy_bear}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "explain": "Todas son juguetes: objetos que usamos para jugar, divertirnos y aprender a la vez.",
+      "words": [
+        {
+          "word": "dado",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cubo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pala",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "bola",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "robot",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "patín",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "aro",
+          "courses": [
+            "p1"
+          ]
+        },
+        {
+          "word": "bici",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pelota",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "canica",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "comba",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "puzle",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "peonza",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "peluche",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cometa",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "títere",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tobogán",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cuerda",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tambor",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "coche",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verduras",
+      "title": "Verduras y hortalizas",
+      "img": "{img:food/carrot}",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas son verduras y hortalizas: partes de plantas que se cultivan en la huerta para comer.",
+      "words": [
+        {
+          "word": "apio",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "puerro",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cebolla",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tomate",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "lechuga",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pepino",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "patata",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "zanahoria",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "calabaza",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pimiento",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "espinaca",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "berenjena",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "calabacín",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "coliflor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "brócoli",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "alcachofa",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "rábano",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "judía",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "guisante",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "remolacha",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "espárrago",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "acelga",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "nabo",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "haba",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naturaleza",
+      "title": "Paisajes",
+      "img": "{img:nature/mountain}",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas estas palabras nombran elementos de la naturaleza y del paisaje que nos rodea.",
+      "words": [
+        {
+          "word": "lago",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "luna",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "nube",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "monte",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "playa",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "árbol",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "flor",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "bosque",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "roca",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "isla",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "volcán",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cueva",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "selva",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "desierto",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "montaña",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "cascada",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "valle",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "costa",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "arena",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "prado",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "lluvia",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "nieve",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "viento",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "estrella",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "arcoíris",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "colina",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "charca",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "orilla",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oficios",
+      "title": "Oficios",
+      "img": "{img:people/firefighter}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas son profesiones: trabajos que hacen las personas para ayudar a los demás y ganarse la vida.",
+      "words": [
+        {
+          "word": "cocinero",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "médico",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "bombero",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "policía",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pintor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "panadero",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cartero",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pescador",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "piloto",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "granjero",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "enfermera",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "profesor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "peluquero",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "carpintero",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "fontanero",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "veterinario",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "astronauta",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "arquitecto",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "dentista",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "actor",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "músico",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "jardinero",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "periodista",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "abogado",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "escritor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "mecánico",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendario",
+      "title": "Días, meses y estaciones",
+      "img": "{img:objects/calendar}",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas son palabras del calendario: los días de la semana, los meses del año y las estaciones.",
+      "words": [
+        {
+          "word": "lunes",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "martes",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "jueves",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "viernes",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "sábado",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "domingo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "miércoles",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "enero",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "febrero",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "marzo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "abril",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "mayo",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "junio",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "julio",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "agosto",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "octubre",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "noviembre",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "diciembre",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "invierno",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "verano",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "otoño",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "primavera",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "semana",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emociones",
+      "title": "Emociones",
+      "img": "{img:symbols/happy}",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas estas palabras nombran emociones y sentimientos: lo que sentimos por dentro ante lo que nos pasa.",
+      "words": [
+        {
+          "word": "alegría",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tristeza",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "miedo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "enfado",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "sorpresa",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "calma",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "asco",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "amor",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "celos",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "vergüenza",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "orgullo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cariño",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "ternura",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "nervios",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ilusión",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "rabia",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "alivio",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "envidia",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "timidez",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "confianza",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "susto",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pena",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deportes",
+      "title": "Deportes",
+      "img": "{img:objects/soccer_ball}",
+      "courses": [
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas son deportes: actividades físicas con reglas que nos ayudan a estar sanos y a jugar en equipo.",
+      "words": [
+        {
+          "word": "fútbol",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tenis",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "judo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "golf",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "surf",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "vela",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "remo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "esquí",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "boxeo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ciclismo",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "natación",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "atletismo",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "balonmano",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "voleibol",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "gimnasia",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ajedrez",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "hockey",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "kárate",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "patinaje",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "escalada",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "triatlón",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "bádminton",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "waterpolo",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "pádel",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instrumentos",
+      "title": "Instrumentos musicales",
+      "img": "{img:music/guitar}",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas son instrumentos musicales: objetos que producen sonidos al soplarlos, golpearlos o frotar sus cuerdas.",
+      "words": [
+        {
+          "word": "piano",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "flauta",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "violín",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tambor",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "guitarra",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "trompeta",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "arpa",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "bombo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "gaita",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "banjo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "oboe",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "tuba",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "triángulo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "xilófono",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "clarinete",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "saxofón",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "castañuelas",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "pandereta",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "acordeón",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "violonchelo",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "contrabajo",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "maracas",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "timbal",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "platillos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "órgano",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "trombón",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "ukelele",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plantas",
+      "title": "Las plantas",
+      "img": "{img:nature/seedling}",
+      "courses": [
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "explain": "Todas son palabras de las plantas: sus partes y algunos de los procesos y especies que estudiamos.",
+      "words": [
+        {
+          "word": "raíz",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "tallo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "hoja",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "fruto",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "semilla",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pétalo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "polen",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "savia",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "tronco",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "rama",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "corteza",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "espina",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "estambre",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "pistilo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "clorofila",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "germinar",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "helecho",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "musgo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "cactus",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "girasol",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "margarita",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "amapola",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "rosal",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "sépalo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "bulbo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espacio",
+      "title": "El espacio",
+      "img": "{img:objects/rocket}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas son palabras del universo: astros como los planetas y las estrellas, y lo que usamos para estudiarlos.",
+      "words": [
+        {
+          "word": "Tierra",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Marte",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "Venus",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "Júpiter",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Saturno",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Urano",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "Neptuno",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Mercurio",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "planeta",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "estrella",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cometa",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "galaxia",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "órbita",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "satélite",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "asteroide",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "meteorito",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cohete",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "astronauta",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "telescopio",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "eclipse",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "nebulosa",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "gravedad",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "universo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematicas",
+      "title": "Matemáticas",
+      "img": "{img:objects/triangular_ruler}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas son palabras de Matemáticas: operaciones, números y figuras geométricas que usamos en clase.",
+      "words": [
+        {
+          "word": "resta",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "número",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cifra",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "fracción",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "decimal",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "triángulo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cuadrado",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "círculo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "rombo",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "ángulo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "recta",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "división",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "producto",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cociente",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "divisor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "múltiplo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "perímetro",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "vértice",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "polígono",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "diámetro",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "radio",
+          "courses": [
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "prisma",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pirámide",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "esfera",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cilindro",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "hexágono",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pentágono",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relieve",
+      "title": "El relieve",
+      "img": "{img:nature/volcano}",
+      "courses": [
+        "p5"
+      ],
+      "explain": "Todas son formas del relieve y de las aguas: así se llaman las partes de la superficie terrestre que estudiamos en geografía.",
+      "words": [
+        {
+          "word": "península",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "meseta",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "llanura",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "estrecho",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "golfo",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "delta",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "afluente",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "embalse",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "bahía",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "colina",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "glaciar",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "meandro",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "cuenca",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "sierra",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "volcán",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "istmo",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "marisma",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "litoral",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "montaña",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "valle",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "cumbre",
+          "courses": [
+            "p5"
+          ]
+        },
+        {
+          "word": "ladera",
+          "courses": [
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "La historia",
+      "img": "{img:places/castle}",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "explain": "Todas son palabras de la historia: etapas, personas y lugares que nos ayudan a entender el pasado.",
+      "words": [
+        {
+          "word": "prehistoria",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "neolítico",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "paleolítico",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "romanos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "castillo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "caballero",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "muralla",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "acueducto",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "calzada",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "monasterio",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "catedral",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "imperio",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "reinado",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "monarquía",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "conquista",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pirámide",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "faraón",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "dolmen",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "menhir",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "íberos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "celtas",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "visigodos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "califato",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "reina",
+          "courses": [
+            "p5"
+          ]
+        }
+      ]
+    }
+  ]
+}

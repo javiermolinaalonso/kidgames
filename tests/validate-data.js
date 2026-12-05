@@ -139,6 +139,55 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'wordsearch') {
+    const o = d.config && d.config.wordsearch;
+    const DIRS = ['E', 'S', 'SE', 'NE', 'W', 'N', 'NW', 'SW'];
+    const key = w => String(w).toUpperCase().replace(/Ñ/g, '\u0001').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\u0001/g, 'Ñ');
+    const themes = d.themes || [];
+    if (!o) err('falta config.wordsearch');
+    else {
+      for (const k of ['prompt', 'say', 'found', 'wrong', 'hint', 'explain']) if (!o[k]) err(`config.wordsearch.${k} falta`);
+      if (o.found && !o.found.includes('{word}')) err('config.wordsearch.found necesita {word}');
+      if (o.explain && (!o.explain.includes('{list}') || !o.explain.includes('{theme}'))) err('config.wordsearch.explain necesita {list} y {theme}');
+    }
+    const ids = new Set();
+    let total = 0;
+    themes.forEach(t => {
+      if (!t.id || !t.title || !t.explain || !Array.isArray(t.words)) err(`tema sin id/title/explain/words: ${t.id}`);
+      if (ids.has(t.id)) err(`tema duplicado ${t.id}`); ids.add(t.id);
+      (t.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${t.id}: curso ${c} no pertenece al juego`); });
+      const keys = new Set();
+      (t.words || []).forEach(w => {
+        total++;
+        const k = key(w.word);
+        if (!/^[A-ZÑ]+$/.test(k)) err(`${t.id}: palabra con caracteres no válidos: ${w.word}`);
+        if (keys.has(k)) err(`${t.id}: palabra repetida ${w.word}`); keys.add(k);
+        (w.courses || []).forEach(c => { if (t.courses && !t.courses.includes(c)) err(`${t.id}/${w.word}: curso ${c} no está en el tema`); });
+      });
+    });
+    if (total < MIN_POOL) err(`solo ${total} palabras (mínimo ${MIN_POOL})`);
+    for (const c of game.courses) {
+      const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!(lvl.size >= 5 && lvl.size <= 14)) err(`${c}: size debe estar entre 5 y 14`);
+      if (!(lvl.words >= 2)) err(`${c}: words inválido`);
+      if (!Array.isArray(lvl.directions) || !lvl.directions.length || lvl.directions.some(x => !DIRS.includes(x))) err(`${c}: directions inválidas`);
+      const usable = themes.filter(t => !t.courses || t.courses.includes(c)).filter(t => {
+        const words = t.words.filter(w => !w.courses || w.courses.includes(c));
+        words.forEach(w => {
+          const k = key(w.word);
+          if (k.length > lvl.size) err(`${c}/${t.id}: ${w.word} no cabe en una cuadrícula de ${lvl.size}`);
+          if (/Ñ/.test(k) && !lvl.enye) err(`${c}/${t.id}: ${w.word} lleva ñ y el curso no la usa`);
+        });
+        return words.length >= lvl.words * 2;
+      });
+      if (usable.length < roundCount * 2) err(`${c}: solo ${usable.length} temas con palabras suficientes (mínimo ${roundCount * 2})`);
+      info.push(`${c}:${usable.length}temas`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [palabras:${total} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };
