@@ -47,6 +47,42 @@ function playStep(doc) {
     return { t: 'order' };
   }
 
+  // sudoku: resuelve el tablero visible y coloca el valor de la primera casilla vacía
+  if (q('.sdk-board')) {
+    const board = q('.sdk-board');
+    const [br, bc] = board.dataset.box.split('x').map(Number);
+    const n = br * bc;
+    const grid = Array.from({ length: n }, () => Array(n).fill(0));
+    doc.querySelectorAll('.sdk-cell').forEach(el => { grid[+el.dataset.r][+el.dataset.c] = Number(el.dataset.value) || 0; });
+    const fits = (r, c, v) => {
+      for (let i = 0; i < n; i++) if (grid[r][i] === v || grid[i][c] === v) return false;
+      const r0 = r - (r % br), c0 = c - (c % bc);
+      for (let y = r0; y < r0 + br; y++) for (let x = c0; x < c0 + bc; x++) if (grid[y][x] === v) return false;
+      return true;
+    };
+    const solve = () => {
+      for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+        if (grid[r][c]) continue;
+        for (let v = 1; v <= n; v++) {
+          if (!fits(r, c, v)) continue;
+          grid[r][c] = v;
+          if (solve()) return true;
+          grid[r][c] = 0;
+        }
+        return false;
+      }
+      return true;
+    };
+    const empty = Array.from(doc.querySelectorAll('.sdk-cell')).find(el => !el.dataset.value);
+    if (!empty) return { t: 'wait' };
+    if (!solve()) return { t: 'error', msg: 'sudoku sin solución' };
+    empty.click();
+    const key = live(`.sdk-key[data-value="${grid[+empty.dataset.r][+empty.dataset.c]}"]`);
+    if (!key) return { t: 'error', msg: 'la tecla correcta no está disponible' };
+    key.click();
+    return { t: 'sudoku' };
+  }
+
   // sopa de letras: busca la primera palabra sin encontrar y toca su primera y su última letra
   if (q('.ws-grid')) {
     const word = q('.ws-word:not(.is-found)');

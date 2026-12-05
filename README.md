@@ -70,6 +70,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🤝 **Ponte en su lugar** | 5º y 6º de Primaria | Valores cívicos y éticos | Quiz | Empatía, convivencia, igualdad y cuidado del entorno |
 | 🤸 **Pausa activa: ¡Muévete!** | 1º a 6º de Primaria | Educación Física | Movimiento | Actividad física, equilibrio, coordinación y vuelta a la calma |
 | 🔤 **Sopa de letras** | 1º a 6º de Primaria | Lengua castellana | Sopa de letras | Reconocimiento de palabras escritas y vocabulario por temas |
+| 🧩 **Sudoku** | Infantil 5 años a 6º de Primaria | Matemáticas | Sudoku | Razonamiento lógico, estrategias de resolución y perseverancia |
 
 ### Motores de juego
 
@@ -78,6 +79,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 - **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
 - **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
 - **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
+- **Sudoku**: toca una casilla y elige en un teclado que solo deja pulsar los números que caben (sin repetir en fila, columna ni bloque); de 4×4 con dibujos en Infantil a 9×9 en 6º.
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.
 
