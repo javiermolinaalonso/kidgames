@@ -1,0 +1,208 @@
+/* ==========================================================================
+   ColeJuegos · Estilos del motor "wordsearch" (sopa de letras)
+   ========================================================================== */
+
+.ws-board {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 32rem) minmax(11rem, 15rem);
+  justify-content: center;
+  align-items: start;
+  gap: 22px;
+}
+
+/* ---------- Cuadrícula ---------- */
+.ws-grid-wrap { position: relative; display: grid; justify-items: center; min-width: 0; }
+
+.ws-grid {
+  --n: 8;
+  --ws-width: min(32rem, 100%);
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  gap: 3px;
+  width: var(--ws-width);
+  padding: 8px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.ws-size-6 { --n: 6; }
+.ws-size-7 { --n: 7; }
+.ws-size-8 { --n: 8; }
+.ws-size-9 { --n: 9; }
+.ws-size-10 { --n: 10; }
+.ws-size-11 { --n: 11; }
+.ws-size-12 { --n: 12; }
+
+.ws-row { display: contents; }
+
+.ws-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(.95rem, calc(min(32rem, 86vw) / var(--n) * .5), 2rem);
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color .15s, transform .15s;
+}
+
+.ws-cell:hover { background: var(--cream-deep); }
+.ws-cell:focus-visible { outline: 3px solid var(--c); outline-offset: 1px; }
+
+.ws-cell.is-selecting,
+.ws-cell.is-anchor {
+  background: var(--soft);
+  box-shadow: inset 0 0 0 2.5px var(--c);
+}
+
+.ws-cell.is-found { color: var(--ink); }
+.ws-cell.is-wrong { animation: shake .35s; background: #FFE1E1; }
+.ws-cell.is-hint { animation: ws-hint 0.7s ease-in-out 3; }
+.ws-cell.ws-pop { animation: ws-pop .45s ease-out both; animation-delay: calc(var(--i, 0) * 45ms); }
+.ws-grid.is-done .ws-cell { cursor: default; }
+
+/* Colores de las palabras encontradas (celdas y lista) */
+.ws-c0 { --ws-found: #FFD66B; }
+.ws-c1 { --ws-found: #9EE6D3; }
+.ws-c2 { --ws-found: #A9CCFF; }
+.ws-c3 { --ws-found: #FFB3C7; }
+.ws-c4 { --ws-found: #C9BFFF; }
+.ws-c5 { --ws-found: #FFC199; }
+.ws-cell.is-found,
+.ws-cell.is-found:hover { background: var(--ws-found); }
+
+/* ---------- Lista de palabras ---------- */
+.ws-side {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+
+.ws-theme {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 900;
+}
+
+.ws-theme-img .emoji-img { width: 2rem; height: 2rem; }
+
+.ws-count {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.ws-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ws-word {
+  position: relative;
+  padding: 6px 30px 6px 12px;
+  border-radius: 12px;
+  background: var(--paper);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: .04em;
+  transition: background-color .25s, color .25s;
+}
+
+.ws-word.is-found {
+  background: var(--ws-found);
+  color: var(--ink-soft);
+  animation: pop .35s ease-out;
+}
+
+.ws-word.is-found .ws-word-text {
+  text-decoration: line-through;
+  text-decoration-thickness: 3px;
+  text-decoration-color: var(--ink);
+}
+
+.ws-word.is-found::after {
+  content: "✓";
+  position: absolute;
+  right: 10px;
+  color: var(--ink);
+}
+
+.ws-hint-btn { justify-self: start; }
+
+/* ---------- Aviso de acierto ---------- */
+.ws-toast {
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  z-index: 5;
+  padding: 8px 18px;
+  border: 2.5px solid var(--line);
+  border-radius: 999px;
+  background: var(--mint);
+  box-shadow: var(--shadow-sm);
+  font-weight: 900;
+  width: max-content;
+  max-width: 92%;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -6px);
+  transition: opacity .25s, transform .25s;
+}
+
+.ws-toast:empty { display: none; }
+.ws-toast.is-on { opacity: 1; transform: translate(-50%, 0); animation: ws-toast-in .35s ease-out; }
+
+@keyframes ws-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.22); }
+  100% { transform: scale(1); }
+}
+
+@keyframes ws-toast-in {
+  0% { transform: translate(-50%, 6px) scale(.85); }
+  60% { transform: translate(-50%, 0) scale(1.06); }
+  100% { transform: translate(-50%, 0) scale(1); }
+}
+
+@keyframes ws-hint {
+  0%, 100% { background: transparent; transform: scale(1); }
+  50% { background: var(--sun); transform: scale(1.15); }
+}
+
+/* ---------- Pantallas estrechas: la lista pasa debajo ---------- */
+@media (max-width: 760px) {
+  .ws-board { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .ws-grid-wrap { width: 100%; }
+  .ws-grid { --ws-width: min(100%, 30rem); padding: 5px; gap: 2px; }
+  .ws-side { width: 100%; max-width: 30rem; padding: 12px; }
+  .ws-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ws-word { padding: 4px 26px 4px 10px; font-size: .95rem; }
+  .ws-word.is-found::after { right: 8px; }
+}

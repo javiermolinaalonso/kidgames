@@ -723,3 +723,135 @@ function generateSequenceRounds(data, count, courseId) {
   }
   return rounds;
 }
+
+/* ==========================================================================
+   Sopa de letras (WordSearchEngine, config.wordsearch). Cada ronda es un tema de
+   data.themes con varias palabras escondidas en una cuadrícula. Tamaño, nº de
+   palabras, longitudes, direcciones y uso de la Ñ por curso viven en el JSON.
+   ========================================================================== */
+
+const WORDSEARCH_DIRS = { E: [0, 1], S: [1, 0], SE: [1, 1], NE: [-1, 1], W: [0, -1], N: [-1, 0], NW: [-1, -1], SW: [1, -1] };
+// Letras de relleno con frecuencias aproximadas del castellano (la Ñ se añade si el curso la usa)
+const WORDSEARCH_FILL = 'AAAAAAEEEEEEOOOOOIIIIUUUSSSRRRNNNLLLDDTTTCCCMMPPBBGVYQHFZJX';
+
+/** Forma de la palabra en la cuadrícula: mayúsculas sin tildes ni diéresis, conservando la Ñ. */
+function wordSearchKey(word) {
+  return String(word).toUpperCase().replace(/Ñ/g, '\u0001').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\u0001/g, 'Ñ');
+}
+
+/**
+ * Apariciones de una palabra en la cuadrícula en las 8 direcciones. Cada aparición es
+ * su lista de celdas; un palíndromo leído al revés sobre las mismas celdas cuenta una vez.
+ */
+function wordSearchOccurrences(grid, key) {
+  const n = grid.length, found = new Map();
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) {
+      if (grid[r][c] !== key[0]) continue;
+      for (const [dr, dc] of Object.values(WORDSEARCH_DIRS)) {
+        const er = r + dr * (key.length - 1), ec = c + dc * (key.length - 1);
+        if (er < 0 || er >= n || ec < 0 || ec >= n) continue;
+        let i = 1;
+        while (i < key.length && grid[r + dr * i][c + dc * i] === key[i]) i++;
+        if (i < key.length) continue;
+        const cells = Array.from({ length: key.length }, (_, k) => [r + dr * k, c + dc * k]);
+        const id = [`${r},${c}`, `${er},${ec}`].sort().join('|');
+        if (!found.has(id)) found.set(id, cells);
+      }
+    }
+  }
+  return Array.from(found.values());
+}
+
+/**
+ * Coloca las palabras (ya en forma de cuadrícula) y rellena el resto. Garantiza que cada
+ * palabra aparece una sola vez. Devuelve null si no lo consigue.
+ * @param {string[]} keys
+ * @param {{size:number, directions:string[], enye?:boolean}} level
+ * @param {Function} [rng] - generador de números en [0, 1); Math.random por defecto
+ * @returns {{grid: string[][], placed: {key:string, cells:number[][]}[]}|null}
+ */
+function buildWordSearch(keys, level, rng = Math.random) {
+  const n = level.size;
+  const pick = list => list[Math.floor(rng() * list.length)];
+  const fill = WORDSEARCH_FILL + (level.enye ? 'ÑÑ' : '');
+  const dirs = level.directions.map(d => WORDSEARCH_DIRS[d]);
+  const ordered = keys.slice().sort((a, b) => b.length - a.length);
+  for (let attempt = 0; attempt < 80; attempt++) {
+    const grid = Array.from({ length: n }, () => Array(n).fill(null));
+    const placed = [];
+    for (const key of ordered) {
+      const byDir = dirs.map(([dr, dc]) => {
+        const spots = [];
+        for (let r = 0; r < n; r++) {
+          for (let c = 0; c < n; c++) {
+            const er = r + dr * (key.length - 1), ec = c + dc * (key.length - 1);
+            if (er < 0 || er >= n || ec < 0 || ec >= n) continue;
+            let shared = 0, fits = true;
+            for (let i = 0; i < key.length && fits; i++) {
+              const cell = grid[r + dr * i][c + dc * i];
+              if (cell === null) continue;
+              if (cell === key[i]) shared++; else fits = false;
+            }
+            if (fits && shared < key.length) spots.push([r, c, dr, dc]);
+          }
+        }
+        return spots;
+      }).filter(spots => spots.length);
+      if (!byDir.length) break;
+      const [r, c, dr, dc] = pick(pick(byDir));
+      const cells = Array.from({ length: key.length }, (_, i) => [r + dr * i, c + dc * i]);
+      cells.forEach(([y, x], i) => { grid[y][x] = key[i]; });
+      placed.push({ key, cells });
+    }
+    if (placed.length < keys.length) continue;
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (grid[r][c] === null) grid[r][c] = pick(fill);
+    if (keys.every(key => wordSearchOccurrences(grid, key).length === 1)) return { grid, placed };
+  }
+  return null;
+}
+
+function joinWordList(words) {
+  return words.length > 1 ? `${words.slice(0, -1).join(', ')} y ${words[words.length - 1]}` : words.join('');
+}
+
+function generateWordSearchRounds(data, count, courseId) {
+  const cfg = data.config.wordsearch;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.wordsearch sin nivel para el curso ${courseId}`);
+  const fill = (text, vars) => Object.keys(vars).reduce((acc, k) => acc.split(`{${k}}`).join(vars[k]), text || '');
+  const rounds = [];
+  for (const theme of Cole.shuffle((data.themes || []).filter(t => isAvailableFor(t, courseId)))) {
+    if (rounds.length >= count) break;
+    const chosen = [];
+    for (const w of Cole.shuffle(theme.words.filter(x => isAvailableFor(x, courseId)))) {
+      if (chosen.length >= level.words) break;
+      const key = wordSearchKey(w.word);
+      const rev = key.split('').reverse().join('');
+      if (key.length > level.size) continue;
+      // ninguna palabra puede contener a otra (ni al revés): habría dos apariciones
+      if (chosen.some(x => x.key.includes(key) || key.includes(x.key) || x.key.includes(rev) || rev.includes(x.key))) continue;
+      chosen.push({ word: w.word, key });
+    }
+    if (chosen.length < level.words) continue;
+    const built = buildWordSearch(chosen.map(x => x.key), level);
+    if (!built) continue;
+    const words = chosen
+      .map(x => ({ word: x.word, key: x.key, label: x.word.toUpperCase(), cells: built.placed.find(p => p.key === x.key).cells }))
+      .sort((a, b) => a.word.localeCompare(b.word, 'es'));
+    const vars = { theme: theme.title, count: String(words.length) };
+    const prompt = fill(cfg.prompt, vars);
+    rounds.push({
+      prompt,
+      say: fill(cfg.say, vars),
+      explanation: fill(cfg.explain, { list: joinWordList(words.map(w => w.word)), theme: theme.explain }),
+      theme: { id: theme.id, title: theme.title, img: resolveTokens(theme.img || '') },
+      size: level.size,
+      grid: built.grid,
+      words,
+      texts: { found: cfg.found, wrong: cfg.wrong, hint: cfg.hint }
+    });
+  }
+  if (rounds.length < count) throw new Error(`config.wordsearch: solo ${rounds.length} sopas para ${courseId} (se pedían ${count})`);
+  return rounds;
+}

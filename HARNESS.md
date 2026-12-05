@@ -95,6 +95,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 | `move` | MoveEngine | Pausas activas con temporizador |
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
+| `wordsearch` | WordSearchEngine | Sopa de letras: arrastrar (o tocar primera y última letra) para encontrar palabras de un tema; generador `generateWordSearchRounds` en `js/data/rounds.js` (`config.wordsearch.byCourse`: tamaño, nº de palabras, direcciones, Ñ) |
 
 ---
 
