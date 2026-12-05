@@ -1,0 +1,178 @@
+/* ==========================================================================
+   ColeJuegos · Estilos del motor "sudoku"
+   ========================================================================== */
+
+.sdk-wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 30rem) minmax(12rem, 15rem);
+  justify-content: center;
+  align-items: start;
+  gap: 24px;
+}
+
+/* ---------- Tablero ---------- */
+.sdk-board {
+  --n: 4;
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  width: min(30rem, 100%);
+  border: 3px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+}
+
+.sdk-size-4 { --n: 4; }
+.sdk-size-6 { --n: 6; }
+.sdk-size-9 { --n: 9; }
+
+.sdk-row { display: contents; }
+
+.sdk-cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid #E2DACB;
+  border-bottom: 1px solid #E2DACB;
+  background: var(--paper);
+  color: var(--c);
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, calc(min(30rem, 88vw) / var(--n) * .5), 2.6rem);
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color .15s;
+}
+
+.sdk-cell.sdk-alt { background: var(--cream); }
+.sdk-cell.sdk-bt { border-top: 3px solid var(--line); }
+.sdk-cell.sdk-bl { border-left: 3px solid var(--line); }
+
+.sdk-cell.sdk-given { color: var(--ink); font-weight: 900; cursor: default; }
+.sdk-cell.sdk-given .sdk-symbol { filter: none; }
+
+.sdk-cell.is-peer { background: var(--soft); }
+.sdk-cell.is-same { background: var(--butter); }
+.sdk-cell.is-selected {
+  z-index: 1;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 3px var(--c);
+}
+
+.sdk-cell:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+
+.sdk-cell.is-wrong {
+  color: #D13438;
+  background: #FFE1E1;
+  animation: shake .35s;
+}
+
+.sdk-cell.is-hinted { color: var(--ink-soft); }
+.sdk-cell.sdk-pop .sdk-num,
+.sdk-cell.sdk-pop .sdk-symbol { display: inline-flex; animation: pop .4s ease-out; }
+.sdk-cell.sdk-glow { animation: sdk-glow .9s ease-out; }
+.sdk-board.is-done .sdk-cell { cursor: default; }
+
+.sdk-symbol { display: inline-flex; align-items: center; justify-content: center; width: 72%; height: 72%; }
+.sdk-symbol .emoji-img { width: 100%; height: 100%; object-fit: contain; }
+
+/* ---------- Teclado de valores ---------- */
+.sdk-side {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+
+.sdk-status {
+  margin: 0;
+  min-height: 1.4em;
+  color: var(--ink-soft);
+  font-size: .95rem;
+  font-weight: 800;
+}
+
+.sdk-pad {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.sdk-pad-6,
+.sdk-pad-9 { grid-template-columns: repeat(3, 1fr); }
+
+.sdk-key {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  min-height: 48px;
+  padding: 0;
+  border: 2.5px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 900;
+  cursor: pointer;
+  opacity: .55;
+  transition: transform .12s, opacity .15s, background-color .15s;
+}
+
+/* Disponible: color del área, activo */
+.sdk-key.is-available {
+  border-color: var(--c);
+  background: var(--paper);
+  box-shadow: 0 4px 0 var(--c);
+  color: var(--c);
+  opacity: 1;
+}
+
+.sdk-key.is-available:hover { transform: translateY(-2px); background: var(--soft); }
+.sdk-key.is-available:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--c); }
+
+/* No disponible: gris, atenuado, borde discontinuo y tachado (no solo color) */
+.sdk-key.is-unavailable {
+  border-style: dashed;
+  border-color: #B9B3C6;
+  background: #EEECF2;
+  color: #9C96AB;
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.sdk-key.is-unavailable .sdk-num { text-decoration: line-through; text-decoration-thickness: 3px; }
+.sdk-key.is-unavailable .sdk-symbol { filter: grayscale(1); opacity: .6; }
+.sdk-key:disabled { cursor: not-allowed; }
+
+.sdk-key .sdk-symbol { width: 70%; height: 70%; }
+
+.sdk-hint-btn { justify-self: start; }
+
+@keyframes sdk-glow {
+  0% { background: var(--mint); }
+  40% { background: #9EE6D3; }
+  100% { background: inherit; }
+}
+
+/* ---------- Pantallas estrechas: el teclado pasa debajo ---------- */
+@media (max-width: 760px) {
+  .sdk-wrap { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 16px; }
+  .sdk-side { width: 100%; max-width: 30rem; padding: 12px; }
+  .sdk-pad,
+  .sdk-pad-6,
+  .sdk-pad-9 { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .sdk-key { flex: 0 0 auto; width: 52px; min-height: 52px; font-size: 1.5rem; }
+  .sdk-pad-9 .sdk-key { width: 48px; min-height: 48px; }
+  .sdk-board { border-width: 2.5px; }
+}
