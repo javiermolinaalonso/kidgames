@@ -69,6 +69,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🎯 **Cazador de acentos** | 5º y 6º de Primaria | Lengua castellana | Quiz | Palabras agudas, llanas y esdrújulas |
 | 🤝 **Ponte en su lugar** | 5º y 6º de Primaria | Valores cívicos y éticos | Quiz | Empatía, convivencia, igualdad y cuidado del entorno |
 | 🤸 **Pausa activa: ¡Muévete!** | 1º a 6º de Primaria | Educación Física | Movimiento | Actividad física, equilibrio, coordinación y vuelta a la calma |
+| 🔤 **Sopa de letras** | 1º a 6º de Primaria | Lengua castellana | Sopa de letras | Reconocimiento de palabras escritas y vocabulario por temas |
 
 ### Motores de juego
 
@@ -76,6 +77,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 - **Monedas**: elige monedas de 1 € y 2 € o el billete de 5 € hasta pagar el precio exacto.
 - **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
 - **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
+- **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.
 

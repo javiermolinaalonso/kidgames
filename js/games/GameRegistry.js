@@ -124,6 +124,10 @@ const GameRegistry = {
       else if (game.mode === 'order' && data.config && data.config.order) {
         game.rounds = generateOrderRounds(game.data, data.config.roundCount || 6, course.id);
       }
+      // Sopa de letras: una cuadrícula por tema
+      else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
+        game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);
+      }
       // Juegos del intruso (quiz con rondas generadas desde categorías)
       else if (data.config && data.config.oddOneOut) {
         game.rounds = generateOddRounds(game.data, data.config.roundCount || 6, course.id);

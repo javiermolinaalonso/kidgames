@@ -47,6 +47,31 @@ function playStep(doc) {
     return { t: 'order' };
   }
 
+  // sopa de letras: busca la primera palabra sin encontrar y toca su primera y su última letra
+  if (q('.ws-grid')) {
+    const word = q('.ws-word:not(.is-found)');
+    if (!word) return { t: 'wait' };
+    const cells = Array.from(doc.querySelectorAll('.ws-cell'));
+    const n = Math.round(Math.sqrt(cells.length));
+    const at = (r, c) => (r >= 0 && c >= 0 && r < n && c < n ? cells[r * n + c] : null);
+    const key = word.dataset.word;
+    const dirs = [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]];
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        for (const [dr, dc] of dirs) {
+          let i = 0;
+          while (i < key.length && at(r + dr * i, c + dc * i) && at(r + dr * i, c + dc * i).textContent.trim() === key[i]) i++;
+          if (i === key.length) {
+            at(r, c).click();
+            at(r + dr * (key.length - 1), c + dc * (key.length - 1)).click();
+            return { t: 'wordsearch' };
+          }
+        }
+      }
+    }
+    return { t: 'error', msg: `la palabra ${key} no está en la sopa` };
+  }
+
   if (live('[data-bin]')) { live('[data-bin]').click(); return { t: 'sort' }; }
   if (live('[data-option]')) { live('[data-option]').click(); return { t: 'quiz' }; }
   return { t: 'wait' };
