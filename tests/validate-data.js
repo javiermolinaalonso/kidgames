@@ -145,6 +145,7 @@ for (const dataId of targets) {
     if (!o) err('falta config.sudoku');
     for (const k of ['wrong', 'hint', 'idle', 'given']) if (!t[k]) err(`config.sudoku.texts.${k} falta`);
     for (const kind of ['numbers', 'symbols']) for (const k of ['prompt', 'say', 'explain']) if (!(t[kind] || {})[k]) err(`config.sudoku.texts.${kind}.${k} falta`);
+    for (const kind of ['numbers', 'symbols']) for (const g of ['row', 'col', 'box']) if (!((t[kind] || {}).conflict || {})[g]) err(`config.sudoku.texts.${kind}.conflict.${g} falta`);
     for (const c of game.courses) {
       const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
       if (!lvl) { err(`sin nivel para ${c}`); continue; }
@@ -154,6 +155,7 @@ for (const dataId of targets) {
       if (!Array.isArray(lvl.empty) || lvl.empty[0] < 1 || lvl.empty[0] > lvl.empty[1] || lvl.empty[1] >= lvl.size * lvl.size) err(`${c}: empty debe ser [mín, máx] con menos vacías que casillas`);
       if (!(lvl.rounds >= 1)) err(`${c}: rounds debe ser ≥ 1`);
       if (lvl.logic && !['naked', 'singles'].includes(lvl.logic)) err(`${c}: logic debe ser naked o singles`);
+      if (lvl.showAvailable !== undefined && typeof lvl.showAvailable !== 'boolean') err(`${c}: showAvailable debe ser true o false`);
       if (lvl.symbols && (lvl.symbols.length !== lvl.size || lvl.symbols.some(s => !s.img || !s.label))) err(`${c}: symbols necesita ${lvl.size} dibujos con img y label`);
       info.push(`${c}:${lvl.size}x${lvl.size}·${lvl.rounds}`);
     }

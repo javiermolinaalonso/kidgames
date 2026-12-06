@@ -20,7 +20,7 @@ const SudokuGame = {
   mode: 'sudoku',
   instructions: [
     'En cada fila, cada columna y cada bloque van todos los números (o dibujos) una sola vez.',
-    'Toca una casilla vacía: en el teclado solo se pueden pulsar los que caben ahí.',
+    'Toca una casilla vacía y elige qué va ahí: piensa qué falta en su fila, su columna y su bloque.',
     'Si te equivocas, el número se quita solo. Si te atascas, pulsa la pista.'
   ],
   curriculum: {
