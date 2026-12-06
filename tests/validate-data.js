@@ -152,10 +152,9 @@ for (const dataId of targets) {
       if (![4, 6, 9].includes(lvl.size)) err(`${c}: size debe ser 4, 6 o 9`);
       if (br * bc !== lvl.size) err(`${c}: box ${br}×${bc} no forma bloques de ${lvl.size} casillas`);
       if (!Array.isArray(lvl.empty) || lvl.empty[0] < 1 || lvl.empty[0] > lvl.empty[1] || lvl.empty[1] >= lvl.size * lvl.size) err(`${c}: empty debe ser [mín, máx] con menos vacías que casillas`);
-      if (!(lvl.rounds >= 1)) err(`${c}: rounds debe ser ≥ 1`);
       if (lvl.logic && !['naked', 'singles'].includes(lvl.logic)) err(`${c}: logic debe ser naked o singles`);
       if (lvl.symbols && (lvl.symbols.length !== lvl.size || lvl.symbols.some(s => !s.img || !s.label))) err(`${c}: symbols necesita ${lvl.size} dibujos con img y label`);
-      info.push(`${c}:${lvl.size}x${lvl.size}·${lvl.rounds}`);
+      info.push(`${c}:${lvl.size}x${lvl.size}·${lvl.empty.join('-')}vacías`);
     }
     if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
     else console.log(`✓ ${dataId} [${info.join(' ')}]`);
