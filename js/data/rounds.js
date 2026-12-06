@@ -855,3 +855,157 @@ function generateWordSearchRounds(data, count, courseId) {
   if (rounds.length < count) throw new Error(`config.wordsearch: solo ${rounds.length} sopas para ${courseId} (se pedían ${count})`);
   return rounds;
 }
+
+/* ==========================================================================
+   Sudoku (SudokuEngine, config.sudoku). Tablero resuelto aleatorio y se vacían
+   casillas comprobando que la solución sigue siendo única. Tamaño, bloques,
+   casillas vacías, nº de sudokus y lógica exigida por curso viven en el JSON.
+   ========================================================================== */
+
+/** Valores posibles (1..n) de la casilla (r, c) con lo que ya hay en el tablero. */
+function sudokuCandidates(grid, r, c, box) {
+  const n = grid.length, [br, bc] = box;
+  const used = new Set();
+  for (let i = 0; i < n; i++) { used.add(grid[r][i]); used.add(grid[i][c]); }
+  const r0 = r - (r % br), c0 = c - (c % bc);
+  for (let y = r0; y < r0 + br; y++) for (let x = c0; x < c0 + bc; x++) used.add(grid[y][x]);
+  const out = [];
+  for (let v = 1; v <= n; v++) if (!used.has(v)) out.push(v);
+  return out;
+}
+
+/**
+ * Cuenta soluciones (hasta `limit`) por backtracking, eligiendo siempre la casilla
+ * con menos candidatos. Si `shuffle` se da, prueba los valores en orden aleatorio
+ * y deja la primera solución escrita en `grid`.
+ */
+function sudokuSolve(grid, box, limit = 2, shuffle = null) {
+  const n = grid.length;
+  let best = null, bestCands = null;
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) {
+      if (grid[r][c]) continue;
+      const cands = sudokuCandidates(grid, r, c, box);
+      if (!cands.length) return 0;
+      if (!bestCands || cands.length < bestCands.length) { best = [r, c]; bestCands = cands; }
+    }
+  }
+  if (!best) return 1;
+  const [r, c] = best;
+  let count = 0;
+  for (const v of shuffle ? shuffle(bestCands) : bestCands) {
+    grid[r][c] = v;
+    count += sudokuSolve(grid, box, limit - count, shuffle);
+    if (count >= limit) {
+      if (shuffle) return count; // conserva la solución encontrada
+      break;
+    }
+    grid[r][c] = 0;
+  }
+  if (!shuffle || count < limit) grid[r][c] = 0;
+  return count;
+}
+
+/**
+ * ¿Se resuelve sin adivinar? 'naked': solo «único candidato» (una casilla con un único
+ * número posible); 'singles': además «único lugar» (un número que solo cabe en una
+ * casilla de su fila, columna o bloque).
+ */
+function sudokuSolvableBy(puzzle, box, logic) {
+  const grid = puzzle.map(row => row.slice());
+  const n = grid.length, [br, bc] = box;
+  const units = [];
+  for (let i = 0; i < n; i++) {
+    units.push(Array.from({ length: n }, (_, k) => [i, k]));
+    units.push(Array.from({ length: n }, (_, k) => [k, i]));
+  }
+  for (let r0 = 0; r0 < n; r0 += br) for (let c0 = 0; c0 < n; c0 += bc) {
+    const cells = [];
+    for (let y = r0; y < r0 + br; y++) for (let x = c0; x < c0 + bc; x++) cells.push([y, x]);
+    units.push(cells);
+  }
+  for (;;) {
+    let progress = false, empty = false;
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+      if (grid[r][c]) continue;
+      empty = true;
+      const cands = sudokuCandidates(grid, r, c, box);
+      if (cands.length === 1) { grid[r][c] = cands[0]; progress = true; }
+    }
+    if (!empty) return true;
+    if (!progress && logic === 'singles') {
+      for (const unit of units) {
+        for (let v = 1; v <= n; v++) {
+          const spots = unit.filter(([r, c]) => !grid[r][c] && sudokuCandidates(grid, r, c, box).includes(v));
+          if (spots.length === 1) { grid[spots[0][0]][spots[0][1]] = v; progress = true; }
+        }
+      }
+    }
+    if (!progress) return false;
+  }
+}
+
+/**
+ * Crea un sudoku de solución única.
+ * @param {{size:number, box:number[], empty:number[], logic?:string}} level
+ * @param {Function} [rng] - números en [0, 1); Math.random por defecto
+ * @returns {{puzzle:number[][], solution:number[][]}|null} 0 = casilla vacía
+ */
+function buildSudoku(level, rng = Math.random) {
+  const n = level.size, box = level.box;
+  const shuffle = list => {
+    const copy = list.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+  const [minEmpty, maxEmpty] = level.empty;
+  for (let attempt = 0; attempt < 40; attempt++) {
+    const solution = Array.from({ length: n }, () => Array(n).fill(0));
+    sudokuSolve(solution, box, 1, shuffle);
+    const target = minEmpty + Math.floor(rng() * (maxEmpty - minEmpty + 1));
+    const puzzle = solution.map(row => row.slice());
+    let emptied = 0;
+    for (const idx of shuffle(Array.from({ length: n * n }, (_, i) => i))) {
+      if (emptied >= target) break;
+      const r = Math.floor(idx / n), c = idx % n;
+      const keep = puzzle[r][c];
+      puzzle[r][c] = 0;
+      const unique = sudokuSolve(puzzle.map(row => row.slice()), box, 2) === 1;
+      if (unique && (!level.logic || sudokuSolvableBy(puzzle, box, level.logic))) emptied++;
+      else puzzle[r][c] = keep;
+    }
+    if (emptied >= minEmpty) return { puzzle, solution };
+  }
+  return null;
+}
+
+function generateSudokuRounds(data, courseId, rng = Math.random) {
+  const cfg = data.config.sudoku;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.sudoku sin nivel para el curso ${courseId}`);
+  const n = level.size;
+  const symbols = level.symbols
+    ? level.symbols.map(s => ({ html: resolveTokens(`<span class="sdk-symbol">${s.img}</span>`), label: s.label }))
+    : null;
+  const texts = symbols ? cfg.texts.symbols : cfg.texts.numbers;
+  const fill = text => (text || '').split('{n}').join(String(n));
+  return Array.from({ length: level.rounds }, () => {
+    const built = buildSudoku(level, rng);
+    if (!built) throw new Error(`config.sudoku: no se pudo generar un sudoku para ${courseId}`);
+    return {
+      prompt: fill(texts.prompt),
+      say: fill(texts.say),
+      explanation: fill(texts.explain),
+      size: n,
+      box: level.box.slice(),
+      puzzle: built.puzzle,
+      solution: built.solution,
+      symbols,
+      mistakesAllowed: level.mistakesAllowed || 0,
+      texts: { wrong: fill(cfg.texts.wrong), hint: fill(cfg.texts.hint), idle: cfg.texts.idle, given: cfg.texts.given }
+    };
+  });
+}

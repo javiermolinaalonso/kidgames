@@ -96,6 +96,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
 | `wordsearch` | WordSearchEngine | Sopa de letras: arrastrar (o tocar primera y última letra) para encontrar palabras de un tema; generador `generateWordSearchRounds` en `js/data/rounds.js` (`config.wordsearch.byCourse`: tamaño, nº de palabras, direcciones, Ñ) |
+| `sudoku` | SudokuEngine | Sudoku 4×4, 6×6 o 9×9 (números o dibujos): al tocar una casilla, el teclado solo deja los valores posibles; generador `generateSudokuRounds` con solución única en `js/data/rounds.js` (`config.sudoku.byCourse`: tamaño, bloque, vacías, nº de sudokus, lógica exigida, margen de fallos) |
 
 ---
 

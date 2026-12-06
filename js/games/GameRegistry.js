@@ -124,6 +124,10 @@ const GameRegistry = {
       else if (game.mode === 'order' && data.config && data.config.order) {
         game.rounds = generateOrderRounds(game.data, data.config.roundCount || 6, course.id);
       }
+      // Sudoku: el nº de sudokus por partida depende del curso (config.sudoku.byCourse.*.rounds)
+      else if (game.mode === 'sudoku' && data.config && data.config.sudoku) {
+        game.rounds = generateSudokuRounds(game.data, course.id);
+      }
       // Sopa de letras: una cuadrícula por tema
       else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
         game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);
