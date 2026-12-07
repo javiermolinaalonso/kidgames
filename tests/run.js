@@ -82,7 +82,7 @@ async function main() {
           else if (step.t === 'next') rounds++;
           else if (step.t === 'error') { issues.push(step.msg); break; }
           else if (step.t === 'wait') { issues.push('juego atascado'); break; }
-          if (step.t === 'quiz' || step.t === 'sort' || step.t === 'coins' || step.t === 'match' || step.t === 'order' || step.t === 'wordsearch' || step.t === 'sudoku' || step.t === 'slide2048' || step.t === 'move' || step.t === 'start') issues.push(...inspectRound(w.document));
+          if (step.t === 'quiz' || step.t === 'sort' || step.t === 'coins' || step.t === 'match' || step.t === 'order' || step.t === 'wordsearch' || step.t === 'sudoku' || step.t === 'coloring' || step.t === 'memory' || step.t === 'slide2048' || step.t === 'move' || step.t === 'start') issues.push(...inspectRound(w.document));
         }
         if (!finished && !issues.length) issues.push('no llegó a la pantalla de resultados');
         if (finished && rounds !== registry.get(game.id).rounds.length) issues.push(`jugó ${rounds} rondas de ${registry.get(game.id).rounds.length}`);
