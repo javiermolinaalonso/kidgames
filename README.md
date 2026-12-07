@@ -71,16 +71,22 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🤸 **Pausa activa: ¡Muévete!** | 1º a 6º de Primaria | Educación Física | Movimiento | Actividad física, equilibrio, coordinación y vuelta a la calma |
 | 🔤 **Sopa de letras** | 1º a 6º de Primaria | Lengua castellana | Sopa de letras | Reconocimiento de palabras escritas y vocabulario por temas |
 | ✏️ **Crucigrama** | 1º a 6º de Primaria | Lengua castellana | Crucigrama | Vocabulario por temas, comprensión de definiciones y ortografía |
+| 🔢 **2048: dobla y suma** | 1º a 6º de Primaria | Matemáticas | 2048 | Cálculo mental de dobles, potencias de 2 y estrategia |
+| 🃏 **Memory de parejas** | Infantil 3 años a 6º de Primaria | Lengua castellana | Memory | Atención, memoria y relaciones de significado (sinónimos, antónimos, familias de palabras) |
+| 🎨 **Colorear mandalas** | Infantil 3 años a 6º de Primaria | Educación Artística | Colorear | Color, forma y simetría radial; expresión creativa |
 | 🧩 **Sudoku** | Infantil 5 años a 6º de Primaria | Matemáticas | Sudoku | Razonamiento lógico, estrategias de resolución y perseverancia |
 
 ### Motores de juego
 
 - **Quiz**: pregunta con opciones, feedback inmediato, segundo intento y revelación de la respuesta correcta.
 - **Monedas**: elige monedas de 1 € y 2 € o el billete de 5 € hasta pagar el precio exacto.
-- **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
-- **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
-- **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
 - **Crucigrama**: un crucigrama por partida con palabras de un tema; pistas con dibujos en 1º y 2º, dibujo y definición en 3º y definiciones de 4º a 6º. Se escribe con un teclado en pantalla y cada palabra se comprueba sola al llenarse.
+- **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
+- **2048: dobla y suma**: desliza las fichas (botones, teclado o dedo) y junta las iguales hasta llegar a la meta del curso (del 32 en 1º al 512 en 5º-6º). Puede mostrar cada suma «8 + 8 = 16» y, en 1º-2º, leerla en voz alta. Mecánica del 2048 original de Gabriele Cirulli (MIT), implementada desde cero.
+- **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
+- **Memory de parejas**: levanta cartas de dos en dos hasta encontrar todas las parejas; en Infantil son dibujos iguales y, al crecer, dibujo y palabra, animal y hábitat, sinónimos, antónimos y familias de palabras. Las estrellas dependen de los intentos.
+- **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
+- **Colorear mandalas**: elige uno de 6 mandalas y píntalo con el bote de pintura (cada toque rellena una sección entera), con deshacer. No hay respuestas buenas ni malas; los mandalas se generan con simetría radial y tienen más secciones, y más finas, en cada curso.
 - **Sudoku**: toca una casilla y elige el número que va ahí, sin repetir en fila, columna ni bloque; si repite, se señala con qué casilla choca. De 4×4 con dibujos en Infantil a 9×9 en 6º.
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.

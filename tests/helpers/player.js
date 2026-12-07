@@ -83,6 +83,44 @@ function playStep(doc) {
     return { t: 'sudoku' };
   }
 
+  // mandalas: elige el primero de la galería y pinta cada sección sin pintar
+  if (q('.clr-gallery')) { q('.clr-option').click(); return { t: 'coloring' }; }
+  if (q('.clr-main')) {
+    const section = q('.clr-main .clr-section:not(.is-painted)');
+    if (!section) return { t: 'wait' };
+    section.dispatchEvent(new doc.defaultView.MouseEvent('click', { bubbles: true }));
+    return { t: 'coloring' };
+  }
+
+  // memory: juega sin fallos levantando la compañera de la carta que está boca arriba
+  if (q('.mem-board')) {
+    const board = q('.mem-board');
+    if (board.classList.contains('is-done')) return { t: 'wait' };
+    if (board.classList.contains('is-preview') || q('.mem-card.is-miss')) { q('.mem-card').click(); return { t: 'memory' }; }
+    const up = q('.mem-card.is-up:not(.is-matched)');
+    const hidden = Array.from(doc.querySelectorAll('.mem-card:not(.is-up):not(.is-matched)'));
+    const card = up ? hidden.find(c => c.dataset.pair === up.dataset.pair) : hidden[0];
+    if (!card) return { t: 'error', msg: 'carta sin pareja en el memory' };
+    card.click();
+    return { t: 'memory' };
+  }
+
+  // 2048: termina al llegar a la meta; si no, varios movimientos por paso en orden fijo
+  if (q('.s2k-board')) {
+    const fin = live('#s2k-finish');
+    if (fin) { fin.click(); return { t: 'slide2048' }; }
+    let moved = 0;
+    for (let k = 0; k < 12; k++) {
+      if (q('#s2k-finish') || !live('.s2k-dir')) break;
+      for (const dir of ['down', 'left', 'right', 'up']) {
+        const before = doc.getElementById('s2k-moves').textContent;
+        live(`.s2k-dir[data-dir="${dir}"]`).click();
+        if (doc.getElementById('s2k-moves').textContent !== before) { moved++; break; }
+      }
+    }
+    return moved || live('#s2k-finish') ? { t: 'slide2048' } : { t: 'wait' };
+  }
+
   // crucigrama: la pista revela una letra cada vez hasta completarlo
   if (q('.cw-board')) {
     const hint = live('#cw-hint');
@@ -136,6 +174,14 @@ function inspectRound(doc) {
     if (!doc.querySelector('.cw-cell')) issues.push('crucigrama sin casillas');
     doc.querySelectorAll('.cw-clue').forEach(el => { if (!el.querySelector('.cw-clue-img img, .cw-clue-text')) issues.push('pista vacía'); });
   }
+  if (doc.querySelector('.s2k-board') && doc.querySelectorAll('.s2k-dir').length !== 4) issues.push('faltan los botones de dirección del 2048');
+  if (doc.querySelector('.mem-board')) {
+    const cards = doc.querySelectorAll('.mem-card');
+    if (!cards.length || cards.length % 2) issues.push('memory con un número de cartas impar o sin cartas');
+    cards.forEach(el => { if (!el.querySelector('.mem-front img, .mem-front .mem-text')) issues.push('carta de memory vacía'); });
+  }
+  if (doc.querySelector('.clr-gallery') && doc.querySelectorAll('.clr-option').length < 2) issues.push('galería de mandalas vacía');
+  if (doc.querySelector('.clr-main') && doc.querySelectorAll('.clr-color').length < 2) issues.push('paleta sin colores');
   doc.querySelectorAll('img').forEach(img => { if (!img.getAttribute('src')) issues.push('imagen sin src'); });
   return issues;
 }

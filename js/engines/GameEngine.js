@@ -321,16 +321,28 @@ class GameEngine {
   /**
    * Renderiza la pantalla de resultados final.
    */
+  /**
+   * Resultado de la partida: estrellas, puntuación que se guarda y frase de detalle.
+   * Por defecto, aciertos a la primera frente a rondas; un motor puede sobrescribirlo.
+   * @returns {{stars: number, score: number, detail: string}}
+   */
+  resultSummary() {
+    return {
+      stars: Cole.starsForScore(this.firstTryCorrect, this.totalRounds),
+      score: this.firstTryCorrect,
+      detail: `Has acertado ${this.firstTryCorrect} de ${this.totalRounds} retos a la primera.`
+    };
+  }
+
   renderResults() {
-    const stars = Cole.starsForScore(this.firstTryCorrect, this.totalRounds);
-    const result = Cole.recordResult(this.game.id, stars, this.firstTryCorrect);
+    const { stars, score, detail } = this.resultSummary();
+    const result = Cole.recordResult(this.game.id, stars, score);
     const messages = {
       3: '¡Genial! Has dominado este reto.',
       2: '¡Muy bien! Ya casi lo tienes.',
       1: '¡Buen trabajo! Repite y mejorarás.'
     };
     const message = messages[stars];
-    const detail = `Has acertado ${this.firstTryCorrect} de ${this.totalRounds} retos a la primera.`;
 
     this.stage().innerHTML = `
       <section class="stage-card results-card">

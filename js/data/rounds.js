@@ -1013,6 +1013,297 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
 }
 
 /* ==========================================================================
+   Mandalas (ColoringEngine, config.coloring). Cada mandala se construye a partir
+   de parámetros (anillos, pétalos, forma, adornos): las secciones salen de la
+   construcción, con simetría radial, sin huecos y con un id estable. Cada sección
+   es un polígono, así que se puede medir su área y su grosor (tamaño para tocar).
+   ========================================================================== */
+
+const MANDALA_R = 96;   // radio exterior en el viewBox 0..200
+
+/**
+ * Construye las secciones de un mandala.
+ * def: { center: 0.2, rotation?: 0, rings: [{ radius: 0.5, petals: 6, shape: 'sector'|'wave'|'petal', width?: 0.8, twist?: 0.3, offset?: 0.5, dots?: true }] }
+ * @returns {{ sections: {id, d, area, thickness}[] }}
+ */
+function buildMandala(def) {
+  const C = 100, R = MANDALA_R, TAU = Math.PI * 2;
+  const pt = (r, a) => [C + r * Math.cos(a - Math.PI / 2), C + r * Math.sin(a - Math.PI / 2)];
+  const arc = (r, a, b) => {
+    const n = Math.max(2, Math.ceil(Math.abs(b - a) / (Math.PI / 48)));
+    return Array.from({ length: n + 1 }, (_, k) => pt(r, a + (b - a) * k / n));
+  };
+  const curve = (f, from, to, n = 14) => Array.from({ length: n + 1 }, (_, k) => f(from + (to - from) * k / n));
+  const area = poly => Math.abs(poly.reduce((s, [x, y], i) => { const [x2, y2] = poly[(i + 1) % poly.length]; return s + x * y2 - x2 * y; }, 0)) / 2;
+  const perim = poly => poly.reduce((s, [x, y], i) => { const [x2, y2] = poly[(i + 1) % poly.length]; return s + Math.hypot(x2 - x, y2 - y); }, 0);
+  const path = poly => `M${poly.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join('L')}Z`;
+  const sections = [];
+  const add = (poly, hole) => {
+    const a = area(poly) - (hole ? area(hole) : 0);
+    const p = perim(poly) + (hole ? perim(hole) : 0);
+    sections.push({ id: `s${sections.length + 1}`, d: path(poly) + (hole ? path(hole) : ''), area: a, thickness: 2 * a / p, hole: !!hole });
+  };
+  const rot = (def.rotation || 0) * TAU;
+
+  // centro
+  const rc = def.center * R;
+  add(arc(rc, 0, TAU).slice(0, -1));
+
+  let rin = rc;
+  def.rings.forEach(ring => {
+    const rout = ring.radius * R, P = ring.petals, step = TAU / P;
+    const a0 = rot + (ring.offset || 0) * step;
+    if (ring.shape === 'petal') {
+      const w = (ring.width || 0.8) * step / 2;
+      const left = c => t => pt(rin + (rout - rin) * t, c - w * (1 - t * t));
+      const right = c => t => pt(rin + (rout - rin) * t, c + w * (1 - t * t));
+      for (let k = 0; k < P; k++) {
+        const c = a0 + k * step, next = c + step;
+        // pétalo
+        const petal = [...curve(left(c), 0, 1), ...curve(right(c), 1, 0).slice(1), ...arc(rin, c + w, c - w).slice(1, -1)];
+        let hole = null;
+        if (ring.dots) {
+          const t = 0.4, rm = rin + (rout - rin) * t;
+          const rd = 0.42 * Math.min(rm * Math.sin(w * (1 - t * t)) * 0.8, (rout - rin) * t);
+          hole = Array.from({ length: 24 }, (_, i) => [pt(rm, c)[0] + rd * Math.cos(-i * TAU / 24), pt(rm, c)[1] + rd * Math.sin(-i * TAU / 24)]);
+        }
+        add(petal, hole);
+        if (hole) add(hole.slice().reverse());
+        // fondo entre este pétalo y el siguiente
+        const back = [...arc(rin, c + w, next - w), ...curve(left(next), 0, 1).slice(1), ...arc(rout, next, c).slice(1), ...curve(right(c), 1, 0).slice(1, -1)];
+        add(back);
+      }
+    } else {
+      const twist = ring.shape === 'wave' ? (ring.twist || 0.35) * step : 0;
+      const edge = a => t => pt(rin + (rout - rin) * t, a + twist * Math.sin(Math.PI * t));
+      for (let k = 0; k < P; k++) {
+        const a = a0 + k * step, b = a + step;
+        add([...arc(rin, a, b), ...curve(edge(b), 0, 1).slice(1), ...arc(rout, b, a).slice(1), ...curve(edge(a), 1, 0).slice(1, -1)]);
+      }
+    }
+    rin = rout;
+  });
+  return { sections };
+}
+
+function generateColoringRounds(data, courseId, rng = Math.random) {
+  const cfg = data.config.coloring;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.coloring sin nivel para el curso ${courseId}`);
+  const shuffle = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  const pool = (data.mandalas || []).filter(m => isAvailableFor(m, courseId));
+  const gallery = cfg.gallery || 6;
+  if (pool.length < gallery) throw new Error(`config.coloring: solo ${pool.length} mandalas para ${courseId}`);
+  const count = (data.config && data.config.roundCount) || 1;
+  return Array.from({ length: count }, () => ({
+    prompt: cfg.texts.prompt,
+    say: cfg.texts.say,
+    explanation: cfg.texts.done,
+    options: shuffle(pool).slice(0, gallery).map(m => ({
+      id: m.id, name: m.name,
+      sections: buildMandala(m).sections.map(s => ({ id: s.id, d: s.d, hole: s.hole }))
+    })),
+    palette: cfg.palette.slice(0, level.colors),
+    texts: cfg.texts
+  }));
+}
+
+/* ==========================================================================
+   Memory (MemoryEngine, config.memory). Una baraja del tipo de pareja del curso
+   (iguales, dibujo-palabra, relación, sinónimos, antónimos, familias), N parejas
+   al azar con como mucho una por grupo (así ninguna carta empareja con otra que
+   no sea su compañera) y las cartas barajadas.
+   ========================================================================== */
+
+/** Contenido de una carta: imágenes (tokens) y texto por separado, con etiqueta accesible. */
+function memoryCard(content, fallbackLabel) {
+  const raw = String(content || '');
+  const imgs = (raw.match(/\{img:[^}]+\}/g) || []).join('');
+  const text = raw.replace(/\{img:[^}]+\}/g, '').trim();
+  const html = `${imgs ? `<span class="mem-img">${resolveTokens(imgs)}</span>` : ''}${text ? `<span class="mem-text" style="--len:${Math.max(4, Math.max(...text.split(' ').map(w => w.length)))}">${Cole.escapeHTML(text)}</span>` : ''}`;
+  return { html, label: text || fallbackLabel || '', text, hasImg: !!imgs };
+}
+
+function generateMemoryRounds(data, courseId, rng = Math.random) {
+  const cfg = data.config.memory;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.memory sin nivel para el curso ${courseId}`);
+  const shuffle = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  const fill = (text, vars) => Object.keys(vars).reduce((acc, k) => acc.split(`{${k}}`).join(vars[k]), text || '');
+  const usable = deck => deck.pairs.filter(p => isAvailableFor(p, courseId));
+  const groups = deck => new Set(usable(deck).map(p => p.group || p.id)).size;
+  const decks = shuffle((data.decks || []).filter(d => d.kind === level.kind && isAvailableFor(d, courseId) && groups(d) >= level.pairs));
+  const count = (data.config && data.config.roundCount) || 1;
+  if (decks.length < 1) throw new Error(`config.memory: no hay baraja de tipo ${level.kind} para ${courseId}`);
+  return Array.from({ length: count }, (_, r) => {
+    const deck = decks[r % decks.length];
+    const used = new Set();
+    const chosen = [];
+    for (const p of shuffle(usable(deck))) {
+      const g = p.group || p.id;
+      if (used.has(g)) continue;
+      used.add(g);
+      chosen.push(p);
+      if (chosen.length >= level.pairs) break;
+    }
+    const pairs = chosen.map(p => {
+      const a = memoryCard(p.a, p.name || p.say);
+      const b = memoryCard(p.b === undefined ? p.a : p.b, p.name || p.say);
+      const say = p.say || fill(deck.pairExplain, { a: a.label, b: b.label });
+      return {
+        id: p.id, a, b, say,
+        explain: level.kind === 'same' || level.kind === 'word' ? '' : (p.explain || say)
+      };
+    });
+    const cards = shuffle(pairs.flatMap((p, i) => [{ pair: i, side: 'a' }, { pair: i, side: 'b' }]));
+    const list = joinWordList(pairs.map(p => (level.kind === 'same' ? p.a.label.toLowerCase() : level.kind === 'word' ? p.b.label : `${p.a.label}-${p.b.label}`)));
+    return {
+      prompt: deck.prompt,
+      say: fill(cfg.texts.say, { prompt: deck.prompt }),
+      explanation: fill(cfg.texts.explain, { deck: deck.explain, list }),
+      deck: { id: deck.id, title: deck.title },
+      kind: level.kind,
+      pairs, cards,
+      columns: level.columns,
+      preview: level.preview || 0,
+      stars: level.stars.slice(),
+      texts: cfg.texts
+    };
+  });
+}
+
+/* ==========================================================================
+   2048 (Slide2048Engine, config.slide2048). Lógica pura, sin DOM: mover,
+   fusionar (una vez por ficha y movimiento), ficha nueva y tablero bloqueado.
+   El tablero es una matriz n×n de números (0 = vacía).
+   ========================================================================== */
+
+/**
+ * Desliza una línea hacia su inicio.
+ * @returns {{line: number[], gained: number, dest: number[], merged: boolean[]}}
+ *   dest[i] = posición final de la ficha que estaba en i (-1 si estaba vacía);
+ *   merged[j] = en la posición j se ha formado una ficha por fusión.
+ */
+function slide2048Line(line) {
+  const n = line.length, out = Array(n).fill(0), dest = Array(n).fill(-1), merged = Array(n).fill(false);
+  let gained = 0, pos = -1;
+  for (let i = 0; i < n; i++) {
+    const v = line[i];
+    if (!v) continue;
+    if (pos >= 0 && out[pos] === v && !merged[pos]) {
+      out[pos] = v * 2;
+      merged[pos] = true;
+      gained += v * 2;
+      dest[i] = pos;
+    } else {
+      pos++;
+      out[pos] = v;
+      dest[i] = pos;
+    }
+  }
+  return { line: out, gained, dest, merged };
+}
+
+/**
+ * Mueve el tablero en una dirección ('left' | 'right' | 'up' | 'down').
+ * @returns {{board, moved, gained, merges: {r, c, value}[], paths: {from: number[], to: number[], value}[]}}
+ */
+function move2048(board, dir) {
+  const n = board.length;
+  // coordenadas de la casilla k de la línea i según la dirección
+  const at = {
+    left: (i, k) => [i, k],
+    right: (i, k) => [i, n - 1 - k],
+    up: (i, k) => [k, i],
+    down: (i, k) => [n - 1 - k, i]
+  }[dir];
+  if (!at) throw new Error(`Dirección no válida: ${dir}`);
+  const next = board.map(row => row.map(() => 0));
+  const merges = [], paths = [];
+  let gained = 0, moved = false;
+  for (let i = 0; i < n; i++) {
+    const cells = Array.from({ length: n }, (_, k) => at(i, k));
+    const res = slide2048Line(cells.map(([r, c]) => board[r][c]));
+    gained += res.gained;
+    cells.forEach(([r, c], k) => {
+      const [tr, tc] = cells[k];
+      next[tr][tc] = res.line[k];
+      if (res.merged[k]) merges.push({ r: tr, c: tc, value: res.line[k] });
+      if (res.dest[k] >= 0) {
+        const to = cells[res.dest[k]];
+        paths.push({ from: [r, c], to, value: board[r][c] });
+        if (res.dest[k] !== k) moved = true;
+      }
+    });
+  }
+  if (merges.length) moved = true;
+  return { board: next, moved, gained, merges, paths };
+}
+
+/** Pone una ficha nueva (2, o 4 con probabilidad fourChance) en una casilla vacía al azar. */
+function spawn2048(board, fourChance = 0, rng = Math.random) {
+  const empty = [];
+  board.forEach((row, r) => row.forEach((v, c) => { if (!v) empty.push([r, c]); }));
+  if (!empty.length) return null;
+  const [r, c] = empty[Math.floor(rng() * empty.length)];
+  const value = rng() < fourChance ? 4 : 2;
+  const next = board.map(row => row.slice());
+  next[r][c] = value;
+  return { board: next, r, c, value };
+}
+
+/** ¿Queda algún movimiento? (casilla vacía o dos vecinas iguales) */
+function canMove2048(board) {
+  const n = board.length;
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+    const v = board[r][c];
+    if (!v) return true;
+    if (c + 1 < n && board[r][c + 1] === v) return true;
+    if (r + 1 < n && board[r + 1][c] === v) return true;
+  }
+  return false;
+}
+
+function maxTile2048(board) {
+  return Math.max(0, ...board.map(row => Math.max(...row)));
+}
+
+/** Tablero inicial: vacío con dos fichas. */
+function newBoard2048(size, fourChance = 0, rng = Math.random) {
+  let board = Array.from({ length: size }, () => Array(size).fill(0));
+  for (let k = 0; k < 2; k++) board = spawn2048(board, fourChance, rng).board;
+  return board;
+}
+
+function generateSlide2048Rounds(data, courseId) {
+  const cfg = data.config.slide2048;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.slide2048 sin nivel para el curso ${courseId}`);
+  const fill = text => (text || '').split('{target}').join(String(level.target));
+  const count = (data.config && data.config.roundCount) || 1;
+  return Array.from({ length: count }, () => ({
+    prompt: fill(cfg.texts.prompt),
+    say: fill(cfg.texts.say),
+    explanation: fill(cfg.texts.explain),
+    size: level.size,
+    target: level.target,
+    fourChance: level.fourChance || 0,
+    showSums: !!level.showSums,
+    speakSums: !!level.speakSums,
+    stars: level.stars.slice(),
+    texts: cfg.texts
+  }));
+}
+
+/* ==========================================================================
    Crucigrama (CrosswordEngine, config.crossword). Se eligen N palabras de un
    tema y se colocan cruzándose: la primera en horizontal y cada una de las
    siguientes cruzando una letra común con las ya puestas, sin tocarse en

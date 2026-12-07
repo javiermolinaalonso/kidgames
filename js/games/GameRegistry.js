@@ -128,6 +128,18 @@ const GameRegistry = {
       else if (game.mode === 'sudoku' && data.config && data.config.sudoku) {
         game.rounds = generateSudokuRounds(game.data, course.id);
       }
+      // Colorear mandalas: galería de mandalas del curso, un mandala por partida
+      else if (game.mode === 'coloring' && data.config && data.config.coloring) {
+        game.rounds = generateColoringRounds(game.data, course.id);
+      }
+      // Memory: una partida con las parejas del tipo del curso
+      else if (game.mode === 'memory' && data.config && data.config.memory) {
+        game.rounds = generateMemoryRounds(game.data, course.id);
+      }
+      // 2048: una partida con el tablero y la meta del curso
+      else if (game.mode === 'slide2048' && data.config && data.config.slide2048) {
+        game.rounds = generateSlide2048Rounds(game.data, course.id);
+      }
       // Crucigrama: uno por partida, con palabras de un tema
       else if (game.mode === 'crossword' && data.config && data.config.crossword) {
         game.rounds = generateCrosswordRounds(game.data, course.id);
