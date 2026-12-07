@@ -83,6 +83,22 @@ function playStep(doc) {
     return { t: 'sudoku' };
   }
 
+  // 2048: termina al llegar a la meta; si no, varios movimientos por paso en orden fijo
+  if (q('.s2k-board')) {
+    const fin = live('#s2k-finish');
+    if (fin) { fin.click(); return { t: 'slide2048' }; }
+    let moved = 0;
+    for (let k = 0; k < 12; k++) {
+      if (q('#s2k-finish') || !live('.s2k-dir')) break;
+      for (const dir of ['down', 'left', 'right', 'up']) {
+        const before = doc.getElementById('s2k-moves').textContent;
+        live(`.s2k-dir[data-dir="${dir}"]`).click();
+        if (doc.getElementById('s2k-moves').textContent !== before) { moved++; break; }
+      }
+    }
+    return moved || live('#s2k-finish') ? { t: 'slide2048' } : { t: 'wait' };
+  }
+
   // sopa de letras: busca la primera palabra sin encontrar y toca su primera y su última letra
   if (q('.ws-grid')) {
     const word = q('.ws-word:not(.is-found)');
@@ -124,6 +140,7 @@ function inspectRound(doc) {
   if (/undefined|NaN|\[object|null\b/.test(text)) issues.push(`texto sospechoso: ${(text.match(/.{0,20}(undefined|NaN|\[object|null\b).{0,20}/) || [''])[0]}`);
   if (doc.querySelector('[data-option]') && doc.querySelectorAll('[data-option]').length < 2) issues.push('menos de 2 opciones');
   if (doc.querySelector('.match-board') && !doc.querySelector('.match-item')) issues.push('juego de arrastrar sin elementos');
+  if (doc.querySelector('.s2k-board') && doc.querySelectorAll('.s2k-dir').length !== 4) issues.push('faltan los botones de dirección del 2048');
   doc.querySelectorAll('img').forEach(img => { if (!img.getAttribute('src')) issues.push('imagen sin src'); });
   return issues;
 }

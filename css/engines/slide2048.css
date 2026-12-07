@@ -1,0 +1,198 @@
+/* ==========================================================================
+   ColeJuegos · Estilos del motor "slide2048" (2048)
+   ========================================================================== */
+
+.s2k-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 26rem) minmax(13rem, 17rem);
+  justify-content: center;
+  align-items: start;
+  gap: 24px;
+}
+
+.s2k-board-wrap { position: relative; width: 100%; }
+
+.s2k-board {
+  --n: 4;
+  --gap: 10px;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: var(--gap);
+  border: 3px solid var(--line);
+  border-radius: 20px;
+  background: var(--cream-deep);
+  box-shadow: var(--shadow-sm);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.s2k-board:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.s2k-holes,
+.s2k-tiles {
+  position: absolute;
+  inset: var(--gap);
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  gap: var(--gap);
+}
+
+.s2k-hole { border-radius: 12px; background: var(--paper); }
+
+/* Fichas: posición con variables y deslizamiento con transición */
+.s2k-tiles { display: block; }
+.s2k-tile {
+  --cell: calc((100% - (var(--n) - 1) * var(--gap)) / var(--n));
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: var(--cell);
+  height: var(--cell);
+  border: 2.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: calc(min(26rem, 88vw) / var(--n) * .42);
+  font-weight: 900;
+  line-height: 1;
+  transform: translate(calc(var(--c) * (100% + var(--gap))), calc(var(--r) * (100% + var(--gap))));
+  transition: transform .11s ease-out;
+}
+
+.s2k-d3 { font-size: calc(min(26rem, 88vw) / var(--n) * .34); }
+.s2k-d4 { font-size: calc(min(26rem, 88vw) / var(--n) * .27); }
+
+/* Colores de la marca por valor (números oscuros o claros según el fondo) */
+.s2k-v2 { background: #FFF3CC; }
+.s2k-v4 { background: #FFE08A; }
+.s2k-v8 { background: var(--sun); }
+.s2k-v16 { background: var(--orange); }
+.s2k-v32 { background: var(--coral); }
+.s2k-v64 { background: var(--pink); }
+.s2k-v128 { background: #C3B6FF; }
+.s2k-v256 { background: var(--violet); color: #fff; }
+.s2k-v512 { background: var(--blue); color: #fff; }
+.s2k-v1024 { background: var(--green); color: #fff; }
+.s2k-v2048 { background: #0E7C66; color: #fff; }
+.s2k-v4096 { background: var(--ink); color: #fff; }
+
+.s2k-tile.is-target { box-shadow: 0 0 0 3px var(--paper), 0 0 16px 6px rgba(255, 201, 60, .9); }
+.s2k-tile.is-new { animation: s2k-appear .18s ease-out .08s both; }
+.s2k-tile.is-merged { z-index: 2; animation: s2k-pop .2s ease-out .08s; }
+.s2k-tile.is-dying { z-index: 1; }
+
+.s2k-sum {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  z-index: 3;
+  padding: 2px 8px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body, inherit);
+  font-size: .8rem;
+  font-weight: 900;
+  white-space: nowrap;
+  transform: translate(-50%, -2px);
+  pointer-events: none;
+  animation: s2k-sum 1s ease-out forwards;
+}
+
+.s2k-board.s2k-shake { animation: shake .3s; }
+
+/* ---------- Meta alcanzada ---------- */
+.s2k-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 253, 248, .82);
+}
+.s2k-overlay[hidden] { display: none; }
+.s2k-overlay-card { display: grid; gap: 12px; justify-items: center; text-align: center; }
+.s2k-overlay-title { margin: 0; font-family: var(--font-display); font-size: 1.6rem; font-weight: 900; }
+
+/* ---------- Panel ---------- */
+.s2k-side { display: grid; gap: 12px; }
+.s2k-score { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.s2k-stat {
+  display: grid;
+  justify-items: center;
+  padding: 6px 4px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+  text-align: center;
+}
+.s2k-stat-label { font-size: .7rem; font-weight: 800; color: var(--ink-soft); }
+.s2k-stat strong { font-family: var(--font-display); font-size: 1.3rem; }
+.s2k-goal, .s2k-status { margin: 0; font-weight: 800; text-align: center; }
+.s2k-status { min-height: 1.4em; color: var(--ink-soft); }
+
+/* Cruz de botones */
+.s2k-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 64px);
+  grid-template-rows: repeat(2, 64px);
+  grid-template-areas: ". up ." "left down right";
+  justify-content: center;
+  gap: 8px;
+}
+.s2k-dir {
+  min-width: 56px;
+  min-height: 56px;
+  border: 2.5px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  box-shadow: 0 4px 0 var(--line);
+  color: var(--ink);
+  font-size: 1.8rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+.s2k-dir:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
+.s2k-dir:disabled { opacity: .5; cursor: default; }
+.s2k-dir-up { grid-area: up; }
+.s2k-dir-left { grid-area: left; }
+.s2k-dir-down { grid-area: down; }
+.s2k-dir-right { grid-area: right; }
+
+.s2k-options, .s2k-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
+.s2k-switch { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; cursor: pointer; }
+.s2k-switch input { width: 22px; height: 22px; accent-color: var(--c); }
+
+.s2k-confirm {
+  padding: 12px 14px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--butter);
+  font-weight: 800;
+  text-align: center;
+}
+.s2k-confirm p { margin: 0 0 10px; }
+
+@keyframes s2k-appear { from { opacity: 0; scale: .3; } to { opacity: 1; scale: 1; } }
+@keyframes s2k-pop { 0% { scale: 1; } 50% { scale: 1.18; } 100% { scale: 1; } }
+@keyframes s2k-sum { 0% { opacity: 0; } 15% { opacity: 1; } 75% { opacity: 1; } 100% { opacity: 0; translate: 0 -10px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .s2k-tile { transition: none; }
+  .s2k-tile.is-new, .s2k-tile.is-merged, .s2k-board.s2k-shake { animation: none; }
+}
+
+/* ---------- Pantallas estrechas: tablero a todo el ancho y la cruz debajo ---------- */
+@media (max-width: 760px) {
+  .s2k-wrap { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .s2k-board-wrap { max-width: 26rem; margin: 0 auto; }
+  .s2k-board { --gap: 8px; }
+}

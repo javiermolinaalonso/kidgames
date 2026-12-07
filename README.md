@@ -70,6 +70,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🤝 **Ponte en su lugar** | 5º y 6º de Primaria | Valores cívicos y éticos | Quiz | Empatía, convivencia, igualdad y cuidado del entorno |
 | 🤸 **Pausa activa: ¡Muévete!** | 1º a 6º de Primaria | Educación Física | Movimiento | Actividad física, equilibrio, coordinación y vuelta a la calma |
 | 🔤 **Sopa de letras** | 1º a 6º de Primaria | Lengua castellana | Sopa de letras | Reconocimiento de palabras escritas y vocabulario por temas |
+| 🔢 **2048: dobla y suma** | 1º a 6º de Primaria | Matemáticas | 2048 | Cálculo mental de dobles, potencias de 2 y estrategia |
 | 🧩 **Sudoku** | Infantil 5 años a 6º de Primaria | Matemáticas | Sudoku | Razonamiento lógico, estrategias de resolución y perseverancia |
 
 ### Motores de juego
@@ -79,6 +80,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 - **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
 - **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
 - **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
+- **2048: dobla y suma**: desliza las fichas (botones, teclado o dedo) y junta las iguales hasta llegar a la meta del curso (del 32 en 1º al 512 en 5º-6º). Puede mostrar cada suma «8 + 8 = 16» y, en 1º-2º, leerla en voz alta. Mecánica del 2048 original de Gabriele Cirulli (MIT), implementada desde cero.
 - **Sudoku**: toca una casilla y elige el número que va ahí, sin repetir en fila, columna ni bloque; si repite, se señala con qué casilla choca. De 4×4 con dibujos en Infantil a 9×9 en 6º.
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.

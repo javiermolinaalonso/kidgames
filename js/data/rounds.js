@@ -1011,3 +1011,126 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
     };
   });
 }
+
+/* ==========================================================================
+   2048 (Slide2048Engine, config.slide2048). Lógica pura, sin DOM: mover,
+   fusionar (una vez por ficha y movimiento), ficha nueva y tablero bloqueado.
+   El tablero es una matriz n×n de números (0 = vacía).
+   ========================================================================== */
+
+/**
+ * Desliza una línea hacia su inicio.
+ * @returns {{line: number[], gained: number, dest: number[], merged: boolean[]}}
+ *   dest[i] = posición final de la ficha que estaba en i (-1 si estaba vacía);
+ *   merged[j] = en la posición j se ha formado una ficha por fusión.
+ */
+function slide2048Line(line) {
+  const n = line.length, out = Array(n).fill(0), dest = Array(n).fill(-1), merged = Array(n).fill(false);
+  let gained = 0, pos = -1;
+  for (let i = 0; i < n; i++) {
+    const v = line[i];
+    if (!v) continue;
+    if (pos >= 0 && out[pos] === v && !merged[pos]) {
+      out[pos] = v * 2;
+      merged[pos] = true;
+      gained += v * 2;
+      dest[i] = pos;
+    } else {
+      pos++;
+      out[pos] = v;
+      dest[i] = pos;
+    }
+  }
+  return { line: out, gained, dest, merged };
+}
+
+/**
+ * Mueve el tablero en una dirección ('left' | 'right' | 'up' | 'down').
+ * @returns {{board, moved, gained, merges: {r, c, value}[], paths: {from: number[], to: number[], value}[]}}
+ */
+function move2048(board, dir) {
+  const n = board.length;
+  // coordenadas de la casilla k de la línea i según la dirección
+  const at = {
+    left: (i, k) => [i, k],
+    right: (i, k) => [i, n - 1 - k],
+    up: (i, k) => [k, i],
+    down: (i, k) => [n - 1 - k, i]
+  }[dir];
+  if (!at) throw new Error(`Dirección no válida: ${dir}`);
+  const next = board.map(row => row.map(() => 0));
+  const merges = [], paths = [];
+  let gained = 0, moved = false;
+  for (let i = 0; i < n; i++) {
+    const cells = Array.from({ length: n }, (_, k) => at(i, k));
+    const res = slide2048Line(cells.map(([r, c]) => board[r][c]));
+    gained += res.gained;
+    cells.forEach(([r, c], k) => {
+      const [tr, tc] = cells[k];
+      next[tr][tc] = res.line[k];
+      if (res.merged[k]) merges.push({ r: tr, c: tc, value: res.line[k] });
+      if (res.dest[k] >= 0) {
+        const to = cells[res.dest[k]];
+        paths.push({ from: [r, c], to, value: board[r][c] });
+        if (res.dest[k] !== k) moved = true;
+      }
+    });
+  }
+  if (merges.length) moved = true;
+  return { board: next, moved, gained, merges, paths };
+}
+
+/** Pone una ficha nueva (2, o 4 con probabilidad fourChance) en una casilla vacía al azar. */
+function spawn2048(board, fourChance = 0, rng = Math.random) {
+  const empty = [];
+  board.forEach((row, r) => row.forEach((v, c) => { if (!v) empty.push([r, c]); }));
+  if (!empty.length) return null;
+  const [r, c] = empty[Math.floor(rng() * empty.length)];
+  const value = rng() < fourChance ? 4 : 2;
+  const next = board.map(row => row.slice());
+  next[r][c] = value;
+  return { board: next, r, c, value };
+}
+
+/** ¿Queda algún movimiento? (casilla vacía o dos vecinas iguales) */
+function canMove2048(board) {
+  const n = board.length;
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+    const v = board[r][c];
+    if (!v) return true;
+    if (c + 1 < n && board[r][c + 1] === v) return true;
+    if (r + 1 < n && board[r + 1][c] === v) return true;
+  }
+  return false;
+}
+
+function maxTile2048(board) {
+  return Math.max(0, ...board.map(row => Math.max(...row)));
+}
+
+/** Tablero inicial: vacío con dos fichas. */
+function newBoard2048(size, fourChance = 0, rng = Math.random) {
+  let board = Array.from({ length: size }, () => Array(size).fill(0));
+  for (let k = 0; k < 2; k++) board = spawn2048(board, fourChance, rng).board;
+  return board;
+}
+
+function generateSlide2048Rounds(data, courseId) {
+  const cfg = data.config.slide2048;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.slide2048 sin nivel para el curso ${courseId}`);
+  const fill = text => (text || '').split('{target}').join(String(level.target));
+  const count = (data.config && data.config.roundCount) || 1;
+  return Array.from({ length: count }, () => ({
+    prompt: fill(cfg.texts.prompt),
+    say: fill(cfg.texts.say),
+    explanation: fill(cfg.texts.explain),
+    size: level.size,
+    target: level.target,
+    fourChance: level.fourChance || 0,
+    showSums: !!level.showSums,
+    speakSums: !!level.speakSums,
+    stars: level.stars.slice(),
+    texts: cfg.texts
+  }));
+}

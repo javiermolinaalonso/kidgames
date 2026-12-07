@@ -96,6 +96,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
 | `wordsearch` | WordSearchEngine | Sopa de letras: arrastrar (o tocar primera y última letra) para encontrar palabras de un tema; generador `generateWordSearchRounds` en `js/data/rounds.js` (`config.wordsearch.byCourse`: tamaño, nº de palabras, direcciones, Ñ) |
+| `slide2048` | Slide2048Engine | 2048: botones en cruz, flechas o WASD y deslizar (Pointer Events, `touch-action: none`); una fusión por ficha y movimiento; «Ver sumas» (y voz en 1º-2º); meta con «Seguir jugando» o «Terminar»; tablero lleno con mensaje positivo; récord por curso; estrellas por ficha más alta (`resultSummary()`); lógica pura `move2048`, `spawn2048`, `canMove2048` en `js/data/rounds.js` (`config.slide2048.byCourse`: tamaño, meta, probabilidad del 4, ayudas, estrellas) |
 | `sudoku` | SudokuEngine | Sudoku 4×4, 6×6 o 9×9 (números o dibujos): al tocar una casilla se elige cualquier valor y, si repite, se señala la casilla con la que choca (ayuda opcional `showAvailable` por curso: el teclado solo deja los valores posibles); generador `generateSudokuRounds` con solución única en `js/data/rounds.js` (`config.sudoku.byCourse`: tamaño, bloque, vacías, lógica exigida; un único sudoku por partida con `config.roundCount: 1`, margen de fallos) |
 
 ---
