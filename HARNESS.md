@@ -96,6 +96,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
 | `wordsearch` | WordSearchEngine | Sopa de letras: arrastrar (o tocar primera y última letra) para encontrar palabras de un tema; generador `generateWordSearchRounds` en `js/data/rounds.js` (`config.wordsearch.byCourse`: tamaño, nº de palabras, direcciones, Ñ) |
+| `crossword` | CrosswordEngine | Crucigrama: tocar casilla o pista para elegir palabra (otra vez en un cruce cambia de dirección), teclado propio QWERTY (Ñ según curso) y físico; cada palabra se comprueba al llenarse; pista que revela una letra; generador `generateCrosswordRounds` (`buildCrossword`, `numberCrossword`) en `js/data/rounds.js` (`config.crossword.byCourse`: nº de palabras, longitudes, tamaño máximo, tipo de pista image / image+text / text, Ñ, margen de fallos) |
 | `sudoku` | SudokuEngine | Sudoku 4×4, 6×6 o 9×9 (números o dibujos): al tocar una casilla se elige cualquier valor y, si repite, se señala la casilla con la que choca (ayuda opcional `showAvailable` por curso: el teclado solo deja los valores posibles); generador `generateSudokuRounds` con solución única en `js/data/rounds.js` (`config.sudoku.byCourse`: tamaño, bloque, vacías, lógica exigida; un único sudoku por partida con `config.roundCount: 1`, margen de fallos) |
 
 ---

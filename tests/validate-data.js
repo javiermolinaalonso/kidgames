@@ -211,6 +211,61 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [palabras:${total} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'crossword') {
+    const o = d.config && d.config.crossword;
+    const key = w => String(w).toUpperCase().replace(/Ñ/g, '\u0001').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\u0001/g, 'Ñ');
+    const themes = d.themes || [];
+    const CLUES = ['image', 'image+text', 'text'];
+    if (!o) err('falta config.crossword');
+    else for (const k of ['prompt', 'say', 'sayImage', 'explain', 'wrong', 'hint', 'across', 'down', 'listen', 'idle']) if (!(o.texts || {})[k]) err(`config.crossword.texts.${k} falta`);
+    const ids = new Set();
+    let total = 0;
+    themes.forEach(t => {
+      if (!t.id || !t.title || !t.explain || !Array.isArray(t.words)) err(`tema sin id/title/explain/words: ${t.id}`);
+      if (ids.has(t.id)) err(`tema duplicado ${t.id}`); ids.add(t.id);
+      (t.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${t.id}: curso ${c} no pertenece al juego`); });
+      const keys = new Set();
+      (t.words || []).forEach(w => {
+        total++;
+        const k = key(w.word);
+        if (!/^[A-ZÑ]+$/.test(k)) err(`${t.id}: palabra con caracteres no válidos: ${w.word}`);
+        if (keys.has(k)) err(`${t.id}: palabra repetida ${w.word}`); keys.add(k);
+        (w.courses || []).forEach(c => { if (t.courses && !t.courses.includes(c)) err(`${t.id}/${w.word}: curso ${c} no está en el tema`); });
+        // la definición no puede contener la palabra ni su raíz
+        if (w.clue) {
+          const stem = k.length > 5 ? k.slice(0, 5) : k;
+          const hit = key(w.clue).split(/[^A-ZÑ]+/).find(tok => tok.startsWith(stem));
+          if (hit) err(`${t.id}/${w.word}: la pista contiene la palabra o su raíz (${hit.toLowerCase()})`);
+        }
+        if (w.img && !/^\{img:[a-z_]+\/[a-z0-9_]+\}$/.test(w.img)) err(`${t.id}/${w.word}: img debe ser un token {img:cat/id}`);
+      });
+    });
+    if (total < MIN_POOL) err(`solo ${total} palabras (mínimo ${MIN_POOL})`);
+    for (const c of game.courses) {
+      const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!CLUES.includes(lvl.clue)) err(`${c}: clue debe ser image, image+text o text`);
+      if (!(lvl.words >= 3) || !(lvl.minLen >= 3) || !(lvl.maxLen >= lvl.minLen)) err(`${c}: words, minLen o maxLen inválidos`);
+      if (!(lvl.size >= lvl.maxLen && lvl.size <= 14)) err(`${c}: size debe estar entre maxLen y 14`);
+      if (typeof lvl.enye !== 'boolean') err(`${c}: enye debe ser true o false`);
+      if (!(lvl.mistakesAllowed >= 0)) err(`${c}: mistakesAllowed inválido`);
+      const usable = themes.filter(t => !t.courses || t.courses.includes(c)).filter(t => {
+        const words = t.words.filter(w => (!w.courses || w.courses.includes(c)));
+        words.forEach(w => {
+          if (lvl.clue !== 'text' && !w.img) err(`${c}/${t.id}: ${w.word} necesita img (dibujo)`);
+          if (lvl.clue !== 'image' && !w.clue) err(`${c}/${t.id}: ${w.word} necesita clue (definición)`);
+          if (/Ñ/.test(key(w.word)) && !lvl.enye) err(`${c}/${t.id}: ${w.word} lleva ñ y el curso no la usa`);
+        });
+        const fit = words.filter(w => key(w.word).length >= lvl.minLen && key(w.word).length <= lvl.maxLen);
+        return fit.length >= lvl.words * 2;
+      });
+      if (usable.length < roundCount * 2) err(`${c}: solo ${usable.length} temas con palabras suficientes (mínimo ${roundCount * 2})`);
+      info.push(`${c}:${usable.length}temas`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 20).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [palabras:${total} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };

@@ -1,0 +1,2948 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-07",
+  "id": "crucigrama",
+  "title": "Crucigrama",
+  "description": "Crucigramas por temas: dibujos en 1º y 2º, dibujos y definiciones en 3º y definiciones de 4º a 6º.",
+  "config": {
+    "roundCount": 1,
+    "crossword": {
+      "texts": {
+        "prompt": "Crucigrama: {theme}",
+        "say": "Crucigrama de {theme}. Lee las pistas y escribe las {count} palabras.",
+        "sayImage": "Crucigrama de {theme}. Mira los dibujos y escribe sus nombres en las casillas.",
+        "explain": "Has completado el crucigrama con {list}. {theme}",
+        "wrong": "Revisa las letras en rojo.",
+        "hint": "Te ayudo con una letra.",
+        "solved": "¡Bien! {word}",
+        "across": "Horizontales",
+        "down": "Verticales",
+        "listen": "Escuchar la palabra",
+        "idle": "Toca una casilla o una pista para empezar."
+      },
+      "byCourse": {
+        "p1": {
+          "words": 4,
+          "minLen": 3,
+          "maxLen": 5,
+          "size": 7,
+          "clue": "image",
+          "enye": false,
+          "mistakesAllowed": 2
+        },
+        "p2": {
+          "words": 5,
+          "minLen": 3,
+          "maxLen": 6,
+          "size": 8,
+          "clue": "image",
+          "enye": false,
+          "mistakesAllowed": 2
+        },
+        "p3": {
+          "words": 6,
+          "minLen": 4,
+          "maxLen": 7,
+          "size": 9,
+          "clue": "image+text",
+          "enye": true,
+          "mistakesAllowed": 2
+        },
+        "p4": {
+          "words": 7,
+          "minLen": 4,
+          "maxLen": 8,
+          "size": 10,
+          "clue": "text",
+          "enye": true,
+          "mistakesAllowed": 3
+        },
+        "p5": {
+          "words": 8,
+          "minLen": 5,
+          "maxLen": 9,
+          "size": 11,
+          "clue": "text",
+          "enye": true,
+          "mistakesAllowed": 3
+        },
+        "p6": {
+          "words": 10,
+          "minLen": 5,
+          "maxLen": 11,
+          "size": 12,
+          "clue": "text",
+          "enye": true,
+          "mistakesAllowed": 3
+        }
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "animales",
+      "title": "Animales",
+      "img": "{img:animals/gato}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        {
+          "word": "gato",
+          "img": "{img:animals/gato}",
+          "clue": "Animal que maúlla",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pato",
+          "img": "{img:animals/pato}",
+          "clue": "Ave que hace «cua, cua»",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "vaca",
+          "img": "{img:animals/vaca}",
+          "clue": "Animal que da leche y hace «mu»",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "oso",
+          "img": "{img:animals/oso}",
+          "courses": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "word": "mono",
+          "img": "{img:animals/mono}",
+          "clue": "Animal que trepa y come plátanos",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "rana",
+          "img": "{img:animals/rana}",
+          "clue": "Animal verde que salta y croa",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pez",
+          "img": "{img:animals/pez}",
+          "courses": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "word": "foca",
+          "img": "{img:animals/foca}",
+          "clue": "Animal del mar que aplaude con sus aletas",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lobo",
+          "img": "{img:animals/lobo}",
+          "clue": "Animal salvaje que aúlla y caza en manada",
+          "courses": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "toro",
+          "img": "{img:animals/toro}",
+          "clue": "Animal con cuernos, el macho de la vaca",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "loro",
+          "img": "{img:animals/loro}",
+          "clue": "Pájaro de colores que repite lo que oye",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "perro",
+          "img": "{img:animals/perro}",
+          "clue": "Animal que ladra",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "gallo",
+          "img": "{img:animals/gallo}",
+          "clue": "Ave que canta al amanecer: «¡quiquiriquí!»",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cerdo",
+          "img": "{img:animals/cerdo}",
+          "clue": "Animal rosa que hace «oinc»",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pulpo",
+          "img": "{img:animals/pulpo}",
+          "clue": "Animal del mar con ocho brazos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "conejo",
+          "img": "{img:animals/conejo}",
+          "clue": "Animal de orejas largas que come zanahorias",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "erizo",
+          "img": "{img:animals/erizo}",
+          "clue": "Animal pequeño cubierto de pinchos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "jirafa",
+          "img": "{img:animals/jirafa}",
+          "clue": "El animal más alto, de cuello muy largo",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "oveja",
+          "img": "{img:animals/oveja}",
+          "clue": "Animal que nos da lana",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cisne",
+          "img": "{img:animals/cisne}",
+          "clue": "Ave blanca de cuello largo que nada en los lagos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "zorro",
+          "img": "{img:animals/zorro}",
+          "clue": "Animal astuto de cola muy peluda",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "ratón",
+          "img": "{img:animals/raton}",
+          "clue": "Animal pequeño que come queso",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "abeja",
+          "img": "{img:animals/abeja}",
+          "clue": "Insecto que hace miel",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "panda",
+          "img": "{img:animals/panda}",
+          "clue": "Oso blanco y negro que come bambú",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "koala",
+          "img": "{img:animals/koala}",
+          "clue": "Animal de Australia que duerme abrazado a los árboles",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "delfín",
+          "img": "{img:animals/delfin}",
+          "clue": "Mamífero marino muy listo que salta y se comunica con silbidos",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tigre",
+          "img": "{img:animals/tigre}",
+          "clue": "Felino con rayas negras",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cabra",
+          "img": "{img:animals/cabra}",
+          "clue": "Animal con barba que trepa por las rocas",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cebra",
+          "img": "{img:animals/cebra}",
+          "clue": "Animal con rayas blancas y negras, parecido al caballo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "grillo",
+          "img": "{img:animals/grillo}",
+          "clue": "Insecto que canta por la noche en el campo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "búho",
+          "img": "{img:animals/buho}",
+          "clue": "Ave nocturna de ojos grandes que gira mucho la cabeza",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "ciervo",
+          "img": "{img:animals/ciervo}",
+          "clue": "Animal del bosque con grandes cuernos",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "caballo",
+          "img": "{img:animals/caballo}",
+          "clue": "Animal que relincha y se puede montar",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "ballena",
+          "img": "{img:animals/ballena}",
+          "clue": "El animal más grande del mar; respira por un agujero de la cabeza",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "canario",
+          "img": "{img:animals/canario}",
+          "clue": "Pájaro amarillo que canta",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "gallina",
+          "img": "{img:animals/gallina}",
+          "clue": "Ave de granja que pone huevos",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "hormiga",
+          "img": "{img:animals/hormiga}",
+          "clue": "Insecto pequeño que trabaja en grupo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "ardilla",
+          "img": "{img:animals/ardilla}",
+          "clue": "Roedor de cola peluda que trepa y guarda frutos secos",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "canguro",
+          "img": "{img:animals/canguro}",
+          "clue": "Animal que salta y lleva a su cría en una bolsa",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "camello",
+          "img": "{img:animals/camello}",
+          "clue": "Animal del desierto con dos jorobas",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tortuga",
+          "img": "{img:animals/tortuga}",
+          "clue": "Reptil lento que lleva un caparazón",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "caracol",
+          "img": "{img:animals/caracol}",
+          "clue": "Molusco lento que lleva su concha a cuestas",
+          "courses": [
+            "p3",
+            "p4",
+            "p5"
+          ]
+        },
+        {
+          "word": "araña",
+          "img": "{img:animals/arana}",
+          "clue": "Animal de ocho patas que teje telas",
+          "courses": [
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "word": "murciélago",
+          "clue": "Mamífero que vuela de noche y se orienta con el eco",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "hipopótamo",
+          "clue": "Mamífero enorme de África que pasa el día dentro de los ríos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "rinoceronte",
+          "clue": "Mamífero de piel gruesa con uno o dos cuernos sobre el hocico",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "cocodrilo",
+          "clue": "Reptil de grandes mandíbulas que vive en ríos de zonas cálidas",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "mariquita",
+          "clue": "Insecto pequeño, rojo con puntos negros",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "escorpión",
+          "clue": "Arácnido con pinzas y un aguijón venenoso en la cola",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "mosquito",
+          "clue": "Insecto pequeño cuya picadura produce picor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "elefante",
+          "clue": "El mayor animal terrestre, con trompa y colmillos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "serpiente",
+          "clue": "Reptil sin patas que se desliza por el suelo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tiburón",
+          "clue": "Pez grande de mar con varias filas de dientes afilados",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pingüino",
+          "clue": "Ave que no vuela, nada muy bien y vive en zonas frías del sur",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cangrejo",
+          "clue": "Crustáceo con pinzas que camina de lado",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "flamenco",
+          "clue": "Ave rosada de patas largas que a menudo se apoya en una sola",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "leopardo",
+          "clue": "Felino de piel amarilla con manchas en forma de roseta",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "orangután",
+          "clue": "Gran simio de pelo rojizo que vive en las selvas de Asia",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "perezoso",
+          "clue": "Mamífero muy lento que pasa casi toda su vida colgado de los árboles",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "mapache",
+          "clue": "Mamífero con un antifaz negro en la cara y la cola a rayas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "jabalí",
+          "clue": "Pariente salvaje del cerdo, con colmillos, que vive en el bosque",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "águila",
+          "clue": "Ave rapaz de vista muy aguda que caza desde el aire",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "gorila",
+          "clue": "El mayor de los simios; vive en las selvas de África",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "lagartija",
+          "clue": "Reptil pequeño que toma el sol en las paredes y puede soltar la cola",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "golondrina",
+          "clue": "Pájaro que migra y hace su nido de barro bajo los tejados",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "avestruz",
+          "clue": "El ave más grande: no vuela, pero corre muy deprisa",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "salamandra",
+          "clue": "Anfibio de piel negra con manchas amarillas que vive en lugares húmedos",
+          "courses": [
+            "p6"
+          ]
+        }
+      ],
+      "explain": "Cada animal tiene rasgos que lo distinguen: cómo se mueve, qué come o dónde vive."
+    },
+    {
+      "id": "comida",
+      "title": "Comida",
+      "img": "{img:food/apple}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "words": [
+        {
+          "word": "uva",
+          "img": "{img:food/grapes}",
+          "courses": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "word": "pera",
+          "img": "{img:food/pear}",
+          "clue": "Fruta verde o amarilla con forma de gota",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "kiwi",
+          "img": "{img:food/kiwi}",
+          "clue": "Fruta peluda por fuera y verde por dentro",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "seta",
+          "img": "{img:food/mushroom}",
+          "clue": "Crece en el bosque y tiene sombrero",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "miel",
+          "img": "{img:food/honey}",
+          "clue": "Alimento dulce que hacen las abejas",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pan",
+          "img": "{img:food/bread}",
+          "courses": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "word": "maíz",
+          "img": "{img:food/corn}",
+          "clue": "Granos amarillos de una mazorca",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "limón",
+          "img": "{img:food/lemon}",
+          "clue": "Fruta amarilla muy ácida",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "huevo",
+          "img": "{img:food/egg}",
+          "clue": "Lo pone la gallina",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pizza",
+          "img": "{img:food/pizza}",
+          "clue": "Masa redonda con tomate y queso hecha al horno",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tarta",
+          "img": "{img:food/cake}",
+          "clue": "Dulce de cumpleaños con velas",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "queso",
+          "img": "{img:food/cheese}",
+          "clue": "Se hace con leche y les encanta a los ratones",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "leche",
+          "img": "{img:food/milk}",
+          "clue": "Bebida blanca que nos da la vaca",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "arroz",
+          "img": "{img:food/rice}",
+          "clue": "Granos blancos con los que se hace la paella",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "fresa",
+          "img": "{img:food/strawberry}",
+          "clue": "Fruta roja con semillas por fuera",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "helado",
+          "img": "{img:food/ice_cream}",
+          "clue": "Postre muy frío",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "patata",
+          "img": "{img:food/potato}",
+          "clue": "Tubérculo con el que se hace la tortilla",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pepino",
+          "img": "{img:food/cucumber}",
+          "clue": "Hortaliza verde y alargada",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cereza",
+          "img": "{img:food/cherries}",
+          "clue": "Fruta roja y pequeña con hueso",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "sandía",
+          "img": "{img:food/watermelon}",
+          "clue": "Fruta grande, verde por fuera y roja por dentro",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "plátano",
+          "img": "{img:food/banana}",
+          "clue": "Fruta amarilla y alargada",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "naranja",
+          "img": "{img:food/orange}",
+          "clue": "Fruta redonda con la que se hace zumo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cebolla",
+          "img": "{img:food/onion}",
+          "clue": "Hortaliza que hace llorar al cortarla",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "lechuga",
+          "img": "{img:food/lettuce}",
+          "clue": "Hoja verde de las ensaladas",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "galleta",
+          "img": "{img:food/cookie}",
+          "clue": "Dulce crujiente para mojar en la leche",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "tomate",
+          "img": "{img:food/tomato}",
+          "clue": "Hortaliza roja de la ensalada",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "piña",
+          "img": "{img:food/pineapple}",
+          "clue": "Fruta con una corona de hojas",
+          "courses": [
+            "p3"
+          ]
+        }
+      ],
+      "explain": "Frutas, hortalizas y otros alimentos: cuantos más nombres conoces, mejor puedes describir lo que comes."
+    },
+    {
+      "id": "objetos",
+      "title": "Objetos de casa y del cole",
+      "img": "{img:objects/backpack}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "words": [
+        {
+          "word": "cama",
+          "img": "{img:objects/bed}",
+          "clue": "Mueble para dormir",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "taza",
+          "img": "{img:objects/cup}",
+          "clue": "Recipiente con asa para el desayuno",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "vela",
+          "img": "{img:objects/candle}",
+          "clue": "Se enciende y da luz con su llama",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "dado",
+          "img": "{img:objects/dice}",
+          "clue": "Cubo con puntos para jugar",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "sofá",
+          "img": "{img:home/sofa}",
+          "clue": "Asiento blando para varias personas",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cubo",
+          "img": "{img:objects/bucket}",
+          "clue": "Recipiente con asa para llevar agua o arena",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lápiz",
+          "img": "{img:objects/pencil}",
+          "clue": "Sirve para escribir y se le saca punta",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "robot",
+          "img": "{img:objects/robot}",
+          "clue": "Máquina que se mueve sola",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "imán",
+          "img": "{img:objects/magnet}",
+          "clue": "Atrae los objetos de hierro",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "jabón",
+          "img": "{img:objects/soap}",
+          "clue": "Hace espuma y nos lava las manos",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "silla",
+          "img": "{img:objects/chair}",
+          "clue": "Mueble para sentarse",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "llave",
+          "img": "{img:objects/key}",
+          "clue": "Sirve para abrir la puerta",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "reloj",
+          "img": "{img:objects/watch}",
+          "clue": "Nos dice la hora",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "escoba",
+          "img": "{img:objects/broom}",
+          "clue": "Sirve para barrer",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "regalo",
+          "img": "{img:objects/gift}",
+          "clue": "Lo recibimos en el cumpleaños",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cometa",
+          "img": "{img:objects/kite}",
+          "clue": "Vuela con el viento atada a un hilo",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pelota",
+          "img": "{img:objects/soccer_ball}",
+          "clue": "Bola para jugar al fútbol",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "moneda",
+          "img": "{img:objects/coin}",
+          "clue": "Dinero redondo de metal",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "anillo",
+          "img": "{img:objects/ring}",
+          "clue": "Joya que se pone en el dedo",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "gorra",
+          "img": "{img:clothes/cap}",
+          "clue": "Prenda con visera para el sol",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "gafas",
+          "img": "{img:objects/sunglasses}",
+          "clue": "Se ponen delante de los ojos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "libro",
+          "img": "{img:objects/book}",
+          "clue": "Tiene páginas para leer",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "regla",
+          "img": "{img:objects/ruler}",
+          "clue": "Sirve para medir y trazar rectas",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "globo",
+          "img": "{img:objects/balloon}",
+          "clue": "Se infla con aire en las fiestas",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "tijeras",
+          "img": "{img:objects/scissors}",
+          "clue": "Sirven para cortar papel",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "mochila",
+          "img": "{img:objects/backpack}",
+          "clue": "Bolsa para llevar los libros a la espalda",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cuchara",
+          "img": "{img:objects/spoon}",
+          "clue": "Sirve para tomar la sopa",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "campana",
+          "img": "{img:objects/bell}",
+          "clue": "Suena: «¡din, don!»",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "ventana",
+          "img": "{img:objects/window}",
+          "clue": "Hueco en la pared con cristal para mirar fuera",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "puerta",
+          "img": "{img:home/door}",
+          "clue": "Se abre para entrar en casa",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "espejo",
+          "img": "{img:home/mirror}",
+          "clue": "Cristal en el que te ves",
+          "courses": [
+            "p3"
+          ]
+        }
+      ],
+      "explain": "Son objetos que usamos cada día en casa y en el colegio."
+    },
+    {
+      "id": "transportes",
+      "title": "Transportes",
+      "img": "{img:transport/bus}",
+      "courses": [
+        "p2",
+        "p3"
+      ],
+      "words": [
+        {
+          "word": "moto",
+          "img": "{img:transport/motorbike}",
+          "clue": "Vehículo de dos ruedas que se conduce con casco",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "taxi",
+          "img": "{img:transport/taxi}",
+          "clue": "Coche que te lleva a cambio de dinero",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "bici",
+          "img": "{img:transport/bicycle}",
+          "clue": "Tiene pedales y dos ruedas",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "avión",
+          "img": "{img:transport/plane}",
+          "clue": "Vuela por el cielo con sus alas",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "coche",
+          "img": "{img:places/car}",
+          "clue": "Vehículo de cuatro ruedas de la familia",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "barco",
+          "img": "{img:transport/ship}",
+          "clue": "Navega por el mar",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "canoa",
+          "img": "{img:transport/canoe}",
+          "clue": "Barca estrecha que se mueve con remos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cohete",
+          "img": "{img:transport/rocket}",
+          "clue": "Viaja al espacio",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "velero",
+          "img": "{img:transport/sailboat}",
+          "clue": "Barco que avanza gracias al viento",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lancha",
+          "img": "{img:transport/speedboat}",
+          "clue": "Barca pequeña y rápida con motor",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "tren",
+          "img": "{img:transport/train}",
+          "clue": "Va por las vías",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "tractor",
+          "img": "{img:transport/tractor}",
+          "clue": "Vehículo del campo con ruedas grandes",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "autobús",
+          "img": "{img:transport/bus}",
+          "clue": "Lleva a muchos pasajeros por la ciudad",
+          "courses": [
+            "p3"
+          ]
+        }
+      ],
+      "explain": "Hay transportes que van por tierra, por el mar y por el aire."
+    },
+    {
+      "id": "naturaleza",
+      "title": "Naturaleza",
+      "img": "{img:nature/tree}",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "words": [
+        {
+          "word": "sol",
+          "img": "{img:nature/sun}",
+          "courses": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "word": "luna",
+          "img": "{img:nature/moon_crescent}",
+          "clue": "Brilla en el cielo por la noche",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "nube",
+          "img": "{img:nature/cloud}",
+          "clue": "Es blanca o gris y flota en el cielo",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "hoja",
+          "img": "{img:nature/leaf}",
+          "clue": "Parte verde de un árbol",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "rosa",
+          "img": "{img:nature/rose}",
+          "clue": "Flor con espinas",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "agua",
+          "img": "{img:nature/water}",
+          "clue": "La bebemos cuando tenemos sed",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "ola",
+          "img": "{img:nature/wave}",
+          "courses": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "word": "isla",
+          "img": "{img:nature/island}",
+          "clue": "Tierra rodeada de mar",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "roca",
+          "img": "{img:objects/rock}",
+          "clue": "Piedra grande y dura",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "copo",
+          "img": "{img:nature/snowflake}",
+          "clue": "Cae del cielo cuando nieva",
+          "courses": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "nieve",
+          "img": "{img:nature/snow}",
+          "clue": "Blanca y fría, cae en invierno",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lluvia",
+          "img": "{img:nature/rain}",
+          "clue": "Agua que cae de las nubes",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "fuego",
+          "img": "{img:nature/fire}",
+          "clue": "Quema y da calor",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "árbol",
+          "img": "{img:nature/tree}",
+          "clue": "Planta con tronco y ramas",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "volcán",
+          "img": "{img:nature/volcano}",
+          "clue": "Montaña que echa lava",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "cactus",
+          "img": "{img:nature/cactus}",
+          "clue": "Planta del desierto con pinchos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "viento",
+          "img": "{img:nature/wind}",
+          "clue": "Aire que se mueve",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "flor",
+          "img": "{img:nature/flower}",
+          "clue": "Parte de colores de una planta",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "montaña",
+          "img": "{img:nature/mountain}",
+          "clue": "Tierra muy alta",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "girasol",
+          "img": "{img:nature/sunflower}",
+          "clue": "Flor amarilla de la que salen pipas",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "semilla",
+          "img": "{img:nature/seedling}",
+          "clue": "Se planta para que nazca una planta",
+          "courses": [
+            "p3"
+          ]
+        }
+      ],
+      "explain": "El cielo, el tiempo y las plantas forman parte de la naturaleza que nos rodea."
+    },
+    {
+      "id": "cuerpo",
+      "title": "El cuerpo humano",
+      "img": "{img:people/hand}",
+      "courses": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        {
+          "word": "mano",
+          "img": "{img:people/hand}",
+          "clue": "La usamos para coger y saludar",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pie",
+          "img": "{img:people/foot}",
+          "courses": [
+            "p2"
+          ]
+        },
+        {
+          "word": "ojo",
+          "img": "{img:people/eye}",
+          "courses": [
+            "p2"
+          ]
+        },
+        {
+          "word": "boca",
+          "img": "{img:people/mouth}",
+          "clue": "Con ella comemos y hablamos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "nariz",
+          "img": "{img:people/nose}",
+          "clue": "Con ella olemos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "oreja",
+          "img": "{img:people/ear}",
+          "clue": "Con ella oímos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "diente",
+          "img": "{img:people/tooth}",
+          "clue": "Lo usamos para morder y nos lo cepillamos",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "hueso",
+          "img": "{img:people/bone}",
+          "clue": "Pieza dura del esqueleto",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "lengua",
+          "img": "{img:people/tongue}",
+          "clue": "Con ella notamos los sabores",
+          "courses": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "word": "pulmón",
+          "img": "{img:people/lungs}",
+          "clue": "Órgano donde entra el aire al respirar; tenemos dos",
+          "courses": [
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pierna",
+          "img": "{img:people/leg}",
+          "clue": "Une el pie con el cuerpo",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "brazo",
+          "img": "{img:body/arm}",
+          "clue": "Une la mano con el hombro",
+          "courses": [
+            "p3"
+          ]
+        },
+        {
+          "word": "cerebro",
+          "img": "{img:people/brain}",
+          "clue": "Órgano dentro del cráneo que controla todo el cuerpo",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "corazón",
+          "img": "{img:people/heart_organ}",
+          "clue": "Órgano que late y bombea la sangre",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "músculo",
+          "img": "{img:people/muscle}",
+          "clue": "Parte del cuerpo que se contrae para movernos",
+          "courses": [
+            "p3",
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "estómago",
+          "clue": "Órgano con forma de bolsa donde se digiere la comida",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "esqueleto",
+          "clue": "Conjunto de todos los huesos del cuerpo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "riñón",
+          "clue": "Órgano que filtra la sangre y produce la orina",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "hígado",
+          "clue": "Órgano grande que ayuda a digerir las grasas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cráneo",
+          "clue": "Hueso que protege el cerebro",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "columna",
+          "clue": "Hilera de vértebras que sostiene la espalda",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "costilla",
+          "clue": "Cada uno de los huesos curvos que protegen el pecho",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "rodilla",
+          "clue": "Articulación que une el muslo con la pierna",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "codo",
+          "clue": "Articulación en mitad del brazo",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "tobillo",
+          "clue": "Articulación que une el pie con la pierna",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "hombro",
+          "clue": "Parte donde el brazo se une al tronco",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cadera",
+          "clue": "Parte del cuerpo donde las piernas se unen al tronco",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pestaña",
+          "clue": "Cada pelo del borde del párpado",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "ombligo",
+          "clue": "Marca en mitad de la tripa que queda después de nacer",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "saliva",
+          "clue": "Líquido de la boca que ayuda a tragar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "sangre",
+          "clue": "Líquido rojo que recorre el cuerpo por venas y arterias",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "vena",
+          "clue": "Conducto que lleva la sangre de vuelta al corazón",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "arteria",
+          "clue": "Conducto que lleva la sangre desde el corazón al resto del cuerpo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "intestino",
+          "clue": "Tubo largo del vientre donde se absorben los alimentos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tráquea",
+          "clue": "Tubo por el que baja el aire hacia los pulmones",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "esófago",
+          "clue": "Tubo que lleva la comida de la boca al estómago",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "digestión",
+          "clue": "Proceso por el que el cuerpo transforma los alimentos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "neurona",
+          "clue": "Célula del sistema nervioso que transmite mensajes",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "olfato",
+          "clue": "Sentido que nos permite percibir los olores",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tacto",
+          "clue": "Sentido que nos permite notar la forma y la textura de las cosas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "gusto",
+          "clue": "Sentido que nos permite notar los sabores",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "oído",
+          "clue": "Sentido que nos permite percibir los sonidos",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "respiración",
+          "clue": "Proceso de tomar aire y expulsarlo",
+          "courses": [
+            "p6"
+          ]
+        }
+      ],
+      "explain": "Cada parte del cuerpo tiene una función: movernos, sentir, respirar o pensar."
+    },
+    {
+      "id": "espacio",
+      "title": "El espacio",
+      "img": "{img:objects/rocket}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        {
+          "word": "planeta",
+          "clue": "Cuerpo grande que gira alrededor de una estrella",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "estrella",
+          "clue": "Astro que brilla con luz propia, como el Sol",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "satélite",
+          "clue": "Cuerpo que gira alrededor de un planeta, como la Luna",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cometa",
+          "clue": "Astro con una larga cola brillante cuando se acerca al Sol",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "galaxia",
+          "clue": "Enorme conjunto de estrellas, como la Vía Láctea",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "órbita",
+          "clue": "Camino que sigue un astro al girar alrededor de otro",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "astronauta",
+          "clue": "Persona que viaja al espacio en una nave",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cohete",
+          "clue": "Vehículo que despega con mucha fuerza para salir al espacio",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "telescopio",
+          "clue": "Instrumento para observar objetos muy lejanos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "meteorito",
+          "clue": "Roca del espacio que atraviesa la atmósfera y cae en la Tierra",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "asteroide",
+          "clue": "Roca grande que gira alrededor del Sol",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "eclipse",
+          "clue": "Lo que ocurre cuando un astro tapa a otro y lo oculta",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Mercurio",
+          "clue": "El planeta más cercano al Sol",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Venus",
+          "clue": "Segundo planeta; el más caluroso del sistema solar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Tierra",
+          "clue": "El planeta donde vivimos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Marte",
+          "clue": "El planeta rojo, cuarto desde el Sol",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Júpiter",
+          "clue": "El planeta más grande del sistema solar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Saturno",
+          "clue": "Planeta famoso por sus grandes anillos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Urano",
+          "clue": "Séptimo planeta; gira tumbado de lado",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Neptuno",
+          "clue": "El planeta más lejano del Sol",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "Luna",
+          "clue": "Satélite natural de la Tierra",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "cráter",
+          "clue": "Hoyo redondo que deja un meteorito al chocar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "gravedad",
+          "clue": "Fuerza que atrae los objetos hacia el suelo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "universo",
+          "clue": "Todo lo que existe: estrellas, planetas y galaxias",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "astrónomo",
+          "clue": "Científico que estudia las estrellas y los planetas",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "nave",
+          "clue": "Vehículo para viajar por el espacio",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "atmósfera",
+          "clue": "Capa de gases que rodea la Tierra",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        }
+      ],
+      "explain": "El sistema solar forma parte de una galaxia, la Vía Láctea, que es solo una de las muchísimas del universo."
+    },
+    {
+      "id": "oficios",
+      "title": "Oficios",
+      "img": "{img:people/firefighter}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        {
+          "word": "bombero",
+          "clue": "Persona que apaga incendios",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "médico",
+          "clue": "Persona que cura a los enfermos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cocinero",
+          "clue": "Persona que prepara la comida en un restaurante",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "maestro",
+          "clue": "Persona que enseña en el colegio",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "policía",
+          "clue": "Persona que vela por que se cumplan las normas y protege a la gente",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cartero",
+          "clue": "Persona que reparte el correo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "panadero",
+          "clue": "Persona que hornea barras y hogazas cada madrugada",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pintor",
+          "clue": "Artista que hace cuadros con pinceles",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "peluquero",
+          "clue": "Persona que corta y peina el cabello",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "dentista",
+          "clue": "Médico que cuida la boca y arregla las caries",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "veterinario",
+          "clue": "Médico de los animales",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "agricultor",
+          "clue": "Persona que siembra y recoge las cosechas",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "pescador",
+          "clue": "Persona que trabaja en un barco sacando peces del mar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "carpintero",
+          "clue": "Persona que hace muebles de madera",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "fontanero",
+          "clue": "Persona que arregla tuberías y grifos",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "albañil",
+          "clue": "Persona que levanta paredes con ladrillos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "mecánico",
+          "clue": "Persona que arregla coches en un taller",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "enfermero",
+          "clue": "Persona que cuida a los pacientes en el hospital",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "piloto",
+          "clue": "Persona que conduce un avión",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "científico",
+          "clue": "Persona que investiga para descubrir cómo funciona la naturaleza",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "arquitecto",
+          "clue": "Persona que diseña edificios",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "periodista",
+          "clue": "Persona que cuenta las noticias",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "juez",
+          "clue": "Persona que decide en los juicios",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "cajero",
+          "clue": "Persona que cobra a los clientes en una tienda",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "granjero",
+          "clue": "Persona que cría vacas, gallinas y cerdos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "sastre",
+          "clue": "Persona que cose trajes a medida",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "escritor",
+          "clue": "Persona que crea novelas y cuentos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "músico",
+          "clue": "Persona que toca un instrumento",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "actor",
+          "clue": "Persona que interpreta personajes en el teatro o el cine",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        }
+      ],
+      "explain": "Cada oficio aporta algo a los demás: cuidar, construir, enseñar o informar."
+    },
+    {
+      "id": "relieve",
+      "title": "El relieve y las aguas",
+      "img": "{img:nature/mountain}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        {
+          "word": "montaña",
+          "clue": "Gran elevación del terreno",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "volcán",
+          "clue": "Montaña que puede expulsar lava",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "lago",
+          "clue": "Gran masa de agua dulce rodeada de tierra",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "playa",
+          "clue": "Orilla del mar cubierta de arena",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "desierto",
+          "clue": "Lugar muy seco, con poca lluvia y poca vida",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "bosque",
+          "clue": "Lugar con muchos árboles",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "selva",
+          "clue": "Bosque tropical, muy húmedo y lleno de vida",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cascada",
+          "clue": "Caída de agua de un río por un desnivel",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "isla",
+          "clue": "Tierra rodeada de agua por todas partes",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "península",
+          "clue": "Tierra rodeada de agua por todas partes menos por una",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "valle",
+          "clue": "Terreno llano entre montañas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cordillera",
+          "clue": "Cadena de montañas unidas",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "meseta",
+          "clue": "Llanura extensa situada a bastante altura sobre el mar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "glaciar",
+          "clue": "Gran masa de hielo que se mueve muy despacio",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "océano",
+          "clue": "Enorme extensión de agua salada",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "costa",
+          "clue": "Zona de tierra que está junto al mar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "acantilado",
+          "clue": "Costa de roca cortada casi en vertical",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "cueva",
+          "clue": "Hueco natural bajo tierra o dentro de una roca",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "llanura",
+          "clue": "Terreno extenso y sin elevaciones",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "afluente",
+          "clue": "Río que desemboca en otro más grande",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "delta",
+          "clue": "Tierra en forma de triángulo que se forma donde un río llega al mar",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "colina",
+          "clue": "Elevación pequeña del terreno, más baja que una montaña",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "golfo",
+          "clue": "Gran entrada del mar en la tierra",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cabo",
+          "clue": "Punta de tierra que entra en el mar",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "manantial",
+          "clue": "Lugar donde brota agua del suelo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "erosión",
+          "clue": "Desgaste de las rocas por el agua, el viento o el hielo",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "lava",
+          "clue": "Roca fundida que sale de un volcán",
+          "courses": [
+            "p4"
+          ]
+        }
+      ],
+      "explain": "Montañas, llanuras, costas y ríos forman el paisaje; el agua y el viento lo van modelando."
+    },
+    {
+      "id": "plantas",
+      "title": "Las plantas",
+      "img": "{img:nature/seedling}",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "words": [
+        {
+          "word": "raíz",
+          "clue": "Parte de la planta que crece bajo tierra y absorbe el agua",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "tallo",
+          "clue": "Parte de la planta que sostiene hojas y flores",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "hoja",
+          "clue": "Parte verde y plana de la planta que capta la luz",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "flor",
+          "clue": "Parte de colores de la planta donde se forman las semillas",
+          "courses": [
+            "p4"
+          ]
+        },
+        {
+          "word": "semilla",
+          "clue": "Lo que se siembra para que nazca una planta nueva",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "fruto",
+          "clue": "Parte de la planta que guarda y protege las semillas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "polen",
+          "clue": "Polvillo amarillo que las abejas llevan de flor en flor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pétalo",
+          "clue": "Cada pieza de colores de una flor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "savia",
+          "clue": "Líquido que circula por dentro de las plantas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "clorofila",
+          "clue": "Sustancia verde con la que las plantas captan la luz del sol",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "germinar",
+          "clue": "Empezar a crecer una semilla",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cactus",
+          "clue": "Planta del desierto con espinas que guarda agua",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "musgo",
+          "clue": "Planta pequeña y blanda que crece en lugares húmedos",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "helecho",
+          "clue": "Planta sin flores de hojas muy divididas",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "tronco",
+          "clue": "Tallo grueso y duro de los árboles",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "corteza",
+          "clue": "Capa dura que recubre el tronco",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "espina",
+          "clue": "Pincho duro de algunas plantas, como el rosal",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "invernadero",
+          "clue": "Lugar cubierto donde se cultivan plantas protegidas del frío",
+          "courses": [
+            "p6"
+          ]
+        },
+        {
+          "word": "abono",
+          "clue": "Sustancia que se echa a la tierra para que las plantas crezcan mejor",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "cosecha",
+          "clue": "Recogida de los frutos del campo",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "estambre",
+          "clue": "Parte de la flor que produce el polen",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "pistilo",
+          "clue": "Parte femenina de la flor, donde se forman las semillas",
+          "courses": [
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "oxígeno",
+          "clue": "Gas que sueltan las plantas y que necesitamos para respirar",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "girasol",
+          "clue": "Planta alta de flor amarilla cuyas pipas se comen",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "bellota",
+          "clue": "Fruto de la encina y del roble",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        },
+        {
+          "word": "hierba",
+          "clue": "Planta pequeña y verde que cubre los prados",
+          "courses": [
+            "p4",
+            "p5",
+            "p6"
+          ]
+        }
+      ],
+      "explain": "Las plantas fabrican su alimento con la luz del sol y se reproducen gracias a flores y semillas."
+    }
+  ]
+}
