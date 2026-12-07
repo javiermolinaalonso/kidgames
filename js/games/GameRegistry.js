@@ -136,6 +136,10 @@ const GameRegistry = {
       else if (game.mode === 'memory' && data.config && data.config.memory) {
         game.rounds = generateMemoryRounds(game.data, course.id);
       }
+      // 2048: una partida con el tablero y la meta del curso
+      else if (game.mode === 'slide2048' && data.config && data.config.slide2048) {
+        game.rounds = generateSlide2048Rounds(game.data, course.id);
+      }
       // Sopa de letras: una cuadrícula por tema
       else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
         game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);

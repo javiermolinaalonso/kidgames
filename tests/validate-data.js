@@ -311,6 +311,27 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [parejas:${total} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'slide2048') {
+    const o = d.config && d.config.slide2048;
+    // máximo alcanzable en teoría: con n² casillas, la ficha mayor no pasa de 2^(n²+1)
+    if (!o) err('falta config.slide2048');
+    else for (const k of ['prompt', 'say', 'explain', 'board', 'points', 'best', 'moves', 'goal', 'record', 'pad', 'sums', 'restart', 'confirm', 'confirmYes', 'confirmNo', 'won', 'keepPlaying', 'finish', 'full', 'summary', 'detail']) if (!(o.texts || {})[k]) err(`config.slide2048.texts.${k} falta`);
+    const pow2 = v => Number.isInteger(v) && v >= 4 && (v & (v - 1)) === 0;
+    for (const c of game.courses) {
+      const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (![3, 4, 5].includes(lvl.size)) err(`${c}: size debe ser 3, 4 o 5`);
+      if (!pow2(lvl.target)) err(`${c}: target debe ser potencia de 2`);
+      else if (lvl.target > 2 ** (lvl.size * lvl.size + 1)) err(`${c}: target ${lvl.target} imposible en ${lvl.size}×${lvl.size}`);
+      if (!(lvl.fourChance >= 0 && lvl.fourChance <= 1)) err(`${c}: fourChance entre 0 y 1`);
+      if (typeof lvl.showSums !== 'boolean' || typeof lvl.speakSums !== 'boolean') err(`${c}: showSums y speakSums deben ser true o false`);
+      if (!Array.isArray(lvl.stars) || lvl.stars.length !== 2 || !pow2(lvl.stars[0]) || !pow2(lvl.stars[1]) || lvl.stars[1] >= lvl.stars[0]) err(`${c}: stars debe ser [ficha para 3★, ficha para 2★], potencias de 2 decrecientes`);
+      info.push(`${c}:${lvl.size}x${lvl.size}→${lvl.target}`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 20).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };
