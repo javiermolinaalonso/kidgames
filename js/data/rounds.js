@@ -1011,3 +1011,71 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
     };
   });
 }
+
+/* ==========================================================================
+   Memory (MemoryEngine, config.memory). Una baraja del tipo de pareja del curso
+   (iguales, dibujo-palabra, relación, sinónimos, antónimos, familias), N parejas
+   al azar con como mucho una por grupo (así ninguna carta empareja con otra que
+   no sea su compañera) y las cartas barajadas.
+   ========================================================================== */
+
+/** Contenido de una carta: imágenes (tokens) y texto por separado, con etiqueta accesible. */
+function memoryCard(content, fallbackLabel) {
+  const raw = String(content || '');
+  const imgs = (raw.match(/\{img:[^}]+\}/g) || []).join('');
+  const text = raw.replace(/\{img:[^}]+\}/g, '').trim();
+  const html = `${imgs ? `<span class="mem-img">${resolveTokens(imgs)}</span>` : ''}${text ? `<span class="mem-text" style="--len:${Math.max(4, Math.max(...text.split(' ').map(w => w.length)))}">${Cole.escapeHTML(text)}</span>` : ''}`;
+  return { html, label: text || fallbackLabel || '', text, hasImg: !!imgs };
+}
+
+function generateMemoryRounds(data, courseId, rng = Math.random) {
+  const cfg = data.config.memory;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.memory sin nivel para el curso ${courseId}`);
+  const shuffle = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  const fill = (text, vars) => Object.keys(vars).reduce((acc, k) => acc.split(`{${k}}`).join(vars[k]), text || '');
+  const usable = deck => deck.pairs.filter(p => isAvailableFor(p, courseId));
+  const groups = deck => new Set(usable(deck).map(p => p.group || p.id)).size;
+  const decks = shuffle((data.decks || []).filter(d => d.kind === level.kind && isAvailableFor(d, courseId) && groups(d) >= level.pairs));
+  const count = (data.config && data.config.roundCount) || 1;
+  if (decks.length < 1) throw new Error(`config.memory: no hay baraja de tipo ${level.kind} para ${courseId}`);
+  return Array.from({ length: count }, (_, r) => {
+    const deck = decks[r % decks.length];
+    const used = new Set();
+    const chosen = [];
+    for (const p of shuffle(usable(deck))) {
+      const g = p.group || p.id;
+      if (used.has(g)) continue;
+      used.add(g);
+      chosen.push(p);
+      if (chosen.length >= level.pairs) break;
+    }
+    const pairs = chosen.map(p => {
+      const a = memoryCard(p.a, p.name || p.say);
+      const b = memoryCard(p.b === undefined ? p.a : p.b, p.name || p.say);
+      const say = p.say || fill(deck.pairExplain, { a: a.label, b: b.label });
+      return {
+        id: p.id, a, b, say,
+        explain: level.kind === 'same' || level.kind === 'word' ? '' : (p.explain || say)
+      };
+    });
+    const cards = shuffle(pairs.flatMap((p, i) => [{ pair: i, side: 'a' }, { pair: i, side: 'b' }]));
+    const list = joinWordList(pairs.map(p => (level.kind === 'same' ? p.a.label.toLowerCase() : level.kind === 'word' ? p.b.label : `${p.a.label}-${p.b.label}`)));
+    return {
+      prompt: deck.prompt,
+      say: fill(cfg.texts.say, { prompt: deck.prompt }),
+      explanation: fill(cfg.texts.explain, { deck: deck.explain, list }),
+      deck: { id: deck.id, title: deck.title },
+      kind: level.kind,
+      pairs, cards,
+      columns: level.columns,
+      preview: level.preview || 0,
+      stars: level.stars.slice(),
+      texts: cfg.texts
+    };
+  });
+}

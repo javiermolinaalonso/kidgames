@@ -96,6 +96,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 | `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words` en `js/data/rounds.js` (`config.order.kind`) |
 | `wordsearch` | WordSearchEngine | Sopa de letras: arrastrar (o tocar primera y última letra) para encontrar palabras de un tema; generador `generateWordSearchRounds` en `js/data/rounds.js` (`config.wordsearch.byCourse`: tamaño, nº de palabras, direcciones, Ñ) |
+| `memory` | MemoryEngine | Memory de parejas: levantar cartas de dos en dos (giro 3D, sin giro con movimiento reducido), vista previa opcional, parejas iguales, dibujo-palabra, relación, sinónimos, antónimos o familias; las estrellas salen de los intentos frente a las parejas (sobrescribe `resultSummary()` de `GameEngine`); generador `generateMemoryRounds` en `js/data/rounds.js` (`config.memory.byCourse`: parejas, tipo, vista previa, columnas, umbrales de estrellas; `decks[].pairs[].group` evita parejas ambiguas) |
 | `sudoku` | SudokuEngine | Sudoku 4×4, 6×6 o 9×9 (números o dibujos): al tocar una casilla se elige cualquier valor y, si repite, se señala la casilla con la que choca (ayuda opcional `showAvailable` por curso: el teclado solo deja los valores posibles); generador `generateSudokuRounds` con solución única en `js/data/rounds.js` (`config.sudoku.byCourse`: tamaño, bloque, vacías, lógica exigida; un único sudoku por partida con `config.roundCount: 1`, margen de fallos) |
 
 ---
