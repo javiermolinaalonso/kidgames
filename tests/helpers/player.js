@@ -83,6 +83,15 @@ function playStep(doc) {
     return { t: 'sudoku' };
   }
 
+  // mandalas: elige el primero de la galería y pinta cada sección sin pintar
+  if (q('.clr-gallery')) { q('.clr-option').click(); return { t: 'coloring' }; }
+  if (q('.clr-main')) {
+    const section = q('.clr-main .clr-section:not(.is-painted)');
+    if (!section) return { t: 'wait' };
+    section.dispatchEvent(new doc.defaultView.MouseEvent('click', { bubbles: true }));
+    return { t: 'coloring' };
+  }
+
   // sopa de letras: busca la primera palabra sin encontrar y toca su primera y su última letra
   if (q('.ws-grid')) {
     const word = q('.ws-word:not(.is-found)');
@@ -124,6 +133,8 @@ function inspectRound(doc) {
   if (/undefined|NaN|\[object|null\b/.test(text)) issues.push(`texto sospechoso: ${(text.match(/.{0,20}(undefined|NaN|\[object|null\b).{0,20}/) || [''])[0]}`);
   if (doc.querySelector('[data-option]') && doc.querySelectorAll('[data-option]').length < 2) issues.push('menos de 2 opciones');
   if (doc.querySelector('.match-board') && !doc.querySelector('.match-item')) issues.push('juego de arrastrar sin elementos');
+  if (doc.querySelector('.clr-gallery') && doc.querySelectorAll('.clr-option').length < 2) issues.push('galería de mandalas vacía');
+  if (doc.querySelector('.clr-main') && doc.querySelectorAll('.clr-color').length < 2) issues.push('paleta sin colores');
   doc.querySelectorAll('img').forEach(img => { if (!img.getAttribute('src')) issues.push('imagen sin src'); });
   return issues;
 }

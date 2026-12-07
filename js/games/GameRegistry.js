@@ -128,6 +128,10 @@ const GameRegistry = {
       else if (game.mode === 'sudoku' && data.config && data.config.sudoku) {
         game.rounds = generateSudokuRounds(game.data, course.id);
       }
+      // Colorear mandalas: galería de mandalas del curso, un mandala por partida
+      else if (game.mode === 'coloring' && data.config && data.config.coloring) {
+        game.rounds = generateColoringRounds(game.data, course.id);
+      }
       // Sopa de letras: una cuadrícula por tema
       else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
         game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);

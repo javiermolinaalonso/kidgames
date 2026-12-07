@@ -1,0 +1,3502 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-07",
+  "id": "mandalas",
+  "title": "Colorear mandalas",
+  "description": "Mandalas generados con simetría radial: más secciones y más finas en cada curso. Se pintan rellenando secciones enteras.",
+  "config": {
+    "roundCount": 1,
+    "coloring": {
+      "gallery": 6,
+      "palette": [
+        {
+          "id": "rojo",
+          "color": "#FF6B6B",
+          "label": "Rojo"
+        },
+        {
+          "id": "amarillo",
+          "color": "#FFC93C",
+          "label": "Amarillo"
+        },
+        {
+          "id": "azul",
+          "color": "#3D8BFF",
+          "label": "Azul"
+        },
+        {
+          "id": "verde",
+          "color": "#18B99A",
+          "label": "Verde"
+        },
+        {
+          "id": "naranja",
+          "color": "#FF8A3D",
+          "label": "Naranja"
+        },
+        {
+          "id": "morado",
+          "color": "#6C5CE7",
+          "label": "Morado"
+        },
+        {
+          "id": "rosa",
+          "color": "#FF7FA8",
+          "label": "Rosa"
+        },
+        {
+          "id": "marron",
+          "color": "#A0673D",
+          "label": "Marrón"
+        },
+        {
+          "id": "azul-claro",
+          "color": "#8CC8FF",
+          "label": "Azul claro"
+        },
+        {
+          "id": "verde-claro",
+          "color": "#9BE08C",
+          "label": "Verde claro"
+        },
+        {
+          "id": "lila",
+          "color": "#C3B6FF",
+          "label": "Lila"
+        },
+        {
+          "id": "turquesa",
+          "color": "#2CC5D8",
+          "label": "Turquesa"
+        },
+        {
+          "id": "granate",
+          "color": "#B23A58",
+          "label": "Granate"
+        },
+        {
+          "id": "crema",
+          "color": "#FFE7A8",
+          "label": "Crema"
+        },
+        {
+          "id": "gris",
+          "color": "#9C96AB",
+          "label": "Gris"
+        },
+        {
+          "id": "azul-marino",
+          "color": "#2B3A8C",
+          "label": "Azul marino"
+        }
+      ],
+      "texts": {
+        "prompt": "Elige un mandala para pintar",
+        "say": "Elige un mandala. Después toca un color y toca las partes del mandala para pintarlas.",
+        "paint": "Pinta el mandala {name}",
+        "progress": "Secciones pintadas: {done} de {total}",
+        "undo": "Deshacer",
+        "change": "Elegir otro mandala",
+        "confirm": "Si cambias de mandala, se perderá lo que has pintado. ¿Quieres cambiar?",
+        "confirmYes": "Sí, cambiar",
+        "confirmNo": "No, seguir pintando",
+        "again": "Pintar otro mandala",
+        "save": "Guardar imagen",
+        "done": "¡Qué mandala tan bonito! Lo has pintado entero.",
+        "detail": "Has pintado el mandala «{name}» entero, con {total} secciones."
+      },
+      "byCourse": {
+        "inf3": {
+          "minSections": 6,
+          "maxSections": 10,
+          "minSectionSize": 14,
+          "colors": 6
+        },
+        "inf4": {
+          "minSections": 10,
+          "maxSections": 16,
+          "minSectionSize": 10,
+          "colors": 8
+        },
+        "inf5": {
+          "minSections": 16,
+          "maxSections": 24,
+          "minSectionSize": 7,
+          "colors": 8
+        },
+        "p1": {
+          "minSections": 20,
+          "maxSections": 30,
+          "minSectionSize": 6,
+          "colors": 10
+        },
+        "p2": {
+          "minSections": 28,
+          "maxSections": 40,
+          "minSectionSize": 5,
+          "colors": 10
+        },
+        "p3": {
+          "minSections": 36,
+          "maxSections": 50,
+          "minSectionSize": 4,
+          "colors": 12
+        },
+        "p4": {
+          "minSections": 48,
+          "maxSections": 64,
+          "minSectionSize": 3.5,
+          "colors": 12
+        },
+        "p5": {
+          "minSections": 60,
+          "maxSections": 80,
+          "minSectionSize": 3,
+          "colors": 14
+        },
+        "p6": {
+          "minSections": 72,
+          "maxSections": 100,
+          "minSectionSize": 2.5,
+          "colors": 16
+        }
+      }
+    }
+  },
+  "mandalas": [
+    {
+      "id": "m001",
+      "name": "Remolino",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.308,
+      "rotation": 0.039,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.33
+        }
+      ]
+    },
+    {
+      "id": "m002",
+      "name": "Rueda",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.364,
+      "rotation": 0.079,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m003",
+      "name": "Molinillo",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.305,
+      "rotation": 0.044,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.26,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m004",
+      "name": "Sol",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.401,
+      "rotation": 0.057,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m005",
+      "name": "Caracola",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.383,
+      "rotation": 0.1,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.35
+        }
+      ]
+    },
+    {
+      "id": "m006",
+      "name": "Brújula",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.355,
+      "rotation": 0.022,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m007",
+      "name": "Rosetón",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.415,
+      "rotation": 0.082,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m008",
+      "name": "Galaxia",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.201,
+      "rotation": 0.058,
+      "rings": [
+        {
+          "radius": 0.562,
+          "petals": 4,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.33
+        }
+      ]
+    },
+    {
+      "id": "m009",
+      "name": "Vidriera",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.366,
+      "rotation": 0.085,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m010",
+      "name": "Tambor",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.366,
+      "rotation": 0.035,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m011",
+      "name": "Torbellino",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.408,
+      "rotation": 0.099,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.32
+        }
+      ]
+    },
+    {
+      "id": "m012",
+      "name": "Ola",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.366,
+      "rotation": 0.07,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.28
+        }
+      ]
+    },
+    {
+      "id": "m013",
+      "name": "Espiral",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.362,
+      "rotation": 0.09,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.33,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m014",
+      "name": "Hélice",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.399,
+      "rotation": 0.04,
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.27
+        }
+      ]
+    },
+    {
+      "id": "m015",
+      "name": "Huracán",
+      "courses": [
+        "inf3",
+        "inf4"
+      ],
+      "center": 0.146,
+      "rotation": 0.07,
+      "rings": [
+        {
+          "radius": 0.55,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.31
+        }
+      ]
+    },
+    {
+      "id": "m016",
+      "name": "Medallón",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.285,
+      "rotation": 0.044,
+      "rings": [
+        {
+          "radius": 0.602,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m017",
+      "name": "Escudo",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.204,
+      "rotation": 0.022,
+      "rings": [
+        {
+          "radius": 0.604,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.33
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m018",
+      "name": "Reloj",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.257,
+      "rotation": 0.064,
+      "rings": [
+        {
+          "radius": 0.62,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m019",
+      "name": "Corona",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.166,
+      "rotation": 0.022,
+      "rings": [
+        {
+          "radius": 0.617,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m020",
+      "name": "Ciclón",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.143,
+      "rotation": 0.017,
+      "rings": [
+        {
+          "radius": 0.514,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.38,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.33
+        }
+      ]
+    },
+    {
+      "id": "m021",
+      "name": "Peonza",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.191,
+      "rotation": 0.087,
+      "rings": [
+        {
+          "radius": 0.649,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.37,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m022",
+      "name": "Abanico",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.29,
+      "rotation": 0.064,
+      "rings": [
+        {
+          "radius": 0.67,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.39,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m023",
+      "name": "Tornado",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.193,
+      "rotation": 0.067,
+      "rings": [
+        {
+          "radius": 0.573,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.37,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.25,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m024",
+      "name": "Caracol",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.301,
+      "rotation": 0.033,
+      "rings": [
+        {
+          "radius": 0.645,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.35
+        }
+      ]
+    },
+    {
+      "id": "m025",
+      "name": "Ventilador",
+      "courses": [
+        "inf3",
+        "inf4"
+      ],
+      "center": 0.245,
+      "rotation": 0.061,
+      "rings": [
+        {
+          "radius": 0.604,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.41,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.4
+        }
+      ]
+    },
+    {
+      "id": "m026",
+      "name": "Noria",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.228,
+      "rotation": 0.038,
+      "rings": [
+        {
+          "radius": 0.6,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.27,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m027",
+      "name": "Sombrilla",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.144,
+      "rotation": 0.032,
+      "rings": [
+        {
+          "radius": 0.602,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m028",
+      "name": "Rizo",
+      "courses": [
+        "inf3",
+        "inf4"
+      ],
+      "center": 0.148,
+      "rotation": 0.098,
+      "rings": [
+        {
+          "radius": 0.632,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.37
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.26,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m029",
+      "name": "Farolillo",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.302,
+      "rotation": 0.093,
+      "rings": [
+        {
+          "radius": 0.627,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m030",
+      "name": "Cometa",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.293,
+      "rotation": 0.024,
+      "rings": [
+        {
+          "radius": 0.599,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.86,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m031",
+      "name": "Diana",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.278,
+      "rotation": 0.068,
+      "rings": [
+        {
+          "radius": 0.489,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.759,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.29
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m032",
+      "name": "Carrusel",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.153,
+      "rotation": 0.008,
+      "rings": [
+        {
+          "radius": 0.404,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.38
+        },
+        {
+          "radius": 0.674,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m033",
+      "name": "Bucle",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.268,
+      "rotation": 0.033,
+      "rings": [
+        {
+          "radius": 0.531,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.34,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.77,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.37
+        }
+      ]
+    },
+    {
+      "id": "m034",
+      "name": "Timón",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.138,
+      "rotation": 0.014,
+      "rings": [
+        {
+          "radius": 0.612,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.39,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m035",
+      "name": "Flor",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.271,
+      "rotation": 0.009,
+      "rings": [
+        {
+          "radius": 0.506,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.37,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.728,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.75,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m036",
+      "name": "Trompo",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.253,
+      "rotation": 0.026,
+      "rings": [
+        {
+          "radius": 0.486,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.35
+        },
+        {
+          "radius": 0.748,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.31
+        }
+      ]
+    },
+    {
+      "id": "m037",
+      "name": "Mosaico",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.121,
+      "rotation": 0.071,
+      "rings": [
+        {
+          "radius": 0.553,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.26,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m038",
+      "name": "Loto",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.198,
+      "rotation": 0.029,
+      "rings": [
+        {
+          "radius": 0.609,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.27,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.76
+        }
+      ]
+    },
+    {
+      "id": "m039",
+      "name": "Vórtice",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.173,
+      "rotation": 0.1,
+      "rings": [
+        {
+          "radius": 0.408,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.84
+        },
+        {
+          "radius": 0.72,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.39,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.27,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m040",
+      "name": "Margarita",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.206,
+      "rotation": 0.063,
+      "rings": [
+        {
+          "radius": 0.578,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.37
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.72
+        }
+      ]
+    },
+    {
+      "id": "m041",
+      "name": "Marea",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.199,
+      "rotation": 0.007,
+      "rings": [
+        {
+          "radius": 0.605,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.77,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.26
+        }
+      ]
+    },
+    {
+      "id": "m042",
+      "name": "Tapiz",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.285,
+      "rotation": 0.08,
+      "rings": [
+        {
+          "radius": 0.516,
+          "petals": 4,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.725,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m043",
+      "name": "Brisa",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.277,
+      "rotation": 0.091,
+      "rings": [
+        {
+          "radius": 0.523,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.41
+        },
+        {
+          "radius": 0.751,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.73,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.29,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m044",
+      "name": "Viento",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.12,
+      "rotation": 0.004,
+      "rings": [
+        {
+          "radius": 0.38,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.667,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.81,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.25
+        }
+      ]
+    },
+    {
+      "id": "m045",
+      "name": "Girasol",
+      "courses": [
+        "p1",
+        "p2"
+      ],
+      "center": 0.266,
+      "rotation": 0.065,
+      "rings": [
+        {
+          "radius": 0.519,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.775,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.79
+        }
+      ]
+    },
+    {
+      "id": "m046",
+      "name": "Faro",
+      "courses": [
+        "inf5",
+        "p1"
+      ],
+      "center": 0.277,
+      "rotation": 0.079,
+      "rings": [
+        {
+          "radius": 0.518,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.85
+        },
+        {
+          "radius": 0.75,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.33,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m047",
+      "name": "Estrella",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.294,
+      "rotation": 0.007,
+      "rings": [
+        {
+          "radius": 0.51,
+          "petals": 4,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.754,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.89
+        }
+      ]
+    },
+    {
+      "id": "m048",
+      "name": "Giro",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.292,
+      "rotation": 0.036,
+      "rings": [
+        {
+          "radius": 0.504,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.78,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.764,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.85
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.26,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m049",
+      "name": "Copo",
+      "courses": [
+        "p2",
+        "p3"
+      ],
+      "center": 0.246,
+      "rotation": 0.041,
+      "rings": [
+        {
+          "radius": 0.53,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.79,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.779,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.72,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.76
+        }
+      ]
+    },
+    {
+      "id": "m050",
+      "name": "Lámpara",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.185,
+      "rotation": 0.092,
+      "rings": [
+        {
+          "radius": 0.409,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.81
+        },
+        {
+          "radius": 0.595,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.801,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.77
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m051",
+      "name": "Dalia",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.234,
+      "rotation": 0.049,
+      "rings": [
+        {
+          "radius": 0.495,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.87
+        },
+        {
+          "radius": 0.715,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.4,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.89,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m052",
+      "name": "Nenúfar",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.284,
+      "rotation": 0.099,
+      "rings": [
+        {
+          "radius": 0.495,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.85
+        },
+        {
+          "radius": 0.737,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.88
+        }
+      ]
+    },
+    {
+      "id": "m053",
+      "name": "Camelia",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.152,
+      "rotation": 0.016,
+      "rings": [
+        {
+          "radius": 0.47,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.83
+        },
+        {
+          "radius": 0.773,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.44
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.89,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m054",
+      "name": "Amapola",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.179,
+      "rotation": 0.071,
+      "rings": [
+        {
+          "radius": 0.405,
+          "petals": 4,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.593,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.805,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.71
+        }
+      ]
+    },
+    {
+      "id": "m055",
+      "name": "Lirio",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.278,
+      "rotation": 0.033,
+      "rings": [
+        {
+          "radius": 0.45,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.4,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.619,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.813,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.83,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m056",
+      "name": "Jazmín",
+      "courses": [
+        "p2",
+        "p3"
+      ],
+      "center": 0.241,
+      "rotation": 0.09,
+      "rings": [
+        {
+          "radius": 0.402,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.44,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.626,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.34,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.791,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.31
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.71
+        }
+      ]
+    },
+    {
+      "id": "m057",
+      "name": "Broche",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.156,
+      "rotation": 0.052,
+      "rings": [
+        {
+          "radius": 0.472,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.86,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.736,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.85,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m058",
+      "name": "Orquídea",
+      "courses": [
+        "p1",
+        "p2"
+      ],
+      "center": 0.131,
+      "rotation": 0.053,
+      "rings": [
+        {
+          "radius": 0.389,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.71
+        },
+        {
+          "radius": 0.721,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.86,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m059",
+      "name": "Azahar",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.236,
+      "rotation": 0.003,
+      "rings": [
+        {
+          "radius": 0.411,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.38,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.631,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.39
+        },
+        {
+          "radius": 0.834,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.81,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m060",
+      "name": "Violeta",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.136,
+      "rotation": 0.06,
+      "rings": [
+        {
+          "radius": 0.412,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.88
+        },
+        {
+          "radius": 0.701,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.73,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.82
+        }
+      ]
+    },
+    {
+      "id": "m061",
+      "name": "Danza",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.257,
+      "rotation": 0.003,
+      "rings": [
+        {
+          "radius": 0.438,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.32,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.64,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.26,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.812,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.78
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.26,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m062",
+      "name": "Remolino",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.243,
+      "rotation": 0.079,
+      "rings": [
+        {
+          "radius": 0.44,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.82,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.628,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.73
+        },
+        {
+          "radius": 0.79,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.27
+        }
+      ]
+    },
+    {
+      "id": "m063",
+      "name": "Tulipán",
+      "courses": [
+        "p3",
+        "p4"
+      ],
+      "center": 0.189,
+      "rotation": 0.059,
+      "rings": [
+        {
+          "radius": 0.379,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.614,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.39,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.796,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.89,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.75,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m064",
+      "name": "Molinillo",
+      "courses": [
+        "p2",
+        "p3"
+      ],
+      "center": 0.138,
+      "rotation": 0.008,
+      "rings": [
+        {
+          "radius": 0.33,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.579,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.76
+        },
+        {
+          "radius": 0.82,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.32,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.27
+        }
+      ]
+    },
+    {
+      "id": "m065",
+      "name": "Caracola",
+      "courses": [
+        "p2",
+        "p3"
+      ],
+      "center": 0.16,
+      "rotation": 0.032,
+      "rings": [
+        {
+          "radius": 0.349,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.3
+        },
+        {
+          "radius": 0.573,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.35,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.818,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.82,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.27,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m066",
+      "name": "Magnolia",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.177,
+      "rotation": 0.012,
+      "rings": [
+        {
+          "radius": 0.353,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.542,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.88
+        },
+        {
+          "radius": 0.753,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.38
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.9,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m067",
+      "name": "Galaxia",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.222,
+      "rotation": 0.087,
+      "rings": [
+        {
+          "radius": 0.418,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.639,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.28
+        },
+        {
+          "radius": 0.828,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.81
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.39
+        }
+      ]
+    },
+    {
+      "id": "m068",
+      "name": "Clavel",
+      "courses": [
+        "p3",
+        "p4"
+      ],
+      "center": 0.274,
+      "rotation": 0.019,
+      "rings": [
+        {
+          "radius": 0.444,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.89,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.607,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.802,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.82,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m069",
+      "name": "Torbellino",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.257,
+      "rotation": 0.095,
+      "rings": [
+        {
+          "radius": 0.436,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.29,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.644,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.71
+        },
+        {
+          "radius": 0.822,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.3
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.29
+        }
+      ]
+    },
+    {
+      "id": "m070",
+      "name": "Hortensia",
+      "courses": [
+        "p3",
+        "p4"
+      ],
+      "center": 0.177,
+      "rotation": 0.093,
+      "rings": [
+        {
+          "radius": 0.375,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.3,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.584,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.769,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.85,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.83,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m071",
+      "name": "Ola",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.197,
+      "rotation": 0.093,
+      "rings": [
+        {
+          "radius": 0.373,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.86,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.565,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.36,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.772,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.71,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.39
+        }
+      ]
+    },
+    {
+      "id": "m072",
+      "name": "Gardenia",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.143,
+      "rotation": 0.043,
+      "rings": [
+        {
+          "radius": 0.326,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.42,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.541,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.745,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.38
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.72,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m073",
+      "name": "Begonia",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.21,
+      "rotation": 0.047,
+      "rings": [
+        {
+          "radius": 0.387,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.86,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.608,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.25,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.798,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.33,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.7,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m074",
+      "name": "Moneda",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.237,
+      "rotation": 0.087,
+      "rings": [
+        {
+          "radius": 0.449,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.631,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.85
+        },
+        {
+          "radius": 0.823,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.29
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m075",
+      "name": "Sello",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.142,
+      "rotation": 0.039,
+      "rings": [
+        {
+          "radius": 0.33,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.76
+        },
+        {
+          "radius": 0.494,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.65,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.43,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.814,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.83,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m076",
+      "name": "Rueda",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.122,
+      "rotation": 0.059,
+      "rings": [
+        {
+          "radius": 0.312,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.37,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.503,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.684,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.844,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.74,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m077",
+      "name": "Petunia",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.125,
+      "rotation": 0.007,
+      "rings": [
+        {
+          "radius": 0.287,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.44,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.647,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.37,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.836,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.29
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.82
+        }
+      ]
+    },
+    {
+      "id": "m078",
+      "name": "Sol",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.181,
+      "rotation": 0.015,
+      "rings": [
+        {
+          "radius": 0.384,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.596,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.809,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.88
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m079",
+      "name": "Brújula",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.184,
+      "rotation": 0.065,
+      "rings": [
+        {
+          "radius": 0.371,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.71
+        },
+        {
+          "radius": 0.542,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.39
+        },
+        {
+          "radius": 0.697,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.75,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.848,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.39,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m080",
+      "name": "Rosetón",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.152,
+      "rotation": 0.062,
+      "rings": [
+        {
+          "radius": 0.386,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.88,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.605,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.79,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.8,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.44
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m081",
+      "name": "Espiral",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.245,
+      "rotation": 0.087,
+      "rings": [
+        {
+          "radius": 0.382,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.33
+        },
+        {
+          "radius": 0.515,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.79,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.688,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.852,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.41,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.27
+        }
+      ]
+    },
+    {
+      "id": "m082",
+      "name": "Vidriera",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.26,
+      "rotation": 0.013,
+      "rings": [
+        {
+          "radius": 0.41,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.89
+        },
+        {
+          "radius": 0.536,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.685,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.73
+        },
+        {
+          "radius": 0.824,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m083",
+      "name": "Hélice",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.15,
+      "rotation": 0.019,
+      "rings": [
+        {
+          "radius": 0.342,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.8
+        },
+        {
+          "radius": 0.5,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.69,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.75
+        },
+        {
+          "radius": 0.848,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.29
+        }
+      ]
+    },
+    {
+      "id": "m084",
+      "name": "Tambor",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.25,
+      "rotation": 0.043,
+      "rings": [
+        {
+          "radius": 0.384,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.73,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.559,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.691,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.73
+        },
+        {
+          "radius": 0.858,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.36
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m085",
+      "name": "Medallón",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.159,
+      "rotation": 0.093,
+      "rings": [
+        {
+          "radius": 0.329,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.44,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.517,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.667,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.8
+        },
+        {
+          "radius": 0.842,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.26,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m086",
+      "name": "Azucena",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.247,
+      "rotation": 0.005,
+      "rings": [
+        {
+          "radius": 0.382,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.528,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.35
+        },
+        {
+          "radius": 0.683,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.76
+        },
+        {
+          "radius": 0.851,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.86
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.82,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m087",
+      "name": "Huracán",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.169,
+      "rotation": 0.099,
+      "rings": [
+        {
+          "radius": 0.335,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.28
+        },
+        {
+          "radius": 0.523,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.83
+        },
+        {
+          "radius": 0.701,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.84,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.73
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.31,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m088",
+      "name": "Ciclón",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.134,
+      "rotation": 0.095,
+      "rings": [
+        {
+          "radius": 0.285,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.476,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.626,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.836,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.74,
+          "offset": 0.5,
+          "dots": true
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.32,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m089",
+      "name": "Narciso",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "center": 0.241,
+      "rotation": 0.051,
+      "rings": [
+        {
+          "radius": 0.405,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.543,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.716,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.839,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.72
+        }
+      ]
+    },
+    {
+      "id": "m090",
+      "name": "Escudo",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "center": 0.253,
+      "rotation": 0.04,
+      "rings": [
+        {
+          "radius": 0.414,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.41
+        },
+        {
+          "radius": 0.569,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.7,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.726,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.858,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.29,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m091",
+      "name": "Reloj",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "center": 0.159,
+      "rotation": 0.071,
+      "rings": [
+        {
+          "radius": 0.309,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.476,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.625,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.85,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.812,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.44
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m092",
+      "name": "Peonza",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.261,
+      "rotation": 0.027,
+      "rings": [
+        {
+          "radius": 0.41,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.38,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.541,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.86
+        },
+        {
+          "radius": 0.705,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.36,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.873,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.43,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m093",
+      "name": "Corona",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.175,
+      "rotation": 0.025,
+      "rings": [
+        {
+          "radius": 0.33,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.485,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.72,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.645,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.84,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.804,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m094",
+      "name": "Tornado",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.129,
+      "rotation": 0.025,
+      "rings": [
+        {
+          "radius": 0.282,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.33
+        },
+        {
+          "radius": 0.468,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.29
+        },
+        {
+          "radius": 0.668,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.9
+        },
+        {
+          "radius": 0.838,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.79
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.38
+        }
+      ]
+    },
+    {
+      "id": "m095",
+      "name": "Caracol",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.157,
+      "rotation": 0.055,
+      "rings": [
+        {
+          "radius": 0.308,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.77
+        },
+        {
+          "radius": 0.463,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.643,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.842,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.73
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.36,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m096",
+      "name": "Ventilador",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "center": 0.157,
+      "rotation": 0.072,
+      "rings": [
+        {
+          "radius": 0.327,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.519,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.688,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.861,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.79
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.43
+        }
+      ]
+    },
+    {
+      "id": "m097",
+      "name": "Noria",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.213,
+      "rotation": 0.041,
+      "rings": [
+        {
+          "radius": 0.387,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.88,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.52,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.42
+        },
+        {
+          "radius": 0.685,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.8,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.832,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.81,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.26
+        }
+      ]
+    },
+    {
+      "id": "m098",
+      "name": "Rizo",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.223,
+      "rotation": 0.058,
+      "rings": [
+        {
+          "radius": 0.371,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.44,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.494,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.38,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.629,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.84
+        },
+        {
+          "radius": 0.754,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.873,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.27,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m099",
+      "name": "Bucle",
+      "courses": [
+        "p5",
+        "p6"
+      ],
+      "center": 0.209,
+      "rotation": 0.027,
+      "rings": [
+        {
+          "radius": 0.384,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.518,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.39
+        },
+        {
+          "radius": 0.66,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.36
+        },
+        {
+          "radius": 0.83,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.83
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.28,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m100",
+      "name": "Trompo",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.125,
+      "rotation": 0.024,
+      "rings": [
+        {
+          "radius": 0.275,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.482,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.659,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.832,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.77,
+          "dots": true
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.27,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m101",
+      "name": "Flor",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.186,
+      "rotation": 0.093,
+      "rings": [
+        {
+          "radius": 0.327,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.36
+        },
+        {
+          "radius": 0.478,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.31
+        },
+        {
+          "radius": 0.63,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.826,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "petal",
+          "width": 0.88,
+          "dots": true
+        }
+      ]
+    },
+    {
+      "id": "m102",
+      "name": "Abanico",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.247,
+      "rotation": 0.025,
+      "rings": [
+        {
+          "radius": 0.379,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.41,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.501,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.637,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.3,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.766,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.4,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.882,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.81
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m103",
+      "name": "Vórtice",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.248,
+      "rotation": 0.082,
+      "rings": [
+        {
+          "radius": 0.368,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.504,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.617,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.29,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.735,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.35
+        },
+        {
+          "radius": 0.863,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.34,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m104",
+      "name": "Loto",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.217,
+      "rotation": 0.064,
+      "rings": [
+        {
+          "radius": 0.353,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.34
+        },
+        {
+          "radius": 0.526,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.698,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.33
+        },
+        {
+          "radius": 0.847,
+          "petals": 16,
+          "shape": "petal",
+          "width": 0.79
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.88,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m105",
+      "name": "Margarita",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.14,
+      "rotation": 0.093,
+      "rings": [
+        {
+          "radius": 0.288,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.466,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.621,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.42,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.834,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.32,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.87,
+          "dots": true
+        }
+      ]
+    }
+  ]
+}

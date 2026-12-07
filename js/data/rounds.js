@@ -1011,3 +1011,103 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
     };
   });
 }
+
+/* ==========================================================================
+   Mandalas (ColoringEngine, config.coloring). Cada mandala se construye a partir
+   de parámetros (anillos, pétalos, forma, adornos): las secciones salen de la
+   construcción, con simetría radial, sin huecos y con un id estable. Cada sección
+   es un polígono, así que se puede medir su área y su grosor (tamaño para tocar).
+   ========================================================================== */
+
+const MANDALA_R = 96;   // radio exterior en el viewBox 0..200
+
+/**
+ * Construye las secciones de un mandala.
+ * def: { center: 0.2, rotation?: 0, rings: [{ radius: 0.5, petals: 6, shape: 'sector'|'wave'|'petal', width?: 0.8, twist?: 0.3, offset?: 0.5, dots?: true }] }
+ * @returns {{ sections: {id, d, area, thickness}[] }}
+ */
+function buildMandala(def) {
+  const C = 100, R = MANDALA_R, TAU = Math.PI * 2;
+  const pt = (r, a) => [C + r * Math.cos(a - Math.PI / 2), C + r * Math.sin(a - Math.PI / 2)];
+  const arc = (r, a, b) => {
+    const n = Math.max(2, Math.ceil(Math.abs(b - a) / (Math.PI / 48)));
+    return Array.from({ length: n + 1 }, (_, k) => pt(r, a + (b - a) * k / n));
+  };
+  const curve = (f, from, to, n = 14) => Array.from({ length: n + 1 }, (_, k) => f(from + (to - from) * k / n));
+  const area = poly => Math.abs(poly.reduce((s, [x, y], i) => { const [x2, y2] = poly[(i + 1) % poly.length]; return s + x * y2 - x2 * y; }, 0)) / 2;
+  const perim = poly => poly.reduce((s, [x, y], i) => { const [x2, y2] = poly[(i + 1) % poly.length]; return s + Math.hypot(x2 - x, y2 - y); }, 0);
+  const path = poly => `M${poly.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join('L')}Z`;
+  const sections = [];
+  const add = (poly, hole) => {
+    const a = area(poly) - (hole ? area(hole) : 0);
+    const p = perim(poly) + (hole ? perim(hole) : 0);
+    sections.push({ id: `s${sections.length + 1}`, d: path(poly) + (hole ? path(hole) : ''), area: a, thickness: 2 * a / p, hole: !!hole });
+  };
+  const rot = (def.rotation || 0) * TAU;
+
+  // centro
+  const rc = def.center * R;
+  add(arc(rc, 0, TAU).slice(0, -1));
+
+  let rin = rc;
+  def.rings.forEach(ring => {
+    const rout = ring.radius * R, P = ring.petals, step = TAU / P;
+    const a0 = rot + (ring.offset || 0) * step;
+    if (ring.shape === 'petal') {
+      const w = (ring.width || 0.8) * step / 2;
+      const left = c => t => pt(rin + (rout - rin) * t, c - w * (1 - t * t));
+      const right = c => t => pt(rin + (rout - rin) * t, c + w * (1 - t * t));
+      for (let k = 0; k < P; k++) {
+        const c = a0 + k * step, next = c + step;
+        // pétalo
+        const petal = [...curve(left(c), 0, 1), ...curve(right(c), 1, 0).slice(1), ...arc(rin, c + w, c - w).slice(1, -1)];
+        let hole = null;
+        if (ring.dots) {
+          const t = 0.4, rm = rin + (rout - rin) * t;
+          const rd = 0.42 * Math.min(rm * Math.sin(w * (1 - t * t)) * 0.8, (rout - rin) * t);
+          hole = Array.from({ length: 24 }, (_, i) => [pt(rm, c)[0] + rd * Math.cos(-i * TAU / 24), pt(rm, c)[1] + rd * Math.sin(-i * TAU / 24)]);
+        }
+        add(petal, hole);
+        if (hole) add(hole.slice().reverse());
+        // fondo entre este pétalo y el siguiente
+        const back = [...arc(rin, c + w, next - w), ...curve(left(next), 0, 1).slice(1), ...arc(rout, next, c).slice(1), ...curve(right(c), 1, 0).slice(1, -1)];
+        add(back);
+      }
+    } else {
+      const twist = ring.shape === 'wave' ? (ring.twist || 0.35) * step : 0;
+      const edge = a => t => pt(rin + (rout - rin) * t, a + twist * Math.sin(Math.PI * t));
+      for (let k = 0; k < P; k++) {
+        const a = a0 + k * step, b = a + step;
+        add([...arc(rin, a, b), ...curve(edge(b), 0, 1).slice(1), ...arc(rout, b, a).slice(1), ...curve(edge(a), 1, 0).slice(1, -1)]);
+      }
+    }
+    rin = rout;
+  });
+  return { sections };
+}
+
+function generateColoringRounds(data, courseId, rng = Math.random) {
+  const cfg = data.config.coloring;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.coloring sin nivel para el curso ${courseId}`);
+  const shuffle = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  const pool = (data.mandalas || []).filter(m => isAvailableFor(m, courseId));
+  const gallery = cfg.gallery || 6;
+  if (pool.length < gallery) throw new Error(`config.coloring: solo ${pool.length} mandalas para ${courseId}`);
+  const count = (data.config && data.config.roundCount) || 1;
+  return Array.from({ length: count }, () => ({
+    prompt: cfg.texts.prompt,
+    say: cfg.texts.say,
+    explanation: cfg.texts.done,
+    options: shuffle(pool).slice(0, gallery).map(m => ({
+      id: m.id, name: m.name,
+      sections: buildMandala(m).sections.map(s => ({ id: s.id, d: s.d, hole: s.hole }))
+    })),
+    palette: cfg.palette.slice(0, level.colors),
+    texts: cfg.texts
+  }));
+}
