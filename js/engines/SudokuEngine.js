@@ -14,13 +14,17 @@
  *   solution: [[1,2,...], ...],
  *   symbols: null | [{ html, label }],       // dibujos en lugar de números (Infantil)
  *   mistakesAllowed: 1,                      // fallos que se perdonan antes de perder el acierto a la primera
- *   texts: { wrong, hint, idle, given }
+ *   showAvailable: false,                    // ayuda: desactivar en el teclado los valores que no caben
+ *   texts: { wrong, hint, idle, given, conflict: { row, col, box } }   // conflict admite {value}
  * }
  *
- * Al tocar una casilla se resaltan su fila, columna y bloque. En el teclado solo están
- * disponibles los valores que no están ya en esa fila, columna o bloque; los demás se
- * desactivan. Un valor disponible que no es el de la solución se marca, se retira solo
- * y cuenta como fallo. Con teclado: flechas para moverse y números para colocar.
+ * Al tocar una casilla se resaltan su fila, columna y bloque, y se puede pulsar cualquier
+ * valor del teclado. Un valor que ya está en la fila, la columna o el bloque se retira
+ * solo, resalta la casilla con la que choca y explica el motivo; uno que no repite pero
+ * no es el de la solución también se retira. Ambos cuentan como fallo (con el margen
+ * mistakesAllowed). Con showAvailable (ayuda opcional por curso) el teclado solo deja
+ * pulsar los valores que caben, como ayuda para los más pequeños.
+ * Con teclado: flechas para moverse y números para colocar.
  */
 class SudokuEngine extends GameEngine {
   constructor(game, course) {
@@ -139,14 +143,15 @@ class SudokuEngine extends GameEngine {
     const keys = this.stage().querySelectorAll('.sdk-key');
     const sel = this.selected;
     const open = sel && !this.grid[sel[0]][sel[1]] && !this.locked;
-    const avail = open ? this.available(sel[0], sel[1]) : [];
+    const help = !!this.round.showAvailable;
+    const avail = open ? (help ? this.available(sel[0], sel[1]) : keysAll(keys)) : [];
     keys.forEach(key => {
       const v = Number(key.dataset.value);
       const ok = avail.includes(v);
       key.disabled = !ok;
       key.classList.toggle('is-available', ok);
-      key.classList.toggle('is-unavailable', !!open && !ok);
-      key.setAttribute('aria-label', `${this.valueLabel(v)}${open && !ok ? ', no disponible' : ''}`);
+      key.classList.toggle('is-unavailable', help && !!open && !ok);
+      key.setAttribute('aria-label', `${this.valueLabel(v)}${help && open && !ok ? ', no disponible' : ''}`);
     });
     if (!status) return;
     if (!sel) status.textContent = this.round.texts.idle;
@@ -159,13 +164,23 @@ class SudokuEngine extends GameEngine {
   place(v) {
     if (this.locked || !this.selected) return;
     const [r, c] = this.selected;
-    if (this.grid[r][c] || !this.available(r, c).includes(v)) return;
+    if (this.grid[r][c]) return;
+    if (this.round.showAvailable && !this.available(r, c).includes(v)) return;
     const el = this.cell(r, c);
     if (this.round.solution[r][c] === v) {
       this.fill(r, c, v);
       return;
     }
-    // Valor permitido por las reglas pero no el de la solución: se marca y se retira solo
+    // Valor que no va aquí: se marca y se retira solo. Si repite, se señala con qué choca.
+    const conflict = this.findConflict(r, c, v);
+    if (conflict) {
+      const other = this.cell(conflict.cell[0], conflict.cell[1]);
+      other.classList.remove('is-conflict');
+      void other.offsetWidth;
+      other.classList.add('is-conflict');
+      window.clearTimeout(this.conflictTimer);
+      this.conflictTimer = window.setTimeout(() => other.classList.remove('is-conflict'), 1200);
+    }
     el.innerHTML = this.valueHTML(v);
     el.classList.remove('is-wrong');
     void el.offsetWidth;
@@ -177,7 +192,23 @@ class SudokuEngine extends GameEngine {
     this.slips++;
     if (this.slips > this.round.mistakesAllowed) this.registerMistake();
     else Cole.sfx('wrong');
-    this.showHint(this.round.texts.wrong);
+    const conflictText = conflict && this.round.texts.conflict && this.round.texts.conflict[conflict.group];
+    this.showHint(conflictText ? conflictText.split('{value}').join(this.valueLabel(v)) : this.round.texts.wrong);
+  }
+
+  /**
+   * Casilla de la misma fila, columna o bloque que ya tiene el valor v.
+   * @returns {{group: 'row'|'col'|'box', cell: number[]}|null}
+   */
+  findConflict(r, c, v) {
+    const n = this.round.size, [br, bc] = this.round.box;
+    for (let k = 0; k < n; k++) if (k !== c && this.grid[r][k] === v) return { group: 'row', cell: [r, k] };
+    for (let k = 0; k < n; k++) if (k !== r && this.grid[k][c] === v) return { group: 'col', cell: [k, c] };
+    const r0 = r - (r % br), c0 = c - (c % bc);
+    for (let y = r0; y < r0 + br; y++) for (let x = c0; x < c0 + bc; x++) {
+      if ((y !== r || x !== c) && this.grid[y][x] === v) return { group: 'box', cell: [y, x] };
+    }
+    return null;
   }
 
   fill(r, c, v, { fromHint = false } = {}) {
@@ -265,6 +296,11 @@ class SudokuEngine extends GameEngine {
       this.place(v);
     }
   }
+}
+
+/** Todos los valores del teclado (cuando no se usa la ayuda de disponibles). */
+function keysAll(keys) {
+  return Array.from(keys).map(key => Number(key.dataset.value));
 }
 
 registerEngine('sudoku', SudokuEngine);

@@ -79,7 +79,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 - **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
 - **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
 - **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
-- **Sudoku**: toca una casilla y elige en un teclado que solo deja pulsar los números que caben (sin repetir en fila, columna ni bloque); de 4×4 con dibujos en Infantil a 9×9 en 6º.
+- **Sudoku**: toca una casilla y elige el número que va ahí, sin repetir en fila, columna ni bloque; si repite, se señala con qué casilla choca. De 4×4 con dibujos en Infantil a 9×9 en 6º.
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.
 

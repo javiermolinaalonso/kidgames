@@ -14,7 +14,7 @@ describe('SudokuEngine', () => {
     size: 4, box: [2, 2],
     puzzle: [[1, 0, 0, 0], [0, 0, 1, 2], [2, 1, 0, 0], [0, 0, 2, 1]],
     solution, symbols: null, mistakesAllowed: 0,
-    texts: { wrong: 'No encaja.', hint: 'Te ayudo.', idle: 'Toca una casilla vacía', given: 'Ya viene puesta' },
+    texts: { wrong: 'No encaja.', hint: 'Te ayudo.', idle: 'Toca una casilla vacía', given: 'Ya viene puesta', conflict: { row: 'Ya hay un {value} en esta fila.', col: 'Ya hay un {value} en esta columna.', box: 'Ya hay un {value} en este bloque.' } },
     ...extra
   }];
   const cell = (r, c) => document.querySelector(`.sdk-cell[data-r="${r}"][data-c="${c}"]`);
@@ -44,8 +44,32 @@ describe('SudokuEngine', () => {
     expect(cell(2, 2).classList.contains('is-peer')).toBe(false);
   });
 
-  it('solo están disponibles los números que no están en la fila, la columna ni el bloque', () => {
+  it('sin la ayuda de disponibles, todos los números se pueden pulsar y se ven igual', () => {
     startEngine(SudokuEngine, 'sudoku', rounds());
+    cell(0, 3).click();
+    [1, 2, 3, 4].forEach(v => {
+      expect(key(v).disabled).toBe(false);
+      expect(key(v).classList.contains('is-available')).toBe(true);
+      expect(key(v).classList.contains('is-unavailable')).toBe(false);
+    });
+  });
+
+  it('un número repetido se retira, cuenta como fallo y señala la casilla con la que choca', () => {
+    const engine = startEngine(SudokuEngine, 'sudoku', rounds());
+    cell(0, 3).click();
+    key(1).click();
+    expect(engine.grid[0][3]).toBe(0);
+    expect(cell(0, 3).classList.contains('is-wrong')).toBe(true);
+    expect(cell(0, 0).classList.contains('is-conflict')).toBe(true);
+    expect(document.querySelector('.feedback--hint').textContent).toContain('Ya hay un 1 en esta fila');
+    expect(engine.attemptsThisRound).toBe(1);
+    key(2).click();
+    expect(cell(1, 3).classList.contains('is-conflict')).toBe(true);
+    expect(document.querySelector('.feedback--hint').textContent).toContain('en esta columna');
+  });
+
+  it('con la ayuda showAvailable, solo están disponibles los números que no están en la fila, la columna ni el bloque', () => {
+    startEngine(SudokuEngine, 'sudoku', rounds({ showAvailable: true }));
     cell(0, 3).click();
     [3, 4].forEach(v => {
       expect(key(v).disabled).toBe(false);
@@ -67,8 +91,8 @@ describe('SudokuEngine', () => {
     expect(document.getElementById('sdk-status').textContent).toContain('Ya viene');
   });
 
-  it('un número correcto se coloca y actualiza los disponibles de las demás casillas', () => {
-    startEngine(SudokuEngine, 'sudoku', rounds());
+  it('un número correcto se coloca y actualiza los disponibles de las demás casillas (con ayuda)', () => {
+    startEngine(SudokuEngine, 'sudoku', rounds({ showAvailable: true }));
     cell(0, 2).click();
     expect(key(4).disabled).toBe(false);
     cell(0, 3).click();
@@ -80,11 +104,13 @@ describe('SudokuEngine', () => {
     expect(key(3).disabled).toBe(false);
   });
 
-  it('un número disponible pero incorrecto no se queda y cuenta como fallo', () => {
+  it('un número que no repite pero no es el correcto no se queda y cuenta como fallo', () => {
     const engine = startEngine(SudokuEngine, 'sudoku', rounds());
     cell(0, 3).click();
     key(3).click();
     expect(cell(0, 3).dataset.value).toBe('');
+    expect(document.querySelectorAll('.sdk-cell.is-conflict').length).toBe(0);
+    expect(document.querySelector('.feedback--hint').textContent).toContain('No encaja');
     expect(cell(0, 3).classList.contains('is-wrong')).toBe(true);
     expect(engine.grid[0][3]).toBe(0);
     expect(!!document.querySelector('.feedback--hint')).toBe(true);

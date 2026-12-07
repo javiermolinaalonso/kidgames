@@ -1006,7 +1006,8 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
       solution: built.solution,
       symbols,
       mistakesAllowed: level.mistakesAllowed || 0,
-      texts: { wrong: fill(cfg.texts.wrong), hint: fill(cfg.texts.hint), idle: cfg.texts.idle, given: cfg.texts.given }
+      showAvailable: !!level.showAvailable,
+      texts: { wrong: fill(cfg.texts.wrong), hint: fill(cfg.texts.hint), idle: cfg.texts.idle, given: cfg.texts.given, conflict: texts.conflict }
     };
   });
 }
