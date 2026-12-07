@@ -92,6 +92,23 @@ describe('ColoringEngine', () => {
     expect(summary.detail).toBe('Has pintado el mandala «Flor» entero, con 5 secciones.');
   });
 
+  it('la pantalla final usa la frase propia del motor y los demás motores no cambian', () => {
+    const engine = startEngine(ColoringEngine, 'coloring', rounds());
+    open();
+    [0, 1, 2, 3, 4].forEach(tapSec);
+    document.getElementById('next-round').click();
+    expect(document.querySelector('.results-detail').textContent).toBe('Has pintado el mandala «Flor» entero, con 5 secciones.');
+    expect(engine.roundIndex).toBe(1);
+    const sudoku = startEngine(SudokuEngine, 'sudoku', [{
+      prompt: 'S', say: 'S', explanation: 'E', size: 4, box: [2, 2],
+      puzzle: [[1, 2, 3, 4], [3, 4, 1, 2], [2, 1, 4, 3], [4, 3, 2, 1]],
+      solution: [[1, 2, 3, 4], [3, 4, 1, 2], [2, 1, 4, 3], [4, 3, 2, 1]],
+      symbols: null, mistakesAllowed: 0, texts: { wrong: 'w', hint: 'h', idle: 'i', given: 'g' }
+    }]);
+    sudoku.firstTryCorrect = 1;
+    expect(sudoku.resultSummary().detail).toBe('Has acertado 1 de 1 retos a la primera.');
+  });
+
   it('se pinta con el teclado: Intro pinta y las flechas pasan de sección', () => {
     startEngine(ColoringEngine, 'coloring', rounds());
     open();
