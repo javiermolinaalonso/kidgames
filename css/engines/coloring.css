@@ -1,0 +1,135 @@
+/* ==========================================================================
+   ColeJuegos · Estilos del motor "coloring" (colorear mandalas)
+   ========================================================================== */
+
+/* ---------- Galería ---------- */
+.clr-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: min(100%, 42rem);
+  margin: 0 auto;
+}
+
+.clr-option {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 12px 10px 10px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  box-shadow: 0 4px 0 var(--line);
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform .15s, background-color .15s;
+}
+
+.clr-option:hover { transform: translateY(-2px); background: var(--soft); }
+.clr-option:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.clr-option .clr-svg { width: 100%; max-width: 11rem; }
+.clr-option-name { font-family: var(--font-display); font-size: 1.05rem; font-weight: 900; }
+
+/* ---------- Mandala ---------- */
+.clr-svg { display: block; aspect-ratio: 1; height: auto; }
+
+.clr-section {
+  stroke: var(--line);
+  stroke-width: .8;
+  stroke-linejoin: round;
+  transition: fill .25s ease;
+}
+
+.clr-option .clr-section { stroke-width: 1.1; }
+
+.clr-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 32rem) minmax(13rem, 17rem);
+  justify-content: center;
+  align-items: start;
+  gap: 24px;
+}
+
+.clr-canvas { position: relative; width: 100%; }
+.clr-main { width: 100%; touch-action: manipulation; }
+.clr-main .clr-section { cursor: pointer; outline: none; }
+.clr-main .clr-section:focus-visible { stroke: var(--c); stroke-width: 2.4; }
+.clr-canvas.is-done .clr-section { cursor: default; }
+
+@media (hover: hover) {
+  .clr-main .clr-section:not(.is-painted):hover { fill: var(--butter); }
+}
+
+/* ---------- Panel: progreso, paleta y botones ---------- */
+.clr-side { display: grid; gap: 14px; }
+
+.clr-progress { display: grid; gap: 6px; font-weight: 800; }
+.clr-bar {
+  display: block;
+  height: 12px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  overflow: hidden;
+}
+.clr-bar-fill { display: block; width: 0; height: 100%; background: var(--c); transition: width .25s ease; }
+
+.clr-palette { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.clr-color {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 2.5px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  cursor: pointer;
+  transition: transform .12s;
+}
+
+.clr-swatch { position: absolute; inset: 4px; border-radius: 50%; }
+.clr-color:hover { transform: scale(1.06); }
+.clr-color:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+/* Color elegido: borde grueso, anillo y ✓ (no depende solo del color) */
+.clr-color.is-active { border-width: 4px; box-shadow: 0 0 0 3px var(--paper), 0 0 0 6px var(--line); transform: scale(1.08); }
+.clr-check {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  color: var(--paper);
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-shadow: 0 0 3px var(--line), 0 0 2px var(--line);
+}
+.clr-color.is-active .clr-check { display: grid; }
+
+.clr-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.clr-confirm {
+  padding: 12px 14px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--butter);
+  font-weight: 800;
+}
+.clr-confirm p { margin: 0 0 10px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .clr-section, .clr-bar-fill { transition: none; }
+}
+
+/* ---------- Pantallas estrechas: paleta debajo y galería 2×3 ---------- */
+@media (max-width: 760px) {
+  .clr-wrap { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .clr-canvas { max-width: 30rem; margin: 0 auto; }
+  .clr-palette { justify-content: center; gap: 8px; }
+  .clr-color { width: 44px; height: 44px; }
+  .clr-actions { justify-content: center; }
+}
+
+@media (max-width: 560px) {
+  .clr-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+}

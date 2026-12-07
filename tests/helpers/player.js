@@ -83,6 +83,15 @@ function playStep(doc) {
     return { t: 'sudoku' };
   }
 
+  // mandalas: elige el primero de la galería y pinta cada sección sin pintar
+  if (q('.clr-gallery')) { q('.clr-option').click(); return { t: 'coloring' }; }
+  if (q('.clr-main')) {
+    const section = q('.clr-main .clr-section:not(.is-painted)');
+    if (!section) return { t: 'wait' };
+    section.dispatchEvent(new doc.defaultView.MouseEvent('click', { bubbles: true }));
+    return { t: 'coloring' };
+  }
+
   // memory: juega sin fallos levantando la compañera de la carta que está boca arriba
   if (q('.mem-board')) {
     const board = q('.mem-board');
@@ -142,6 +151,8 @@ function inspectRound(doc) {
     if (!cards.length || cards.length % 2) issues.push('memory con un número de cartas impar o sin cartas');
     cards.forEach(el => { if (!el.querySelector('.mem-front img, .mem-front .mem-text')) issues.push('carta de memory vacía'); });
   }
+  if (doc.querySelector('.clr-gallery') && doc.querySelectorAll('.clr-option').length < 2) issues.push('galería de mandalas vacía');
+  if (doc.querySelector('.clr-main') && doc.querySelectorAll('.clr-color').length < 2) issues.push('paleta sin colores');
   doc.querySelectorAll('img').forEach(img => { if (!img.getAttribute('src')) issues.push('imagen sin src'); });
   return issues;
 }

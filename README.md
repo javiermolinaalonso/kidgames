@@ -71,6 +71,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🤸 **Pausa activa: ¡Muévete!** | 1º a 6º de Primaria | Educación Física | Movimiento | Actividad física, equilibrio, coordinación y vuelta a la calma |
 | 🔤 **Sopa de letras** | 1º a 6º de Primaria | Lengua castellana | Sopa de letras | Reconocimiento de palabras escritas y vocabulario por temas |
 | 🃏 **Memory de parejas** | Infantil 3 años a 6º de Primaria | Lengua castellana | Memory | Atención, memoria y relaciones de significado (sinónimos, antónimos, familias de palabras) |
+| 🎨 **Colorear mandalas** | Infantil 3 años a 6º de Primaria | Educación Artística | Colorear | Color, forma y simetría radial; expresión creativa |
 | 🧩 **Sudoku** | Infantil 5 años a 6º de Primaria | Matemáticas | Sudoku | Razonamiento lógico, estrategias de resolución y perseverancia |
 
 ### Motores de juego
@@ -79,8 +80,9 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 - **Monedas**: elige monedas de 1 € y 2 € o el billete de 5 € hasta pagar el precio exacto.
 - **Clasificar**: arrastra mentalmente cada residuo a su contenedor; se juega tocando el contenedor.
 - **Movimiento**: retos de pausa activa con temporizador opcional y confirmación del reto.
-- **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
 - **Memory de parejas**: levanta cartas de dos en dos hasta encontrar todas las parejas; en Infantil son dibujos iguales y, al crecer, dibujo y palabra, animal y hábitat, sinónimos, antónimos y familias de palabras. Las estrellas dependen de los intentos.
+- **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
+- **Colorear mandalas**: elige uno de 6 mandalas y píntalo con el bote de pintura (cada toque rellena una sección entera), con deshacer. No hay respuestas buenas ni malas; los mandalas se generan con simetría radial y tienen más secciones, y más finas, en cada curso.
 - **Sudoku**: toca una casilla y elige el número que va ahí, sin repetir en fila, columna ni bloque; si repite, se señala con qué casilla choca. De 4×4 con dibujos en Infantil a 9×9 en 6º.
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.

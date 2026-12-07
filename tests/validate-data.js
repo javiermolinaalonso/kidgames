@@ -211,6 +211,49 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [palabras:${total} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'coloring') {
+    const o = d.config && d.config.coloring;
+    const SHAPES = ['sector', 'wave', 'petal'];
+    const mandalas = d.mandalas || [];
+    if (!o) err('falta config.coloring');
+    else {
+      for (const k of ['prompt', 'say', 'paint', 'progress', 'undo', 'change', 'confirm', 'confirmYes', 'confirmNo', 'again', 'save', 'done', 'detail']) if (!(o.texts || {})[k]) err(`config.coloring.texts.${k} falta`);
+      if (!(o.gallery >= 2)) err('config.coloring.gallery inválido');
+      const pids = new Set();
+      (o.palette || []).forEach(p => {
+        if (!p.id || !/^#[0-9A-Fa-f]{6}$/.test(p.color || '') || !p.label) err(`color de la paleta inválido: ${JSON.stringify(p)}`);
+        if (pids.has(p.id)) err(`color repetido ${p.id}`); pids.add(p.id);
+      });
+    }
+    const ids = new Set();
+    mandalas.forEach(m => {
+      if (!m.id || !m.name || !Array.isArray(m.rings) || !m.rings.length) err(`mandala sin id/name/rings: ${m.id}`);
+      if (ids.has(m.id)) err(`mandala duplicado ${m.id}`); ids.add(m.id);
+      if (!(m.center > 0.05 && m.center < 0.6)) err(`${m.id}: center fuera de rango`);
+      let r = m.center;
+      (m.rings || []).forEach((ring, i) => {
+        if (!SHAPES.includes(ring.shape)) err(`${m.id}: anillo ${i + 1} con shape inválido`);
+        if (!(ring.petals >= 3 && ring.petals <= 24)) err(`${m.id}: anillo ${i + 1} con petals fuera de 3-24`);
+        if (!(ring.radius > r && ring.radius <= 1)) err(`${m.id}: los radios deben crecer hasta 1`);
+        r = ring.radius;
+      });
+      if (r !== 1) err(`${m.id}: el último anillo debe tener radius 1`);
+      (m.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${m.id}: curso ${c} no pertenece al juego`); });
+    });
+    for (const c of game.courses) {
+      const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!(lvl.minSections >= 2 && lvl.maxSections >= lvl.minSections)) err(`${c}: minSections/maxSections inválidos`);
+      if (!(lvl.minSectionSize > 0)) err(`${c}: minSectionSize inválido`);
+      if (!(lvl.colors >= 2 && lvl.colors <= ((o && o.palette) || []).length)) err(`${c}: colors debe caber en la paleta`);
+      const n = mandalas.filter(m => !m.courses || m.courses.includes(c)).length;
+      if (n < 12) err(`${c}: solo ${n} mandalas (mínimo 12)`);
+      info.push(`${c}:${n}`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 20).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [mandalas:${mandalas.length} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'memory') {
     const o = d.config && d.config.memory;
     const KINDS = ['same', 'word', 'relation', 'synonym', 'antonym', 'family'];
