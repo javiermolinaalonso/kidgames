@@ -1302,3 +1302,173 @@ function generateSlide2048Rounds(data, courseId) {
     texts: cfg.texts
   }));
 }
+
+/* ==========================================================================
+   Crucigrama (CrosswordEngine, config.crossword). Se eligen N palabras de un
+   tema y se colocan cruzándose: la primera en horizontal y cada una de las
+   siguientes cruzando una letra común con las ya puestas, sin tocarse en
+   paralelo (así no se forman palabras accidentales). Todas quedan conectadas.
+   ========================================================================== */
+
+/**
+ * Coloca las palabras (ya en forma de cuadrícula, p. ej. "GATO") cruzándolas.
+ * @param {string[]} keys   palabras a colocar (se prueban en varios órdenes)
+ * @param {number} count    cuántas hay que colocar
+ * @param {number} maxSize  ancho y alto máximos de la cuadrícula
+ * @returns {{rows, cols, grid: (string|null)[][], placed: {key, row, col, dir}[]}|null}
+ */
+function buildCrossword(keys, count, maxSize, rng = Math.random) {
+  const shuffled = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  for (let attempt = 0; attempt < 150; attempt++) {
+    // empezar por una palabra larga ayuda a que las demás encuentren cruces
+    const order = shuffled(keys);
+    const first = order.splice(order.indexOf(order.slice(0, 4).sort((a, b) => b.length - a.length)[0]), 1)[0];
+    const cells = new Map(); // "r,c" -> { ch, dirs: Set }
+    const placed = [];
+    const at = (r, c) => cells.get(`${r},${c}`);
+    const bounds = { r0: 0, r1: 0, c0: 0, c1: first.length - 1 };
+    const put = (key, row, col, dir) => {
+      const [dr, dc] = dir === 'across' ? [0, 1] : [1, 0];
+      for (let i = 0; i < key.length; i++) {
+        const r = row + dr * i, c = col + dc * i, k = `${r},${c}`;
+        if (!cells.has(k)) cells.set(k, { ch: key[i], dirs: new Set() });
+        cells.get(k).dirs.add(dir);
+        bounds.r0 = Math.min(bounds.r0, r); bounds.r1 = Math.max(bounds.r1, r);
+        bounds.c0 = Math.min(bounds.c0, c); bounds.c1 = Math.max(bounds.c1, c);
+      }
+      placed.push({ key, row, col, dir });
+    };
+    // ¿cabe la palabra aquí? devuelve el nº de cruces (o -1 si no vale)
+    const fits = (key, row, col, dir) => {
+      const [dr, dc] = dir === 'across' ? [0, 1] : [1, 0];
+      if (at(row - dr, col - dc) || at(row + dr * key.length, col + dc * key.length)) return -1;
+      let crossings = 0;
+      for (let i = 0; i < key.length; i++) {
+        const r = row + dr * i, c = col + dc * i, cell = at(r, c);
+        if (cell) {
+          if (cell.ch !== key[i] || cell.dirs.has(dir)) return -1;
+          crossings++;
+        } else if (at(r + dc, c + dr) || at(r - dc, c - dr)) {
+          return -1; // una letra nueva no puede tocar otra por los lados
+        }
+      }
+      if (crossings === 0 || crossings === key.length) return -1;
+      const r0 = Math.min(bounds.r0, row), c0 = Math.min(bounds.c0, col);
+      const r1 = Math.max(bounds.r1, row + dr * (key.length - 1)), c1 = Math.max(bounds.c1, col + dc * (key.length - 1));
+      if (r1 - r0 + 1 > maxSize || c1 - c0 + 1 > maxSize) return -1;
+      return crossings;
+    };
+    if (first.length > maxSize) continue;
+    put(first, 0, 0, 'across');
+    const pending = order;
+    let progress = true;
+    while (placed.length < count && progress) {
+      progress = false;
+      for (let p = 0; p < pending.length && placed.length < count; p++) {
+        const key = pending[p];
+        const options = [];
+        cells.forEach((cell, k) => {
+          const [r, c] = k.split(',').map(Number);
+          for (let i = 0; i < key.length; i++) {
+            if (key[i] !== cell.ch) continue;
+            for (const dir of ['across', 'down']) {
+              if (cell.dirs.has(dir)) continue;
+              const row = dir === 'down' ? r - i : r, col = dir === 'across' ? c - i : c;
+              const score = fits(key, row, col, dir);
+              if (score > 0) options.push({ row, col, dir, score: score + rng() * 0.5 });
+            }
+          }
+        });
+        if (!options.length) continue;
+        options.sort((a, b) => b.score - a.score);
+        const best = options[0];
+        put(key, best.row, best.col, best.dir);
+        pending.splice(p, 1);
+        p--;
+        progress = true;
+      }
+    }
+    if (placed.length < count) continue;
+    const rows = bounds.r1 - bounds.r0 + 1, cols = bounds.c1 - bounds.c0 + 1;
+    const grid = Array.from({ length: rows }, () => Array(cols).fill(null));
+    cells.forEach((cell, k) => {
+      const [r, c] = k.split(',').map(Number);
+      grid[r - bounds.r0][c - bounds.c0] = cell.ch;
+    });
+    return {
+      rows, cols, grid,
+      placed: placed.map(p => ({ key: p.key, row: p.row - bounds.r0, col: p.col - bounds.c0, dir: p.dir }))
+    };
+  }
+  return null;
+}
+
+/** Numera las palabras en orden de lectura; una casilla que empieza dos palabras lleva un solo número. */
+function numberCrossword(placed) {
+  const starts = [...new Set(placed.map(p => `${p.row},${p.col}`))]
+    .map(k => k.split(',').map(Number))
+    .sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  return placed.map(p => ({ ...p, number: starts.findIndex(([r, c]) => r === p.row && c === p.col) + 1 }));
+}
+
+function generateCrosswordRounds(data, courseId, rng = Math.random) {
+  const cfg = data.config.crossword;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.crossword sin nivel para el curso ${courseId}`);
+  const fill = (text, vars) => Object.keys(vars).reduce((acc, k) => acc.split(`{${k}}`).join(vars[k]), text || '');
+  const pick = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  const usable = theme => theme.words.filter(w => {
+    const key = wordSearchKey(w.word);
+    return isAvailableFor(w, courseId) && key.length >= level.minLen && key.length <= level.maxLen &&
+      /^[A-ZÑ]+$/.test(key) && (level.enye || !key.includes('Ñ'));
+  });
+  const themes = pick((data.themes || []).filter(t => isAvailableFor(t, courseId) && usable(t).length >= level.words));
+  const count = (data.config && data.config.roundCount) || 1;
+  const rounds = [];
+  for (const theme of themes) {
+    if (rounds.length >= count) break;
+    const words = usable(theme);
+    let built = null;
+    for (let tries = 0; tries < 8 && !built; tries++) {
+      // sin repetir forma (p. ej. dos palabras que solo cambian en la tilde)
+      const seen = new Set();
+      const keys = pick(words).map(w => wordSearchKey(w.word)).filter(k => !seen.has(k) && seen.add(k));
+      built = buildCrossword(keys.slice(0, Math.min(keys.length, level.words + 4)), level.words, level.size, rng);
+    }
+    if (!built) continue;
+    const byKey = new Map(words.map(w => [wordSearchKey(w.word), w]));
+    const entries = numberCrossword(built.placed)
+      .sort((a, b) => (a.dir === b.dir ? 0 : a.dir === 'across' ? -1 : 1) || a.number - b.number)
+      .map(p => {
+        const w = byKey.get(p.key);
+        return {
+          number: p.number, dir: p.dir, row: p.row, col: p.col, answer: p.key, word: w.word,
+          clue: level.clue === 'image' ? '' : (w.clue || ''),
+          img: level.clue === 'text' ? '' : resolveTokens(w.img || '')
+        };
+      });
+    const vars = { theme: theme.title, count: String(entries.length) };
+    rounds.push({
+      prompt: fill(cfg.texts.prompt, vars),
+      say: fill(cfg.texts[level.clue === 'image' ? 'sayImage' : 'say'], vars),
+      explanation: fill(cfg.texts.explain, { list: joinWordList(entries.map(e => e.word)), theme: theme.explain || '' }),
+      theme: { id: theme.id, title: theme.title, img: resolveTokens(theme.img || '') },
+      rows: built.rows, cols: built.cols, grid: built.grid,
+      words: entries,
+      clueMode: level.clue,
+      enye: !!level.enye,
+      mistakesAllowed: level.mistakesAllowed || 0,
+      texts: { wrong: cfg.texts.wrong, hint: cfg.texts.hint, solved: cfg.texts.solved, across: cfg.texts.across, down: cfg.texts.down, listen: cfg.texts.listen, idle: cfg.texts.idle }
+    });
+  }
+  if (rounds.length < count) throw new Error(`config.crossword: solo ${rounds.length} crucigramas para ${courseId} (se pedían ${count})`);
+  return rounds;
+}

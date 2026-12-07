@@ -121,6 +121,14 @@ function playStep(doc) {
     return moved || live('#s2k-finish') ? { t: 'slide2048' } : { t: 'wait' };
   }
 
+  // crucigrama: la pista revela una letra cada vez hasta completarlo
+  if (q('.cw-board')) {
+    const hint = live('#cw-hint');
+    if (!hint) return { t: 'wait' };
+    hint.click();
+    return { t: 'crossword' };
+  }
+
   // sopa de letras: busca la primera palabra sin encontrar y toca su primera y su última letra
   if (q('.ws-grid')) {
     const word = q('.ws-word:not(.is-found)');
@@ -162,6 +170,10 @@ function inspectRound(doc) {
   if (/undefined|NaN|\[object|null\b/.test(text)) issues.push(`texto sospechoso: ${(text.match(/.{0,20}(undefined|NaN|\[object|null\b).{0,20}/) || [''])[0]}`);
   if (doc.querySelector('[data-option]') && doc.querySelectorAll('[data-option]').length < 2) issues.push('menos de 2 opciones');
   if (doc.querySelector('.match-board') && !doc.querySelector('.match-item')) issues.push('juego de arrastrar sin elementos');
+  if (doc.querySelector('.cw-board')) {
+    if (!doc.querySelector('.cw-cell')) issues.push('crucigrama sin casillas');
+    doc.querySelectorAll('.cw-clue').forEach(el => { if (!el.querySelector('.cw-clue-img img, .cw-clue-text')) issues.push('pista vacía'); });
+  }
   if (doc.querySelector('.s2k-board') && doc.querySelectorAll('.s2k-dir').length !== 4) issues.push('faltan los botones de dirección del 2048');
   if (doc.querySelector('.mem-board')) {
     const cards = doc.querySelectorAll('.mem-card');

@@ -140,6 +140,10 @@ const GameRegistry = {
       else if (game.mode === 'slide2048' && data.config && data.config.slide2048) {
         game.rounds = generateSlide2048Rounds(game.data, course.id);
       }
+      // Crucigrama: uno por partida, con palabras de un tema
+      else if (game.mode === 'crossword' && data.config && data.config.crossword) {
+        game.rounds = generateCrosswordRounds(game.data, course.id);
+      }
       // Sopa de letras: una cuadrícula por tema
       else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
         game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);
