@@ -165,7 +165,7 @@
             <p>${game.subtitle}</p>
             <div class="game-meta">
               <span>⏱ ${game.duration}</span>
-              <span>🎯 ${game.roundCount || game.rounds.length} retos</span>
+              <span>🎯 ${game.roundCount || game.rounds.length} ${(game.roundCount || game.rounds.length) === 1 ? 'reto' : 'retos'}</span>
             </div>
             <div class="game-actions">
               <button class="btn btn-play" type="button" data-play="${game.id}" aria-label="Jugar a ${game.title}">Jugar <span aria-hidden="true">▶</span></button>

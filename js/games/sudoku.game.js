@@ -50,8 +50,7 @@ const SudokuGame = {
     source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas/criterios-evaluacion-segundo-ciclo.html'
   },
   dataSource: 'sudoku',
-  // los sudokus por partida dependen del curso (config.sudoku.byCourse.*.rounds): 3 en 4×4, 2 en 6×6, 1 en 9×9
-  roundCount: '1-3',
+  roundCount: 1,
   rounds: []
 };
 

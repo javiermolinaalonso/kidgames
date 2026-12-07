@@ -72,7 +72,7 @@
           </div>
           <div class="catalog-meta">
             <span>⏱ ${escape(game.duration)}</span>
-            <span>🎯 ${game.roundCount || game.rounds.length} retos</span>
+            <span>🎯 ${game.roundCount || game.rounds.length} ${(game.roundCount || game.rounds.length) === 1 ? 'reto' : 'retos'}</span>
           </div>
           <div class="catalog-actions">
             <a class="btn btn-play" href="juego.html?id=${encodeURIComponent(game.id)}&curso=${encodeURIComponent(game.courses[0])}" aria-label="Jugar a ${escape(game.title)}">
