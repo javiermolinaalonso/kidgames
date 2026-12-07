@@ -92,6 +92,19 @@ function playStep(doc) {
     return { t: 'coloring' };
   }
 
+  // memory: juega sin fallos levantando la compañera de la carta que está boca arriba
+  if (q('.mem-board')) {
+    const board = q('.mem-board');
+    if (board.classList.contains('is-done')) return { t: 'wait' };
+    if (board.classList.contains('is-preview') || q('.mem-card.is-miss')) { q('.mem-card').click(); return { t: 'memory' }; }
+    const up = q('.mem-card.is-up:not(.is-matched)');
+    const hidden = Array.from(doc.querySelectorAll('.mem-card:not(.is-up):not(.is-matched)'));
+    const card = up ? hidden.find(c => c.dataset.pair === up.dataset.pair) : hidden[0];
+    if (!card) return { t: 'error', msg: 'carta sin pareja en el memory' };
+    card.click();
+    return { t: 'memory' };
+  }
+
   // sopa de letras: busca la primera palabra sin encontrar y toca su primera y su última letra
   if (q('.ws-grid')) {
     const word = q('.ws-word:not(.is-found)');
@@ -133,6 +146,11 @@ function inspectRound(doc) {
   if (/undefined|NaN|\[object|null\b/.test(text)) issues.push(`texto sospechoso: ${(text.match(/.{0,20}(undefined|NaN|\[object|null\b).{0,20}/) || [''])[0]}`);
   if (doc.querySelector('[data-option]') && doc.querySelectorAll('[data-option]').length < 2) issues.push('menos de 2 opciones');
   if (doc.querySelector('.match-board') && !doc.querySelector('.match-item')) issues.push('juego de arrastrar sin elementos');
+  if (doc.querySelector('.mem-board')) {
+    const cards = doc.querySelectorAll('.mem-card');
+    if (!cards.length || cards.length % 2) issues.push('memory con un número de cartas impar o sin cartas');
+    cards.forEach(el => { if (!el.querySelector('.mem-front img, .mem-front .mem-text')) issues.push('carta de memory vacía'); });
+  }
   if (doc.querySelector('.clr-gallery') && doc.querySelectorAll('.clr-option').length < 2) issues.push('galería de mandalas vacía');
   if (doc.querySelector('.clr-main') && doc.querySelectorAll('.clr-color').length < 2) issues.push('paleta sin colores');
   doc.querySelectorAll('img').forEach(img => { if (!img.getAttribute('src')) issues.push('imagen sin src'); });

@@ -254,6 +254,63 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [mandalas:${mandalas.length} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'memory') {
+    const o = d.config && d.config.memory;
+    const KINDS = ['same', 'word', 'relation', 'synonym', 'antonym', 'family'];
+    const decks = d.decks || [];
+    const norm = v => String(v || '').replace(/\{img:[^}]+\}/g, '').trim().toLowerCase();
+    if (!o) err('falta config.memory');
+    else for (const k of ['say', 'explain', 'pairs', 'tries', 'found', 'preview', 'detail']) if (!(o.texts || {})[k]) err(`config.memory.texts.${k} falta`);
+    const ids = new Set();
+    let total = 0;
+    decks.forEach(dk => {
+      if (!dk.id || !dk.title || !dk.prompt || !dk.explain || !Array.isArray(dk.pairs)) err(`baraja sin id/title/prompt/explain/pairs: ${dk.id}`);
+      if (ids.has(dk.id)) err(`baraja duplicada ${dk.id}`); ids.add(dk.id);
+      if (!KINDS.includes(dk.kind)) err(`${dk.id}: kind inválido ${dk.kind}`);
+      (dk.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${dk.id}: curso ${c} no pertenece al juego`); });
+      const pids = new Set();
+      // cada carta (por su contenido) solo puede aparecer en un grupo: si no, emparejaría con otra
+      const owner = new Map();
+      dk.pairs.forEach(p => {
+        total++;
+        if (pids.has(p.id)) err(`${dk.id}: pareja repetida ${p.id}`); pids.add(p.id);
+        if (!p.a) err(`${dk.id}/${p.id}: falta a`);
+        if (dk.kind === 'same' && p.b !== undefined) err(`${dk.id}/${p.id}: en same no se pone b`);
+        if (dk.kind !== 'same' && !p.b) err(`${dk.id}/${p.id}: falta b`);
+        if (!p.say && !dk.pairExplain) err(`${dk.id}/${p.id}: falta say (o pairExplain en la baraja)`);
+        if (!norm(p.a) && !p.say && !p.name) err(`${dk.id}/${p.id}: carta solo con dibujo sin say ni name`);
+        if (p.b && !norm(p.b) && !p.name && !p.say) err(`${dk.id}/${p.id}: carta b sin texto ni nombre`);
+        (p.courses || []).forEach(c => { if (dk.courses && !dk.courses.includes(c)) err(`${dk.id}/${p.id}: curso ${c} no está en la baraja`); });
+        const g = p.group || p.id;
+        for (const side of [p.a, p.b]) {
+          if (side === undefined) continue;
+          const k = String(side).toLowerCase();
+          if (owner.has(k) && owner.get(k) !== g) err(`${dk.id}: «${norm(side) || side}» aparece en dos grupos (${owner.get(k)} y ${g}): sería ambiguo`);
+          owner.set(k, g);
+        }
+      });
+    });
+    if (total < MIN_POOL) err(`solo ${total} parejas (mínimo ${MIN_POOL})`);
+    for (const c of game.courses) {
+      const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!KINDS.includes(lvl.kind)) err(`${c}: kind inválido`);
+      if (!(lvl.pairs >= 2 && lvl.pairs <= 12)) err(`${c}: pairs entre 2 y 12`);
+      if (!(lvl.columns >= 2 && lvl.columns <= 6)) err(`${c}: columns entre 2 y 6`);
+      if (!(lvl.preview >= 0)) err(`${c}: preview inválido`);
+      if (!Array.isArray(lvl.stars) || lvl.stars.length !== 2 || !(lvl.stars[0] >= 1 && lvl.stars[1] > lvl.stars[0])) err(`${c}: stars debe ser [umbral 3★, umbral 2★] con el segundo mayor`);
+      const mine = decks.filter(dk => dk.kind === lvl.kind && (!dk.courses || dk.courses.includes(c)));
+      const groupsOf = dk => new Set(dk.pairs.filter(p => !p.courses || p.courses.includes(c)).map(p => p.group || p.id)).size;
+      const usable = mine.filter(dk => groupsOf(dk) >= lvl.pairs);
+      const pool = mine.reduce((n, dk) => n + groupsOf(dk), 0);
+      if (!usable.length) err(`${c}: ninguna baraja ${lvl.kind} con ${lvl.pairs} parejas`);
+      if (pool < lvl.pairs * 2) err(`${c}: solo ${pool} parejas distintas (mínimo ${lvl.pairs * 2})`);
+      info.push(`${c}:${lvl.kind}·${pool}`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 20).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [parejas:${total} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words' };

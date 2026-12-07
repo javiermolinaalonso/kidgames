@@ -132,6 +132,10 @@ const GameRegistry = {
       else if (game.mode === 'coloring' && data.config && data.config.coloring) {
         game.rounds = generateColoringRounds(game.data, course.id);
       }
+      // Memory: una partida con las parejas del tipo del curso
+      else if (game.mode === 'memory' && data.config && data.config.memory) {
+        game.rounds = generateMemoryRounds(game.data, course.id);
+      }
       // Sopa de letras: una cuadrícula por tema
       else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
         game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);
