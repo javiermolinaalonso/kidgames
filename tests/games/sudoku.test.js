@@ -9,6 +9,8 @@ describe('Sudoku', () => {
   it('carga sus rondas desde un JSON y no lleva rondas propias', () => {
     expect(SudokuGame.dataSource).toBe('sudoku');
     expect(SudokuGame.rounds.length).toBe(0);
+    expect(SudokuGame.roundCount).toBe(1);
+    expect(data.config.roundCount).toBe(1);
   });
 
   it('metadatos: motor sudoku, Matemáticas, de Infantil 5 años a 6º', () => {
@@ -40,7 +42,7 @@ describe('Sudoku', () => {
       const level = cfg.byCourse[course];
       for (let i = 0; i < 3; i++) {
         const rounds = generateSudokuRounds(data, course);
-        expect(rounds.length).toBe(level.rounds);
+        expect(rounds.length).toBe(1);
         rounds.forEach(round => {
           const empties = round.puzzle.flat().filter(v => !v).length;
           expect(empties >= level.empty[0] && empties <= level.empty[1]).toBe(true);

@@ -992,7 +992,8 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
     : null;
   const texts = symbols ? cfg.texts.symbols : cfg.texts.numbers;
   const fill = text => (text || '').split('{n}').join(String(n));
-  return Array.from({ length: level.rounds }, () => {
+  // un único sudoku por partida salvo que config.roundCount diga otra cosa
+  return Array.from({ length: (data.config && data.config.roundCount) || 1 }, () => {
     const built = buildSudoku(level, rng);
     if (!built) throw new Error(`config.sudoku: no se pudo generar un sudoku para ${courseId}`);
     return {
