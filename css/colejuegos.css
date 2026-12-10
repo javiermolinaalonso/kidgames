@@ -5094,25 +5094,8 @@ a {
   color: var(--ink);
 }
 
-.mem-img { display: flex; align-items: center; justify-content: center; width: 72%; height: 62%; }
-.mem-front:not(.has-both) .mem-img { height: 78%; }
+.mem-img { display: flex; align-items: center; justify-content: center; width: 72%; height: 78%; }
 .mem-img .emoji-img { width: 100%; height: 100%; object-fit: contain; }
-
-.mem-text {
-  max-width: 100%;
-  font-family: var(--font-display);
-  font-size: clamp(.85rem, 2.4vw, 1.25rem);
-  font-weight: 900;
-  line-height: 1.1;
-  text-align: center;
-  overflow-wrap: normal;
-  hyphens: manual;
-}
-
-/* La palabra más larga de la carta cabe entera: la letra se ajusta al ancho de la carta */
-.mem-front { container-type: inline-size; }
-.mem-front .mem-text { font-size: min(1.25rem, calc(92cqw / (var(--len, 6) * .55))); }
-.mem-front.is-text .mem-text { font-size: min(1.5rem, calc(92cqw / (var(--len, 6) * .55))); }
 
 
 /* Pareja encontrada: borde, fondo y marca (no depende solo del color) */
@@ -5160,8 +5143,6 @@ a {
 }
 
 .mem-mini .mem-img { width: 28px; height: 28px; }
-.mem-mini .mem-text { font-size: .95rem; }
-.mem-found-text { flex: 1 1 14rem; color: var(--ink-soft); font-weight: 700; }
 
 @keyframes mem-wobble {
   0%, 100% { transform: rotate(0); }
@@ -5186,13 +5167,6 @@ a {
 @media (max-width: 640px) {
   .mem-board { grid-template-columns: repeat(min(var(--cols), 4), minmax(0, 1fr)); gap: 8px; }
   .mem-face { border-radius: 12px; padding: 4px; }
-  /* Barajas solo de texto: 3 columnas de cartas apaisadas para que la letra sea grande */
-  .mem-kind-synonym .mem-board,
-  .mem-kind-antonym .mem-board,
-  .mem-kind-family .mem-board { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .mem-kind-synonym .mem-card,
-  .mem-kind-antonym .mem-card,
-  .mem-kind-family .mem-card { aspect-ratio: 5 / 4; }
 }
 
 /* ---- css/engines/slide2048.css ---- */
