@@ -459,7 +459,7 @@
     },
     {
       "id": "mochila",
-      "label": "Le esconden la mochila para hacerle rabiar",
+      "label": "Le esconden la mochila a propósito",
       "img": "{img:school/backpack}",
       "emotion": "enfado",
       "courses": [
@@ -680,7 +680,8 @@
       "img": "{img:food/cupcake}",
       "emotion": "verguenza",
       "also": [
-        "alegria"
+        "alegria",
+        "sorpresa"
       ],
       "courses": [
         "p1",

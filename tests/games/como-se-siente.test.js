@@ -40,7 +40,7 @@ describe('¿Cómo se siente?', () => {
   });
 
   it('ninguna situación nombra una emoción (no hay pistas en el texto)', () => {
-    const words = /alegr|feliz|content|trist|miedo|asust|enfad|sorpren|vergüen|orgull/i;
+    const words = /alegr|feliz|content|trist|miedo|asust|enfad|rabi|sorpren|vergüen|orgull/i;
     data.entities.forEach(s => expect(words.test(s.label)).toBe(false));
   });
 
