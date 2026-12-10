@@ -1029,20 +1029,20 @@
           "text": "Pelamos las patatas"
         },
         {
-          "img": "{img:food/egg}",
-          "text": "Batimos los huevos"
-        },
-        {
-          "img": "{img:food/bowl_spoon}",
-          "text": "Lo mezclamos todo"
+          "img": "{img:food/french_fries}",
+          "text": "Las cortamos en trocitos"
         },
         {
           "img": "{img:food/cooking}",
-          "text": "Lo cuajamos en la sartén"
+          "text": "Las freímos en la sartén"
+        },
+        {
+          "img": "{img:food/egg}",
+          "text": "Las mezclamos con huevo batido"
         },
         {
           "img": "{img:food/plate}",
-          "text": "Comemos tortilla"
+          "text": "Cuajamos la tortilla y la comemos"
         }
       ],
       "courses": [
@@ -1393,12 +1393,12 @@
           "text": "Me ducho antes de entrar"
         },
         {
-          "img": "{img:objects/goggles}",
-          "text": "Me pongo las gafas"
+          "img": "{img:habitats/wave}",
+          "text": "Me tiro al agua"
         },
         {
           "img": "{img:people/swimmer}",
-          "text": "Nado en la piscina"
+          "text": "Nado hasta el otro lado"
         },
         {
           "img": "{img:places/house}",
@@ -1598,16 +1598,16 @@
           "text": "Llego a la peluquería"
         },
         {
-          "img": "{img:objects/chair}",
-          "text": "Me siento en el sillón"
-        },
-        {
           "img": "{img:home/shower}",
           "text": "Me lavan el pelo"
         },
         {
           "img": "{img:objects/scissors}",
           "text": "Me cortan el pelo"
+        },
+        {
+          "img": "{img:nature/wind}",
+          "text": "Me secan el pelo"
         },
         {
           "img": "{img:home/mirror}",
