@@ -305,6 +305,36 @@
   margin-top: 12px;
 }
 
+/* Enlaces a la ficha del juego en cada curso */
+.catalog-course-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catalog-course-links a {
+  display: inline-block;
+  min-width: 32px;
+  padding: .2rem .5rem;
+  border: 2px solid rgba(40, 36, 61, .18);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .78rem;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+}
+
+.catalog-course-links a:hover,
+.catalog-course-links a:focus-visible {
+  border-color: var(--line);
+  background: var(--soft);
+}
+
 .catalog-course-pill {
   display: inline-flex;
   align-items: center;
@@ -638,6 +668,7 @@
   .site-header,
   .site-footer,
   .catalog-actions,
+  .catalog-course-links,
   .catalog-count,
   .catalog-legend,
   .catalog-cta,

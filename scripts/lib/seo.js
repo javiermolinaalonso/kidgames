@@ -78,7 +78,7 @@ function examplesFor(game, courseId) {
   return null;
 }
 
-function createSeo({ SITE, courses, areas, games, styles, analytics = '' }) {
+function createSeo({ SITE, courses, areas, games, styles, analytics = '', ogImage = () => null }) {
   const paths = makePaths(courses);
   const courseList = Object.values(courses);
   const gameList = Object.values(games).sort((a, b) => a.title.localeCompare(b.title, 'es'));
@@ -102,8 +102,10 @@ function createSeo({ SITE, courses, areas, games, styles, analytics = '' }) {
       </ol>
     </nav>`;
 
-  function head({ title, description, p, color, image }) {
+  function head({ title, description, p, color }) {
     const pre = prefixOf(p), url = abs(p);
+    // imagen propia de la página (scripts/og.js) o la general del sitio
+    const image = ogImage(p);
     return `  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)}</title>
@@ -116,7 +118,9 @@ function createSeo({ SITE, courses, areas, games, styles, analytics = '' }) {
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${esc(url)}">
-  <meta property="og:image" content="${esc(image || SITE + 'img/og.png')}">
+  <meta property="og:image" content="${esc(image ? SITE + image : SITE + 'img/og.png')}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="${pre}img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="${pre}img/apple-touch-icon.png">

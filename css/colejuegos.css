@@ -811,6 +811,67 @@ a {
   text-align: center;
 }
 
+/* ---------- Juegos por área (enlaces a todas las fichas) ---------- */
+.areas-section {
+  padding: clamp(46px, 6vw, 76px) 0;
+  border-top: 2px solid rgba(40, 36, 61, .09);
+}
+
+.area-grid {
+  columns: 4 250px;
+  column-gap: 16px;
+}
+
+.area-block {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  padding: 16px 18px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--soft);
+  box-shadow: var(--shadow-sm);
+}
+
+.area-block h3 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.area-games {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.area-games li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+}
+
+.area-games a {
+  min-height: 32px;
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.area-games a:hover,
+.area-games a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.area-games__courses {
+  color: var(--ink-soft);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
 /* ---------- Cómo funciona ---------- */
 .how-section {
   padding: clamp(46px, 6vw, 78px) 0;
@@ -3381,6 +3442,36 @@ a {
   margin-top: 12px;
 }
 
+/* Enlaces a la ficha del juego en cada curso */
+.catalog-course-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catalog-course-links a {
+  display: inline-block;
+  min-width: 32px;
+  padding: .2rem .5rem;
+  border: 2px solid rgba(40, 36, 61, .18);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .78rem;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+}
+
+.catalog-course-links a:hover,
+.catalog-course-links a:focus-visible {
+  border-color: var(--line);
+  background: var(--soft);
+}
+
 .catalog-course-pill {
   display: inline-flex;
   align-items: center;
@@ -3714,6 +3805,7 @@ a {
   .site-header,
   .site-footer,
   .catalog-actions,
+  .catalog-course-links,
   .catalog-count,
   .catalog-legend,
   .catalog-cta,
