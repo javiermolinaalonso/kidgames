@@ -60,6 +60,22 @@
     "castle": {
       "emoji": "🏰",
       "status": "ready"
+    },
+    "station": {
+      "emoji": "🚉",
+      "status": "ready"
+    },
+    "beach": {
+      "emoji": "🏖️",
+      "status": "ready"
+    },
+    "factory": {
+      "emoji": "🏭",
+      "status": "ready"
+    },
+    "barber": {
+      "emoji": "💈",
+      "status": "ready"
     }
   }
 }

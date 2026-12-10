@@ -68,6 +68,18 @@
     "canoe": {
       "emoji": "🛶",
       "status": "ready"
+    },
+    "departure": {
+      "emoji": "🛫",
+      "status": "ready"
+    },
+    "arrival": {
+      "emoji": "🛬",
+      "status": "ready"
+    },
+    "truck": {
+      "emoji": "🚚",
+      "status": "ready"
     }
   }
 }

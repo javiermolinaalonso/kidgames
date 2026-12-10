@@ -284,6 +284,26 @@
     "sandwich": {
       "emoji": "🥪",
       "status": "ready"
+    },
+    "bowl_spoon": {
+      "emoji": "🥣",
+      "status": "ready"
+    },
+    "green_apple": {
+      "emoji": "🍏",
+      "status": "ready"
+    },
+    "flatbread": {
+      "emoji": "🫓",
+      "status": "ready"
+    },
+    "salt": {
+      "emoji": "🧂",
+      "status": "ready"
+    },
+    "salad": {
+      "emoji": "🥗",
+      "status": "ready"
     }
   }
 }

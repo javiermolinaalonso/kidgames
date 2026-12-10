@@ -371,6 +371,45 @@ const ORDER_BUILDERS = {
       aria: w.word
     }));
     return orderRound(cfg, direction, items, sorted.map(w => w.key));
+  },
+
+  /**
+   * Viñetas de una historia (data.sequences[]): se eligen level.count pasos,
+   * siempre el primero y el último, sin repetir historia en la partida (state.used).
+   * Con level.connectors la explicación se cuenta con primero, después... por último.
+   */
+  sequence(data, cfg, level, courseId, state = {}) {
+    const pool = (data.sequences || []).filter(s => isAvailableFor(s, courseId) && s.steps.length >= level.count);
+    state.used = state.used || new Set();
+    let fresh = pool.filter(s => !state.used.has(s.id));
+    if (!fresh.length) { state.used.clear(); fresh = pool; }
+    const story = fresh[randomInt(0, fresh.length - 1)];
+    state.used.add(story.id);
+    const last = story.steps.length - 1;
+    const middle = Cole.shuffle(Array.from({ length: last - 1 }, (_, i) => i + 1)).slice(0, level.count - 2);
+    const picked = [0, ...middle.sort((a, b) => a - b), last];
+    const items = picked.map(index => {
+      const step = story.steps[index];
+      return {
+        id: String(index),
+        label: step.text,
+        html: resolveTokens(`<span class="story-card"><span class="story-img">${step.img}</span><span class="story-text">${step.text}</span></span>`),
+        aria: step.text
+      };
+    });
+    const round = orderRound(cfg, 'asc', items, picked.map(String), { title: story.title });
+    if (level.ends) round.ends = level.ends;
+    if (level.connectors && cfg.connectors) {
+      const c = cfg.connectors;
+      const lower = text => text.charAt(0).toLowerCase() + text.slice(1);
+      const parts = items.map((item, i) => {
+        if (i === 0) return `${c.first} ${lower(item.label)}`;
+        if (i === items.length - 1) return `y ${c.last} ${lower(item.label)}`;
+        return `${c.middle[(i - 1) % c.middle.length]} ${lower(item.label)}`;
+      });
+      round.explanation = `${parts.slice(0, -1).join(', ')} ${parts[parts.length - 1]}.`;
+    }
+    return round;
   }
 };
 
@@ -380,7 +419,8 @@ function generateOrderRounds(data, count, courseId) {
   if (!build) throw new Error(`config.order.kind desconocido: ${cfg.kind}`);
   const level = orderLevel(cfg, courseId);
   if (!level) throw new Error(`config.order sin nivel para el curso ${courseId}`);
-  return Array.from({ length: count }, () => build(data, cfg, level, courseId));
+  const state = {};
+  return Array.from({ length: count }, () => build(data, cfg, level, courseId, state));
 }
 
 /* ==========================================================================

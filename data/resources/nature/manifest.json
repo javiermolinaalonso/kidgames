@@ -168,6 +168,26 @@
     "rose": {
       "emoji": "🌹",
       "status": "ready"
+    },
+    "chestnut": {
+      "emoji": "🌰",
+      "status": "ready"
+    },
+    "sunrise": {
+      "emoji": "🌅",
+      "status": "ready"
+    },
+    "full_moon": {
+      "emoji": "🌕",
+      "status": "ready"
+    },
+    "new_moon": {
+      "emoji": "🌑",
+      "status": "ready"
+    },
+    "sheaf": {
+      "emoji": "🌾",
+      "status": "ready"
     }
   }
 }

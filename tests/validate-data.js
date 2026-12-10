@@ -400,10 +400,10 @@ for (const dataId of targets) {
   }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
-    const kinds = { numbers: null, sizes: 'objects', words: 'words' };
-    if (!o || !(o.kind in kinds)) err('config.order.kind inválido (numbers|sizes|words)');
+    const kinds = { numbers: null, sizes: 'objects', words: 'words', sequence: 'sequences' };
+    if (!o || !(o.kind in kinds)) err('config.order.kind inválido (numbers|sizes|words|sequence)');
     else {
-      const need = o.kind === 'words' ? MIN_POOL : 12;
+      const need = o.kind === 'words' || o.kind === 'sequence' ? MIN_POOL : 12;
       const poolName = kinds[o.kind];
       const list = poolName ? d[poolName] : null;
       if (poolName && (!Array.isArray(list) || list.length < need)) err(`${poolName}: mínimo ${need} elementos`);
@@ -415,15 +415,23 @@ for (const dataId of targets) {
         if (seen.has(key)) err(`${poolName}: duplicado ${key}`); seen.add(key);
         if (x.word && /ñ/i.test(x.word)) err(`palabra con ñ no soportada en el orden alfabético: ${x.word}`);
         (x.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${key}: curso ${c} no pertenece al juego`); });
+        if (o.kind === 'sequence') {
+          if (!x.title || !Array.isArray(x.steps) || x.steps.length < 3) err(`${key}: necesita title y al menos 3 steps`);
+          (x.steps || []).forEach((st, j) => {
+            if (!st.text || !/^\{img:[a-z_]+\/[a-z0-9_]+\}$/.test(st.img || '')) err(`${key} paso ${j + 1}: necesita text e img {img:...}`);
+          });
+          const imgs = (x.steps || []).map(st => st.img);
+          if (new Set(imgs).size !== imgs.length) err(`${key}: imágenes repetidas en la misma historia`);
+        }
       });
       for (const c of game.courses) {
         const lvl = (o.byCourse && o.byCourse[c]) || o.default;
         if (!lvl) { err(`sin nivel para ${c}`); continue; }
         if (!(lvl.count >= 2)) err(`${c}: count inválido`);
-        const av = list ? list.filter(x => !x.courses || x.courses.includes(c)).length : null;
+        const av = list ? list.filter(x => (!x.courses || x.courses.includes(c)) && (o.kind !== 'sequence' || x.steps.length >= lvl.count)).length : null;
         if (o.kind === 'numbers' && lvl.max - lvl.min + 1 < lvl.count) err(`${c}: rango menor que count`);
         if (o.kind === 'sizes' && lvl.count > o.sizeLevels) err(`${c}: count mayor que sizeLevels`);
-        if (o.kind !== 'numbers' && av < (o.kind === 'words' ? lvl.count * 4 : 3)) err(`${c}: pocos elementos disponibles (${av})`);
+        if (o.kind !== 'numbers' && av < (o.kind === 'words' ? lvl.count * 4 : o.kind === 'sequence' ? roundCount * 2 : 3)) err(`${c}: pocos elementos disponibles (${av})`);
         info.push(`${c}:${lvl.count}`);
       }
     }

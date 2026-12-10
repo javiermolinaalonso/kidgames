@@ -172,6 +172,14 @@
     "yellow_square": {
       "emoji": "🟨",
       "status": "ready"
+    },
+    "cold_face": {
+      "emoji": "🥶",
+      "status": "ready"
+    },
+    "zzz": {
+      "emoji": "💤",
+      "status": "ready"
     }
   }
 }

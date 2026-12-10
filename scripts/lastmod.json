@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "0152ae62980e1407",
+    "hash": "efb85b9bf99c629a",
     "date": "2026-12-10"
   },
   "contenido.html": {
-    "hash": "c0cb11dfe9b455c5",
+    "hash": "dd55bf95fe1adb87",
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/index.html": {
@@ -32,11 +32,11 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/index.html": {
-    "hash": "e1c5ee5e6c07b4e8",
+    "hash": "173d9a35cfe8770f",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/comunicacion-y-representacion/index.html": {
-    "hash": "8de95ed714f2a05c",
+    "hash": "b0ce2422f3dce34d",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/descubrimiento-del-entorno/index.html": {
@@ -48,7 +48,7 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/index.html": {
-    "hash": "31238fb71ad38fda",
+    "hash": "3197c668c5b11753",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/descubrimiento-del-entorno/index.html": {
@@ -72,7 +72,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/index.html": {
-    "hash": "f3a199cd439d893d",
+    "hash": "195dd9a82e6a44fd",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/descubrimiento-del-entorno/index.html": {
@@ -203,6 +203,10 @@
     "hash": "b5e3af9a79843915",
     "date": "2026-12-10"
   },
+  "cursos/1-primaria/ordenar-historia.html": {
+    "hash": "99fb06d06b91f2e7",
+    "date": "2026-12-10"
+  },
   "cursos/1-primaria/ordenar-numeros.html": {
     "hash": "461fa04eec451215",
     "date": "2026-12-10"
@@ -289,6 +293,10 @@
   },
   "cursos/2-primaria/ordenar-alfabeto.html": {
     "hash": "f16c4b99efe546bb",
+    "date": "2026-12-10"
+  },
+  "cursos/2-primaria/ordenar-historia.html": {
+    "hash": "fc8b9fc373a4f236",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/ordenar-numeros.html": {
@@ -752,7 +760,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/cuentos.html": {
-    "hash": "047def793714c227",
+    "hash": "8fccea03a43e2f9b",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/emociones.html": {
@@ -779,6 +787,10 @@
     "hash": "2ea7b31516d8d0b5",
     "date": "2026-12-10"
   },
+  "cursos/infantil-5-anos/ordenar-historia.html": {
+    "hash": "ae62667243a07ca3",
+    "date": "2026-12-10"
+  },
   "cursos/infantil-5-anos/ordenar-numeros.html": {
     "hash": "3a9578172032af89",
     "date": "2026-12-10"
@@ -792,7 +804,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/sonidos.html": {
-    "hash": "b448db81ec516646",
+    "hash": "9eb5ae611b2b6fc4",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/sudoku.html": {

@@ -41,7 +41,7 @@ describe('OrderEngine', () => {
 
 describe('Generadores de ordenar', () => {
   const read = id => readGameData(id);
-  const games = ['ordenar-numeros', 'ordenar-tamanos', 'ordenar-alfabeto'];
+  const games = ['ordenar-numeros', 'ordenar-tamanos', 'ordenar-alfabeto', 'ordenar-historia'];
 
   games.forEach(id => {
     it(`${id}: genera rondas válidas y ordenables en todos sus cursos`, () => {
@@ -91,5 +91,30 @@ describe('Generadores de ordenar', () => {
       const prefix = key(hard.items[0].label).slice(0, 3);
       expect(hard.items.every(x => key(x.label).startsWith(prefix))).toBe(true);
     }
+  });
+
+  it('historias: primer y último paso fijos, orden creciente, sin repetir historia y conectores en 2º', () => {
+    const data = read('ordenar-historia');
+    ['inf5', 'p1', 'p2'].forEach(course => {
+      for (let i = 0; i < 20; i++) {
+        const rounds = generateOrderRounds(data, 6, course);
+        const titles = rounds.map(r => r.prompt);
+        expect(new Set(titles).size).toBe(6);
+        rounds.forEach(round => {
+          const story = data.sequences.find(s => round.prompt.endsWith(s.title));
+          expect(!!story).toBe(true);
+          const idx = round.order.map(Number);
+          expect(idx[0]).toBe(0);
+          expect(idx[idx.length - 1]).toBe(story.steps.length - 1);
+          idx.slice(1).forEach((v, k) => expect(v > idx[k]).toBe(true));
+          expect(round.items.every(x => x.html.includes('emoji-img') && !x.html.includes('{img:'))).toBe(true);
+          expect(round.explanation.includes('{')).toBe(false);
+          if (course === 'p2') {
+            expect(round.explanation.startsWith('Primero ')).toBe(true);
+            expect(round.explanation.includes(' y por último ')).toBe(true);
+          }
+        });
+      }
+    });
   });
 });
