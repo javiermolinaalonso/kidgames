@@ -85,6 +85,16 @@ class QuizEngine extends GameEngine {
   }
 
   /**
+   * Clase de rejilla según el número de opciones (3 o menos en fila, 5 en una fila de letras).
+   * @param {number} count - Número de opciones
+   * @returns {string} Clase CSS
+   */
+  optionsLayout(count) {
+    if (count === 5) return 'options--five';
+    return count <= 3 ? 'options--three' : '';
+  }
+
+  /**
    * Renderiza una ronda de quiz.
    */
   renderRound() {
@@ -130,7 +140,7 @@ class QuizEngine extends GameEngine {
       say,
       lang,
       visual: visualHTML,
-      body: `<div class="options ${options.length <= 3 ? 'options--three' : ''}" id="options">
+      body: `<div class="options ${this.optionsLayout(options.length)}" id="options">
           ${options.map((opt, i) => this.optionMarkup(opt, i)).join('')}
         </div>`
     }), { say, lang });

@@ -123,7 +123,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 
 | Modo | Clase | Uso |
 |---|---|---|
-| `quiz` | QuizEngine | Preguntas con opciones (incluye sílabas, acentos, colores en inglés) |
+| `quiz` | QuizEngine | Preguntas con 2-5 opciones (incluye sílabas, acentos, colores en inglés; 5 opciones en una fila, p. ej. las vocales) |
 | `coins` | CoinsEngine | Pagar importes con monedas de 1, 2 y billete de 5 € |
 | `sort` | SortEngine | Clasificar en contenedores; textos configurables con `config.sort` (`prompt`, `say`, `binAria`, `hint`) |
 | `move` | MoveEngine | Pausas activas con temporizador |

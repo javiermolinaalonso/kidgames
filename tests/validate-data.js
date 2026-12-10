@@ -520,7 +520,7 @@ for (const dataId of targets) {
         } else {
           if (!r.prompt || !r.say) err(`${tag} sin prompt/say`);
           const o = r.options;
-          if (!Array.isArray(o) || o.length < 2 || o.length > 4) err(`${tag} options debe tener 2-4`);
+          if (!Array.isArray(o) || o.length < 2 || o.length > 5) err(`${tag} options debe tener 2-5`);
           else {
             if (o.filter(x => x.correct).length !== 1) err(`${tag} debe haber exactamente 1 correcta`);
             const labels = o.map(x => x.label || x.aria || x.html);
