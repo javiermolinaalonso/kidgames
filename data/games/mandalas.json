@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-10",
   "id": "mandalas",
   "title": "Colorear mandalas",
-  "description": "Mandalas generados con simetría radial: más secciones y más finas en cada curso. Se pintan rellenando secciones enteras.",
+  "description": "Mandalas generados con simetría radial: circulares o con contorno de polígono, estrella o festón; más secciones y más finas en cada curso. Se pintan rellenando secciones enteras.",
   "config": {
     "roundCount": 1,
     "coloring": {
@@ -3495,6 +3495,2865 @@
           "shape": "petal",
           "width": 0.87,
           "dots": true
+        }
+      ]
+    },
+    {
+      "id": "m106",
+      "name": "Pentágono",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.365,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m107",
+      "name": "Lucero",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.357,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.333,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m108",
+      "name": "Medalla",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.299,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 8,
+        "inner": 0.72
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m109",
+      "name": "Copo de nieve",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.361,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 6,
+        "inner": 0.65
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.39,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m110",
+      "name": "Farol",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.21,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 8,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.4
+        }
+      ]
+    },
+    {
+      "id": "m111",
+      "name": "Colmena",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.272,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 6
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.374
+        }
+      ]
+    },
+    {
+      "id": "m112",
+      "name": "Nube",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.219,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 6,
+        "depth": 0.22
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m113",
+      "name": "Puntilla",
+      "courses": [
+        "inf3"
+      ],
+      "center": 0.386,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 8,
+        "depth": 0.16
+      },
+      "rings": [
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.268,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m114",
+      "name": "Vela",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.247,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 3
+      },
+      "rings": [
+        {
+          "radius": 0.618,
+          "petals": 3,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m115",
+      "name": "Cristal",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.293,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 6,
+        "inner": 0.65
+      },
+      "rings": [
+        {
+          "radius": 0.667,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m116",
+      "name": "Nube",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.194,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 6,
+        "depth": 0.22
+      },
+      "rings": [
+        {
+          "radius": 0.612,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.27,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m117",
+      "name": "Escarapela",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.316,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.665,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m118",
+      "name": "Colmena",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.175,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 6
+      },
+      "rings": [
+        {
+          "radius": 0.647,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.361,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m119",
+      "name": "Trébol de la suerte",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.233,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.588,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m120",
+      "name": "Cometa",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.3,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.688,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.342
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m121",
+      "name": "Trébol",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.252,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.59,
+          "petals": 3,
+          "shape": "wave",
+          "twist": -0.354
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m122",
+      "name": "Estrella de mar",
+      "courses": [
+        "inf4"
+      ],
+      "center": 0.197,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.583,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.277
+        }
+      ]
+    },
+    {
+      "id": "m123",
+      "name": "Trébol",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.265,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.686,
+          "petals": 3,
+          "shape": "petal",
+          "width": 0.88,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.747
+        }
+      ]
+    },
+    {
+      "id": "m124",
+      "name": "Trébol de la suerte",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.288,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.591,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.876,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.844
+        }
+      ]
+    },
+    {
+      "id": "m125",
+      "name": "Lucero",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.223,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.608,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.312
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "wave",
+          "twist": 0.332
+        }
+      ]
+    },
+    {
+      "id": "m126",
+      "name": "Balón",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.257,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.594,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m127",
+      "name": "Hexágono",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.162,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 6
+      },
+      "rings": [
+        {
+          "radius": 0.594,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.393
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.318,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m128",
+      "name": "Cometa",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.213,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.632,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.726
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.813,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m129",
+      "name": "Pañuelo",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.297,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.615,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.734
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.873,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m130",
+      "name": "Encaje",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.159,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 8,
+        "depth": 0.16
+      },
+      "rings": [
+        {
+          "radius": 0.546,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.303,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m131",
+      "name": "Sol radiante",
+      "courses": [
+        "inf5"
+      ],
+      "center": 0.205,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 8,
+        "inner": 0.72
+      },
+      "rings": [
+        {
+          "radius": 0.571,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m132",
+      "name": "Pañuelo",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.183,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.49,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.295
+        },
+        {
+          "radius": 0.708,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.363
+        }
+      ]
+    },
+    {
+      "id": "m133",
+      "name": "Brillo",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.168,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 4,
+        "inner": 0.55
+      },
+      "rings": [
+        {
+          "radius": 0.422,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.67,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.256,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m134",
+      "name": "Balón",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.233,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.479,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.775,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.32
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.251,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m135",
+      "name": "Trébol de la suerte",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.181,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.491,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.393
+        },
+        {
+          "radius": 0.771,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.362
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m136",
+      "name": "Lucero",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.193,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.47,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.732,
+          "petals": 10,
+          "shape": "wave",
+          "twist": -0.301
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.352
+        }
+      ]
+    },
+    {
+      "id": "m137",
+      "name": "Diamante",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.284,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.5,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.275,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.73,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.286
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.794
+        }
+      ]
+    },
+    {
+      "id": "m138",
+      "name": "Hélice de hojas",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.135,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.439,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.349,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.686,
+          "petals": 9,
+          "shape": "wave",
+          "twist": -0.264
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m139",
+      "name": "Escarcha",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.315,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 6,
+        "inner": 0.65
+      },
+      "rings": [
+        {
+          "radius": 0.568,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.393
+        },
+        {
+          "radius": 0.767,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.278,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "wave",
+          "twist": -0.252,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m140",
+      "name": "Medalla",
+      "courses": [
+        "p1"
+      ],
+      "center": 0.159,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 8,
+        "inner": 0.72
+      },
+      "rings": [
+        {
+          "radius": 0.461,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.345,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.742,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.346
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.303
+        }
+      ]
+    },
+    {
+      "id": "m141",
+      "name": "Pirámide",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.152,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 3
+      },
+      "rings": [
+        {
+          "radius": 0.476,
+          "petals": 9,
+          "shape": "wave",
+          "twist": -0.278
+        },
+        {
+          "radius": 0.724,
+          "petals": 9,
+          "shape": "wave",
+          "twist": -0.299,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 9,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m142",
+      "name": "Colmena",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.268,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 6
+      },
+      "rings": [
+        {
+          "radius": 0.543,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.306
+        },
+        {
+          "radius": 0.738,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.327
+        }
+      ]
+    },
+    {
+      "id": "m143",
+      "name": "Trébol",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.202,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.447,
+          "petals": 3,
+          "shape": "petal",
+          "width": 0.776
+        },
+        {
+          "radius": 0.707,
+          "petals": 3,
+          "shape": "wave",
+          "twist": 0.346
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.79
+        }
+      ]
+    },
+    {
+      "id": "m144",
+      "name": "Escarapela",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.258,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.493,
+          "petals": 15,
+          "shape": "wave",
+          "twist": -0.291,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.784,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.742,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 5,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m145",
+      "name": "Pañuelo",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.307,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.526,
+          "petals": 4,
+          "shape": "wave",
+          "twist": 0.308
+        },
+        {
+          "radius": 0.779,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.357,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.255,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m146",
+      "name": "Estrella de mar",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.268,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.536,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.764,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 20,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m147",
+      "name": "Joya",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.127,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.398,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.321,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.711,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.868
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.787,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m148",
+      "name": "Galleta",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.176,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 6,
+        "depth": 0.22
+      },
+      "rings": [
+        {
+          "radius": 0.43,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.736,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.774,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m149",
+      "name": "Destello",
+      "courses": [
+        "p2"
+      ],
+      "center": 0.219,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 4,
+        "inner": 0.55
+      },
+      "rings": [
+        {
+          "radius": 0.457,
+          "petals": 4,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.745,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.296,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m150",
+      "name": "Cruz de flores",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.212,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.402,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.6,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.828
+        },
+        {
+          "radius": 0.798,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.802,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m151",
+      "name": "Joya",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.248,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.427,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.717
+        },
+        {
+          "radius": 0.598,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.294,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.781,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.791,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.345,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m152",
+      "name": "Blonda",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.265,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 12,
+        "depth": 0.1
+      },
+      "rings": [
+        {
+          "radius": 0.423,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.643,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.344,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.823,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.26,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m153",
+      "name": "Balón",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.169,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.379,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.592,
+          "petals": 10,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.769,
+          "petals": 15,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m154",
+      "name": "Colmena",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.236,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 6
+      },
+      "rings": [
+        {
+          "radius": 0.41,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.27
+        },
+        {
+          "radius": 0.627,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.791,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.336,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m155",
+      "name": "Brillo",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.316,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 4,
+        "inner": 0.55
+      },
+      "rings": [
+        {
+          "radius": 0.494,
+          "petals": 4,
+          "shape": "petal",
+          "width": 0.777,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.663,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.272,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.82,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.342,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m156",
+      "name": "Estrellita",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.131,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.346,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.302
+        },
+        {
+          "radius": 0.539,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.771,
+          "petals": 15,
+          "shape": "wave",
+          "twist": -0.371,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 20,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m157",
+      "name": "Encaje",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.225,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 8,
+        "depth": 0.16
+      },
+      "rings": [
+        {
+          "radius": 0.408,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.579,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.814,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.372
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.263,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m158",
+      "name": "Pañuelo",
+      "courses": [
+        "p3"
+      ],
+      "center": 0.197,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.377,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.396,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.613,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.713
+        },
+        {
+          "radius": 0.821,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m159",
+      "name": "Encaje",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.176,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 8,
+        "depth": 0.16
+      },
+      "rings": [
+        {
+          "radius": 0.395,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.277
+        },
+        {
+          "radius": 0.617,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.834,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.303
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.357
+        }
+      ]
+    },
+    {
+      "id": "m160",
+      "name": "Ventana",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.247,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.442,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.701
+        },
+        {
+          "radius": 0.614,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.335
+        },
+        {
+          "radius": 0.835,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.385
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m161",
+      "name": "Cristal",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.292,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 6,
+        "inner": 0.65
+      },
+      "rings": [
+        {
+          "radius": 0.462,
+          "petals": 24,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.615,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.8,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.82,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m162",
+      "name": "Hélice de hojas",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.147,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.323,
+          "petals": 3,
+          "shape": "wave",
+          "twist": -0.372,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.482,
+          "petals": 9,
+          "shape": "wave",
+          "twist": 0.389
+        },
+        {
+          "radius": 0.656,
+          "petals": 9,
+          "shape": "petal",
+          "width": 0.703
+        },
+        {
+          "radius": 0.805,
+          "petals": 9,
+          "shape": "petal",
+          "width": 0.72,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m163",
+      "name": "Brillo",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.314,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 4,
+        "inner": 0.55
+      },
+      "rings": [
+        {
+          "radius": 0.495,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.657,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.835,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.368
+        }
+      ]
+    },
+    {
+      "id": "m164",
+      "name": "Cometa",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.176,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.338,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.364
+        },
+        {
+          "radius": 0.513,
+          "petals": 8,
+          "shape": "wave",
+          "twist": 0.344,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.657,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.26,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.841,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.309
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m165",
+      "name": "Tapete",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.205,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 12,
+        "depth": 0.1
+      },
+      "rings": [
+        {
+          "radius": 0.423,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.64,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.808,
+          "petals": 24,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m166",
+      "name": "Escarapela",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.245,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.427,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.855
+        },
+        {
+          "radius": 0.594,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.815,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.773,
+          "petals": 20,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.87,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m167",
+      "name": "Cruz de flores",
+      "courses": [
+        "p4"
+      ],
+      "center": 0.195,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.397,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.392,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.61,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.814,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.317
+        }
+      ]
+    },
+    {
+      "id": "m168",
+      "name": "Lucero",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.252,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.421,
+          "petals": 20,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.574,
+          "petals": 5,
+          "shape": "petal",
+          "width": 0.828,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.733,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.351,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.873,
+          "petals": 15,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 20,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m169",
+      "name": "Trébol",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.209,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.379,
+          "petals": 3,
+          "shape": "petal",
+          "width": 0.787,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.528,
+          "petals": 9,
+          "shape": "petal",
+          "width": 0.878,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.693,
+          "petals": 9,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.834,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.756,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m170",
+      "name": "Rombo",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.277,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.406,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.555,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.271,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.695,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.848,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m171",
+      "name": "Baldosa",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.244,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.384,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.536,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.696,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.83,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m172",
+      "name": "Cruz de flores",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.281,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.443,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.733,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.568,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.731,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.88,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.385,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.373,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m173",
+      "name": "Copo de nieve",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.149,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 6,
+        "inner": 0.65
+      },
+      "rings": [
+        {
+          "radius": 0.302,
+          "petals": 18,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.461,
+          "petals": 18,
+          "shape": "wave",
+          "twist": -0.273,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.632,
+          "petals": 6,
+          "shape": "wave",
+          "twist": 0.257
+        },
+        {
+          "radius": 0.815,
+          "petals": 6,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": -0.295
+        }
+      ]
+    },
+    {
+      "id": "m174",
+      "name": "Farol",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.209,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 8,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.356,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.317
+        },
+        {
+          "radius": 0.508,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.281
+        },
+        {
+          "radius": 0.678,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.818,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 24,
+          "shape": "wave",
+          "twist": -0.342,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m175",
+      "name": "Medalla",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.296,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 8,
+        "inner": 0.72
+      },
+      "rings": [
+        {
+          "radius": 0.432,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.358,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.557,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.313
+        },
+        {
+          "radius": 0.697,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.849,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.369
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m176",
+      "name": "Encaje",
+      "courses": [
+        "p5"
+      ],
+      "center": 0.298,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 8,
+        "depth": 0.16
+      },
+      "rings": [
+        {
+          "radius": 0.419,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.705
+        },
+        {
+          "radius": 0.561,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.303,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.708,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.839,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.738
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.302,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m177",
+      "name": "Trébol",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.241,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 3,
+        "depth": 0.32
+      },
+      "rings": [
+        {
+          "radius": 0.371,
+          "petals": 3,
+          "shape": "petal",
+          "width": 0.877,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.511,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.786
+        },
+        {
+          "radius": 0.667,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.844,
+          "petals": 9,
+          "shape": "petal",
+          "width": 0.704,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 6,
+          "shape": "petal",
+          "width": 0.87
+        }
+      ]
+    },
+    {
+      "id": "m178",
+      "name": "Estrella de mar",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.129,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 5,
+        "inner": 0.6
+      },
+      "rings": [
+        {
+          "radius": 0.295,
+          "petals": 5,
+          "shape": "wave",
+          "twist": 0.312,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.424,
+          "petals": 5,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.552,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.747
+        },
+        {
+          "radius": 0.706,
+          "petals": 5,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.858,
+          "petals": 20,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 20,
+          "shape": "petal",
+          "width": 0.832,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m179",
+      "name": "Escarapela",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.244,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 5
+      },
+      "rings": [
+        {
+          "radius": 0.362,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.822
+        },
+        {
+          "radius": 0.505,
+          "petals": 10,
+          "shape": "petal",
+          "width": 0.799,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.64,
+          "petals": 5,
+          "shape": "wave",
+          "twist": -0.385,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.757,
+          "petals": 20,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.872,
+          "petals": 20,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 10,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m180",
+      "name": "Tuerca",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.318,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 6
+      },
+      "rings": [
+        {
+          "radius": 0.458,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.871
+        },
+        {
+          "radius": 0.613,
+          "petals": 18,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.753,
+          "petals": 6,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.894,
+          "petals": 24,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 24,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m181",
+      "name": "Trébol de la suerte",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.261,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 4,
+        "depth": 0.3
+      },
+      "rings": [
+        {
+          "radius": 0.426,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.571,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.722,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.721,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.845
+        },
+        {
+          "radius": 0.877,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.272,
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.32,
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m182",
+      "name": "Sol radiante",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.305,
+      "rotation": 0,
+      "outline": {
+        "type": "star",
+        "points": 8,
+        "inner": 0.72
+      },
+      "rings": [
+        {
+          "radius": 0.43,
+          "petals": 8,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.588,
+          "petals": 24,
+          "shape": "wave",
+          "twist": -0.328,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.73,
+          "petals": 8,
+          "shape": "petal",
+          "width": 0.84
+        },
+        {
+          "radius": 0.864,
+          "petals": 8,
+          "shape": "wave",
+          "twist": -0.254
+        },
+        {
+          "radius": 1,
+          "petals": 24,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m183",
+      "name": "Joya",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.219,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 4
+      },
+      "rings": [
+        {
+          "radius": 0.357,
+          "petals": 4,
+          "shape": "wave",
+          "twist": -0.292
+        },
+        {
+          "radius": 0.501,
+          "petals": 16,
+          "shape": "wave",
+          "twist": -0.331
+        },
+        {
+          "radius": 0.624,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.765,
+          "petals": 12,
+          "shape": "petal",
+          "width": 0.746,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.896,
+          "petals": 16,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 4,
+          "shape": "sector"
+        }
+      ]
+    },
+    {
+      "id": "m184",
+      "name": "Octógono",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.2,
+      "rotation": 0,
+      "outline": {
+        "type": "polygon",
+        "sides": 8,
+        "turn": 0.5
+      },
+      "rings": [
+        {
+          "radius": 0.349,
+          "petals": 16,
+          "shape": "wave",
+          "twist": 0.294
+        },
+        {
+          "radius": 0.491,
+          "petals": 8,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.662,
+          "petals": 16,
+          "shape": "petal",
+          "width": 0.777,
+          "offset": 0.5
+        },
+        {
+          "radius": 0.855,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 1,
+          "petals": 16,
+          "shape": "sector",
+          "offset": 0.5
+        }
+      ]
+    },
+    {
+      "id": "m185",
+      "name": "Blonda",
+      "courses": [
+        "p6"
+      ],
+      "center": 0.245,
+      "rotation": 0,
+      "outline": {
+        "type": "scallop",
+        "bumps": 12,
+        "depth": 0.1
+      },
+      "rings": [
+        {
+          "radius": 0.376,
+          "petals": 24,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.532,
+          "petals": 12,
+          "shape": "sector",
+          "offset": 0.5
+        },
+        {
+          "radius": 0.682,
+          "petals": 12,
+          "shape": "sector"
+        },
+        {
+          "radius": 0.845,
+          "petals": 24,
+          "shape": "sector"
+        },
+        {
+          "radius": 1,
+          "petals": 12,
+          "shape": "wave",
+          "twist": 0.353
         }
       ]
     }

@@ -230,6 +230,15 @@ for (const dataId of targets) {
       if (!m.id || !m.name || !Array.isArray(m.rings) || !m.rings.length) err(`mandala sin id/name/rings: ${m.id}`);
       if (ids.has(m.id)) err(`mandala duplicado ${m.id}`); ids.add(m.id);
       if (!(m.center > 0.05 && m.center < 0.6)) err(`${m.id}: center fuera de rango`);
+      const ol = m.outline;
+      if (ol) {
+        const inRange = (v, lo, hi) => typeof v === 'number' && v >= lo && v <= hi;
+        if (ol.type === 'polygon') { if (!(Number.isInteger(ol.sides) && inRange(ol.sides, 3, 12))) err(`${m.id}: outline.sides fuera de 3-12`); }
+        else if (ol.type === 'star') { if (!(Number.isInteger(ol.points) && inRange(ol.points, 3, 12) && inRange(ol.inner, 0.3, 0.95))) err(`${m.id}: outline de estrella inválido`); }
+        else if (ol.type === 'scallop') { if (!(Number.isInteger(ol.bumps) && inRange(ol.bumps, 3, 16) && inRange(ol.depth, 0.05, 0.5))) err(`${m.id}: outline festoneado inválido`); }
+        else err(`${m.id}: outline.type inválido`);
+        if (ol.turn !== undefined && !inRange(ol.turn, 0, 1)) err(`${m.id}: outline.turn fuera de 0-1`);
+      }
       let r = m.center;
       (m.rings || []).forEach((ring, i) => {
         if (!SHAPES.includes(ring.shape)) err(`${m.id}: anillo ${i + 1} con shape inválido`);
