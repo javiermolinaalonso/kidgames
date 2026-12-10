@@ -36,7 +36,7 @@ function createCatalog({ courses, areas, games, upcoming = [], paths }) {
               <span class="course-stars" data-course-stars="${course.id}" aria-label="0 estrellas conseguidas">★ 0</span>
             </span>
             <span class="course-name">${esc(course.name)}</span>
-            <span class="course-meta">${esc(course.stage)} · ${esc(course.cycle)}</span>
+            <span class="course-meta">${esc(course.stage)}${course.stage === 'Infantil' ? '' : ` · ${esc(course.cycle)}`}</span>
             <span class="course-tagline">${esc(course.tagline)}</span>
             <span class="course-footer">
               <span class="course-areas" aria-hidden="true">${areaEmojis}</span>

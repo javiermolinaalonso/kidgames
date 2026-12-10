@@ -84,7 +84,7 @@
       hero.innerHTML = `
         <div class="lobby-hero__copy">
           <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Cambiar de curso</a>
-          <span class="eyebrow">${course.stage} · ${course.cycle}</span>
+          <span class="eyebrow">${course.stage}${course.stage === 'Infantil' ? '' : ` · ${course.cycle}`}</span>
           <h1>${course.name}</h1>
           <p>${course.tagline}. Elige un juego y practica lo que estás aprendiendo en el cole.</p>
           <div class="lobby-stats">

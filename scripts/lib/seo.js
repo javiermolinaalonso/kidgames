@@ -370,7 +370,7 @@ ${footer(pre)}
     return listingPage({
       p, h1, description, color: course.color,
       title: `${h1} · Juegos gratis online · ColeJuegos`,
-      lead: `${games.length} juegos cortos para ${esc(ageLabel(course))}, de ${esc(course.stage)} (${esc(course.cycle)}). ${esc(course.tagline)}: cada juego trabaja una parte del currículo LOMLOE de ${esc(join(areaNames))}. Se juega en el navegador, sin registro ni anuncios. <a href="${prefixOf(p)}juegos.html?curso=${course.id}">Abrir la ludoteca de ${esc(label)}</a> para ver tus estrellas.`,
+      lead: `${games.length} juegos cortos para ${esc(ageLabel(course))}, de ${esc(course.stage)}${course.stage === 'Infantil' ? '' : ` (${esc(course.cycle)})`}. ${esc(course.tagline)}: cada juego trabaja una parte del currículo LOMLOE de ${esc(join(areaNames))}. Se juega en el navegador, sin registro ni anuncios. <a href="${prefixOf(p)}juegos.html?curso=${course.id}">Abrir la ludoteca de ${esc(label)}</a> para ver tus estrellas.`,
       crumbs: [['Inicio', 'index.html'], [label, p]],
       sections: areaIds.map(a => ({
         area: areas[a], courseId: course.id, heading: areas[a].name,
