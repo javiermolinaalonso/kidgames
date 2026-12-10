@@ -1,0 +1,3321 @@
+{
+  "version": "1.0",
+  "id": "vocales",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "¿Dónde está la A?",
+      "say": "A. ¿Dónde está la A? A, de abeja.",
+      "visual": "<span class=\"big-emoji\">{img:animals/abeja}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        }
+      ],
+      "explanation": "¡Esta es la A! La A de abeja.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la A?",
+      "say": "A. ¿Dónde está la A? A, de araña.",
+      "visual": "<span class=\"big-emoji\">{img:animals/arana}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la A! La A de araña.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la A?",
+      "say": "A. ¿Dónde está la A? A, de ardilla.",
+      "visual": "<span class=\"big-emoji\">{img:animals/ardilla}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        }
+      ],
+      "explanation": "¡Esta es la A! La A de ardilla.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la A?",
+      "say": "A. ¿Dónde está la A? A, de avión.",
+      "visual": "<span class=\"big-emoji\">{img:objects/airplane}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la A! La A de avión.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la E?",
+      "say": "E. ¿Dónde está la E? E, de elefante.",
+      "visual": "<span class=\"big-emoji\">{img:animals/elefante}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        }
+      ],
+      "explanation": "¡Esta es la E! La E de elefante.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la E?",
+      "say": "E. ¿Dónde está la E? E, de erizo.",
+      "visual": "<span class=\"big-emoji\">{img:animals/erizo}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la E! La E de erizo.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la E?",
+      "say": "E. ¿Dónde está la E? E, de estrella.",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        }
+      ],
+      "explanation": "¡Esta es la E! La E de estrella.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la E?",
+      "say": "E. ¿Dónde está la E? E, de escoba.",
+      "visual": "<span class=\"big-emoji\">{img:objects/broom}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la E! La E de escoba.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la I?",
+      "say": "I. ¿Dónde está la I? I, de isla.",
+      "visual": "<span class=\"big-emoji\">{img:nature/island}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I",
+          "correct": true
+        }
+      ],
+      "explanation": "¡Esta es la I! La I de isla.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la I?",
+      "say": "I. ¿Dónde está la I? I, de imán.",
+      "visual": "<span class=\"big-emoji\">{img:objects/magnet}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la I! La I de imán.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la I?",
+      "say": "I. ¿Dónde está la I? I, de iglesia.",
+      "visual": "<span class=\"big-emoji\">{img:places/iglesia}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        }
+      ],
+      "explanation": "¡Esta es la I! La I de iglesia.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la O?",
+      "say": "O. ¿Dónde está la O? O, de oso.",
+      "visual": "<span class=\"big-emoji\">{img:animals/oso}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        }
+      ],
+      "explanation": "¡Esta es la O! La O de oso.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la O?",
+      "say": "O. ¿Dónde está la O? O, de oveja.",
+      "visual": "<span class=\"big-emoji\">{img:animals/oveja}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la O! La O de oveja.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la O?",
+      "say": "O. ¿Dónde está la O? O, de ojo.",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        }
+      ],
+      "explanation": "¡Esta es la O! La O de ojo.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la O?",
+      "say": "O. ¿Dónde está la O? O, de oreja.",
+      "visual": "<span class=\"big-emoji\">{img:body/ear}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "¡Esta es la O! La O de oreja.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la U?",
+      "say": "U. ¿Dónde está la U? U, de uva.",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "¡Esta es la U! La U de uva.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la U?",
+      "say": "U. ¿Dónde está la U? U, de unicornio.",
+      "visual": "<span class=\"big-emoji\">{img:toys/unicorn}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "¡Esta es la U! La U de unicornio.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "¿Dónde está la U?",
+      "say": "U. ¿Dónde está la U? U, de uno.",
+      "visual": "<span class=\"big-emoji\">{img:symbols/uno}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "¡Esta es la U! La U de uno.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Abeja. ¿Por qué vocal empieza abeja?",
+      "visual": "<span class=\"big-emoji\">{img:animals/abeja}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Abeja empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Araña. ¿Por qué vocal empieza araña?",
+      "visual": "<span class=\"big-emoji\">{img:animals/arana}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Araña empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Ardilla. ¿Por qué vocal empieza ardilla?",
+      "visual": "<span class=\"big-emoji\">{img:animals/ardilla}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Ardilla empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Avión. ¿Por qué vocal empieza avión?",
+      "visual": "<span class=\"big-emoji\">{img:objects/airplane}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Avión empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Aguacate. ¿Por qué vocal empieza aguacate?",
+      "visual": "<span class=\"big-emoji\">{img:food/avocado}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Aguacate empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Anillo. ¿Por qué vocal empieza anillo?",
+      "visual": "<span class=\"big-emoji\">{img:objects/ring}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Anillo empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Arcoíris. ¿Por qué vocal empieza arcoíris?",
+      "visual": "<span class=\"big-emoji\">{img:nature/rainbow}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Arcoíris empieza por A.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Elefante. ¿Por qué vocal empieza elefante?",
+      "visual": "<span class=\"big-emoji\">{img:animals/elefante}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Elefante empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Erizo. ¿Por qué vocal empieza erizo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/erizo}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Erizo empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Estrella. ¿Por qué vocal empieza estrella?",
+      "visual": "<span class=\"big-emoji\">{img:objects/star}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Estrella empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Escoba. ¿Por qué vocal empieza escoba?",
+      "visual": "<span class=\"big-emoji\">{img:objects/broom}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Escoba empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Escalera. ¿Por qué vocal empieza escalera?",
+      "visual": "<span class=\"big-emoji\">{img:objects/ladder}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Escalera empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Espejo. ¿Por qué vocal empieza espejo?",
+      "visual": "<span class=\"big-emoji\">{img:home/mirror}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Espejo empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Escuela. ¿Por qué vocal empieza escuela?",
+      "visual": "<span class=\"big-emoji\">{img:school/school}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Escuela empieza por E.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Isla. ¿Por qué vocal empieza isla?",
+      "visual": "<span class=\"big-emoji\">{img:nature/island}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Isla empieza por I.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Imán. ¿Por qué vocal empieza imán?",
+      "visual": "<span class=\"big-emoji\">{img:objects/magnet}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Imán empieza por I.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Iglesia. ¿Por qué vocal empieza iglesia?",
+      "visual": "<span class=\"big-emoji\">{img:places/iglesia}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Iglesia empieza por I.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Oso. ¿Por qué vocal empieza oso?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oso}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Oso empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Oveja. ¿Por qué vocal empieza oveja?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oveja}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Oveja empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Ojo. ¿Por qué vocal empieza ojo?",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Ojo empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Oreja. ¿Por qué vocal empieza oreja?",
+      "visual": "<span class=\"big-emoji\">{img:body/ear}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Oreja empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Ola. ¿Por qué vocal empieza ola?",
+      "visual": "<span class=\"big-emoji\">{img:nature/wave}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Ola empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Orangután. ¿Por qué vocal empieza orangután?",
+      "visual": "<span class=\"big-emoji\">{img:animals/orangutan}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Orangután empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Ordenador. ¿Por qué vocal empieza ordenador?",
+      "visual": "<span class=\"big-emoji\">{img:school/computer}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U"
+        }
+      ],
+      "explanation": "Ordenador empieza por O.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Uva. ¿Por qué vocal empieza uva?",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "Uva empieza por U.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Unicornio. ¿Por qué vocal empieza unicornio?",
+      "visual": "<span class=\"big-emoji\">{img:toys/unicorn}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "Unicornio empieza por U.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "Mira el dibujo. ¿Por qué vocal empieza?",
+      "say": "Uno. ¿Por qué vocal empieza uno?",
+      "visual": "<span class=\"big-emoji\">{img:symbols/uno}</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U",
+          "correct": true
+        }
+      ],
+      "explanation": "Uno empieza por U.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «p_rro»?",
+      "say": "Perro. ¿Qué vocal falta en perro?",
+      "visual": "<span class=\"big-emoji\">{img:animals/perro}</span><span class=\"word-chip\">p_rro</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: perro.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «g_to»?",
+      "say": "Gato. ¿Qué vocal falta en gato?",
+      "visual": "<span class=\"big-emoji\">{img:animals/gato}</span><span class=\"word-chip\">g_to</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: gato.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «v_ca»?",
+      "say": "Vaca. ¿Qué vocal falta en vaca?",
+      "visual": "<span class=\"big-emoji\">{img:animals/vaca}</span><span class=\"word-chip\">v_ca</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: vaca.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «r_na»?",
+      "say": "Rana. ¿Qué vocal falta en rana?",
+      "visual": "<span class=\"big-emoji\">{img:animals/rana}</span><span class=\"word-chip\">r_na</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: rana.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «f_ca»?",
+      "say": "Foca. ¿Qué vocal falta en foca?",
+      "visual": "<span class=\"big-emoji\">{img:animals/foca}</span><span class=\"word-chip\">f_ca</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: foca.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «l_ro»?",
+      "say": "Loro. ¿Qué vocal falta en loro?",
+      "visual": "<span class=\"big-emoji\">{img:animals/loro}</span><span class=\"word-chip\">l_ro</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: loro.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «tor_»?",
+      "say": "Toro. ¿Qué vocal falta en toro?",
+      "visual": "<span class=\"big-emoji\">{img:animals/toro}</span><span class=\"word-chip\">tor_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: toro.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «l_ón»?",
+      "say": "León. ¿Qué vocal falta en león?",
+      "visual": "<span class=\"big-emoji\">{img:animals/leon}</span><span class=\"word-chip\">l_ón</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: león.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «l_bo»?",
+      "say": "Lobo. ¿Qué vocal falta en lobo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/lobo}</span><span class=\"word-chip\">l_bo</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: lobo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «t_gre»?",
+      "say": "Tigre. ¿Qué vocal falta en tigre?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tigre}</span><span class=\"word-chip\">t_gre</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: tigre.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «cebr_»?",
+      "say": "Cebra. ¿Qué vocal falta en cebra?",
+      "visual": "<span class=\"big-emoji\">{img:animals/cebra}</span><span class=\"word-chip\">cebr_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: cebra.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «p_lpo»?",
+      "say": "Pulpo. ¿Qué vocal falta en pulpo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/pulpo}</span><span class=\"word-chip\">p_lpo</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u",
+          "correct": true
+        }
+      ],
+      "explanation": "Falta la u: pulpo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «j_rafa»?",
+      "say": "Jirafa. ¿Qué vocal falta en jirafa?",
+      "visual": "<span class=\"big-emoji\">{img:animals/jirafa}</span><span class=\"word-chip\">j_rafa</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: jirafa.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «con_jo»?",
+      "say": "Conejo. ¿Qué vocal falta en conejo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/conejo}</span><span class=\"word-chip\">con_jo</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: conejo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «tort_ga»?",
+      "say": "Tortuga. ¿Qué vocal falta en tortuga?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tortuga}</span><span class=\"word-chip\">tort_ga</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u",
+          "correct": true
+        }
+      ],
+      "explanation": "Falta la u: tortuga.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «g_llo»?",
+      "say": "Gallo. ¿Qué vocal falta en gallo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/gallo}</span><span class=\"word-chip\">g_llo</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: gallo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «ov_ja»?",
+      "say": "Oveja. ¿Qué vocal falta en oveja?",
+      "visual": "<span class=\"big-emoji\">{img:animals/oveja}</span><span class=\"word-chip\">ov_ja</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: oveja.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «ard_lla»?",
+      "say": "Ardilla. ¿Qué vocal falta en ardilla?",
+      "visual": "<span class=\"big-emoji\">{img:animals/ardilla}</span><span class=\"word-chip\">ard_lla</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: ardilla.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «ball_na»?",
+      "say": "Ballena. ¿Qué vocal falta en ballena?",
+      "visual": "<span class=\"big-emoji\">{img:animals/ballena}</span><span class=\"word-chip\">ball_na</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: ballena.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «d_lfín»?",
+      "say": "Delfín. ¿Qué vocal falta en delfín?",
+      "visual": "<span class=\"big-emoji\">{img:animals/delfin}</span><span class=\"word-chip\">d_lfín</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: delfín.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «car_col»?",
+      "say": "Caracol. ¿Qué vocal falta en caracol?",
+      "visual": "<span class=\"big-emoji\">{img:animals/caracol}</span><span class=\"word-chip\">car_col</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: caracol.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «ar_ña»?",
+      "say": "Araña. ¿Qué vocal falta en araña?",
+      "visual": "<span class=\"big-emoji\">{img:animals/arana}</span><span class=\"word-chip\">ar_ña</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: araña.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «ab_ja»?",
+      "say": "Abeja. ¿Qué vocal falta en abeja?",
+      "visual": "<span class=\"big-emoji\">{img:animals/abeja}</span><span class=\"word-chip\">ab_ja</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: abeja.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «er_zo»?",
+      "say": "Erizo. ¿Qué vocal falta en erizo?",
+      "visual": "<span class=\"big-emoji\">{img:animals/erizo}</span><span class=\"word-chip\">er_zo</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: erizo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «el_fante»?",
+      "say": "Elefante. ¿Qué vocal falta en elefante?",
+      "visual": "<span class=\"big-emoji\">{img:animals/elefante}</span><span class=\"word-chip\">el_fante</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: elefante.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «cam_llo»?",
+      "say": "Camello. ¿Qué vocal falta en camello?",
+      "visual": "<span class=\"big-emoji\">{img:animals/camello}</span><span class=\"word-chip\">cam_llo</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: camello.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «tib_rón»?",
+      "say": "Tiburón. ¿Qué vocal falta en tiburón?",
+      "visual": "<span class=\"big-emoji\">{img:animals/tiburon}</span><span class=\"word-chip\">tib_rón</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u",
+          "correct": true
+        }
+      ],
+      "explanation": "Falta la u: tiburón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «r_tón»?",
+      "say": "Ratón. ¿Qué vocal falta en ratón?",
+      "visual": "<span class=\"big-emoji\">{img:animals/raton}</span><span class=\"word-chip\">r_tón</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: ratón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «n_be»?",
+      "say": "Nube. ¿Qué vocal falta en nube?",
+      "visual": "<span class=\"big-emoji\">{img:nature/cloud}</span><span class=\"word-chip\">n_be</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u",
+          "correct": true
+        }
+      ],
+      "explanation": "Falta la u: nube.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «fl_r»?",
+      "say": "Flor. ¿Qué vocal falta en flor?",
+      "visual": "<span class=\"big-emoji\">{img:nature/flower}</span><span class=\"word-chip\">fl_r</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: flor.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «_va»?",
+      "say": "Uva. ¿Qué vocal falta en uva?",
+      "visual": "<span class=\"big-emoji\">{img:food/grapes}</span><span class=\"word-chip\">_va</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u",
+          "correct": true
+        }
+      ],
+      "explanation": "Falta la u: uva.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «_sla»?",
+      "say": "Isla. ¿Qué vocal falta en isla?",
+      "visual": "<span class=\"big-emoji\">{img:nature/island}</span><span class=\"word-chip\">_sla</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: isla.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «ques_»?",
+      "say": "Queso. ¿Qué vocal falta en queso?",
+      "visual": "<span class=\"big-emoji\">{img:food/cheese}</span><span class=\"word-chip\">ques_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: queso.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «l_che»?",
+      "say": "Leche. ¿Qué vocal falta en leche?",
+      "visual": "<span class=\"big-emoji\">{img:food/milk}</span><span class=\"word-chip\">l_che</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: leche.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «tom_te»?",
+      "say": "Tomate. ¿Qué vocal falta en tomate?",
+      "visual": "<span class=\"big-emoji\">{img:food/tomato}</span><span class=\"word-chip\">tom_te</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: tomate.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «l_món»?",
+      "say": "Limón. ¿Qué vocal falta en limón?",
+      "visual": "<span class=\"big-emoji\">{img:food/lemon}</span><span class=\"word-chip\">l_món</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: limón.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «fr_sa»?",
+      "say": "Fresa. ¿Qué vocal falta en fresa?",
+      "visual": "<span class=\"big-emoji\">{img:food/strawberry}</span><span class=\"word-chip\">fr_sa</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: fresa.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «s_ndía»?",
+      "say": "Sandía. ¿Qué vocal falta en sandía?",
+      "visual": "<span class=\"big-emoji\">{img:food/watermelon}</span><span class=\"word-chip\">s_ndía</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: sandía.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «zap_to»?",
+      "say": "Zapato. ¿Qué vocal falta en zapato?",
+      "visual": "<span class=\"big-emoji\">{img:clothes/shoe}</span><span class=\"word-chip\">zap_to</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: zapato.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «pel_ta»?",
+      "say": "Pelota. ¿Qué vocal falta en pelota?",
+      "visual": "<span class=\"big-emoji\">{img:objects/soccer_ball}</span><span class=\"word-chip\">pel_ta</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: pelota.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «cam_»?",
+      "say": "Cama. ¿Qué vocal falta en cama?",
+      "visual": "<span class=\"big-emoji\">{img:objects/bed}</span><span class=\"word-chip\">cam_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: cama.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «l_bro»?",
+      "say": "Libro. ¿Qué vocal falta en libro?",
+      "visual": "<span class=\"big-emoji\">{img:objects/book}</span><span class=\"word-chip\">l_bro</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: libro.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «tr_n»?",
+      "say": "Tren. ¿Qué vocal falta en tren?",
+      "visual": "<span class=\"big-emoji\">{img:transport/train}</span><span class=\"word-chip\">tr_n</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: tren.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «b_rco»?",
+      "say": "Barco. ¿Qué vocal falta en barco?",
+      "visual": "<span class=\"big-emoji\">{img:transport/boat}</span><span class=\"word-chip\">b_rco</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: barco.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «coch_»?",
+      "say": "Coche. ¿Qué vocal falta en coche?",
+      "visual": "<span class=\"big-emoji\">{img:places/car}</span><span class=\"word-chip\">coch_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: coche.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «p_e»?",
+      "say": "Pie. ¿Qué vocal falta en pie?",
+      "visual": "<span class=\"big-emoji\">{img:body/foot}</span><span class=\"word-chip\">p_e</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la i: pie.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «oj_»?",
+      "say": "Ojo. ¿Qué vocal falta en ojo?",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span><span class=\"word-chip\">oj_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la o: ojo.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «n_riz»?",
+      "say": "Nariz. ¿Qué vocal falta en nariz?",
+      "visual": "<span class=\"big-emoji\">{img:body/nose}</span><span class=\"word-chip\">n_riz</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: nariz.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «boc_»?",
+      "say": "Boca. ¿Qué vocal falta en boca?",
+      "visual": "<span class=\"big-emoji\">{img:body/mouth}</span><span class=\"word-chip\">boc_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: boca.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «llav_»?",
+      "say": "Llave. ¿Qué vocal falta en llave?",
+      "visual": "<span class=\"big-emoji\">{img:home/key}</span><span class=\"word-chip\">llav_</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: llave.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «r_loj»?",
+      "say": "Reloj. ¿Qué vocal falta en reloj?",
+      "visual": "<span class=\"big-emoji\">{img:home/clock}</span><span class=\"word-chip\">r_loj</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: reloj.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «v_la»?",
+      "say": "Vela. ¿Qué vocal falta en vela?",
+      "visual": "<span class=\"big-emoji\">{img:objects/candle}</span><span class=\"word-chip\">v_la</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la e: vela.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Qué vocal falta en «t_za»?",
+      "say": "Taza. ¿Qué vocal falta en taza?",
+      "visual": "<span class=\"big-emoji\">{img:objects/cup}</span><span class=\"word-chip\">t_za</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u"
+        }
+      ],
+      "explanation": "Falta la a: taza.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la minúscula de la A?",
+      "say": "Esta es la A mayúscula. ¿Cuál es su minúscula?",
+      "visual": "<span class=\"big-letter\">A</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a minúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u minúscula"
+        }
+      ],
+      "explanation": "La A mayúscula y la a minúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la mayúscula de la a?",
+      "say": "Esta es la a minúscula. ¿Cuál es su mayúscula?",
+      "visual": "<span class=\"big-letter\">a</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A mayúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U mayúscula"
+        }
+      ],
+      "explanation": "La a minúscula y la A mayúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la minúscula de la E?",
+      "say": "Esta es la E mayúscula. ¿Cuál es su minúscula?",
+      "visual": "<span class=\"big-letter\">E</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e minúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u minúscula"
+        }
+      ],
+      "explanation": "La E mayúscula y la e minúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la mayúscula de la e?",
+      "say": "Esta es la e minúscula. ¿Cuál es su mayúscula?",
+      "visual": "<span class=\"big-letter\">e</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E mayúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U mayúscula"
+        }
+      ],
+      "explanation": "La e minúscula y la E mayúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la minúscula de la I?",
+      "say": "Esta es la I mayúscula. ¿Cuál es su minúscula?",
+      "visual": "<span class=\"big-letter\">I</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i minúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u minúscula"
+        }
+      ],
+      "explanation": "La I mayúscula y la i minúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la mayúscula de la i?",
+      "say": "Esta es la i minúscula. ¿Cuál es su mayúscula?",
+      "visual": "<span class=\"big-letter\">i</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I mayúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U mayúscula"
+        }
+      ],
+      "explanation": "La i minúscula y la I mayúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la minúscula de la O?",
+      "say": "Esta es la O mayúscula. ¿Cuál es su minúscula?",
+      "visual": "<span class=\"big-letter\">O</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o minúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u minúscula"
+        }
+      ],
+      "explanation": "La O mayúscula y la o minúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la mayúscula de la o?",
+      "say": "Esta es la o minúscula. ¿Cuál es su mayúscula?",
+      "visual": "<span class=\"big-letter\">o</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O mayúscula",
+          "correct": true
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U mayúscula"
+        }
+      ],
+      "explanation": "La o minúscula y la O mayúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la minúscula de la U?",
+      "say": "Esta es la U mayúscula. ¿Cuál es su minúscula?",
+      "visual": "<span class=\"big-letter\">U</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">a</span>",
+          "aria": "a minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">e</span>",
+          "aria": "e minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">i</span>",
+          "aria": "i minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">o</span>",
+          "aria": "o minúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">u</span>",
+          "aria": "u minúscula",
+          "correct": true
+        }
+      ],
+      "explanation": "La U mayúscula y la u minúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "prompt": "¿Cuál es la mayúscula de la u?",
+      "say": "Esta es la u minúscula. ¿Cuál es su mayúscula?",
+      "visual": "<span class=\"big-letter\">u</span>",
+      "options": [
+        {
+          "html": "<span class=\"option-letter\">A</span>",
+          "aria": "A mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">E</span>",
+          "aria": "E mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">I</span>",
+          "aria": "I mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">O</span>",
+          "aria": "O mayúscula"
+        },
+        {
+          "html": "<span class=\"option-letter\">U</span>",
+          "aria": "U mayúscula",
+          "correct": true
+        }
+      ],
+      "explanation": "La u minúscula y la U mayúscula son la misma vocal.",
+      "courses": [
+        "inf5"
+      ]
+    }
+  ]
+}

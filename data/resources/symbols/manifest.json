@@ -180,6 +180,10 @@
     "zzz": {
       "emoji": "💤",
       "status": "ready"
+    },
+    "uno": {
+      "emoji": "1️⃣",
+      "status": "ready"
     }
   }
 }

@@ -1,18 +1,22 @@
 {
   "index.html": {
-    "hash": "e4d0d4b0bb586659",
+    "hash": "4988152a629dcd70",
     "date": "2026-12-10"
   },
   "contenido.html": {
-    "hash": "99a9cda06fdbe86f",
+    "hash": "47413fe1d6a2381a",
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/index.html": {
-    "hash": "4634b631cc679770",
+    "hash": "af7182f6e3b84a62",
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/descubrimiento-del-entorno/index.html": {
     "hash": "f00e3698dc0aa517",
+    "date": "2026-12-10"
+  },
+  "cursos/infantil-3-anos/comunicacion-y-representacion/index.html": {
+    "hash": "6a5ce018482093fa",
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/matematicas/index.html": {
@@ -20,7 +24,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/index.html": {
-    "hash": "a263fbe004ce9fa4",
+    "hash": "d632f97bfc366564",
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/crecimiento-en-armonia/index.html": {
@@ -31,12 +35,16 @@
     "hash": "80d796f3a7ad55b9",
     "date": "2026-12-10"
   },
+  "cursos/infantil-4-anos/comunicacion-y-representacion/index.html": {
+    "hash": "5b2a929a004eda94",
+    "date": "2026-12-10"
+  },
   "cursos/infantil-4-anos/matematicas/index.html": {
     "hash": "7f2b658952217ba6",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/index.html": {
-    "hash": "25b4b85576c5763b",
+    "hash": "04a3694505dbcc5b",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/crecimiento-en-armonia/index.html": {
@@ -44,7 +52,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/comunicacion-y-representacion/index.html": {
-    "hash": "b0ce2422f3dce34d",
+    "hash": "8bc6c9dddeff1cd3",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/descubrimiento-del-entorno/index.html": {
@@ -704,7 +712,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/cuentos.html": {
-    "hash": "1e880f11fc5bdad7",
+    "hash": "64b5c4e77e8550ff",
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/emociones.html": {
@@ -731,6 +739,10 @@
     "hash": "51cf6d53bc6b204f",
     "date": "2026-12-10"
   },
+  "cursos/infantil-3-anos/vocales.html": {
+    "hash": "5b2a8a0969936a26",
+    "date": "2026-12-10"
+  },
   "cursos/infantil-4-anos/animales.html": {
     "hash": "93f28a0fb135b6b9",
     "date": "2026-12-10"
@@ -744,7 +756,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/cuentos.html": {
-    "hash": "2d3bff8f28c617a0",
+    "hash": "9aa544e5fd25b12b",
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/emociones.html": {
@@ -779,6 +791,10 @@
     "hash": "8b86590c7941c6e3",
     "date": "2026-12-10"
   },
+  "cursos/infantil-4-anos/vocales.html": {
+    "hash": "36a87479e1306e3b",
+    "date": "2026-12-10"
+  },
   "cursos/infantil-5-anos/animales.html": {
     "hash": "a8b47742336b8e9f",
     "date": "2026-12-10"
@@ -796,7 +812,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/cuentos.html": {
-    "hash": "b852d0ee1f64fd35",
+    "hash": "551b01b677bd2b71",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/emociones.html": {
@@ -824,7 +840,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/ordenar-historia.html": {
-    "hash": "d087a032c0a25148",
+    "hash": "5f81b6059c8b63b9",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/ordenar-letras.html": {
@@ -844,11 +860,15 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/sonidos.html": {
-    "hash": "42640aaae9c6a503",
+    "hash": "26a5fd87f0fa1c47",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/sudoku.html": {
     "hash": "33c1be785fdeff62",
+    "date": "2026-12-10"
+  },
+  "cursos/infantil-5-anos/vocales.html": {
+    "hash": "22e099c78e0c7364",
     "date": "2026-12-10"
   }
 }

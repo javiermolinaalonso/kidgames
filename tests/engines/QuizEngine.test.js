@@ -51,6 +51,17 @@ describe('QuizEngine', () => {
     expect(byLabel('Bien').classList.contains('is-correct')).toBe(true);
   });
 
+  it('la rejilla se adapta al número de opciones (3, 4 y 5)', () => {
+    const opts = n => ['A', 'E', 'I', 'O', 'U'].slice(0, n).map((label, i) => ({ label, correct: i === 0 }));
+    startEngine(QuizEngine, 'quiz', [{ prompt: 'P', say: 'P', options: opts(5), explanation: 'E' }]);
+    expect($('#options').classList.contains('options--five')).toBe(true);
+    expect($$('[data-option]').length).toBe(5);
+    startEngine(QuizEngine, 'quiz', [{ prompt: 'P', say: 'P', options: opts(4), explanation: 'E' }]);
+    expect($('#options').className.trim()).toBe('options');
+    startEngine(QuizEngine, 'quiz', [{ prompt: 'P', say: 'P', options: opts(3), explanation: 'E' }]);
+    expect($('#options').classList.contains('options--three')).toBe(true);
+  });
+
   it('avanza de ronda y muestra resultados al terminar', () => {
     startEngine(QuizEngine, 'quiz', quizRounds());
     byLabel('Bien').click();

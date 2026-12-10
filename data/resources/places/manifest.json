@@ -76,6 +76,10 @@
     "barber": {
       "emoji": "💈",
       "status": "ready"
+    },
+    "iglesia": {
+      "emoji": "⛪",
+      "status": "ready"
     }
   }
 }
