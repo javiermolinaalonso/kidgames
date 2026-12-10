@@ -39,7 +39,8 @@ class GameEngine {
    * Inicia el motor: renderiza cabecera e intro.
    */
   start() {
-    document.title = `${this.game.title} · ColeJuegos`;
+    // las fichas estáticas ya traen su título para buscadores: solo se pone si falta
+    if (!document.title.startsWith(this.game.title)) document.title = `${this.game.title} para ${this.course.name} · ColeJuegos`;
     document.documentElement.style.setProperty('--c', this.area.color);
     document.documentElement.style.setProperty('--soft', this.area.soft);
     this.renderHeader();
@@ -53,7 +54,7 @@ class GameEngine {
     this.root.innerHTML = `
       <div class="game-shell">
         <header class="game-header">
-          <a class="game-back" href="juegos.html?curso=${this.course.id}" aria-label="Volver a los juegos de ${this.course.name}">
+          <a class="game-back" href="${courseUrl(this.course.id)}" aria-label="Volver a los juegos de ${this.course.name}">
             <span aria-hidden="true">←</span>
           </a>
           <div class="game-heading">
@@ -357,7 +358,7 @@ class GameEngine {
         <div class="results-best">Tu mejor resultado: <strong>${result.stars} ★</strong> · Partidas jugadas: <strong>${result.plays}</strong></div>
         <div class="results-actions">
           <button class="btn btn-primary btn-lg" type="button" id="play-again">Jugar otra vez <span aria-hidden="true">↻</span></button>
-          <a class="btn btn-ghost" href="juegos.html?curso=${this.course.id}">Elegir otro juego</a>
+          <a class="btn btn-ghost" href="${courseUrl(this.course.id)}">Elegir otro juego</a>
           <button class="btn btn-ghost" type="button" data-open-curriculum="${this.game.id}">Ver lo que he aprendido</button>
         </div>
       </section>`;

@@ -1,0 +1,216 @@
+/* ---------- Fichas de juego y páginas de curso (contenido estático para buscadores) ---------- */
+
+/* Mientras carga el juego */
+.game-loading {
+  margin: 28px 0;
+  text-align: center;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+/* Migas de pan */
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  font-size: .92rem;
+  color: var(--ink-soft);
+}
+.breadcrumbs li + li::before {
+  content: "›";
+  margin-right: 6px;
+  color: var(--ink-soft);
+}
+.breadcrumbs a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Ficha bajo el juego */
+.ficha {
+  margin-block: 8px 48px;
+  padding: clamp(20px, 4vw, 36px);
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  max-width: 980px;
+}
+.ficha h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+}
+.ficha h3 {
+  margin: 28px 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+.ficha h4 {
+  margin: 16px 0 6px;
+  font-size: 1rem;
+}
+.ficha p,
+.ficha li {
+  line-height: 1.55;
+}
+.ficha ul,
+.ficha ol {
+  padding-left: 1.3em;
+}
+.ficha-lead {
+  font-size: 1.08rem;
+  color: var(--ink-soft);
+}
+.ficha-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin: 18px 0 0;
+}
+.ficha-facts div {
+  padding: 10px 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--soft);
+}
+.ficha-facts dt {
+  font-size: .8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--ink-soft);
+}
+.ficha-facts dd {
+  margin: 2px 0 0;
+  font-weight: 700;
+}
+.ficha-source {
+  font-size: .92rem;
+  color: var(--ink-soft);
+}
+
+/* Pastillas de enlace (otros cursos) */
+.ficha-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 !important;
+  list-style: none;
+}
+.ficha-pills a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+.ficha-pills a:hover,
+.ficha-pills a:focus-visible {
+  background: var(--sun);
+}
+
+/* Tarjetas de juego enlazadas */
+.seo-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+  padding: 0 !important;
+  list-style: none;
+}
+.seo-card a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  gap: 2px 12px;
+  height: 100%;
+  padding: 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform .15s ease;
+}
+.seo-card a:hover,
+.seo-card a:focus-visible {
+  transform: translateY(-2px);
+}
+.seo-card__emoji {
+  grid-row: span 2;
+  font-size: 2rem;
+  line-height: 1;
+}
+.seo-card__title {
+  font-weight: 800;
+}
+.seo-card__sub {
+  font-size: .9rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+/* Páginas de curso y de curso × área */
+.page-listing {
+  background: var(--cream);
+}
+.listing {
+  padding-block: 28px 48px;
+}
+.listing h1 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+}
+.listing-lead {
+  max-width: 70ch;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.listing-lead a {
+  color: var(--ink);
+  font-weight: 800;
+}
+.listing-section {
+  margin-top: 32px;
+}
+.listing-section h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+}
+.listing-section h2 a {
+  color: var(--ink);
+}
+
+/* Enlaces a los cursos en el pie */
+.site-courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 32px;
+  margin-bottom: 22px;
+}
+.site-courses h2 {
+  margin: 0 0 8px;
+  font-size: .95rem;
+}
+.site-courses ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-courses a {
+  color: var(--ink);
+  font-weight: 700;
+}

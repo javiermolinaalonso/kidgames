@@ -51,7 +51,8 @@ const CSS_ORDERED = [
   'css/engines/match.css',
   'css/engines/order.css',
   'css/engines/clock.css',
-  'css/engines/sequence.css'
+  'css/engines/sequence.css',
+  'css/pages/fichas.css'
 ];
 const CSS = [...CSS_ORDERED, ...list('css/engines', /\.css$/).map(f => `css/engines/${f}`).filter(f => !CSS_ORDERED.includes(f))];
 

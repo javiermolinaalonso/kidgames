@@ -33,7 +33,7 @@ salvo `animales` → `sonidos-animales` y `habitats` → `habitats-animales`).
 - **Mínimo 50 elementos distintos** en el pool (`rounds[]`, o `entities[]` en los juegos de plantillas). Si el tema es corto, amplía con variedad real: otras formulaciones de pregunta, otros contextos, otras cifras; nunca copias con cambios cosméticos.
 - Contenido **correcto, pedagógico y apropiado para la edad**, en español de España (salvo vocabulario inglés), alineado con el `curriculum` del `.game.js`. Una sola respuesta correcta inequívoca; distractores plausibles pero claramente incorrectos.
 - **Conserva** las rondas existentes (puedes etiquetarlas con `courses`).
-- `config.roundCount`: nº de rondas por partida (no lo cambies salvo que falte; por defecto 6, `mercado`/`move` 5).
+- `config.roundCount`: nº de rondas por partida (no lo cambies salvo que falte; por defecto 6, `mercado`/`pausa-activa` 5).
 
 ### Dificultad = cursos
 
@@ -68,7 +68,7 @@ Para una imagen nueva: `scripts/fetch-emoji.sh <categoria> <id> "<emoji>"` (desc
 
 Mira siempre el JSON actual del juego y el motor (`js/engines/`) antes de escribir.
 
-**Quiz con opciones explícitas** (`colores contar coordenadas cuentos cuerpo emociones formas historia lectura ortografia phonics pizza problemas ritmo simetria sonidos tablas valores vial vocabulario`):
+**Quiz con opciones explícitas** (`colores contar coordenadas cuentos cuerpo emociones formas historia lectura ortografia pizza primer-sonido problemas ritmo simetria sonidos tablas valores vial vocabulario`):
 ```json
 { "prompt": "…", "say": "texto para voz", "visual": "(opcional, HTML/tokens)",
   "options": [ { "label": "A", "correct": true }, { "label": "B" }, { "label": "C" } ],
@@ -85,7 +85,7 @@ Mira siempre el JSON actual del juego y el motor (`js/engines/`) antes de escrib
 
 **`mercado`** (coins; solo monedas 1, 2 y billete 5 €, máx. 12 piezas): `{ "item": "manzana", "article": "La", "emoji": "{img:food/apple}", "price": 3, "say": "La manzana cuesta 3 euros. Paga con el dinero justo.", "explanation": "…" }` con precio entero 1-20 (p1 más bajos, p2 más altos).
 
-**`move`**: `{ "title": "…", "detail": "…", "emoji": "{img:…}", "seconds": 15 }`. Retos seguros, sin material, aptos para clase; etiqueta por curso (más sencillos en p1-p2).
+**`pausa-activa`** (motor `move`): `{ "title": "…", "detail": "…", "emoji": "{img:…}", "seconds": 15 }`. Retos seguros, sin material, aptos para clase; etiqueta por curso (más sencillos en p1-p2).
 
 **Juego de arrastrar `casa-animal`** (MatchEngine): no tiene rondas propias, reutiliza `habitats-animales`. Cuantos más animales con `habitat` y `courses` correctos haya, mejor. Su dificultad está en `config.match.byCourse` (`items` = animales a la izquierda, `targets` = lugares a la derecha); no la cambies sin que el validador pase.
 

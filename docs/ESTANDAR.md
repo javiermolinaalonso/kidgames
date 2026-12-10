@@ -7,7 +7,7 @@ Cada capa tiene un único sitio y no se mezcla con las demás.
 | **Datos** | `data/games/{dataSource}.json` | Contenido (textos, valores, cursos), configuración de dificultad (`courses`, `config.*.byCourse`) y tokens de imagen | Emojis Unicode, `style=`, `<script>`, `<img>`, eventos `on...=`, lógica |
 | **Metadatos** | `js/games/{id}.game.js` | id, título, curso, área, `mode`, `dataSource`, `roundCount`, `instructions`, ficha `curriculum`; `rounds: []` | Rondas o contenido de juego |
 | **Lógica** | `js/engines/{Nombre}Engine.js`, `js/data/*.js` | Motores (`registerEngine`), generadores de rondas, resolución de tokens | Contenido educativo concreto |
-| **HTML** | `games/<curso>/<id>.html`, bloques `build:scripts` | Generado por `npm run build` | Edición a mano |
+| **HTML** | `cursos/<curso>/<id>.html`, bloques `build:scripts` | Generado por `npm run build` | Edición a mano |
 | **Estilo** | `css/**/*.css` (lista y orden en `scripts/lib/manifest.js`) | Todo el aspecto, incluidas las clases de tamaño u orden. El CSS de un motor va en `css/engines/<modo>.css` | Estilos en línea en datos o JS |
 
 ## Reglas
