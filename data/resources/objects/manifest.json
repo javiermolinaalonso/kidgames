@@ -300,6 +300,90 @@
     "coin": {
       "emoji": "🪙",
       "status": "ready"
+    },
+    "fishing_pole": {
+      "emoji": "🎣",
+      "status": "ready"
+    },
+    "framed_picture": {
+      "emoji": "🖼️",
+      "status": "ready"
+    },
+    "pill": {
+      "emoji": "💊",
+      "status": "ready"
+    },
+    "bubbles": {
+      "emoji": "🫧",
+      "status": "ready"
+    },
+    "ticket": {
+      "emoji": "🎫",
+      "status": "ready"
+    },
+    "postbox": {
+      "emoji": "📮",
+      "status": "ready"
+    },
+    "shopping_cart": {
+      "emoji": "🛒",
+      "status": "ready"
+    },
+    "stethoscope": {
+      "emoji": "🩺",
+      "status": "ready"
+    },
+    "basket": {
+      "emoji": "🧺",
+      "status": "ready"
+    },
+    "luggage": {
+      "emoji": "🧳",
+      "status": "ready"
+    },
+    "ladder": {
+      "emoji": "🪜",
+      "status": "ready"
+    },
+    "wood": {
+      "emoji": "🪵",
+      "status": "ready"
+    },
+    "brick": {
+      "emoji": "🧱",
+      "status": "ready"
+    },
+    "chequered_flag": {
+      "emoji": "🏁",
+      "status": "ready"
+    },
+    "goggles": {
+      "emoji": "🥽",
+      "status": "ready"
+    },
+    "scale": {
+      "emoji": "⚖️",
+      "status": "ready"
+    },
+    "euro": {
+      "emoji": "💶",
+      "status": "ready"
+    },
+    "clapper": {
+      "emoji": "🎬",
+      "status": "ready"
+    },
+    "high_heel": {
+      "emoji": "👠",
+      "status": "ready"
+    },
+    "crown": {
+      "emoji": "👑",
+      "status": "ready"
+    },
+    "memo": {
+      "emoji": "📝",
+      "status": "ready"
     }
   }
 }

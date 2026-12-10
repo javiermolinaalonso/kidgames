@@ -160,6 +160,30 @@
     "clown": {
       "emoji": "🤡",
       "status": "ready"
+    },
+    "open_hands": {
+      "emoji": "👐",
+      "status": "ready"
+    },
+    "astronaut": {
+      "emoji": "🧑‍🚀",
+      "status": "ready"
+    },
+    "cyclist": {
+      "emoji": "🚴",
+      "status": "ready"
+    },
+    "cook": {
+      "emoji": "🧑‍🍳",
+      "status": "ready"
+    },
+    "mage": {
+      "emoji": "🧙",
+      "status": "ready"
+    },
+    "fairy": {
+      "emoji": "🧚",
+      "status": "ready"
     }
   }
 }

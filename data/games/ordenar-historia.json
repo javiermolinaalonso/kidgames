@@ -1,0 +1,1713 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-10",
+  "id": "ordenar-historia",
+  "config": {
+    "roundCount": 6,
+    "order": {
+      "kind": "sequence",
+      "prompts": {
+        "asc": "Ordena la historia: {title}"
+      },
+      "explain": "Así pasa: {list}.",
+      "connectors": {
+        "first": "Primero",
+        "middle": [
+          "después",
+          "luego",
+          "más tarde"
+        ],
+        "last": "por último"
+      },
+      "byCourse": {
+        "inf5": {
+          "count": 3,
+          "ends": [
+            "Empieza",
+            "Termina"
+          ]
+        },
+        "p1": {
+          "count": 4,
+          "ends": [
+            "Empieza",
+            "Termina"
+          ]
+        },
+        "p2": {
+          "count": 5,
+          "ends": [
+            "Primero",
+            "Por último"
+          ],
+          "connectors": true
+        }
+      }
+    }
+  },
+  "sequences": [
+    {
+      "id": "buenos-dias",
+      "title": "Buenos días",
+      "steps": [
+        {
+          "img": "{img:home/clock}",
+          "text": "Suena el despertador"
+        },
+        {
+          "img": "{img:clothes/tshirt}",
+          "text": "Me visto"
+        },
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Desayuno"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "manos-limpias",
+      "title": "Manos limpias",
+      "steps": [
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Me mojo las manos"
+        },
+        {
+          "img": "{img:objects/soap}",
+          "text": "Me froto con jabón"
+        },
+        {
+          "img": "{img:people/open_hands}",
+          "text": "Me seco las manos"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "a-pescar",
+      "title": "Vamos a pescar",
+      "steps": [
+        {
+          "img": "{img:objects/fishing_pole}",
+          "text": "Echo la caña al agua"
+        },
+        {
+          "img": "{img:animals/pez}",
+          "text": "Pica un pez"
+        },
+        {
+          "img": "{img:habitats/wave}",
+          "text": "Lo devuelvo al agua"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "un-helado",
+      "title": "Un helado",
+      "steps": [
+        {
+          "img": "{img:objects/coin}",
+          "text": "Pago el helado"
+        },
+        {
+          "img": "{img:food/ice_cream}",
+          "text": "Me como el helado"
+        },
+        {
+          "img": "{img:objects/trash}",
+          "text": "Tiro la servilleta a la papelera"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "bano",
+      "title": "La hora del baño",
+      "steps": [
+        {
+          "img": "{img:objects/bathtub}",
+          "text": "Lleno la bañera"
+        },
+        {
+          "img": "{img:objects/soap}",
+          "text": "Me lavo con jabón"
+        },
+        {
+          "img": "{img:objects/lotion_bottle}",
+          "text": "Me pongo crema"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "a-dormir",
+      "title": "A dormir",
+      "steps": [
+        {
+          "img": "{img:objects/toothbrush}",
+          "text": "Me lavo los dientes"
+        },
+        {
+          "img": "{img:objects/book}",
+          "text": "Leemos un cuento"
+        },
+        {
+          "img": "{img:symbols/sleeping}",
+          "text": "Me quedo dormido"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "un-regalo",
+      "title": "Un regalo",
+      "steps": [
+        {
+          "img": "{img:objects/gift}",
+          "text": "Me dan un regalo"
+        },
+        {
+          "img": "{img:objects/cardboard_box}",
+          "text": "Abro la caja"
+        },
+        {
+          "img": "{img:objects/teddy_bear}",
+          "text": "Encuentro un osito"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "la-manzana",
+      "title": "Una manzana",
+      "steps": [
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Lavo la manzana"
+        },
+        {
+          "img": "{img:food/apple}",
+          "text": "Me como la manzana"
+        },
+        {
+          "img": "{img:objects/trash}",
+          "text": "Tiro el corazón a la basura"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "paraguas",
+      "title": "Llueve",
+      "steps": [
+        {
+          "img": "{img:nature/rain}",
+          "text": "Empieza a llover"
+        },
+        {
+          "img": "{img:objects/umbrella}",
+          "text": "Abro el paraguas"
+        },
+        {
+          "img": "{img:places/house}",
+          "text": "Llego a casa seco"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "semaforo",
+      "title": "Cruzo la calle",
+      "steps": [
+        {
+          "img": "{img:places/traffic_light}",
+          "text": "Llego al semáforo"
+        },
+        {
+          "img": "{img:symbols/red_circle}",
+          "text": "Espero con el muñeco rojo"
+        },
+        {
+          "img": "{img:people/walking}",
+          "text": "Cruzo con el muñeco verde"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "tren",
+      "title": "En tren",
+      "steps": [
+        {
+          "img": "{img:objects/ticket}",
+          "text": "Compro el billete"
+        },
+        {
+          "img": "{img:places/train}",
+          "text": "Subo al tren"
+        },
+        {
+          "img": "{img:places/station}",
+          "text": "Bajo en mi estación"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "calor",
+      "title": "Hace calor",
+      "steps": [
+        {
+          "img": "{img:nature/sun}",
+          "text": "Hace mucho calor"
+        },
+        {
+          "img": "{img:food/cup_straw}",
+          "text": "Bebo agua fresca"
+        },
+        {
+          "img": "{img:symbols/happy}",
+          "text": "Ya estoy fresquito"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "platano",
+      "title": "Un plátano",
+      "steps": [
+        {
+          "img": "{img:food/banana}",
+          "text": "Me como un plátano"
+        },
+        {
+          "img": "{img:objects/trash}",
+          "text": "Tiro la piel a la basura"
+        },
+        {
+          "img": "{img:objects/soap}",
+          "text": "Me lavo las manos"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "pompas",
+      "title": "Pompas de jabón",
+      "steps": [
+        {
+          "img": "{img:objects/soap}",
+          "text": "Mojo el palito en el jabón"
+        },
+        {
+          "img": "{img:nature/wind}",
+          "text": "Soplo despacito"
+        },
+        {
+          "img": "{img:objects/bubbles}",
+          "text": "Salen muchas pompas"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "un-cuento",
+      "title": "Leo un cuento",
+      "steps": [
+        {
+          "img": "{img:objects/closed_book}",
+          "text": "Abro el libro"
+        },
+        {
+          "img": "{img:objects/book}",
+          "text": "Leo el cuento"
+        },
+        {
+          "img": "{img:objects/books}",
+          "text": "Lo guardo en la estantería"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "me-curo",
+      "title": "Estoy malito",
+      "steps": [
+        {
+          "img": "{img:symbols/sick}",
+          "text": "Tengo fiebre"
+        },
+        {
+          "img": "{img:objects/pill}",
+          "text": "Me tomo la medicina"
+        },
+        {
+          "img": "{img:symbols/happy}",
+          "text": "Me pongo bueno"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "el-dia",
+      "title": "De la mañana a la noche",
+      "steps": [
+        {
+          "img": "{img:nature/sunrise}",
+          "text": "Sale el sol"
+        },
+        {
+          "img": "{img:nature/sun}",
+          "text": "El sol brilla en lo alto"
+        },
+        {
+          "img": "{img:nature/moon_crescent}",
+          "text": "Sale la luna"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "cohete",
+      "title": "Viaje a la Luna",
+      "steps": [
+        {
+          "img": "{img:people/astronaut}",
+          "text": "La astronauta sube al cohete"
+        },
+        {
+          "img": "{img:objects/rocket}",
+          "text": "El cohete despega"
+        },
+        {
+          "img": "{img:nature/full_moon}",
+          "text": "Llega a la Luna"
+        }
+      ],
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "id": "al-cole",
+      "title": "Me voy al cole",
+      "steps": [
+        {
+          "img": "{img:home/clock}",
+          "text": "Me despierto"
+        },
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Desayuno"
+        },
+        {
+          "img": "{img:school/backpack}",
+          "text": "Me pongo la mochila"
+        },
+        {
+          "img": "{img:places/school}",
+          "text": "Llego al colegio"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "bocadillo",
+      "title": "Un bocadillo",
+      "steps": [
+        {
+          "img": "{img:food/baguette}",
+          "text": "Abro el pan"
+        },
+        {
+          "img": "{img:food/cheese}",
+          "text": "Pongo el queso"
+        },
+        {
+          "img": "{img:food/sandwich}",
+          "text": "Cierro el bocadillo"
+        },
+        {
+          "img": "{img:symbols/yum}",
+          "text": "Me lo como"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "una-flor",
+      "title": "Crece una flor",
+      "steps": [
+        {
+          "img": "{img:nature/chestnut}",
+          "text": "Pongo la semilla en la tierra"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "La riego"
+        },
+        {
+          "img": "{img:nature/seedling}",
+          "text": "Sale un brote"
+        },
+        {
+          "img": "{img:nature/sunflower}",
+          "text": "Crece una flor"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "tarta",
+      "title": "Hacemos una tarta",
+      "steps": [
+        {
+          "img": "{img:food/egg}",
+          "text": "Pongo huevos y harina en un bol"
+        },
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Lo mezclo bien"
+        },
+        {
+          "img": "{img:nature/fire}",
+          "text": "Lo metemos en el horno"
+        },
+        {
+          "img": "{img:food/cake}",
+          "text": "Sale una tarta"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "dientes",
+      "title": "Dientes limpios",
+      "steps": [
+        {
+          "img": "{img:objects/toothbrush}",
+          "text": "Cojo el cepillo y la pasta"
+        },
+        {
+          "img": "{img:body/tooth}",
+          "text": "Me cepillo los dientes"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Me enjuago la boca"
+        },
+        {
+          "img": "{img:objects/cup}",
+          "text": "Guardo el cepillo en el vaso"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "a-la-calle",
+      "title": "Salgo a la calle",
+      "steps": [
+        {
+          "img": "{img:clothes/socks}",
+          "text": "Me pongo los calcetines"
+        },
+        {
+          "img": "{img:clothes/shoe}",
+          "text": "Me pongo los zapatos"
+        },
+        {
+          "img": "{img:home/door}",
+          "text": "Abro la puerta"
+        },
+        {
+          "img": "{img:people/walking}",
+          "text": "Salgo a la calle"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "arcoiris",
+      "title": "El arcoíris",
+      "steps": [
+        {
+          "img": "{img:nature/cloud}",
+          "text": "Se nubla el cielo"
+        },
+        {
+          "img": "{img:nature/rain}",
+          "text": "Empieza a llover"
+        },
+        {
+          "img": "{img:nature/sun}",
+          "text": "Deja de llover y sale el sol"
+        },
+        {
+          "img": "{img:nature/rainbow}",
+          "text": "Aparece el arcoíris"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "pollito",
+      "title": "Nace un pollito",
+      "steps": [
+        {
+          "img": "{img:animals/gallina}",
+          "text": "La gallina pone un huevo"
+        },
+        {
+          "img": "{img:food/egg}",
+          "text": "El huevo está calentito en el nido"
+        },
+        {
+          "img": "{img:nature/chick}",
+          "text": "Se rompe el cascarón"
+        },
+        {
+          "img": "{img:animals/pollito}",
+          "text": "Sale un pollito"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "la-compra",
+      "title": "Vamos a la compra",
+      "steps": [
+        {
+          "img": "{img:objects/notepad}",
+          "text": "Hago la lista"
+        },
+        {
+          "img": "{img:objects/shopping_cart}",
+          "text": "Lleno el carro"
+        },
+        {
+          "img": "{img:objects/coin}",
+          "text": "Pago en la caja"
+        },
+        {
+          "img": "{img:objects/shopping_bags}",
+          "text": "Llevo las bolsas a casa"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "medico",
+      "title": "Voy al médico",
+      "steps": [
+        {
+          "img": "{img:symbols/sick}",
+          "text": "Me pongo malo"
+        },
+        {
+          "img": "{img:places/hospital}",
+          "text": "Voy al médico"
+        },
+        {
+          "img": "{img:objects/stethoscope}",
+          "text": "La médica me revisa"
+        },
+        {
+          "img": "{img:symbols/happy}",
+          "text": "Me curo"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "bici",
+      "title": "Me caigo de la bici",
+      "steps": [
+        {
+          "img": "{img:objects/bicycle}",
+          "text": "Me caigo de la bici"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Me limpio la herida"
+        },
+        {
+          "img": "{img:objects/bandage}",
+          "text": "Me pongo una tirita"
+        },
+        {
+          "img": "{img:people/cyclist}",
+          "text": "Vuelvo a montar"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "palomitas",
+      "title": "Palomitas",
+      "steps": [
+        {
+          "img": "{img:food/corn}",
+          "text": "Ponemos el maíz en la olla"
+        },
+        {
+          "img": "{img:nature/fire}",
+          "text": "Se calienta"
+        },
+        {
+          "img": "{img:food/popcorn}",
+          "text": "Salen las palomitas"
+        },
+        {
+          "img": "{img:home/tv}",
+          "text": "Vemos una película"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "castillo-arena",
+      "title": "Un castillo de arena",
+      "steps": [
+        {
+          "img": "{img:places/beach}",
+          "text": "Llego a la playa"
+        },
+        {
+          "img": "{img:objects/bucket}",
+          "text": "Lleno el cubo de arena"
+        },
+        {
+          "img": "{img:places/castle}",
+          "text": "Hago un castillo"
+        },
+        {
+          "img": "{img:habitats/wave}",
+          "text": "Las olas se lo llevan"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "manzano",
+      "title": "El manzano",
+      "steps": [
+        {
+          "img": "{img:nature/flower}",
+          "text": "El árbol se llena de flores"
+        },
+        {
+          "img": "{img:food/green_apple}",
+          "text": "Salen manzanas verdes"
+        },
+        {
+          "img": "{img:food/apple}",
+          "text": "Las manzanas se ponen rojas"
+        },
+        {
+          "img": "{img:objects/basket}",
+          "text": "Las recogemos en la cesta"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "muneco-nieve",
+      "title": "Un muñeco de nieve",
+      "steps": [
+        {
+          "img": "{img:symbols/cold_face}",
+          "text": "Hace mucho frío"
+        },
+        {
+          "img": "{img:nature/snowflake}",
+          "text": "Empieza a nevar"
+        },
+        {
+          "img": "{img:nature/snow}",
+          "text": "Hago bolas de nieve"
+        },
+        {
+          "img": "{img:nature/snowman}",
+          "text": "Hago un muñeco de nieve"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "dibujo",
+      "title": "Hago un dibujo",
+      "steps": [
+        {
+          "img": "{img:objects/paper}",
+          "text": "Cojo un papel"
+        },
+        {
+          "img": "{img:objects/pencil}",
+          "text": "Dibujo con el lápiz"
+        },
+        {
+          "img": "{img:objects/crayon}",
+          "text": "Lo pinto de colores"
+        },
+        {
+          "img": "{img:objects/framed_picture}",
+          "text": "Lo cuelgo en la pared"
+        }
+      ],
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "dia-de-cole",
+      "title": "Un día de cole",
+      "steps": [
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Desayuno en casa"
+        },
+        {
+          "img": "{img:places/school}",
+          "text": "Voy al colegio"
+        },
+        {
+          "img": "{img:food/plate}",
+          "text": "Como en el comedor"
+        },
+        {
+          "img": "{img:objects/notebook}",
+          "text": "Hago los deberes en casa"
+        },
+        {
+          "img": "{img:objects/bed}",
+          "text": "Ceno y me acuesto"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Hacemos una pizza",
+      "steps": [
+        {
+          "img": "{img:food/flatbread}",
+          "text": "Extiendo la masa"
+        },
+        {
+          "img": "{img:food/tomato}",
+          "text": "Pongo tomate"
+        },
+        {
+          "img": "{img:food/cheese}",
+          "text": "Echo queso por encima"
+        },
+        {
+          "img": "{img:nature/fire}",
+          "text": "La metemos en el horno"
+        },
+        {
+          "img": "{img:food/pizza}",
+          "text": "Nos comemos la pizza"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tomatera",
+      "title": "Del huerto a la mesa",
+      "steps": [
+        {
+          "img": "{img:nature/chestnut}",
+          "text": "Planto una semilla"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Riego la tierra"
+        },
+        {
+          "img": "{img:nature/seedling}",
+          "text": "Sale un brote"
+        },
+        {
+          "img": "{img:nature/flower}",
+          "text": "La planta echa flores"
+        },
+        {
+          "img": "{img:food/tomato}",
+          "text": "Recojo los tomates"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "crecer",
+      "title": "Vamos creciendo",
+      "steps": [
+        {
+          "img": "{img:people/baby}",
+          "text": "Es un bebé"
+        },
+        {
+          "img": "{img:people/child}",
+          "text": "Aprende a andar y a hablar"
+        },
+        {
+          "img": "{img:places/school}",
+          "text": "Va al colegio"
+        },
+        {
+          "img": "{img:people/man}",
+          "text": "Ya es mayor y trabaja"
+        },
+        {
+          "img": "{img:people/old_man}",
+          "text": "Ahora es abuelo"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cumpleanos",
+      "title": "Mi cumpleaños",
+      "steps": [
+        {
+          "img": "{img:objects/balloon}",
+          "text": "Inflamos los globos"
+        },
+        {
+          "img": "{img:objects/bell}",
+          "text": "Llegan mis amigos"
+        },
+        {
+          "img": "{img:objects/candle}",
+          "text": "Encienden las velas de la tarta"
+        },
+        {
+          "img": "{img:nature/wind}",
+          "text": "Soplo las velas"
+        },
+        {
+          "img": "{img:food/cake}",
+          "text": "Repartimos la tarta"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "mariposa",
+      "title": "La mariposa",
+      "steps": [
+        {
+          "img": "{img:nature/leaf}",
+          "text": "Hay un huevo en una hoja"
+        },
+        {
+          "img": "{img:nature/caterpillar}",
+          "text": "Sale una oruga"
+        },
+        {
+          "img": "{img:symbols/yum}",
+          "text": "La oruga come y crece"
+        },
+        {
+          "img": "{img:symbols/zzz}",
+          "text": "Se encierra en un capullo"
+        },
+        {
+          "img": "{img:nature/butterfly}",
+          "text": "Sale una mariposa"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tortilla",
+      "title": "Una tortilla de patatas",
+      "steps": [
+        {
+          "img": "{img:food/potato}",
+          "text": "Pelamos las patatas"
+        },
+        {
+          "img": "{img:food/egg}",
+          "text": "Batimos los huevos"
+        },
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Lo mezclamos todo"
+        },
+        {
+          "img": "{img:food/cooking}",
+          "text": "Lo cuajamos en la sartén"
+        },
+        {
+          "img": "{img:food/plate}",
+          "text": "Comemos tortilla"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "viaje-tren",
+      "title": "De viaje en tren",
+      "steps": [
+        {
+          "img": "{img:objects/luggage}",
+          "text": "Hago la maleta"
+        },
+        {
+          "img": "{img:places/station}",
+          "text": "Llego a la estación"
+        },
+        {
+          "img": "{img:places/train}",
+          "text": "Subo al tren"
+        },
+        {
+          "img": "{img:objects/window}",
+          "text": "Miro el paisaje por la ventana"
+        },
+        {
+          "img": "{img:places/beach}",
+          "text": "Llego a la playa"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "avion",
+      "title": "En avión",
+      "steps": [
+        {
+          "img": "{img:objects/luggage}",
+          "text": "Facturo la maleta"
+        },
+        {
+          "img": "{img:transport/plane}",
+          "text": "Subo al avión"
+        },
+        {
+          "img": "{img:transport/departure}",
+          "text": "El avión despega"
+        },
+        {
+          "img": "{img:transport/arrival}",
+          "text": "El avión aterriza"
+        },
+        {
+          "img": "{img:symbols/hug}",
+          "text": "Abrazo a mis primos"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "bomberos",
+      "title": "Los bomberos",
+      "steps": [
+        {
+          "img": "{img:nature/fire}",
+          "text": "Hay fuego en una casa"
+        },
+        {
+          "img": "{img:objects/telephone}",
+          "text": "Llamamos al 112"
+        },
+        {
+          "img": "{img:places/fire_truck}",
+          "text": "Llega el camión de bomberos"
+        },
+        {
+          "img": "{img:people/firefighter}",
+          "text": "Apagan el fuego"
+        },
+        {
+          "img": "{img:symbols/happy}",
+          "text": "Todos están a salvo"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "ensalada",
+      "title": "Una ensalada",
+      "steps": [
+        {
+          "img": "{img:objects/shopping_bags}",
+          "text": "Compro las verduras"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Lavo las verduras"
+        },
+        {
+          "img": "{img:food/lettuce}",
+          "text": "Corto la lechuga y el tomate"
+        },
+        {
+          "img": "{img:food/salt}",
+          "text": "Echo aceite y sal"
+        },
+        {
+          "img": "{img:food/salad}",
+          "text": "Comemos la ensalada"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "pan",
+      "title": "El pan",
+      "steps": [
+        {
+          "img": "{img:nature/seedling}",
+          "text": "Siembran el trigo"
+        },
+        {
+          "img": "{img:nature/sheaf}",
+          "text": "Crecen las espigas"
+        },
+        {
+          "img": "{img:habitats/tractor}",
+          "text": "Recogen el trigo con el tractor"
+        },
+        {
+          "img": "{img:people/cook}",
+          "text": "El panadero hace el pan"
+        },
+        {
+          "img": "{img:food/bread}",
+          "text": "Compro el pan"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "leche",
+      "title": "La leche",
+      "steps": [
+        {
+          "img": "{img:animals/vaca}",
+          "text": "Ordeñan la vaca"
+        },
+        {
+          "img": "{img:transport/truck}",
+          "text": "Un camión lleva la leche"
+        },
+        {
+          "img": "{img:places/factory}",
+          "text": "En la fábrica la envasan"
+        },
+        {
+          "img": "{img:objects/shopping_cart}",
+          "text": "La compramos en la tienda"
+        },
+        {
+          "img": "{img:food/milk}",
+          "text": "Me la bebo en el desayuno"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "gato-arbol",
+      "title": "El gato en el árbol",
+      "steps": [
+        {
+          "img": "{img:nature/tree}",
+          "text": "El gato sube a un árbol"
+        },
+        {
+          "img": "{img:symbols/worried}",
+          "text": "No sabe bajar"
+        },
+        {
+          "img": "{img:objects/telephone}",
+          "text": "Pedimos ayuda"
+        },
+        {
+          "img": "{img:objects/ladder}",
+          "text": "Ponen una escalera"
+        },
+        {
+          "img": "{img:symbols/hug}",
+          "text": "Abrazo a mi gato"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tres-cerditos",
+      "title": "Los tres cerditos",
+      "steps": [
+        {
+          "img": "{img:animals/cerdo}",
+          "text": "Los cerditos hacen sus casas"
+        },
+        {
+          "img": "{img:nature/sheaf}",
+          "text": "El lobo tira la casa de paja"
+        },
+        {
+          "img": "{img:objects/wood}",
+          "text": "El lobo tira la casa de madera"
+        },
+        {
+          "img": "{img:objects/brick}",
+          "text": "No puede con la casa de ladrillo"
+        },
+        {
+          "img": "{img:animals/lobo}",
+          "text": "El lobo se va corriendo"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "caperucita",
+      "title": "Caperucita Roja",
+      "steps": [
+        {
+          "img": "{img:objects/basket}",
+          "text": "Su madre le da una cesta"
+        },
+        {
+          "img": "{img:habitats/pine}",
+          "text": "Camina por el bosque"
+        },
+        {
+          "img": "{img:animals/lobo}",
+          "text": "Se encuentra con el lobo"
+        },
+        {
+          "img": "{img:places/house}",
+          "text": "El lobo corre a casa de la abuela"
+        },
+        {
+          "img": "{img:objects/bed}",
+          "text": "La niña ve al lobo en la cama"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "liebre-tortuga",
+      "title": "La liebre y la tortuga",
+      "steps": [
+        {
+          "img": "{img:objects/chequered_flag}",
+          "text": "Empieza la carrera"
+        },
+        {
+          "img": "{img:animals/conejo}",
+          "text": "La liebre corre y se adelanta"
+        },
+        {
+          "img": "{img:symbols/sleeping}",
+          "text": "La liebre se echa una siesta"
+        },
+        {
+          "img": "{img:animals/tortuga}",
+          "text": "La tortuga la adelanta despacito"
+        },
+        {
+          "img": "{img:objects/gold_medal}",
+          "text": "La tortuga gana la carrera"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "patito-feo",
+      "title": "El patito feo",
+      "steps": [
+        {
+          "img": "{img:nature/chick}",
+          "text": "Nacen los patitos"
+        },
+        {
+          "img": "{img:symbols/sad}",
+          "text": "Se burlan del patito distinto"
+        },
+        {
+          "img": "{img:nature/snowflake}",
+          "text": "Pasa el invierno solo"
+        },
+        {
+          "img": "{img:nature/flower}",
+          "text": "Llega la primavera"
+        },
+        {
+          "img": "{img:animals/cisne}",
+          "text": "Se ha convertido en un cisne"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "piscina",
+      "title": "En la piscina",
+      "steps": [
+        {
+          "img": "{img:objects/swimsuit}",
+          "text": "Me pongo el bañador"
+        },
+        {
+          "img": "{img:home/shower}",
+          "text": "Me ducho antes de entrar"
+        },
+        {
+          "img": "{img:objects/goggles}",
+          "text": "Me pongo las gafas"
+        },
+        {
+          "img": "{img:people/swimmer}",
+          "text": "Nado en la piscina"
+        },
+        {
+          "img": "{img:places/house}",
+          "text": "Me visto y vuelvo a casa"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "galletas",
+      "title": "Hacemos galletas",
+      "steps": [
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Preparamos la masa"
+        },
+        {
+          "img": "{img:objects/star}",
+          "text": "Cortamos estrellas"
+        },
+        {
+          "img": "{img:nature/fire}",
+          "text": "Las horneamos"
+        },
+        {
+          "img": "{img:habitats/ice}",
+          "text": "Las dejamos enfriar"
+        },
+        {
+          "img": "{img:food/cookie}",
+          "text": "Me como una galleta"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "carta",
+      "title": "Una carta para la abuela",
+      "steps": [
+        {
+          "img": "{img:objects/memo}",
+          "text": "Escribo una carta"
+        },
+        {
+          "img": "{img:objects/envelope}",
+          "text": "La meto en un sobre"
+        },
+        {
+          "img": "{img:objects/postbox}",
+          "text": "La echo al buzón"
+        },
+        {
+          "img": "{img:transport/van}",
+          "text": "El cartero la lleva"
+        },
+        {
+          "img": "{img:family/grandmother}",
+          "text": "La abuela la lee"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "ciclo-agua",
+      "title": "El viaje del agua",
+      "steps": [
+        {
+          "img": "{img:nature/sun}",
+          "text": "El sol calienta el mar"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "El agua sube como vapor"
+        },
+        {
+          "img": "{img:nature/cloud}",
+          "text": "Se forman las nubes"
+        },
+        {
+          "img": "{img:nature/rain}",
+          "text": "Llueve"
+        },
+        {
+          "img": "{img:nature/mountain}",
+          "text": "El agua baja por los ríos"
+        }
+      ],
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "id": "fruteria",
+      "title": "En la frutería",
+      "steps": [
+        {
+          "img": "{img:food/pear}",
+          "text": "Elijo unas peras"
+        },
+        {
+          "img": "{img:objects/scale}",
+          "text": "La frutera las pesa"
+        },
+        {
+          "img": "{img:objects/euro}",
+          "text": "Pago con un billete"
+        },
+        {
+          "img": "{img:objects/coin}",
+          "text": "Me da la vuelta"
+        },
+        {
+          "img": "{img:objects/shopping_bags}",
+          "text": "Me llevo la bolsa"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "paseo-perro",
+      "title": "Paseo con el perro",
+      "steps": [
+        {
+          "img": "{img:animals/perro}",
+          "text": "Le pongo la correa al perro"
+        },
+        {
+          "img": "{img:nature/tree}",
+          "text": "Llegamos al parque"
+        },
+        {
+          "img": "{img:objects/soccer_ball}",
+          "text": "Juega con la pelota"
+        },
+        {
+          "img": "{img:places/house}",
+          "text": "Volvemos a casa"
+        },
+        {
+          "img": "{img:food/water_drop}",
+          "text": "Le pongo agua fresca"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cine",
+      "title": "Vamos al cine",
+      "steps": [
+        {
+          "img": "{img:objects/ticket}",
+          "text": "Compro la entrada"
+        },
+        {
+          "img": "{img:objects/chair}",
+          "text": "Me siento en la butaca"
+        },
+        {
+          "img": "{img:nature/new_moon}",
+          "text": "Se apagan las luces"
+        },
+        {
+          "img": "{img:objects/clapper}",
+          "text": "Empieza la película"
+        },
+        {
+          "img": "{img:people/clap}",
+          "text": "Aplaudo al final"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "peluqueria",
+      "title": "En la peluquería",
+      "steps": [
+        {
+          "img": "{img:places/barber}",
+          "text": "Llego a la peluquería"
+        },
+        {
+          "img": "{img:objects/chair}",
+          "text": "Me siento en el sillón"
+        },
+        {
+          "img": "{img:home/shower}",
+          "text": "Me lavan el pelo"
+        },
+        {
+          "img": "{img:objects/scissors}",
+          "text": "Me cortan el pelo"
+        },
+        {
+          "img": "{img:home/mirror}",
+          "text": "Me miro en el espejo"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "ricitos",
+      "title": "Ricitos de Oro",
+      "steps": [
+        {
+          "img": "{img:places/house}",
+          "text": "Una niña entra en la casa de los osos"
+        },
+        {
+          "img": "{img:food/bowl_spoon}",
+          "text": "Prueba la sopa"
+        },
+        {
+          "img": "{img:objects/chair}",
+          "text": "Se sienta en las sillas"
+        },
+        {
+          "img": "{img:objects/bed}",
+          "text": "Se duerme en una cama"
+        },
+        {
+          "img": "{img:animals/oso}",
+          "text": "Llegan los tres osos"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "hansel-gretel",
+      "title": "Hansel y Gretel",
+      "steps": [
+        {
+          "img": "{img:habitats/pine}",
+          "text": "Los niños se pierden en el bosque"
+        },
+        {
+          "img": "{img:food/candy}",
+          "text": "Encuentran una casa de dulces"
+        },
+        {
+          "img": "{img:people/mage}",
+          "text": "La bruja los encierra"
+        },
+        {
+          "img": "{img:objects/key}",
+          "text": "Consiguen escapar"
+        },
+        {
+          "img": "{img:places/house}",
+          "text": "Vuelven a casa con su padre"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cenicienta",
+      "title": "Cenicienta",
+      "steps": [
+        {
+          "img": "{img:people/fairy}",
+          "text": "Su madrina le hace un vestido"
+        },
+        {
+          "img": "{img:places/castle}",
+          "text": "Va al baile del palacio"
+        },
+        {
+          "img": "{img:home/clock}",
+          "text": "A las doce pierde un zapato"
+        },
+        {
+          "img": "{img:objects/high_heel}",
+          "text": "El príncipe busca a la dueña"
+        },
+        {
+          "img": "{img:objects/crown}",
+          "text": "El zapato le queda perfecto"
+        }
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    }
+  ]
+}

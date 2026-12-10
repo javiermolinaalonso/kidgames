@@ -4401,6 +4401,25 @@ a {
 .size-5 { --s: 1.25; }
 .size-6 { --s: 1.5; }
 
+
+/* Viñetas de historia (config.order.kind: "sequence") */
+.story-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: clamp(92px, 24vw, 128px);
+}
+
+.story-img .emoji-img { width: clamp(44px, 12vw, 64px); height: clamp(44px, 12vw, 64px); }
+
+.story-text {
+  font-size: clamp(.8rem, 2.6vw, .95rem);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+}
+
 /* ---- css/engines/clock.css ---- */
 /* Reloj analógico (token {clock:h:m}) */
 .clock-visual { display: flex; justify-content: center; margin: 4px 0 12px; }
