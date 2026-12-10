@@ -1,0 +1,836 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-11",
+  "id": "como-se-siente",
+  "config": {
+    "roundCount": 5,
+    "match": {
+      "kind": "emotions",
+      "roundCount": 5,
+      "prompt": "¿Cómo se siente? Lleva cada situación a su emoción",
+      "say": "Lee cada situación y llévala a la emoción que siente quien la vive.",
+      "byCourse": {
+        "inf4": {
+          "items": 2,
+          "targets": 3
+        },
+        "inf5": {
+          "items": 3,
+          "targets": 4
+        },
+        "p1": {
+          "items": 4,
+          "targets": 5
+        },
+        "p2": {
+          "items": 4,
+          "targets": 5
+        }
+      }
+    }
+  },
+  "emotions": [
+    {
+      "id": "alegria",
+      "label": "Alegría",
+      "img": "{img:symbols/happy}"
+    },
+    {
+      "id": "tristeza",
+      "label": "Tristeza",
+      "img": "{img:symbols/crying}"
+    },
+    {
+      "id": "miedo",
+      "label": "Miedo",
+      "img": "{img:symbols/fearful}"
+    },
+    {
+      "id": "enfado",
+      "label": "Enfado",
+      "img": "{img:symbols/angry}"
+    },
+    {
+      "id": "sorpresa",
+      "label": "Sorpresa",
+      "img": "{img:symbols/surprised}"
+    },
+    {
+      "id": "verguenza",
+      "label": "Vergüenza",
+      "img": "{img:symbols/shy}",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "orgullo",
+      "label": "Orgullo",
+      "img": "{img:objects/gold_medal}",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "juega-parque",
+      "label": "Juega con sus amigos en el parque",
+      "img": "{img:people/child}",
+      "emotion": "alegria",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tarta",
+      "label": "Sopla las velas de su tarta de cumpleaños",
+      "img": "{img:food/cake}",
+      "emotion": "alegria",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "playa",
+      "label": "Hace castillos de arena en la playa",
+      "img": "{img:places/beach}",
+      "emotion": "alegria",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "abrazo-abuela",
+      "label": "Su abuela le da un abrazo muy grande",
+      "img": "{img:family/grandmother}",
+      "emotion": "alegria",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "muneco-nieve",
+      "label": "Hace un muñeco de nieve con su familia",
+      "img": "{img:nature/snowman}",
+      "emotion": "alegria",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "baila",
+      "label": "Baila su canción favorita",
+      "img": "{img:people/dancer}",
+      "emotion": "alegria",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "regalo",
+      "label": "Recibe el regalo que había pedido",
+      "img": "{img:objects/gift}",
+      "emotion": "alegria",
+      "also": [
+        "sorpresa"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cometa",
+      "label": "Su cometa vuela muy alto con el viento",
+      "img": "{img:objects/kite}",
+      "emotion": "alegria",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "pizza",
+      "label": "Cena pizza con sus primos",
+      "img": "{img:food/pizza}",
+      "emotion": "alegria",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "helado",
+      "label": "Se le cae el helado al suelo",
+      "img": "{img:food/ice_cream}",
+      "emotion": "tristeza",
+      "also": [
+        "enfado"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "juguete-roto",
+      "label": "Se rompe su juguete favorito",
+      "img": "{img:objects/teddy_bear}",
+      "emotion": "tristeza",
+      "also": [
+        "enfado"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "globo",
+      "label": "Se le escapa el globo y se va volando",
+      "img": "{img:objects/balloon}",
+      "emotion": "tristeza",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "lluvia",
+      "label": "Llueve y no puede salir a jugar",
+      "img": "{img:nature/rain}",
+      "emotion": "tristeza",
+      "also": [
+        "enfado"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "peluche",
+      "label": "No encuentra su peluche favorito",
+      "img": "{img:toys/unicorn}",
+      "emotion": "tristeza",
+      "also": [
+        "miedo"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "amigo-lejos",
+      "label": "Su mejor amigo se muda a otra ciudad",
+      "img": "{img:objects/luggage}",
+      "emotion": "tristeza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "primos",
+      "label": "Se despide de sus primos al acabar el verano",
+      "img": "{img:nature/sun}",
+      "emotion": "tristeza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "flor",
+      "label": "Se seca la flor que había plantado",
+      "img": "{img:nature/flower}",
+      "emotion": "tristeza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tormenta",
+      "label": "Oye truenos muy fuertes en una tormenta",
+      "img": "{img:nature/cloud}",
+      "emotion": "miedo",
+      "also": [
+        "sorpresa"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "oscuro",
+      "label": "Se va la luz y todo está a oscuras",
+      "img": "{img:objects/flashlight}",
+      "emotion": "miedo",
+      "also": [
+        "sorpresa"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "perro",
+      "label": "Un perro muy grande le ladra",
+      "img": "{img:animals/perro}",
+      "emotion": "miedo",
+      "also": [
+        "sorpresa"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "pesadilla",
+      "label": "Tiene una pesadilla por la noche",
+      "img": "{img:objects/bed}",
+      "emotion": "miedo",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "supermercado",
+      "label": "Se pierde en el supermercado y no ve a su familia",
+      "img": "{img:objects/shopping_cart}",
+      "emotion": "miedo",
+      "also": [
+        "tristeza"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "ruidos",
+      "label": "Oye ruidos raros detrás de la puerta por la noche",
+      "img": "{img:home/door}",
+      "emotion": "miedo",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "arana",
+      "label": "Ve una araña enorme en su almohada",
+      "img": "{img:animals/arana}",
+      "emotion": "miedo",
+      "also": [
+        "sorpresa"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "ola",
+      "label": "Una ola muy grande se acerca mientras se baña",
+      "img": "{img:nature/wave}",
+      "emotion": "miedo",
+      "also": [
+        "sorpresa"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "quitan-juguete",
+      "label": "Otro niño le quita su juguete sin pedírselo",
+      "img": "{img:toys/robot}",
+      "emotion": "enfado",
+      "also": [
+        "tristeza"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "dibujo",
+      "label": "Le pintan encima del dibujo que había hecho",
+      "img": "{img:objects/palette}",
+      "emotion": "enfado",
+      "also": [
+        "tristeza"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "fila",
+      "label": "Alguien se cuela delante en la fila del tobogán",
+      "img": "{img:people/walking}",
+      "emotion": "enfado",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "torre",
+      "label": "Su hermano le tira la torre de bloques a propósito",
+      "img": "{img:objects/brick}",
+      "emotion": "enfado",
+      "also": [
+        "tristeza"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "mochila",
+      "label": "Le esconden la mochila a propósito",
+      "img": "{img:school/backpack}",
+      "emotion": "enfado",
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cuaderno",
+      "label": "Le garabatean el cuaderno sin permiso",
+      "img": "{img:objects/notebook}",
+      "emotion": "enfado",
+      "also": [
+        "tristeza"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "trampas",
+      "label": "Un amigo hace trampas para ganar al juego",
+      "img": "{img:objects/dice}",
+      "emotion": "enfado",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "balon",
+      "label": "No le pasan el balón en todo el partido",
+      "img": "{img:objects/soccer_ball}",
+      "emotion": "enfado",
+      "also": [
+        "tristeza"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "caja-muelle",
+      "label": "Abre una caja y sale un muñeco dando un salto",
+      "img": "{img:objects/cardboard_box}",
+      "emotion": "sorpresa",
+      "also": [
+        "miedo",
+        "alegria"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "mago",
+      "label": "Un mago saca un conejo de su sombrero",
+      "img": "{img:people/mage}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "nieve-primavera",
+      "label": "Empieza a nevar en primavera",
+      "img": "{img:nature/snowflake}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "moneda",
+      "label": "Encuentra una moneda debajo del sofá",
+      "img": "{img:objects/coin}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "arcoiris",
+      "label": "Ve un arcoíris doble en el cielo",
+      "img": "{img:nature/rainbow}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf4",
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "gatitos",
+      "label": "Su gata ha tenido gatitos por la noche",
+      "img": "{img:animals/gato}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "mariposa",
+      "label": "Una mariposa se le posa en la nariz",
+      "img": "{img:nature/butterfly}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "amigos-casa",
+      "label": "Abre la puerta y aparecen todos sus amigos",
+      "img": "{img:people/family}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "pez-salta",
+      "label": "Un pez salta del agua justo a su lado",
+      "img": "{img:animals/pez}",
+      "emotion": "sorpresa",
+      "also": [
+        "alegria",
+        "miedo"
+      ],
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "funcion",
+      "label": "Se le olvida su frase en la función y todos le miran",
+      "img": "{img:objects/clapper}",
+      "emotion": "verguenza",
+      "also": [
+        "miedo"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "bandeja",
+      "label": "Se le cae la bandeja en el comedor delante de todos",
+      "img": "{img:food/plate}",
+      "emotion": "verguenza",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "otra-clase",
+      "label": "Entra en otra clase sin darse cuenta",
+      "img": "{img:school/bell}",
+      "emotion": "verguenza",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cantan",
+      "label": "Todo el restaurante le canta por su cumpleaños",
+      "img": "{img:food/cupcake}",
+      "emotion": "verguenza",
+      "also": [
+        "alegria",
+        "sorpresa"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "calcetines",
+      "label": "Ve que lleva un calcetín de cada color",
+      "img": "{img:clothes/socks}",
+      "emotion": "verguenza",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "mama-profe",
+      "label": "Llama «mamá» a su profesora sin querer",
+      "img": "{img:school/school}",
+      "emotion": "verguenza",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tripa",
+      "label": "Le suena la tripa muy fuerte en clase en silencio",
+      "img": "{img:people/child}",
+      "emotion": "verguenza",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "tropieza",
+      "label": "Tropieza al salir a la pizarra y todos le miran",
+      "img": "{img:school/pencil}",
+      "emotion": "verguenza",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "bici",
+      "label": "Aprende a montar en bici sin ruedines",
+      "img": "{img:objects/bicycle}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "puzle",
+      "label": "Termina un puzle muy difícil sin ayuda",
+      "img": "{img:objects/puzzle}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "lee-cuento",
+      "label": "Lee un cuento entero en voz alta por primera vez",
+      "img": "{img:objects/book}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "carrera",
+      "label": "Mejora su marca en la carrera tras entrenar mucho",
+      "img": "{img:people/running}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "cordones",
+      "label": "Se ata los cordones por primera vez sin ayuda",
+      "img": "{img:clothes/shoe}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "nada",
+      "label": "Consigue nadar sin manguitos",
+      "img": "{img:people/swimmer}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "problema",
+      "label": "Resuelve en la pizarra un problema muy difícil",
+      "img": "{img:objects/notepad}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "ayuda-hermano",
+      "label": "Enseña a su hermano pequeño a contar hasta diez",
+      "img": "{img:family/baby}",
+      "emotion": "orgullo",
+      "also": [
+        "alegria"
+      ],
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    }
+  ]
+}

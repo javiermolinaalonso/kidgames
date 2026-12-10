@@ -3,6 +3,7 @@
    - selectRounds: elige rondas fijas al azar filtrando por curso
    - generateRandomRounds: rondas de quiz desde entities + roundTemplates
    - generateMatchRounds: rondas de arrastrar desde entities + habitats
+     (o pares, o situaciones + emociones según config.match.kind)
    Un elemento (ronda, entidad o plantilla) con `courses` solo está disponible
    en esos cursos; sin `courses`, en todos los del juego.
    ========================================================================== */
@@ -245,6 +246,7 @@ function getArticle(word) {
 function generateMatchRounds(data, count, courseId) {
   const cfg = (data.config && data.config.match) || {};
   if (cfg.kind === 'pairs') return generatePairRounds(data, count, courseId);
+  if (cfg.kind === 'emotions') return generateEmotionRounds(data, count, courseId);
   const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default || { items: 3, targets: 3 };
   const habitats = data.habitats || [];
   const manifest = data._manifest || null;
@@ -533,6 +535,77 @@ function generatePairRounds(data, count, courseId) {
         aria: pair.target
       })),
       explanation: chosen.map(pair => `${pair.item}: ${pair.target}`).join('. ') + '.'
+    });
+  }
+  return rounds;
+}
+
+/* ==========================================================================
+   Emociones (MatchEngine, config.match.kind = 'emotions').
+   data.emotions[] = { id, label, img, courses? } son los destinos y
+   data.entities[] = { id, label, img, emotion, also?, courses? } las situaciones.
+   `also` lista otras emociones que también serían razonables para la situación:
+   esas emociones no aparecen como destino en la misma ronda, para que cada
+   situación tenga una sola respuesta clara. Dificultad en config.match.byCourse
+   ({ items, targets }).
+   ========================================================================== */
+
+function generateEmotionRounds(data, count, courseId) {
+  const cfg = data.config.match;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.match sin nivel para el curso ${courseId}`);
+  const emotions = (data.emotions || []).filter(e => isAvailableFor(e, courseId));
+  const emotionIds = new Set(emotions.map(e => e.id));
+  const byEmotion = {};
+  (data.entities || [])
+    .filter(s => emotionIds.has(s.emotion) && isAvailableFor(s, courseId))
+    .forEach(s => { (byEmotion[s.emotion] = byEmotion[s.emotion] || []).push(s); });
+  const used = new Set();
+  const rounds = [];
+
+  // preferFresh: solo situaciones que aún no han salido en la partida; si no hay forma, se repiten
+  const buildRound = preferFresh => {
+    const chosen = [];
+    const picked = new Set();
+    const blocked = new Set();
+    for (const emotion of Cole.shuffle(emotions)) {
+      if (chosen.length === level.items) break;
+      if (blocked.has(emotion.id) || !byEmotion[emotion.id]) continue;
+      const fits = byEmotion[emotion.id].filter(s => !(s.also || []).some(id => picked.has(id)));
+      const pool = preferFresh ? fits.filter(s => !used.has(s.id)) : fits;
+      if (!pool.length) continue;
+      const situation = pool[Math.floor(Math.random() * pool.length)];
+      chosen.push({ situation, emotion });
+      picked.add(emotion.id);
+      (situation.also || []).forEach(id => blocked.add(id));
+    }
+    if (chosen.length < level.items) return null;
+    const extras = Cole.shuffle(emotions.filter(e => !picked.has(e.id) && !blocked.has(e.id)))
+      .slice(0, level.targets - level.items);
+    if (chosen.length + extras.length < level.targets) return null;
+    return { chosen, extras };
+  };
+
+  for (let i = 0; i < count; i++) {
+    let built = null;
+    for (let attempt = 0; attempt < 200 && !built; attempt++) built = buildRound(attempt < 100);
+    if (!built) throw new Error(`Emociones: no se puede montar una ronda de ${courseId}`);
+    built.chosen.forEach(({ situation }) => used.add(situation.id));
+    rounds.push({
+      prompt: cfg.prompt,
+      say: cfg.say || cfg.prompt,
+      items: built.chosen.map(({ situation, emotion }) => ({
+        id: situation.id,
+        html: resolveTokens(`<span class="opt-emoji">${situation.img}</span><span class="opt-label">${situation.label}</span>`),
+        aria: situation.label,
+        target: emotion.id
+      })),
+      targets: built.chosen.map(c => c.emotion).concat(built.extras).map(emotion => ({
+        id: emotion.id,
+        html: resolveTokens(`<span class="opt-emoji">${emotion.img}</span><span class="opt-label">${emotion.label}</span>`),
+        aria: emotion.label
+      })),
+      explanation: built.chosen.map(({ situation, emotion }) => `${situation.label}: ${emotion.label.toLowerCase()}`).join('. ') + '.'
     });
   }
   return rounds;

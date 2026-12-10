@@ -66,6 +66,41 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [pares:${d.pairs.length} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'match' && d.config && d.config.match && d.config.match.kind === 'emotions') {
+    const m = d.config.match;
+    const emotions = d.emotions || [];
+    const emotionIds = new Set(emotions.map(e => e.id));
+    if (!m.prompt) err('config.match sin prompt');
+    emotions.forEach((e, i) => {
+      if (!e.id || !e.label || !e.img) err(`emotions #${i} sin id/label/img`);
+      (e.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`emoción ${e.id}: curso ${c} no pertenece al juego`); });
+    });
+    const ids = new Set();
+    (d.entities || []).forEach((s, i) => {
+      if (!s.id || !s.label || !s.img || !s.emotion) err(`entities #${i} sin id/label/img/emotion`);
+      if (ids.has(s.id)) err(`entities: id duplicado ${s.id}`); ids.add(s.id);
+      if (!emotionIds.has(s.emotion)) err(`entities ${s.id}: emoción desconocida ${s.emotion}`);
+      (s.also || []).forEach(a => { if (!emotionIds.has(a) || a === s.emotion) err(`entities ${s.id}: also inválido ${a}`); });
+      (s.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`entities ${s.id}: curso ${c} no pertenece al juego`); });
+    });
+    if ((d.entities || []).length < MIN_POOL) err(`solo ${(d.entities || []).length} situaciones (mínimo ${MIN_POOL})`);
+    const mr = m.roundCount || roundCount;
+    for (const c of game.courses) {
+      const lvl = (m.byCourse && m.byCourse[c]) || m.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      const em = emotions.filter(e => !e.courses || e.courses.includes(c));
+      const av = (d.entities || []).filter(s => (!s.courses || s.courses.includes(c)) && em.some(e => e.id === s.emotion));
+      const withItems = new Set(av.map(s => s.emotion)).size;
+      if (lvl.targets < lvl.items) err(`${c}: targets < items`);
+      if (lvl.targets > em.length) err(`${c}: ${lvl.targets} destinos pero solo ${em.length} emociones`);
+      if (lvl.items > withItems) err(`${c}: ${lvl.items} elementos pero solo ${withItems} emociones con situaciones`);
+      if (av.length < mr * 2) err(`${c}: pocas situaciones (${av.length}, mínimo ${mr * 2})`);
+      info.push(`${c}:${av.length}(${lvl.items}→${lvl.targets})`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [situaciones:${d.entities.length} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'quiz' && d.config && d.config.clock) {
     const o = d.config.clock, w = o.words || {};
     for (const k of ['hour', 'hourOne', 'oclock', 'half', 'quarter', 'quarterTo', 'plus', 'minus']) if (!w[k]) err(`config.clock.words.${k} falta`);
