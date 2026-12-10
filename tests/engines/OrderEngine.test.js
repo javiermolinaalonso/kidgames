@@ -37,6 +37,48 @@ describe('OrderEngine', () => {
     tap('c'); tap('b');
     expect(!!document.querySelector('[data-slot="0"] [data-item="a"]')).toBe(true);
   });
+
+  describe('letras repetidas, imagen y bandeja ya desordenada', () => {
+    const word = () => [{
+      prompt: 'Escribe', say: 'Escribe casa', explanation: 'Casa: c-a-s-a.',
+      visual: '<span class="big-emoji">IMG</span>', keepOrder: true,
+      items: ['s', 'a', 'c', 'a'].map(l => ({ id: l, html: l, aria: l })),
+      order: ['c', 'a', 's', 'a']
+    }];
+    const trayIds = () => Array.from(document.querySelectorAll('.order-tray .order-item')).map(el => el.dataset.item).join('');
+
+    it('pinta el visual y respeta el orden de la bandeja con keepOrder', () => {
+      startEngine(OrderEngine, 'order', word());
+      expect(document.querySelector('.round-visual').textContent).toBe('IMG');
+      expect(trayIds()).toBe('saca');
+    });
+
+    it('cualquier copia de una letra repetida vale', () => {
+      const engine = startEngine(OrderEngine, 'order', word());
+      const tapFree = id => document.querySelectorAll(`.order-tray [data-item="${id}"]`)[1 % document.querySelectorAll(`.order-tray [data-item="${id}"]`).length].click();
+      tapFree('c'); tapFree('a'); tapFree('s'); tapFree('a');
+      expect(!!document.querySelector('.feedback--ok')).toBe(true);
+      expect(engine.firstTryCorrect).toBe(1);
+    });
+
+    it('tras dos fallos coloca una letra libre, no la ya colocada', () => {
+      startEngine(OrderEngine, 'order', [{
+        prompt: 'Escribe', say: 'Escribe mama', explanation: 'm-a-m-a', keepOrder: true,
+        items: ['a', 'm', 'a', 'm'].map(l => ({ id: l, html: l, aria: l })),
+        order: ['m', 'a', 'm', 'a']
+      }]);
+      const tapFree = id => document.querySelector(`.order-tray [data-item="${id}"]`).click();
+      tapFree('m'); tapFree('a'); tapFree('a'); tapFree('a');
+      expect(!!document.querySelector('[data-slot="2"] [data-item="m"]')).toBe(true);
+      expect(document.querySelectorAll('.order-slot.has-item').length).toBe(3);
+      expect(document.querySelectorAll('.order-tray .order-item').length).toBe(1);
+    });
+
+    it('sin keepOrder ni visual el motor sigue como antes', () => {
+      startEngine(OrderEngine, 'order', rounds());
+      expect(!!document.querySelector('.round-visual')).toBe(false);
+    });
+  });
 });
 
 describe('Generadores de ordenar', () => {
@@ -113,6 +155,33 @@ describe('Generadores de ordenar', () => {
             expect(round.explanation.startsWith('Primero ')).toBe(true);
             expect(round.explanation.includes(' y por último ')).toBe(true);
           }
+        });
+      }
+    });
+  });
+
+  it('letras: palabra desordenada (nunca en orden), sin repetir en la partida, imagen resuelta y mayúsculas en 5 años', () => {
+    const data = read('ordenar-letras');
+    const game = GameRegistry.get('ordenar-letras');
+    game.courses.forEach(course => {
+      const level = data.config.order.byCourse[course];
+      const pool = data.words.filter(w => w.courses.includes(course)).map(w => w.word);
+      for (let i = 0; i < 20; i++) {
+        const rounds = generateOrderRounds(data, 6, course);
+        const words = rounds.map(r => r.order.join('').toLowerCase());
+        expect(new Set(words).size).toBe(6);
+        rounds.forEach(round => {
+          const word = round.order.join('');
+          expect(pool.includes(word.toLowerCase())).toBe(true);
+          expect(word === (level.upper ? word.toUpperCase() : word.toLowerCase())).toBe(true);
+          expect(round.keepOrder).toBe(true);
+          expect(round.items.map(x => x.id).join('') !== word).toBe(true);
+          expect(round.items.map(x => x.id).slice().sort().join('')).toBe(round.order.slice().sort().join(''));
+          expect(round.visual.includes('emoji-img') && !round.visual.includes('{')).toBe(true);
+          expect(round.prompt.toLowerCase().includes(word.toLowerCase())).toBe(false);
+          expect(round.say.endsWith(word.toLowerCase())).toBe(true);
+          expect(round.explanation.includes(round.order.join('-'))).toBe(true);
+          expect(round.explanation.includes('{')).toBe(false);
         });
       }
     });

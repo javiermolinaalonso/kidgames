@@ -11,8 +11,12 @@
  *   prompt, say, explanation,
  *   ends:  ['Menor', 'Mayor'],                // etiquetas de principio y final (opcional)
  *   items: [{ id, html, aria }],              // elementos, en cualquier orden
- *   order: [id, id, ...]                      // ids en el orden correcto
+ *   order: [id, id, ...],                     // ids en el orden correcto
+ *   visual: '<span>…</span>',                 // imagen sobre el tablero (opcional)
+ *   keepOrder: true                           // la bandeja ya viene desordenada (opcional)
  * }
+ *
+ * Dos elementos pueden compartir id (letras repetidas): cualquiera de ellos vale.
  *
  * Accesible: son botones; no hace falta arrastrar. Si se toca un elemento que no
  * corresponde al hueco actual, se avisa; tras 2 fallos en el mismo hueco, el
@@ -40,11 +44,12 @@ class OrderEngine extends GameEngine {
     const round = this.game.rounds[this.roundIndex];
     this.round = round;
     const ends = round.ends || [];
-    const items = Cole.shuffle(round.items);
+    const items = round.keepOrder ? round.items : Cole.shuffle(round.items);
 
     this.mountRound(this.roundShell({
       prompt: round.prompt,
       say: round.say || round.prompt,
+      visual: round.visual,
       body: `<div class="order-board" id="order-board">
           ${ends.length === 2 ? `<div class="order-ends"><span>${ends[0]}</span><span aria-hidden="true">→</span><span>${ends[1]}</span></div>` : ''}
           <div class="order-slots" role="list" aria-label="Orden correcto">
@@ -76,7 +81,7 @@ class OrderEngine extends GameEngine {
     el.classList.add('is-wrong');
 
     if (this.slotFailures >= 2) {
-      const right = this.stage().querySelector(`.order-item[data-item="${this.round.order[this.placed]}"]`);
+      const right = this.stage().querySelector(`.order-item[data-item="${this.round.order[this.placed]}"]:not(.is-placed)`);
       this.place(right);
       if (!this.afterPlace()) this.showHint('Casi... ya te he puesto el que tocaba. ¡Sigue con los demás!', 'Casi. Mira cuál iba aquí.');
     } else {

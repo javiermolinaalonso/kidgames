@@ -412,6 +412,38 @@ const ORDER_BUILDERS = {
       round.explanation = `${parts.slice(0, -1).join(', ')} ${parts[parts.length - 1]}.`;
     }
     return round;
+  },
+
+  /**
+   * Letras desordenadas de una palabra (data.words[] con word e img) para escribirla
+   * en orden. Las letras repetidas comparten id, así que cualquiera de ellas vale.
+   * Se entregan ya desordenadas (keepOrder) y nunca en el orden de la palabra.
+   * level.upper muestra MAYÚSCULAS; no se repite palabra en la partida (state.used).
+   */
+  letters(data, cfg, level, courseId, state = {}) {
+    const pool = (data.words || []).filter(w => isAvailableFor(w, courseId));
+    state.used = state.used || new Set();
+    let fresh = pool.filter(w => !state.used.has(w.word));
+    if (!fresh.length) { state.used.clear(); fresh = pool; }
+    const entry = fresh[randomInt(0, fresh.length - 1)];
+    state.used.add(entry.word);
+    const word = level.upper ? entry.word.toLocaleUpperCase('es-ES') : entry.word;
+    const letters = Array.from(word);
+    let scrambled = letters;
+    for (let attempt = 0; attempt < 20 && scrambled.join('') === word; attempt++) scrambled = Cole.shuffle(letters);
+    if (scrambled.join('') === word) scrambled = letters.slice(1).concat(letters[0]);
+    const items = scrambled.map(letter => ({
+      id: letter,
+      label: letter,
+      html: `<span class="order-letter">${letter}</span>`,
+      aria: `Letra ${letter}`
+    }));
+    const vars = { word: entry.word, Word: entry.word.charAt(0).toUpperCase() + entry.word.slice(1), list: letters.join('-') };
+    const round = orderRound(cfg, 'asc', items, letters, vars);
+    if (cfg.say) round.say = Object.keys(vars).reduce((acc, key) => acc.split(`{${key}}`).join(vars[key]), cfg.say);
+    round.visual = resolveTokens(`<span class="big-emoji">${entry.img}</span>`);
+    round.keepOrder = true;
+    return round;
   }
 };
 

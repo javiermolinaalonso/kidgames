@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "eb58ee6260d8e6fa",
+    "hash": "e4d0d4b0bb586659",
     "date": "2026-12-10"
   },
   "contenido.html": {
-    "hash": "86dc3000d766c961",
+    "hash": "99a9cda06fdbe86f",
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/index.html": {
@@ -36,7 +36,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/index.html": {
-    "hash": "29b8846f8bdb9fbd",
+    "hash": "25b4b85576c5763b",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/crecimiento-en-armonia/index.html": {
@@ -51,12 +51,16 @@
     "hash": "2acfa745226720f6",
     "date": "2026-12-10"
   },
+  "cursos/infantil-5-anos/lengua-castellana/index.html": {
+    "hash": "6039fb826c927c6c",
+    "date": "2026-12-10"
+  },
   "cursos/infantil-5-anos/matematicas/index.html": {
     "hash": "fd275dde39e706fb",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/index.html": {
-    "hash": "517ba1e6d11a0d44",
+    "hash": "5b5a63a166d39546",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/descubrimiento-del-entorno/index.html": {
@@ -72,7 +76,7 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/lengua-castellana/index.html": {
-    "hash": "de05542ad8e074a6",
+    "hash": "065f935f781a1fde",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/lengua-extranjera/index.html": {
@@ -80,7 +84,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/index.html": {
-    "hash": "2b0ab4d4bf44a1c1",
+    "hash": "a8c7fc3bb420a03f",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/descubrimiento-del-entorno/index.html": {
@@ -88,7 +92,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/lengua-castellana/index.html": {
-    "hash": "d624263d2e8656f2",
+    "hash": "92f87bf9db472f9d",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/matematicas/index.html": {
@@ -112,7 +116,7 @@
     "date": "2026-12-10"
   },
   "cursos/3-primaria/lengua-castellana/index.html": {
-    "hash": "0777cbb345c4c430",
+    "hash": "0740db902ae5a11b",
     "date": "2026-12-10"
   },
   "cursos/3-primaria/matematicas/index.html": {
@@ -136,7 +140,7 @@
     "date": "2026-12-10"
   },
   "cursos/4-primaria/lengua-castellana/index.html": {
-    "hash": "c68567cfe69af437",
+    "hash": "df58ac01aef43758",
     "date": "2026-12-10"
   },
   "cursos/4-primaria/educacion-artistica/index.html": {
@@ -152,7 +156,7 @@
     "date": "2026-12-10"
   },
   "cursos/5-primaria/lengua-castellana/index.html": {
-    "hash": "6f260d4599168f94",
+    "hash": "79aed0ada4f448e4",
     "date": "2026-12-10"
   },
   "cursos/5-primaria/conocimiento-del-medio/index.html": {
@@ -168,7 +172,7 @@
     "date": "2026-12-10"
   },
   "cursos/6-primaria/lengua-castellana/index.html": {
-    "hash": "4418c83a33644084",
+    "hash": "35d3696f75e89fff",
     "date": "2026-12-10"
   },
   "cursos/6-primaria/conocimiento-del-medio/index.html": {
@@ -188,7 +192,7 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/crucigrama.html": {
-    "hash": "8d43fa6bd7c7a2fc",
+    "hash": "9fde05508391ff55",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/english.html": {
@@ -212,11 +216,15 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/ordenar-alfabeto.html": {
-    "hash": "b5e3af9a79843915",
+    "hash": "5556628d02bb81d4",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/ordenar-historia.html": {
     "hash": "e455fd7d3c36f4cb",
+    "date": "2026-12-10"
+  },
+  "cursos/1-primaria/ordenar-letras.html": {
+    "hash": "e9f21bbd89c44e59",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/ordenar-numeros.html": {
@@ -244,7 +252,7 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/silabas.html": {
-    "hash": "a2def6476f136362",
+    "hash": "fc8c7b58a845608d",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/simetria.html": {
@@ -252,7 +260,7 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/sopa-letras.html": {
-    "hash": "a4816b12ed05ba49",
+    "hash": "6cf88bed66836b33",
     "date": "2026-12-10"
   },
   "cursos/1-primaria/sudoku.html": {
@@ -280,7 +288,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/crucigrama.html": {
-    "hash": "daef937c6cddc91e",
+    "hash": "595f111f99ae39a4",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/english.html": {
@@ -292,7 +300,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/lectura.html": {
-    "hash": "6dca20a7f96ddd71",
+    "hash": "ba4df205494a24f0",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/mandalas.html": {
@@ -308,11 +316,15 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/ordenar-alfabeto.html": {
-    "hash": "f16c4b99efe546bb",
+    "hash": "08b1860aed27d766",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/ordenar-historia.html": {
     "hash": "60cca0bdc91d760b",
+    "date": "2026-12-10"
+  },
+  "cursos/2-primaria/ordenar-letras.html": {
+    "hash": "7994dd3e8b47a29e",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/ordenar-numeros.html": {
@@ -344,7 +356,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/silabas.html": {
-    "hash": "fca5078c76b15e1a",
+    "hash": "a7546073ecaccf7e",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/simetria.html": {
@@ -352,7 +364,7 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/sopa-letras.html": {
-    "hash": "9a99747abc1b5900",
+    "hash": "8d126bc90ce3b778",
     "date": "2026-12-10"
   },
   "cursos/2-primaria/sudoku.html": {
@@ -808,11 +820,15 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/ordenar-alfabeto.html": {
-    "hash": "e38c3ef982059f3a",
+    "hash": "2174b61151b03865",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/ordenar-historia.html": {
     "hash": "d087a032c0a25148",
+    "date": "2026-12-10"
+  },
+  "cursos/infantil-5-anos/ordenar-letras.html": {
+    "hash": "208431d2007e4ff6",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/ordenar-numeros.html": {
