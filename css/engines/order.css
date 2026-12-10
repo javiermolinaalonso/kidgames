@@ -108,3 +108,25 @@
   line-height: 1.2;
   text-align: center;
 }
+
+/* Letras de una palabra (config.order.kind: "letters"): casillas más estrechas
+   para que palabras de hasta 8 letras quepan en una fila en el móvil */
+.order-board:has(.order-letter) .order-slots,
+.order-board:has(.order-letter) .order-tray { flex-wrap: nowrap; gap: clamp(4px, 1.4vw, 10px); }
+
+.order-board:has(.order-letter) .order-slot,
+.order-board:has(.order-letter) .order-item {
+  min-width: clamp(34px, 9.5vw, 64px);
+  min-height: clamp(48px, 12vw, 72px);
+  padding: 4px;
+  border-radius: 14px;
+}
+
+.order-board:has(.order-letter) .order-slot-n { top: 2px; left: 5px; font-size: .65rem; }
+
+.order-letter {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 6vw, 2.2rem);
+  font-weight: 900;
+  line-height: 1;
+}

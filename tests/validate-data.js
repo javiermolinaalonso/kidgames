@@ -435,10 +435,10 @@ for (const dataId of targets) {
   }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
-    const kinds = { numbers: null, sizes: 'objects', words: 'words', sequence: 'sequences' };
-    if (!o || !(o.kind in kinds)) err('config.order.kind inválido (numbers|sizes|words|sequence)');
+    const kinds = { numbers: null, sizes: 'objects', words: 'words', sequence: 'sequences', letters: 'words' };
+    if (!o || !(o.kind in kinds)) err('config.order.kind inválido (numbers|sizes|words|sequence|letters)');
     else {
-      const need = o.kind === 'words' || o.kind === 'sequence' ? MIN_POOL : 12;
+      const need = o.kind === 'words' || o.kind === 'sequence' || o.kind === 'letters' ? MIN_POOL : 12;
       const poolName = kinds[o.kind];
       const list = poolName ? d[poolName] : null;
       if (poolName && (!Array.isArray(list) || list.length < need)) err(`${poolName}: mínimo ${need} elementos`);
@@ -450,6 +450,15 @@ for (const dataId of targets) {
         if (seen.has(key)) err(`${poolName}: duplicado ${key}`); seen.add(key);
         if (x.word && /ñ/i.test(x.word)) err(`palabra con ñ no soportada en el orden alfabético: ${x.word}`);
         (x.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${key}: curso ${c} no pertenece al juego`); });
+        if (o.kind === 'letters') {
+          if (!/^[a-z]+$/.test(x.word || '')) err(`${key}: solo letras minúsculas sin tilde, sin ñ ni espacios`);
+          if (!/^\{img:[a-z_]+\/[a-z0-9_]+\}$/.test(x.img || '')) err(`${key}: necesita img {img:...}`);
+          if (!x.courses || !x.courses.length) err(`${key}: necesita courses`);
+          (x.courses || []).forEach(c => {
+            const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+            if (lvl && (x.word.length < lvl.min || x.word.length > lvl.max)) err(`${key}: ${x.word.length} letras fuera del rango de ${c} (${lvl.min}-${lvl.max})`);
+          });
+        }
         if (o.kind === 'sequence') {
           if (!x.title || !Array.isArray(x.steps) || x.steps.length < 3) err(`${key}: necesita title y al menos 3 steps`);
           (x.steps || []).forEach((st, j) => {
@@ -462,6 +471,13 @@ for (const dataId of targets) {
       for (const c of game.courses) {
         const lvl = (o.byCourse && o.byCourse[c]) || o.default;
         if (!lvl) { err(`sin nivel para ${c}`); continue; }
+        if (o.kind === 'letters') {
+          if (!(lvl.min >= 2 && lvl.max >= lvl.min)) err(`${c}: min/max de letras inválidos`);
+          const av = list ? list.filter(x => !x.courses || x.courses.includes(c)).length : 0;
+          if (av < roundCount * 2) err(`${c}: pocas palabras disponibles (${av})`);
+          info.push(`${c}:${av}`);
+          continue;
+        }
         if (!(lvl.count >= 2)) err(`${c}: count inválido`);
         const av = list ? list.filter(x => (!x.courses || x.courses.includes(c)) && (o.kind !== 'sequence' || x.steps.length >= lvl.count)).length : null;
         if (o.kind === 'numbers' && lvl.max - lvl.min + 1 < lvl.count) err(`${c}: rango menor que count`);
