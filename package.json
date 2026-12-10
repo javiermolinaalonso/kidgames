@@ -4,6 +4,13 @@
   "private": true,
   "homepage": "https://colejuegos.es/",
   "description": "Juegos educativos LOMLOE para Infantil y Primaria",
+  "config": {
+    "owner": "Javier Molina Alonso",
+    "contact": "javier.molina.alonso@gmail.com",
+    "goatcounter": "colejuegos",
+    "analyticsHost": "colejuegos.es",
+    "indexnow": "eaeeff5ba500b6ef093a6bf92c56385d"
+  },
   "scripts": {
     "start": "node scripts/serve.js",
     "build": "node scripts/build.js",

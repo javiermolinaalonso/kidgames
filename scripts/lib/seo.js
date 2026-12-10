@@ -78,7 +78,7 @@ function examplesFor(game, courseId) {
   return null;
 }
 
-function createSeo({ SITE, courses, areas, games, CSS }) {
+function createSeo({ SITE, courses, areas, games, styles, analytics = '' }) {
   const paths = makePaths(courses);
   const courseList = Object.values(courses);
   const gameList = Object.values(games).sort((a, b) => a.title.localeCompare(b.title, 'es'));
@@ -121,7 +121,7 @@ function createSeo({ SITE, courses, areas, games, CSS }) {
   <link rel="icon" href="${pre}img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="${pre}img/apple-touch-icon.png">
   <link rel="manifest" href="${pre}manifest.webmanifest">
-${CSS.map(c => `  <link rel="stylesheet" href="${pre}${c}">`).join('\n')}`;
+${styles(pre)}${analytics ? '\n' + analytics : ''}`;
   }
 
   /** Enlaces a todos los cursos: va en el pie de todas las páginas (rastreable sin JS) */
@@ -131,6 +131,9 @@ ${CSS.map(c => `  <link rel="stylesheet" href="${pre}${c}">`).join('\n')}`;
     return `<nav class="site-courses" aria-label="Juegos por curso">
         <div><h2>Juegos de Infantil</h2><ul>${group('Infantil')}</ul></div>
         <div><h2>Juegos de Primaria</h2><ul>${group('Primaria')}</ul></div>
+      </nav>
+      <nav class="site-legal" aria-label="Información legal">
+        <ul><li><a href="${pre}aviso-legal.html">Aviso legal</a></li><li><a href="${pre}privacidad.html">Privacidad</a></li><li><a href="${pre}cookies.html">Cookies</a></li></ul>
       </nav>`;
   }
 
@@ -413,7 +416,30 @@ ${sameArea.length ? `      <h2>${esc(area.name)} en otros cursos</h2>
     return out;
   }
 
-  return { gamePage, listingPages, siteNav, paths, fileOf };
+  /** Página de texto (aviso legal, privacidad…) con la cabecera y el pie del sitio */
+  function textPage({ p, title, description, h1, body }) {
+    const pre = prefixOf(p);
+    return `<!DOCTYPE html>
+<html lang="es">
+<head>
+${head({ title, description, p })}
+</head>
+<body class="page-listing">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+${header(pre)}
+
+  <main id="main" class="container listing legal">
+    <h1>${esc(h1)}</h1>
+${body}
+  </main>
+
+${footer(pre)}
+</body>
+</html>
+`;
+  }
+
+  return { gamePage, listingPages, textPage, siteNav, paths, fileOf };
 }
 
 module.exports = { createSeo, forCourse, slugify, courseSlug, plain, examplesFor };

@@ -54,6 +54,8 @@ const Cole = (() => {
       last: new Date().toISOString()
     };
     writeJSON(STORAGE_KEY, progress);
+    // estadística anónima sin cookies (ver privacidad.html): qué juego y curso se terminan
+    if (typeof window.cjTrack === 'function') window.cjTrack(`completado${window.location.pathname}`, `Completado: ${document.title}`, true);
     return progress[gameId];
   }
 

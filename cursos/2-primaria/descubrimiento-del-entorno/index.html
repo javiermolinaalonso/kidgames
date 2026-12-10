@@ -18,39 +18,20 @@
   <link rel="icon" href="../../../img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../../../img/apple-touch-icon.png">
   <link rel="manifest" href="../../../manifest.webmanifest">
-  <link rel="stylesheet" href="../../../css/base/tokens.css">
-  <link rel="stylesheet" href="../../../css/base/base.css">
-  <link rel="stylesheet" href="../../../css/base/buttons.css">
-  <link rel="stylesheet" href="../../../css/base/pills.css">
-  <link rel="stylesheet" href="../../../css/layout/header.css">
-  <link rel="stylesheet" href="../../../css/pages/home.css">
-  <link rel="stylesheet" href="../../../css/layout/footer.css">
-  <link rel="stylesheet" href="../../../css/pages/ludoteca.css">
-  <link rel="stylesheet" href="../../../css/game/player.css">
-  <link rel="stylesheet" href="../../../css/game/quiz.css">
-  <link rel="stylesheet" href="../../../css/game/feedback.css">
-  <link rel="stylesheet" href="../../../css/engines/coins.css">
-  <link rel="stylesheet" href="../../../css/engines/sort.css">
-  <link rel="stylesheet" href="../../../css/engines/move.css">
-  <link rel="stylesheet" href="../../../css/game/intro.css">
-  <link rel="stylesheet" href="../../../css/game/results.css">
-  <link rel="stylesheet" href="../../../css/game/modal.css">
-  <link rel="stylesheet" href="../../../css/motion/animations.css">
-  <link rel="stylesheet" href="../../../css/motion/responsive.css">
-  <link rel="stylesheet" href="../../../css/motion/reduced-motion.css">
-  <link rel="stylesheet" href="../../../css/pages/contenido.css">
-  <link rel="stylesheet" href="../../../css/engines/visuals.css">
-  <link rel="stylesheet" href="../../../css/engines/match.css">
-  <link rel="stylesheet" href="../../../css/engines/order.css">
-  <link rel="stylesheet" href="../../../css/engines/clock.css">
-  <link rel="stylesheet" href="../../../css/engines/sequence.css">
-  <link rel="stylesheet" href="../../../css/pages/fichas.css">
-  <link rel="stylesheet" href="../../../css/engines/coloring.css">
-  <link rel="stylesheet" href="../../../css/engines/crossword.css">
-  <link rel="stylesheet" href="../../../css/engines/memory.css">
-  <link rel="stylesheet" href="../../../css/engines/slide2048.css">
-  <link rel="stylesheet" href="../../../css/engines/sudoku.css">
-  <link rel="stylesheet" href="../../../css/engines/wordsearch.css">
+  <link rel="stylesheet" href="../../../css/colejuegos.css?v=890c99e5">
+  <script>
+    /* Estadísticas sin cookies (GoatCounter). Más información en privacidad.html */
+    (function () {
+      var off = location.hostname !== 'colejuegos.es' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
+      window.cjTrack = function (path, title, isEvent) {
+        if (off) return;
+        var q = 'p=' + encodeURIComponent(path) + '&t=' + encodeURIComponent(title || document.title) +
+          (isEvent ? '&e=true' : '&r=' + encodeURIComponent(document.referrer)) + '&rnd=' + Math.random().toString(36).slice(2);
+        new Image().src = 'https://colejuegos.goatcounter.com/count?' + q;
+      };
+      window.cjTrack(location.pathname + location.search);
+    })();
+  </script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Juegos de Descubrimiento del entorno para 2º de Primaria","description":"2 juegos de Descubrimiento del entorno para niños y niñas de 7-8 años (2º de Primaria): ¿cuál es el intruso?, grande y pequeño. Gratis, online y alineados con la LOMLOE.","url":"https://colejuegos.es/cursos/2-primaria/descubrimiento-del-entorno/","inLanguage":"es-ES","isPartOf":{"@type":"WebSite","name":"ColeJuegos","url":"https://colejuegos.es/"}},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"¿Cuál es el intruso?","url":"https://colejuegos.es/cursos/2-primaria/intruso.html"},{"@type":"ListItem","position":2,"name":"Grande y pequeño","url":"https://colejuegos.es/cursos/2-primaria/ordenar-tamanos.html"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://colejuegos.es/"},{"@type":"ListItem","position":2,"name":"2º de Primaria","item":"https://colejuegos.es/cursos/2-primaria/"},{"@type":"ListItem","position":3,"name":"Descubrimiento del entorno","item":"https://colejuegos.es/cursos/2-primaria/descubrimiento-del-entorno/"}]}]}</script>
 </head>
 <body class="page-listing">
@@ -113,6 +94,9 @@
       <nav class="site-courses" aria-label="Juegos por curso">
         <div><h2>Juegos de Infantil</h2><ul><li><a href="../../../cursos/infantil-3-anos/">Infantil 3 años</a></li><li><a href="../../../cursos/infantil-4-anos/">Infantil 4 años</a></li><li><a href="../../../cursos/infantil-5-anos/">Infantil 5 años</a></li></ul></div>
         <div><h2>Juegos de Primaria</h2><ul><li><a href="../../../cursos/1-primaria/">1º de Primaria</a></li><li><a href="../../../cursos/2-primaria/">2º de Primaria</a></li><li><a href="../../../cursos/3-primaria/">3º de Primaria</a></li><li><a href="../../../cursos/4-primaria/">4º de Primaria</a></li><li><a href="../../../cursos/5-primaria/">5º de Primaria</a></li><li><a href="../../../cursos/6-primaria/">6º de Primaria</a></li></ul></div>
+      </nav>
+      <nav class="site-legal" aria-label="Información legal">
+        <ul><li><a href="../../../aviso-legal.html">Aviso legal</a></li><li><a href="../../../privacidad.html">Privacidad</a></li><li><a href="../../../cookies.html">Cookies</a></li></ul>
       </nav>
       <div class="site-footer__inner">
         <div class="footer-brand"><span aria-hidden="true">🎒</span><span>ColeJuegos</span></div>

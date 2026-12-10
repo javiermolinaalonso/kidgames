@@ -10,6 +10,21 @@
     h1 { font-size: 1.8rem; margin: 12px 0; }
     a { display: inline-block; margin-top: 16px; padding: 14px 24px; border: 3px solid #28243D; border-radius: 16px; background: #FFC93C; color: #28243D; font-weight: 800; text-decoration: none; }
   </style>
+  <!-- build:analytics -->
+  <script>
+    /* Estadísticas sin cookies (GoatCounter). Más información en privacidad.html */
+    (function () {
+      var off = location.hostname !== 'colejuegos.es' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
+      window.cjTrack = function (path, title, isEvent) {
+        if (off) return;
+        var q = 'p=' + encodeURIComponent(path) + '&t=' + encodeURIComponent(title || document.title) +
+          (isEvent ? '&e=true' : '&r=' + encodeURIComponent(document.referrer)) + '&rnd=' + Math.random().toString(36).slice(2);
+        new Image().src = 'https://colejuegos.goatcounter.com/count?' + q;
+      };
+      window.cjTrack(location.pathname + location.search);
+    })();
+  </script>
+  <!-- /build:analytics -->
 </head>
 <body>
   <main>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de cookies · ColeJuegos</title>
+  <meta name="description" content="ColeJuegos no usa cookies. Qué guarda en tu navegador para recordar tu progreso y cómo borrarlo.">
+  <meta name="theme-color" content="#FFF7EA">
+  <link rel="canonical" href="https://colejuegos.es/cookies.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ColeJuegos">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Política de cookies · ColeJuegos">
+  <meta property="og:description" content="ColeJuegos no usa cookies. Qué guarda en tu navegador para recordar tu progreso y cómo borrarlo.">
+  <meta property="og:url" content="https://colejuegos.es/cookies.html">
+  <meta property="og:image" content="https://colejuegos.es/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/colejuegos.css?v=890c99e5">
+  <script>
+    /* Estadísticas sin cookies (GoatCounter). Más información en privacidad.html */
+    (function () {
+      var off = location.hostname !== 'colejuegos.es' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
+      window.cjTrack = function (path, title, isEvent) {
+        if (off) return;
+        var q = 'p=' + encodeURIComponent(path) + '&t=' + encodeURIComponent(title || document.title) +
+          (isEvent ? '&e=true' : '&r=' + encodeURIComponent(document.referrer)) + '&rnd=' + Math.random().toString(36).slice(2);
+        new Image().src = 'https://colejuegos.goatcounter.com/count?' + q;
+      };
+      window.cjTrack(location.pathname + location.search);
+    })();
+  </script>
+</head>
+<body class="page-listing">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="" aria-label="ColeJuegos, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">🎒</span>
+        <span class="brand-name">Cole<span>Juegos</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#cursos">Cursos</a>
+        <a href="contenido.html">Contenido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container listing legal">
+    <h1>Política de cookies</h1>
+
+    <p class="legal-updated">Última actualización: 10 de diciembre de 2026.</p>
+    <h2>ColeJuegos no usa cookies</h2>
+    <p>Esta web no instala cookies propias ni de terceros: ni de publicidad, ni de redes sociales, ni de análisis. Por eso no te mostramos ningún aviso para aceptarlas.</p>
+
+    <h2>Almacenamiento local del navegador</h2>
+    <p>Para guardar tu progreso, la web usa el almacenamiento local de tu navegador (localStorage). Es información que solo se guarda en tu dispositivo, no se envía a ningún servidor y solo sirve para que la web funcione como esperas. Por ser necesaria para el servicio que pides (jugar y guardar tus estrellas y preferencias), está exenta del deber de consentimiento según el artículo 22.2 de la LSSI-CE.</p>
+    <table class="legal-table">
+      <thead><tr><th scope="col">Nombre</th><th scope="col">Para qué sirve</th><th scope="col">Duración</th></tr></thead>
+      <tbody>
+        <tr><td><code>colejuegos.progress.v1</code></td><td>Estrellas, mejor puntuación, número de partidas y fecha de la última partida de cada juego.</td><td>Hasta que la borres</td></tr>
+        <tr><td><code>colejuegos.sound.v1</code></td><td>Si has activado o silenciado el sonido y la voz.</td><td>Hasta que la borres</td></tr>
+        <tr><td><code>colejuegos-2048-…</code></td><td>Récord del juego 2048 en cada curso.</td><td>Hasta que la borres</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Estadísticas sin cookies</h2>
+    <p>Contamos las visitas de forma anónima con GoatCounter, que no usa cookies y no guarda ni lee nada en tu dispositivo. Tienes los detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
+
+    <h2>Cómo borrar los datos guardados</h2>
+    <p>Puedes borrar el progreso guardado desde la configuración de tu navegador, en el apartado de datos de sitios o privacidad, eliminando los datos de colejuegos.es. Si lo haces, se perderán las estrellas y los récords.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tienes cualquier duda, escríbenos a <a href="mailto:javier.molina.alonso@gmail.com">javier.molina.alonso@gmail.com</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="site-courses" aria-label="Juegos por curso">
+        <div><h2>Juegos de Infantil</h2><ul><li><a href="cursos/infantil-3-anos/">Infantil 3 años</a></li><li><a href="cursos/infantil-4-anos/">Infantil 4 años</a></li><li><a href="cursos/infantil-5-anos/">Infantil 5 años</a></li></ul></div>
+        <div><h2>Juegos de Primaria</h2><ul><li><a href="cursos/1-primaria/">1º de Primaria</a></li><li><a href="cursos/2-primaria/">2º de Primaria</a></li><li><a href="cursos/3-primaria/">3º de Primaria</a></li><li><a href="cursos/4-primaria/">4º de Primaria</a></li><li><a href="cursos/5-primaria/">5º de Primaria</a></li><li><a href="cursos/6-primaria/">6º de Primaria</a></li></ul></div>
+      </nav>
+      <nav class="site-legal" aria-label="Información legal">
+        <ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="cookies.html">Cookies</a></li></ul>
+      </nav>
+      <div class="site-footer__inner">
+        <div class="footer-brand"><span aria-hidden="true">🎒</span><span>ColeJuegos</span></div>
+        <p class="footer-note">
+          Proyecto educativo sin ánimo de lucro. El progreso se guarda únicamente en tu navegador.
+          Referencia curricular: <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>. Imágenes: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener noreferrer">Twemoji</a> © Twitter, Inc. y colaboradores, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC-BY 4.0</a>.
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

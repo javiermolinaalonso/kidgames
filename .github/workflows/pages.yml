@@ -35,10 +35,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Reunir solo lo que se publica
         run: |
           mkdir _site
-          cp index.html juegos.html juego.html contenido.html 404.html robots.txt sitemap.xml manifest.webmanifest _site/
+          cp *.html robots.txt sitemap.xml manifest.webmanifest _site/
+          key=$(node -p "require('./package.json').config.indexnow || ''"); [ -n "$key" ] && cp "$key.txt" _site/
           cp -r css js data cursos img _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
@@ -47,3 +50,6 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Avisar a los buscadores de lo que ha cambiado (IndexNow)
+        continue-on-error: true
+        run: node scripts/indexnow.js $(git diff --name-only HEAD^ HEAD 2>/dev/null)
