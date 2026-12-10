@@ -185,7 +185,7 @@ const GameRegistry = {
           <div class="stage-card" style="text-align:center; padding: 2rem;">
             <h2>Error al cargar el juego</h2>
             <p>No se pudieron cargar los datos. Inténtalo de nuevo.</p>
-            <a class="btn btn-primary" href="juegos.html?curso=${course.id}">Volver a juegos</a>
+            <a class="btn btn-primary" href="${courseUrl(course.id)}">Volver a juegos</a>
           </div>`;
       }
       return null;

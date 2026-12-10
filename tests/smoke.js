@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Prueba en navegador real: abre cada página de games/<curso>/<juego>.html,
+ * Prueba en navegador real: abre cada página de juego (cursos/<curso>/<juego>.html),
  * juega hasta los resultados y falla ante errores de consola, recursos que no cargan o texto roto.
  *   npm run smoke [-- --only=texto]      CHROME_PATH=/ruta/a/chrome si no está en la ruta típica
  */
@@ -14,9 +14,11 @@ const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
 const CHROME = process.env.CHROME_PATH || ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(p => fs.existsSync(p));
 if (!CHROME) { console.error('No encuentro Chrome. Define CHROME_PATH.'); process.exit(1); }
 
-const pages = fs.readdirSync(path.join(ROOT, 'games')).flatMap(dir =>
-  fs.readdirSync(path.join(ROOT, 'games', dir)).filter(f => f.endsWith('.html')).map(f => `games/${dir}/${f}`)
-).filter(p => !only || p.includes(only));
+// páginas de juego: cursos/<curso>/<juego>.html (los index.html son páginas de curso, sin juego)
+const gamePages = fs.readdirSync(path.join(ROOT, 'cursos')).flatMap(dir =>
+  fs.readdirSync(path.join(ROOT, 'cursos', dir)).filter(f => f.endsWith('.html') && f !== 'index.html').map(f => `cursos/${dir}/${f}`)
+);
+const pages = [...gamePages, 'cursos/3-primaria/', 'cursos/3-primaria/matematicas/'].filter(p => !only || p.includes(only));
 pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p => !only || p.includes(only)));
 
 (async () => {
@@ -35,7 +37,7 @@ pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p 
     page.on('response', r => { if (r.status() >= 400) problems.push(`HTTP ${r.status()}: ${r.url().replace(base, '')}`); });
     await page.goto(base + rel, { waitUntil: 'networkidle0' });
 
-    if (rel.startsWith('games/')) {
+    if (gamePages.includes(rel)) {
       for (let i = 0; i < 400; i++) {
         const step = await page.evaluate(`(${playStep})(document)`);
         if (step.t === 'done') break;
@@ -43,7 +45,7 @@ pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p 
         problems.push(...await page.evaluate(`(${inspectRound})(document)`));
       }
       if (!(await page.$('.results-emoji')) && !problems.length) problems.push('no llegó a resultados');
-    } else if (!(await page.$('.catalog-card, .game-card, .course-card, a[href*="juegos.html"]'))) {
+    } else if (!(await page.$('.catalog-card, .game-card, .course-card, .seo-card'))) {
       problems.push('la página no muestra contenido');
     }
     const unique = [...new Set(problems)];

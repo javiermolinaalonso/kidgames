@@ -390,7 +390,7 @@
     },
     {
       "prompt": "¿De qué color son los arándanos? Toca su nombre en inglés.",
-      "say": "What colour is the blueberries?",
+      "say": "What colour are the blueberries?",
       "visual": "<span class=\"big-emoji\">{img:food/blueberries}</span>",
       "options": [
         {
@@ -747,7 +747,7 @@
     },
     {
       "prompt": "¿De qué color son las uvas? Toca su nombre en inglés.",
-      "say": "What colour is the grapes?",
+      "say": "What colour are the grapes?",
       "visual": "<span class=\"big-emoji\">{img:food/grapes}</span>",
       "options": [
         {
@@ -1005,7 +1005,7 @@
     },
     {
       "prompt": "¿De qué color son las cerezas? Toca su nombre en inglés.",
-      "say": "What colour is the cherries?",
+      "say": "What colour are the cherries?",
       "visual": "<span class=\"big-emoji\">{img:food/cherries}</span>",
       "options": [
         {

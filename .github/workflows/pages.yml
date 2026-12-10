@@ -39,7 +39,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html juegos.html juego.html contenido.html 404.html robots.txt sitemap.xml manifest.webmanifest _site/
-          cp -r css js data games img _site/
+          cp -r css js data cursos img _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Genera las listas de <script> de las páginas y las páginas por curso
- * (games/<curso>/<juego>.html) a partir de lo que hay en js/.
+ * (cursos/<curso>/<juego>.html) a partir de lo que hay en js/.
  *
  *   npm run build            reescribe lo que haya cambiado
  *   node scripts/build.js --check   falla si algo está desactualizado (lo usa npm test)
@@ -45,6 +45,8 @@ const tag = (src, prefix) => `  <script src="${prefix}${src}" defer></script>`;
 // --- compartir y móvil: Open Graph, iconos y manifiesto (la URL pública sale de "homepage" en package.json)
 const SITE = String(JSON.parse(read('package.json')).homepage || '').replace(/\/?$/, '/');
 const SHARE_PAGES = ['index.html', 'juegos.html', 'contenido.html'];
+const { createSeo } = require('./lib/seo');
+const seo = createSeo({ SITE, courses, areas, games, CSS });
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function withShareMeta(file, html) {
   const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || 'ColeJuegos';
@@ -77,6 +79,8 @@ for (const [file, scripts] of Object.entries(pages)) {
   if (html.includes('<!-- build:styles -->')) html = html.replace(/ {2}<!-- build:styles -->[\s\S]*?<!-- \/build:styles -->/, styleBlock);
   else html = html.replace(/ {2}<link rel="stylesheet" href="css\/styles\.css">/, styleBlock);
   if (SHARE_PAGES.includes(file)) html = withShareMeta(file, html);
+  // enlaces rastreables a las páginas de cada curso, en el pie
+  if (html.includes('<!-- build:sitenav -->')) html = html.replace(/<!-- build:sitenav -->[\s\S]*?<!-- \/build:sitenav -->/, `<!-- build:sitenav -->\n      ${seo.siteNav('')}\n      <!-- /build:sitenav -->`);
   const block = `  <!-- build:scripts -->\n${scripts.map(s => tag(s, '')).join('\n')}\n  <!-- /build:scripts -->`;
   let out;
   if (html.includes('<!-- build:scripts -->')) out = html.replace(/ {2}<!-- build:scripts -->[\s\S]*?<!-- \/build:scripts -->/, block);
@@ -89,52 +93,35 @@ for (const [file, scripts] of Object.entries(pages)) {
   write(file, out);
 }
 
-// --- páginas por curso
-const levelDir = id => id.replace('inf', 'i');
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+// --- páginas por curso (fichas con contenido estático para buscadores; ver scripts/lib/seo.js)
 const expected = new Set();
 for (const game of Object.values(games)) {
   for (const courseId of game.courses) {
-    const file = `games/${levelDir(courseId)}/${game.id}.html`;
+    const file = seo.paths.game(game.id, courseId);
     expected.add(file);
-    const area = areas[game.area];
-    const needed = engineFile(game.mode);
-    const scripts = [...DATA, ...GAME_DATA, 'js/core.js', 'js/engines/GameEngine.js', needed, REGISTRY, `js/games/${game.id}.game.js`];
-    write(file, `<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${esc(game.title)} · ${esc(courses[courseId].name)} · ColeJuegos</title>
-  <meta name="description" content="${esc(game.learn)}">
-  <meta name="theme-color" content="${area.color}">
-  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
-${CSS.map(c => cssTag(c, '../../')).join('\n')}
-</head>
-<body class="page-game">
-  <a class="skip-link" href="#game-app">Saltar al juego</a>
-  <main id="game-app"></main>
-
-${scripts.map(s => tag(s, '../../')).join('\n')}
-
-  <script defer>
-    document.addEventListener('DOMContentLoaded', () => {
-      GameRegistry.startGame('${game.id}', '${courseId}');
-    });
-  </script>
-</body>
-</html>
-`);
+    const scripts = [...DATA, ...GAME_DATA, 'js/core.js', 'js/engines/GameEngine.js', engineFile(game.mode), REGISTRY, `js/games/${game.id}.game.js`];
+    write(file, seo.gamePage(game, courseId, scripts));
   }
 }
-// páginas por curso obsoletas
-for (const dir of fs.readdirSync(path.join(ROOT, 'games'))) {
-  for (const f of fs.readdirSync(path.join(ROOT, 'games', dir)).filter(f => f.endsWith('.html'))) {
-    const rel = `games/${dir}/${f}`;
-    if (!expected.has(rel)) { changed.push(`${rel} (sobra)`); if (!CHECK) fs.unlinkSync(path.join(ROOT, rel)); }
-  }
+// la carpeta games/ antigua (games/p1/x.html) ya no se usa: las páginas viven en cursos/
+if (fs.existsSync(path.join(ROOT, 'games'))) {
+  changed.push('games/ (sobra)');
+  if (!CHECK) fs.rmSync(path.join(ROOT, 'games'), { recursive: true, force: true });
 }
 
+// --- páginas de curso y de curso × área (cursos/<curso>/[<área>/]index.html)
+const listings = seo.listingPages();
+const expectedListings = new Set([...listings.map(l => seo.fileOf(l.p)), ...expected]);
+listings.forEach(l => write(seo.fileOf(l.p), l.html));
+(function prune(dir) {
+  const abs = path.join(ROOT, dir);
+  if (!fs.existsSync(abs)) return;
+  for (const f of fs.readdirSync(abs)) {
+    const rel = `${dir}/${f}`;
+    if (fs.statSync(path.join(ROOT, rel)).isDirectory()) { prune(rel); if (!CHECK && !fs.readdirSync(path.join(ROOT, rel)).length) fs.rmdirSync(path.join(ROOT, rel)); }
+    else if (!expectedListings.has(rel)) { changed.push(`${rel} (sobra)`); if (!CHECK) fs.unlinkSync(path.join(ROOT, rel)); }
+  }
+})('cursos');
 
 // --- archivos del sitio: manifiesto PWA, 404, robots y sitemap
 write('manifest.webmanifest', JSON.stringify({
@@ -172,7 +159,7 @@ write('404.html', `<!DOCTYPE html>
 </html>
 `);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
-const sitemapUrls = [SITE, SITE + 'juegos.html', SITE + 'contenido.html', ...[...expected].sort().map(f => SITE + f)];
+const sitemapUrls = [SITE, SITE + 'contenido.html', ...listings.map(l => SITE + l.p), ...[...expected].sort().map(f => SITE + f)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(u => `  <url><loc>${attr(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 if (CHECK) {

@@ -105,7 +105,7 @@ class MoveEngine extends GameEngine {
         <div class="results-best">Tu mejor resultado: <strong>${result.stars} ★</strong> · Partidas jugadas: <strong>${result.plays}</strong></div>
         <div class="results-actions">
           <button class="btn btn-primary btn-lg" type="button" id="play-again">Jugar otra vez <span aria-hidden="true">↻</span></button>
-          <a class="btn btn-ghost" href="juegos.html?curso=${this.course.id}">Elegir otro juego</a>
+          <a class="btn btn-ghost" href="${courseUrl(this.course.id)}">Elegir otro juego</a>
           <button class="btn btn-ghost" type="button" data-open-curriculum="${this.game.id}">Ver lo que he aprendido</button>
         </div>
       </section>`;

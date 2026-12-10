@@ -27,9 +27,21 @@ const Cole = (() => {
   }
 
   /* ---------- Progreso ---------- */
+  // Juegos renombrados: el progreso guardado con el id antiguo pasa al nuevo
+  const RENAMED = { move: 'pausa-activa', phonics: 'primer-sonido' };
+
   function getProgress() {
     const data = readJSON(STORAGE_KEY, {});
-    return data && typeof data === 'object' ? data : {};
+    if (!data || typeof data !== 'object') return {};
+    let migrated = false;
+    for (const [from, to] of Object.entries(RENAMED)) {
+      if (!(from in data)) continue;
+      if (!data[to]) data[to] = data[from];
+      delete data[from];
+      migrated = true;
+    }
+    if (migrated) writeJSON(STORAGE_KEY, data);
+    return data;
   }
 
   function recordResult(gameId, stars, score) {

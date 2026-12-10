@@ -32,16 +32,28 @@ primaria/
 │       └── {id}.game.js        # Metadatos de un juego (sin rondas)
 ├── data/games/{dataSource}.json  # Contenido de cada juego
 ├── data/resources/              # Imágenes (Twemoji) + manifest por categoría
-├── games/{inf3|inf4|inf5|p1..p6}/{id}.html   # GENERADAS por scripts/build.js
+├── cursos/<curso>/             # GENERADAS por scripts/build.js (<curso> = slug de courses.js: 3-primaria, infantil-4-anos…)
+│   ├── index.html              #   página del curso
+│   ├── {id}.html               #   juego + ficha para buscadores
+│   └── <área>/index.html       #   juegos del curso en un área (si tiene 2 o más)
 ├── scripts/                     # build.js, serve.js, new-engine.js, fetch-emoji.sh
 └── tests/                       # run.js, validate-data.js, helpers/, engines/, games/, data/
 ```
 
 ### Qué se genera y qué se escribe a mano
 
-Las páginas `games/*/*.html` y los bloques `<!-- build:scripts -->` de `index.html`,
+Las páginas `cursos/**` y los bloques `<!-- build:scripts -->` de `index.html`,
 `juegos.html`, `contenido.html` y `juego.html` **no se editan**: salen de `npm run build`
 a partir de lo que exista en `js/engines/` y `js/games/`. `npm test` falla si están desactualizados.
+
+Las páginas `cursos/**` llevan contenido estático para buscadores
+(`scripts/lib/seo.js`): título y descripción por curso, ficha con instrucciones, ejemplos reales
+de retos del curso (sacados del JSON), currículo LOMLOE filtrado al ciclo, enlaces a juegos
+relacionados, canonical, Open Graph y JSON-LD. Todo sale de los `.game.js` y los JSON: no hay
+texto a mano por juego. La URL pública es `homepage` de `package.json` (al cambiar de dominio,
+basta con cambiarla y ejecutar `npm run build`). `tests/check-seo.js` comprueba canonical,
+`<h1>`, JSON-LD, títulos y descripciones únicos, enlaces internos y sitemap.
+Dentro de la app, enlaza a los juegos con `gameUrl(id, curso)` (no con `juego.html`, que es `noindex`).
 
 ## Comandos
 

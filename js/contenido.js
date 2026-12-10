@@ -75,7 +75,7 @@
             <span>🎯 ${game.roundCount || game.rounds.length} ${(game.roundCount || game.rounds.length) === 1 ? 'reto' : 'retos'}</span>
           </div>
           <div class="catalog-actions">
-            <a class="btn btn-play" href="juego.html?id=${encodeURIComponent(game.id)}&curso=${encodeURIComponent(game.courses[0])}" aria-label="Jugar a ${escape(game.title)}">
+            <a class="btn btn-play" href="${gameUrl(game.id, game.courses[0])}" aria-label="Jugar a ${escape(game.title)}">
               Jugar <span aria-hidden="true">▶</span>
             </a>
             <button class="btn btn-icon" type="button" data-open-curriculum="${game.id}" aria-label="Ver ficha curricular de ${escape(game.title)}" title="Qué se aprende">ⓘ</button>
@@ -140,7 +140,7 @@
         ? `${areas.slice(0, 2).join(', ')} +${areas.length - 2}`
         : areas.join(', ');
       return `
-        <a class="coverage-card" href="juegos.html?curso=${course.id}" style="--c:${course.color};--soft:${course.soft}">
+        <a class="coverage-card" href="${courseUrl(course.id)}" style="--c:${course.color};--soft:${course.soft}">
           <span class="coverage-card__top">
             <span class="coverage-card__emoji" aria-hidden="true">${course.emoji}</span>
             <span class="coverage-card__stage">${escape(course.stage)}</span>

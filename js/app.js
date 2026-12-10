@@ -8,7 +8,7 @@
   }
 
   function goToGame(gameId, courseId) {
-    window.location.href = `juego.html?id=${encodeURIComponent(gameId)}&curso=${encodeURIComponent(courseId)}`;
+    window.location.href = gameUrl(gameId, courseId);
   }
 
   /* ================= PORTADA ================= */
@@ -24,7 +24,7 @@
       const areas = [...new Set(games.map(game => game.area))].slice(0, 4);
       const stars = Cole.totalStars(course.id);
       return `
-        <a class="course-card" href="juegos.html?curso=${course.id}" style="--c:${course.color};--soft:${course.soft}">
+        <a class="course-card" href="${courseUrl(course.id)}" style="--c:${course.color};--soft:${course.soft}">
           <span class="course-card__top">
             <span class="course-emoji" aria-hidden="true">${course.emoji}</span>
             <span class="course-stars" aria-label="${stars} estrellas conseguidas">${stars > 0 ? `★ ${stars}` : '★ 0'}</span>
@@ -168,7 +168,7 @@
               <span>🎯 ${game.roundCount || game.rounds.length} ${(game.roundCount || game.rounds.length) === 1 ? 'reto' : 'retos'}</span>
             </div>
             <div class="game-actions">
-              <button class="btn btn-play" type="button" data-play="${game.id}" aria-label="Jugar a ${game.title}">Jugar <span aria-hidden="true">▶</span></button>
+              <a class="btn btn-play" href="${gameUrl(game.id, courseId)}" aria-label="Jugar a ${game.title}">Jugar <span aria-hidden="true">▶</span></a>
               <button class="btn btn-icon" type="button" data-open-curriculum="${game.id}" aria-label="Ver ficha curricular de ${game.title}" title="Qué se aprende">ⓘ</button>
             </div>
           </div>
@@ -180,9 +180,6 @@
       if (grid) grid.innerHTML = visible.map(gameCard).join('');
       if (empty) empty.hidden = visible.length > 0;
       if (grid) {
-        grid.querySelectorAll('[data-play]').forEach(btn => {
-          btn.addEventListener('click', () => goToGame(btn.dataset.play, courseId));
-        });
         grid.querySelectorAll('[data-open-curriculum]').forEach(btn => {
           btn.addEventListener('click', () => Cole.openCurriculum(btn.dataset.openCurriculum));
         });

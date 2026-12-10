@@ -20,7 +20,7 @@ Donde `{id}` es el identificador del juego (ej: `formas`, `animales`, `pizza`).
 - [ ] Tiene el JSDoc header con @fileoverview, @description, @area, @courses, @engine
 - [ ] Termina con `GameRegistry.add(NombreGame);`
 - [ ] Existe el test correspondiente en `tests/games/{id}.test.js`
-- [ ] Existe el HTML en `games/{id}.html`
+- [ ] Existe el HTML en `cursos/{curso}/{id}.html`
 
 ### 2. Campos Obligatorios
 

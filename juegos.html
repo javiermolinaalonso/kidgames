@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Juegos por curso · ColeJuegos</title>
+  <meta name="robots" content="noindex, follow">
   <meta name="description" content="Elige un juego por área y curso. Juegos de Infantil y Primaria alineados con la LOMLOE.">
   <meta name="theme-color" content="#FFF7EA">
   <!-- build:meta -->
@@ -49,6 +50,7 @@
   <link rel="stylesheet" href="css/engines/order.css">
   <link rel="stylesheet" href="css/engines/clock.css">
   <link rel="stylesheet" href="css/engines/sequence.css">
+  <link rel="stylesheet" href="css/pages/fichas.css">
   <link rel="stylesheet" href="css/engines/coloring.css">
   <link rel="stylesheet" href="css/engines/crossword.css">
   <link rel="stylesheet" href="css/engines/memory.css">
@@ -117,6 +119,14 @@
   </main>
 
   <footer class="site-footer">
+    <div class="container">
+      <!-- build:sitenav -->
+      <nav class="site-courses" aria-label="Juegos por curso">
+        <div><h2>Juegos de Infantil</h2><ul><li><a href="cursos/infantil-3-anos/">Infantil 3 años</a></li><li><a href="cursos/infantil-4-anos/">Infantil 4 años</a></li><li><a href="cursos/infantil-5-anos/">Infantil 5 años</a></li></ul></div>
+        <div><h2>Juegos de Primaria</h2><ul><li><a href="cursos/1-primaria/">1º de Primaria</a></li><li><a href="cursos/2-primaria/">2º de Primaria</a></li><li><a href="cursos/3-primaria/">3º de Primaria</a></li><li><a href="cursos/4-primaria/">4º de Primaria</a></li><li><a href="cursos/5-primaria/">5º de Primaria</a></li><li><a href="cursos/6-primaria/">6º de Primaria</a></li></ul></div>
+      </nav>
+      <!-- /build:sitenav -->
+    </div>
     <div class="container site-footer__inner">
       <div class="footer-brand">
         <span aria-hidden="true">🎒</span>
@@ -157,13 +167,13 @@
   <script src="js/games/mandalas.game.js" defer></script>
   <script src="js/games/memory.game.js" defer></script>
   <script src="js/games/mercado.game.js" defer></script>
-  <script src="js/games/move.game.js" defer></script>
   <script src="js/games/ordenar-alfabeto.game.js" defer></script>
   <script src="js/games/ordenar-numeros.game.js" defer></script>
   <script src="js/games/ordenar-tamanos.game.js" defer></script>
   <script src="js/games/ortografia.game.js" defer></script>
-  <script src="js/games/phonics.game.js" defer></script>
+  <script src="js/games/pausa-activa.game.js" defer></script>
   <script src="js/games/pizza.game.js" defer></script>
+  <script src="js/games/primer-sonido.game.js" defer></script>
   <script src="js/games/problemas.game.js" defer></script>
   <script src="js/games/reciclaje.game.js" defer></script>
   <script src="js/games/reloj.game.js" defer></script>

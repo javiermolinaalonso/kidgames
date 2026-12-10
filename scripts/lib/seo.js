@@ -1,0 +1,419 @@
+// Contenido estático para buscadores: fichas de juego, páginas de curso y de curso × área,
+// navegación del sitio y datos estructurados (JSON-LD). Lo usa scripts/build.js.
+// Todo sale de los .game.js, courses.js, areas.js y los JSON de datos: no hay texto a mano por juego.
+const fs = require('fs'), path = require('path');
+const { ROOT } = require('./manifest');
+
+const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const slugify = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const courseSlug = c => c.slug;   // courses.js: '3-primaria', 'infantil-4-anos'…
+const ageRange = c => (c.age.match(/\d+(-\d+)?/) || [''])[0];
+const ageLabel = c => (c.stage === 'Infantil' ? `niños y niñas de ${c.age}` : `niños y niñas de ${c.age} (${c.name})`);
+// Texto plano de un enunciado: sin tokens de imagen, sin HTML y sin espacios de sobra
+const plain = s => String(s || '').replace(/\{[^}]*\}/g, ' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+
+/** Rutas de las páginas generadas (relativas a la raíz) */
+const makePaths = courses => ({
+  game: (gameId, courseId) => `cursos/${courseSlug(courses[courseId])}/${gameId}.html`,
+  course: c => `cursos/${courseSlug(c)}/`,
+  courseArea: (c, area) => `cursos/${courseSlug(c)}/${slugify(area.name)}/`
+});
+// Archivo en disco de una ruta de carpeta ("cursos/3-primaria/" → ".../index.html")
+const fileOf = p => (p.endsWith('/') ? p + 'index.html' : p);
+// Prefijo relativo hasta la raíz desde una ruta
+const prefixOf = p => '../'.repeat(fileOf(p).split('/').length - 1);
+
+/**
+ * Del currículo de un juego que cubre varios cursos, lo que corresponde a un curso:
+ * quita lo marcado como "Infantil…" en Primaria (y al revés), y lo marcado "(3º-4º)" fuera de ese rango.
+ * Si el filtro lo dejara vacío, devuelve la lista entera.
+ */
+function forCourse(list, course, text = x => x) {
+  if (!Array.isArray(list)) return [];
+  const n = course.stage === 'Primaria' ? Number(course.id.slice(1)) : 0;
+  const isInf = x => /^Infantil\b/.test(text(x));
+  const anyInf = list.some(isInf);
+  const keep = list.filter(x => {
+    const t = text(x);
+    if (course.stage === 'Infantil') return anyInf ? isInf(x) : true;
+    if (isInf(x)) return false;
+    const m = t.match(/\((\d)º(?:\s*-\s*(\d)º)?\)/);
+    return !m || (n >= Number(m[1]) && n <= Number(m[2] || m[1]));
+  });
+  return keep.length ? keep : list;
+}
+
+/** Hasta n elementos repartidos por la lista (estable entre builds, sin azar) */
+function spread(list, n) {
+  if (list.length <= n) return list;
+  return Array.from({ length: n }, (_, k) => list[Math.floor(k * list.length / n)]);
+}
+
+const dataCache = {};
+function gameData(game) {
+  if (!game.dataSource) return null;
+  if (!(game.dataSource in dataCache)) {
+    const f = path.join(ROOT, 'data/games', `${game.dataSource}.json`);
+    dataCache[game.dataSource] = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
+  }
+  return dataCache[game.dataSource];
+}
+
+/** Ejemplos reales del curso sacados de los datos del juego: { title, items[] } o null */
+function examplesFor(game, courseId) {
+  const data = gameData(game);
+  const rounds = ((data && data.rounds) || game.rounds || []).filter(r => !r.courses || r.courses.includes(courseId));
+  const uniq = list => [...new Set(list.filter(Boolean))];
+  if (!rounds.length) {
+    const ents = ((data && data.entities) || []).filter(e => !e.courses || e.courses.includes(courseId));
+    if (ents.length && ents[0].label) return { title: 'Algunos animales que aparecen', items: [spread(uniq(ents.map(e => plain(e.label))), 10).join(', ')] };
+    return null;
+  }
+  const r0 = rounds[0];
+  if (r0.prompt) return { title: 'Ejemplos de retos', items: spread(uniq(rounds.map(r => plain(r.prompt))), 4) };
+  if (r0.word) return { title: 'Algunas palabras que aparecen', items: [spread(uniq(rounds.map(r => plain(r.word))), 10).join(', ')] };
+  if (r0.name && r0.bin) return { title: 'Algunos objetos que hay que clasificar', items: [spread(uniq(rounds.map(r => plain(r.name))), 10).join(', ')] };
+  if (r0.title && r0.detail) return { title: 'Ejemplos de retos', items: spread(uniq(rounds.map(r => `${plain(r.title)}: ${plain(r.detail)}`)), 4) };
+  if (r0.say) return { title: 'Ejemplos de retos', items: spread(uniq(rounds.map(r => plain(r.say))), 4) };
+  return null;
+}
+
+function createSeo({ SITE, courses, areas, games, CSS }) {
+  const paths = makePaths(courses);
+  const courseList = Object.values(courses);
+  const gameList = Object.values(games).sort((a, b) => a.title.localeCompare(b.title, 'es'));
+  const gamesFor = (courseId, areaId) => gameList.filter(g => g.courses.includes(courseId) && (!areaId || g.area === areaId));
+  const areasFor = courseId => [...new Set(gamesFor(courseId).map(g => g.area))];
+  // una página de curso × área solo si tiene al menos 2 juegos (si no, sería casi vacía)
+  const hasAreaPage = (courseId, areaId) => gamesFor(courseId, areaId).length >= 2;
+  const abs = p => SITE + (p === 'index.html' ? '' : p);
+
+  const ld = obj => `  <script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
+  const breadcrumbLd = crumbs => ({
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(p) }))
+  });
+  const breadcrumbNav = (crumbs, pre) => `
+    <nav class="breadcrumbs" aria-label="Estás en">
+      <ol>
+        ${crumbs.map(([name, p], i) => i === crumbs.length - 1
+          ? `<li><span aria-current="page">${esc(name)}</span></li>`
+          : `<li><a href="${pre}${p === 'index.html' ? '' : p}">${esc(name)}</a></li>`).join('\n        ')}
+      </ol>
+    </nav>`;
+
+  function head({ title, description, p, color, image }) {
+    const pre = prefixOf(p), url = abs(p);
+    return `  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <meta name="theme-color" content="${esc(color || '#FFF7EA')}">
+  <link rel="canonical" href="${esc(url)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ColeJuegos">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:url" content="${esc(url)}">
+  <meta property="og:image" content="${esc(image || SITE + 'img/og.png')}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="${pre}img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="${pre}img/apple-touch-icon.png">
+  <link rel="manifest" href="${pre}manifest.webmanifest">
+${CSS.map(c => `  <link rel="stylesheet" href="${pre}${c}">`).join('\n')}`;
+  }
+
+  /** Enlaces a todos los cursos: va en el pie de todas las páginas (rastreable sin JS) */
+  function siteNav(pre) {
+    const group = stage => courseList.filter(c => c.stage === stage)
+      .map(c => `<li><a href="${pre}${paths.course(c)}">${esc(stage === 'Infantil' ? `Infantil ${c.name}` : c.name)}</a></li>`).join('');
+    return `<nav class="site-courses" aria-label="Juegos por curso">
+        <div><h2>Juegos de Infantil</h2><ul>${group('Infantil')}</ul></div>
+        <div><h2>Juegos de Primaria</h2><ul>${group('Primaria')}</ul></div>
+      </nav>`;
+  }
+
+  function header(pre) {
+    return `  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="${pre}" aria-label="ColeJuegos, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">🎒</span>
+        <span class="brand-name">Cole<span>Juegos</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="${pre}#cursos">Cursos</a>
+        <a href="${pre}contenido.html">Contenido</a>
+      </nav>
+    </div>
+  </header>`;
+  }
+
+  function footer(pre) {
+    return `  <footer class="site-footer">
+    <div class="container">
+      ${siteNav(pre)}
+      <div class="site-footer__inner">
+        <div class="footer-brand"><span aria-hidden="true">🎒</span><span>ColeJuegos</span></div>
+        <p class="footer-note">
+          Proyecto educativo sin ánimo de lucro. El progreso se guarda únicamente en tu navegador.
+          Referencia curricular: <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>. Imágenes: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener noreferrer">Twemoji</a> © Twitter, Inc. y colaboradores, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC-BY 4.0</a>.
+        </p>
+      </div>
+    </div>
+  </footer>`;
+  }
+
+  const gameCard = (g, courseId, pre) => {
+    const area = areas[g.area];
+    return `<li class="seo-card" style="--c:${area.color};--soft:${area.soft}">
+            <a href="${pre}${paths.game(g.id, courseId)}">
+              <span class="seo-card__emoji" aria-hidden="true">${g.emoji}</span>
+              <span class="seo-card__title">${esc(g.title)}</span>
+              <span class="seo-card__sub">${esc(g.learn)}</span>
+            </a>
+          </li>`;
+  };
+
+  // ---------- ficha de juego (cursos/<curso>/<juego>.html) ----------
+  function gamePage(game, courseId, scripts) {
+    const course = courses[courseId], area = areas[game.area], cur = game.curriculum;
+    const c = { ...cur,
+      competencias: forCourse(cur.competencias, course, k => k.code),
+      criterios: forCourse(cur.criterios, course),
+      saberes: forCourse(cur.saberes, course) };
+    const p = paths.game(game.id, courseId), pre = prefixOf(p);
+    const cname = course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name;
+    const title = `${game.title} para ${cname} · Juego educativo · ColeJuegos`;
+    const description = `${game.learn} Juego gratis para ${ageLabel(course)}, sin registro ni anuncios.`;
+    const crumbs = [['Inicio', 'index.html'], [course.stage === 'Infantil' ? `Infantil ${course.name}` : course.name, paths.course(course)]];
+    if (hasAreaPage(courseId, game.area)) crumbs.push([area.name, paths.courseArea(course, area)]);
+    crumbs.push([game.title, p]);
+    const examples = examplesFor(game, courseId);
+    const others = game.courses.filter(id => id !== courseId);
+    const related = gamesFor(courseId, game.area).filter(g => g.id !== game.id);
+    const moreCourse = related.length < 3 ? gamesFor(courseId).filter(g => g.area !== game.area).slice(0, 6 - related.length) : [];
+    const rounds = game.roundCount || (game.rounds || []).length;
+    const minutes = parseInt(game.duration, 10);
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'LearningResource',
+          name: `${game.title} (${course.name})`,
+          description,
+          url: abs(p),
+          inLanguage: game.area === 'eng' ? ['es-ES', 'en'] : 'es-ES',
+          isAccessibleForFree: true,
+          learningResourceType: 'Juego educativo',
+          interactivityType: 'active',
+          educationalLevel: `${course.stage}: ${course.name}`,
+          typicalAgeRange: ageRange(course),
+          teaches: game.learn,
+          about: area.name,
+          ...(minutes ? { timeRequired: `PT${minutes}M` } : {}),
+          educationalAlignment: (c.competencias || []).map(k => ({
+            '@type': 'AlignmentObject', alignmentType: 'teaches', educationalFramework: 'LOMLOE',
+            targetName: `${c.area} ${k.code}`, targetDescription: k.text, ...(c.source ? { targetUrl: c.source } : {})
+          })),
+          publisher: { '@type': 'Organization', name: 'ColeJuegos', url: SITE }
+        },
+        breadcrumbLd(crumbs)
+      ]
+    };
+    const list = items => `<ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>`;
+    return `<!DOCTYPE html>
+<html lang="es">
+<head>
+${head({ title, description, p, color: area.color })}
+${ld(jsonLd)}
+</head>
+<body class="page-game">
+  <a class="skip-link" href="#game-app">Saltar al juego</a>
+  <main id="game-app">
+    <div class="game-shell">
+      <header class="game-header">
+        <div class="game-heading">
+          <h1>${esc(game.title)}</h1>
+          <span class="game-course">${esc(course.name)} · ${esc(game.duration)}</span>
+        </div>
+      </header>
+      <p class="game-loading">Cargando el juego…</p>
+      <noscript><p class="game-loading">Para jugar hay que activar JavaScript en el navegador.</p></noscript>
+    </div>
+  </main>
+
+  <article class="ficha container" aria-labelledby="ficha-title" style="--c:${area.color};--soft:${area.soft}">
+${breadcrumbNav(crumbs, pre)}
+    <h2 id="ficha-title">${esc(game.title)} para ${esc(cname)}</h2>
+    <p class="ficha-lead">${esc(game.subtitle)}. ${esc(game.learn)}</p>
+    <dl class="ficha-facts">
+      <div><dt>Curso</dt><dd>${esc(cname)}</dd></div>
+      <div><dt>Edad</dt><dd>${esc(course.age)}</dd></div>
+      <div><dt>Área</dt><dd>${esc(area.name)}</dd></div>
+      <div><dt>Duración</dt><dd>${esc(game.duration)}${rounds ? ` · ${rounds} ${rounds === 1 ? 'reto' : 'retos'}` : ''}</dd></div>
+    </dl>
+
+    <section>
+      <h3>Cómo se juega</h3>
+      <ol>${game.instructions.map(i => `<li>${esc(i)}</li>`).join('')}</ol>
+    </section>
+${examples ? `
+    <section>
+      <h3>${esc(examples.title)} en ${esc(cname)}</h3>
+      ${list(examples.items)}
+    </section>
+` : ''}
+    <section>
+      <h3>Qué se aprende según el currículo LOMLOE</h3>
+      <p>${esc(c.etapa)} · ${esc(c.ciclo)} · ${esc(c.area)}.</p>
+      <h4>Competencias específicas</h4>
+      <ul>${c.competencias.map(k => `<li><strong>${esc(k.code)}.</strong> ${esc(k.text)}</li>`).join('')}</ul>
+      <h4>Criterios de evaluación</h4>
+      ${list(c.criterios)}
+${c.saberes && c.saberes.length ? `      <h4>Saberes básicos</h4>
+      ${list(c.saberes)}
+` : ''}${c.clave && c.clave.length ? `      <p><strong>Competencias clave:</strong> ${c.clave.map(esc).join(', ')}.</p>
+` : ''}${c.source ? `      <p class="ficha-source">Fuente: <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">currículo LOMLOE en Educagob</a>.</p>
+` : ''}    </section>
+${others.length ? `
+    <section>
+      <h3>${esc(game.title)} en otros cursos</h3>
+      <ul class="ficha-pills">${others.map(id => `<li><a href="${pre}${paths.game(game.id, id)}">${esc(courses[id].name)}</a></li>`).join('')}</ul>
+    </section>
+` : ''}${related.length ? `
+    <section>
+      <h3>Más juegos de ${esc(area.name)} para ${esc(cname)}</h3>
+      <ul class="seo-cards">
+          ${related.map(g => gameCard(g, courseId, pre)).join('\n          ')}
+      </ul>
+    </section>
+` : ''}${moreCourse.length ? `
+    <section>
+      <h3>Otros juegos para ${esc(cname)}</h3>
+      <ul class="seo-cards">
+          ${moreCourse.map(g => gameCard(g, courseId, pre)).join('\n          ')}
+      </ul>
+    </section>
+` : ''}  </article>
+
+${footer(pre)}
+
+${scripts.map(s => `  <script src="${pre}${s}" defer></script>`).join('\n')}
+
+  <script defer>
+    document.addEventListener('DOMContentLoaded', () => {
+      GameRegistry.startGame('${game.id}', '${courseId}');
+    });
+  </script>
+</body>
+</html>
+`;
+  }
+
+  // ---------- página de curso y de curso × área ----------
+  function listingPage({ p, title, description, h1, lead, crumbs, sections, aside, color }) {
+    const pre = prefixOf(p);
+    const itemList = sections.flatMap(s => s.games.map(g => [g, s.courseId]));
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'CollectionPage', name: h1, description, url: abs(p), inLanguage: 'es-ES', isPartOf: { '@type': 'WebSite', name: 'ColeJuegos', url: SITE } },
+        { '@type': 'ItemList', itemListElement: itemList.map(([g, cid], i) => ({ '@type': 'ListItem', position: i + 1, name: g.title, url: abs(paths.game(g.id, cid)) })) },
+        breadcrumbLd(crumbs)
+      ]
+    };
+    return `<!DOCTYPE html>
+<html lang="es">
+<head>
+${head({ title, description, p, color })}
+${ld(jsonLd)}
+</head>
+<body class="page-listing">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+${header(pre)}
+
+  <main id="main" class="container listing">
+${breadcrumbNav(crumbs, pre)}
+    <h1>${esc(h1)}</h1>
+    <p class="listing-lead">${lead}</p>
+${sections.map(s => `
+    <section class="listing-section" style="--c:${s.area.color};--soft:${s.area.soft}">
+      <h2>${s.href ? `<a href="${pre}${s.href}">` : ''}<span aria-hidden="true">${s.area.emoji}</span> ${esc(s.heading)}${s.href ? '</a>' : ''}</h2>
+      <ul class="seo-cards">
+          ${s.games.map(g => gameCard(g, s.courseId, pre)).join('\n          ')}
+      </ul>
+    </section>`).join('\n')}
+${aside(pre)}
+  </main>
+
+${footer(pre)}
+</body>
+</html>
+`;
+  }
+
+  function coursePage(course) {
+    const p = paths.course(course), label = course.stage === 'Infantil' ? `Infantil ${course.name}` : course.name;
+    const games = gamesFor(course.id), areaIds = areasFor(course.id);
+    const areaNames = areaIds.map(a => areas[a].name.toLowerCase());
+    const join = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} y ${l[l.length - 1]}` : l[0]);
+    const h1 = `Juegos educativos para ${course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name}`;
+    const description = `${games.length} juegos educativos online y gratis para ${ageLabel(course)}: ${join(areaNames)}. Alineados con la LOMLOE, sin registro ni anuncios.`;
+    return listingPage({
+      p, h1, description, color: course.color,
+      title: `${h1} · Juegos gratis online · ColeJuegos`,
+      lead: `${games.length} juegos cortos para ${esc(ageLabel(course))}, de ${esc(course.stage)} (${esc(course.cycle)}). ${esc(course.tagline)}: cada juego trabaja una parte del currículo LOMLOE de ${esc(join(areaNames))}. Se juega en el navegador, sin registro ni anuncios. <a href="${prefixOf(p)}juegos.html?curso=${course.id}">Abrir la ludoteca de ${esc(label)}</a> para ver tus estrellas.`,
+      crumbs: [['Inicio', 'index.html'], [label, p]],
+      sections: areaIds.map(a => ({
+        area: areas[a], courseId: course.id, heading: areas[a].name,
+        href: hasAreaPage(course.id, a) ? paths.courseArea(course, areas[a]) : null,
+        games: gamesFor(course.id, a)
+      })),
+      aside: pre => `
+    <section class="listing-section">
+      <h2>Otros cursos</h2>
+      <ul class="ficha-pills">${courseList.filter(c => c.id !== course.id).map(c => `<li><a href="${pre}${paths.course(c)}">${esc(c.stage === 'Infantil' ? `Infantil ${c.name}` : c.name)}</a></li>`).join('')}</ul>
+    </section>`
+    });
+  }
+
+  function courseAreaPage(course, areaId) {
+    const area = areas[areaId], p = paths.courseArea(course, area);
+    const label = course.stage === 'Infantil' ? `Infantil ${course.name}` : course.name;
+    const games = gamesFor(course.id, areaId);
+    const h1 = `Juegos de ${area.name} para ${course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name}`;
+    const learn = games.map(g => g.title.toLowerCase());
+    const sameArea = courseList.filter(c => c.id !== course.id && hasAreaPage(c.id, areaId));
+    return listingPage({
+      p, h1, color: area.color,
+      title: `${h1} · ColeJuegos`,
+      description: `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y alineados con la LOMLOE.`,
+      lead: `${games.length} juegos de ${esc(area.name)} pensados para ${esc(ageLabel(course))}. Cada uno trae su ficha con las competencias y criterios de evaluación de la LOMLOE que trabaja.`,
+      crumbs: [['Inicio', 'index.html'], [label, paths.course(course)], [area.name, p]],
+      sections: [{ area, courseId: course.id, heading: `${area.name} en ${label}`, games }],
+      aside: pre => `
+    <section class="listing-section">
+      <h2>Más juegos para ${esc(label)}</h2>
+      <p><a href="${pre}${paths.course(course)}">Todos los juegos de ${esc(label)}</a></p>
+${sameArea.length ? `      <h2>${esc(area.name)} en otros cursos</h2>
+      <ul class="ficha-pills">${sameArea.map(c => `<li><a href="${pre}${paths.courseArea(c, area)}">${esc(c.stage === 'Infantil' ? `Infantil ${c.name}` : c.name)}</a></li>`).join('')}</ul>
+` : ''}    </section>`
+    });
+  }
+
+  /** Todas las páginas de listado: [{ p, html }] */
+  function listingPages() {
+    const out = [];
+    for (const course of courseList) {
+      if (!gamesFor(course.id).length) continue;
+      out.push({ p: paths.course(course), html: coursePage(course) });
+      for (const a of areasFor(course.id)) if (hasAreaPage(course.id, a)) out.push({ p: paths.courseArea(course, areas[a]), html: courseAreaPage(course, a) });
+    }
+    return out;
+  }
+
+  return { gamePage, listingPages, siteNav, paths, fileOf };
+}
+
+module.exports = { createSeo, forCourse, slugify, courseSlug, plain, examplesFor };
