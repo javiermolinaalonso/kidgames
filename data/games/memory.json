@@ -1,14 +1,14 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-10",
   "id": "memory",
   "title": "Memory de parejas",
-  "description": "Memory: parejas iguales en Infantil, dibujo y palabra en 1º-2º, relaciones en 3º y sinónimos, antónimos y familias de palabras de 4º a 6º.",
+  "description": "Memory de parejas de imágenes iguales. La dificultad crece con el curso: más parejas, menos tiempo de vista previa y, en los cursos altos, barajas de imágenes parecidas entre sí (frutas, aves, caras…).",
   "config": {
     "roundCount": 1,
     "memory": {
       "texts": {
-        "say": "{prompt}. Toca dos cartas para darles la vuelta.",
+        "say": "{prompt} Toca dos cartas para darles la vuelta.",
         "explain": "{deck} Parejas: {list}.",
         "pairs": "Parejas: {found} de {total}",
         "tries": "Intentos: {tries}",
@@ -19,7 +19,6 @@
       "byCourse": {
         "inf3": {
           "pairs": 3,
-          "kind": "same",
           "preview": 3,
           "columns": 3,
           "stars": [
@@ -29,7 +28,6 @@
         },
         "inf4": {
           "pairs": 4,
-          "kind": "same",
           "preview": 3,
           "columns": 4,
           "stars": [
@@ -39,7 +37,6 @@
         },
         "inf5": {
           "pairs": 6,
-          "kind": "same",
           "preview": 2,
           "columns": 4,
           "stars": [
@@ -49,8 +46,7 @@
         },
         "p1": {
           "pairs": 6,
-          "kind": "word",
-          "preview": 2,
+          "preview": 1,
           "columns": 4,
           "stars": [
             1.5,
@@ -59,7 +55,6 @@
         },
         "p2": {
           "pairs": 8,
-          "kind": "word",
           "preview": 0,
           "columns": 4,
           "stars": [
@@ -69,7 +64,6 @@
         },
         "p3": {
           "pairs": 8,
-          "kind": "relation",
           "preview": 0,
           "columns": 4,
           "stars": [
@@ -79,7 +73,6 @@
         },
         "p4": {
           "pairs": 10,
-          "kind": "synonym",
           "preview": 0,
           "columns": 5,
           "stars": [
@@ -89,7 +82,6 @@
         },
         "p5": {
           "pairs": 10,
-          "kind": "antonym",
           "preview": 0,
           "columns": 5,
           "stars": [
@@ -99,7 +91,6 @@
         },
         "p6": {
           "pairs": 12,
-          "kind": "family",
           "preview": 0,
           "columns": 6,
           "stars": [
@@ -112,14 +103,17 @@
   },
   "decks": [
     {
-      "id": "animales-iguales",
+      "id": "animales",
       "title": "Animales",
-      "kind": "same",
       "courses": [
         "inf3",
         "inf4",
-        "inf5"
+        "inf5",
+        "p1",
+        "p2"
       ],
+      "prompt": "Busca las parejas de animales iguales.",
+      "explain": "Has encontrado todas las parejas de animales.",
       "pairs": [
         {
           "id": "gato",
@@ -211,146 +205,148 @@
           "a": "{img:animals/pinguino}",
           "say": "Pingüino"
         }
-      ],
-      "prompt": "Busca las parejas de animales iguales",
-      "explain": "Has encontrado todas las parejas de animales."
+      ]
     },
     {
-      "id": "comida-iguales",
-      "title": "Frutas y comida",
-      "kind": "same",
+      "id": "comida",
+      "title": "Comida",
       "courses": [
         "inf3",
         "inf4",
-        "inf5"
+        "inf5",
+        "p1",
+        "p2"
       ],
+      "prompt": "Busca las parejas de alimentos iguales.",
+      "explain": "Has encontrado todas las parejas de alimentos.",
       "pairs": [
         {
-          "id": "manzana",
+          "id": "apple",
           "a": "{img:food/apple}",
           "say": "Manzana"
         },
         {
-          "id": "platano",
+          "id": "banana",
           "a": "{img:food/banana}",
           "say": "Plátano"
         },
         {
-          "id": "uvas",
+          "id": "grapes",
           "a": "{img:food/grapes}",
           "say": "Uvas"
         },
         {
-          "id": "fresa",
+          "id": "strawberry",
           "a": "{img:food/strawberry}",
           "say": "Fresa"
         },
         {
-          "id": "pera",
+          "id": "pear",
           "a": "{img:food/pear}",
           "say": "Pera"
         },
         {
-          "id": "naranja",
+          "id": "orange",
           "a": "{img:food/orange}",
           "say": "Naranja"
         },
         {
-          "id": "sandia",
+          "id": "watermelon",
           "a": "{img:food/watermelon}",
           "say": "Sandía"
         },
         {
-          "id": "cerezas",
+          "id": "cherries",
           "a": "{img:food/cherries}",
           "say": "Cerezas"
         },
         {
-          "id": "limon",
+          "id": "lemon",
           "a": "{img:food/lemon}",
           "say": "Limón"
         },
         {
-          "id": "pina",
+          "id": "pineapple",
           "a": "{img:food/pineapple}",
           "say": "Piña"
         },
         {
-          "id": "zanahoria",
+          "id": "carrot",
           "a": "{img:food/carrot}",
           "say": "Zanahoria"
         },
         {
-          "id": "tomate",
+          "id": "tomato",
           "a": "{img:food/tomato}",
           "say": "Tomate"
         },
         {
-          "id": "pan",
+          "id": "bread",
           "a": "{img:food/bread}",
           "say": "Pan"
         },
         {
-          "id": "queso",
+          "id": "cheese",
           "a": "{img:food/cheese}",
           "say": "Queso"
         },
         {
-          "id": "huevo",
+          "id": "egg",
           "a": "{img:food/egg}",
           "say": "Huevo"
         }
-      ],
-      "prompt": "Busca las parejas de frutas y comidas iguales",
-      "explain": "Has encontrado todas las parejas de frutas y comidas."
+      ]
     },
     {
-      "id": "transportes-iguales",
+      "id": "transportes",
       "title": "Transportes",
-      "kind": "same",
       "courses": [
         "inf3",
         "inf4",
-        "inf5"
+        "inf5",
+        "p1",
+        "p2"
       ],
+      "prompt": "Busca las parejas de transportes iguales.",
+      "explain": "Has encontrado todas las parejas de transportes.",
       "pairs": [
         {
-          "id": "autobus",
+          "id": "bus",
           "a": "{img:transport/bus}",
           "say": "Autobús"
         },
         {
-          "id": "avion",
+          "id": "plane",
           "a": "{img:transport/plane}",
           "say": "Avión"
         },
         {
-          "id": "tren",
+          "id": "train",
           "a": "{img:transport/train}",
           "say": "Tren"
         },
         {
-          "id": "barco",
+          "id": "ship",
           "a": "{img:transport/ship}",
           "say": "Barco"
         },
         {
-          "id": "bici",
+          "id": "bicycle",
           "a": "{img:transport/bicycle}",
           "say": "Bicicleta"
         },
         {
-          "id": "coche",
+          "id": "car",
           "a": "{img:places/car}",
           "say": "Coche"
         },
         {
-          "id": "helicoptero",
+          "id": "helicopter",
           "a": "{img:transport/helicopter}",
           "say": "Helicóptero"
         },
         {
-          "id": "cohete",
+          "id": "rocket",
           "a": "{img:transport/rocket}",
           "say": "Cohete"
         },
@@ -365,56 +361,57 @@
           "say": "Taxi"
         },
         {
-          "id": "moto",
+          "id": "motorbike",
           "a": "{img:transport/motorbike}",
           "say": "Moto"
         },
         {
-          "id": "velero",
+          "id": "sailboat",
           "a": "{img:transport/sailboat}",
           "say": "Velero"
         },
         {
-          "id": "bomberos",
+          "id": "fire-truck",
           "a": "{img:places/fire_truck}",
           "say": "Camión de bomberos"
         },
         {
-          "id": "ambulancia",
+          "id": "ambulance",
           "a": "{img:places/ambulance}",
           "say": "Ambulancia"
         }
-      ],
-      "prompt": "Busca las parejas de transportes iguales",
-      "explain": "Has encontrado todas las parejas de transportes."
+      ]
     },
     {
-      "id": "juguetes-iguales",
+      "id": "juguetes",
       "title": "Juguetes",
-      "kind": "same",
       "courses": [
         "inf3",
         "inf4",
-        "inf5"
+        "inf5",
+        "p1",
+        "p2"
       ],
+      "prompt": "Busca las parejas de juguetes iguales.",
+      "explain": "Has encontrado todas las parejas de juguetes.",
       "pairs": [
         {
-          "id": "osito",
+          "id": "teddy-bear",
           "a": "{img:objects/teddy_bear}",
           "say": "Osito de peluche"
         },
         {
-          "id": "globo",
+          "id": "balloon",
           "a": "{img:objects/balloon}",
           "say": "Globo"
         },
         {
-          "id": "cometa",
+          "id": "kite",
           "a": "{img:objects/kite}",
           "say": "Cometa"
         },
         {
-          "id": "pelota",
+          "id": "soccer-ball",
           "a": "{img:objects/soccer_ball}",
           "say": "Pelota"
         },
@@ -429,1666 +426,1205 @@
           "say": "Yoyó"
         },
         {
-          "id": "dado",
+          "id": "dice",
           "a": "{img:objects/dice}",
           "say": "Dado"
         },
         {
-          "id": "puzle",
+          "id": "puzzle",
           "a": "{img:objects/puzzle}",
           "say": "Puzle"
         },
         {
-          "id": "tambor",
+          "id": "drum",
           "a": "{img:objects/drum}",
           "say": "Tambor"
         },
         {
-          "id": "regalo",
+          "id": "gift",
           "a": "{img:objects/gift}",
           "say": "Regalo"
         },
         {
-          "id": "cera",
+          "id": "crayon",
           "a": "{img:objects/crayon}",
           "say": "Cera de colores"
         },
         {
-          "id": "libro",
+          "id": "book",
           "a": "{img:objects/book}",
           "say": "Libro"
         }
-      ],
-      "prompt": "Busca las parejas de juguetes iguales",
-      "explain": "Has encontrado todas las parejas de juguetes."
+      ]
     },
     {
-      "id": "animales-palabras",
-      "title": "Animales",
-      "kind": "word",
+      "id": "ropa",
+      "title": "Ropa",
       "courses": [
+        "inf4",
+        "inf5",
         "p1",
         "p2"
       ],
+      "prompt": "Busca las parejas de ropa iguales.",
+      "explain": "Has encontrado todas las parejas de ropa.",
       "pairs": [
         {
-          "id": "gato",
-          "a": "{img:animals/gato}",
-          "b": "gato",
-          "say": "Gato",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "tshirt",
+          "a": "{img:clothes/tshirt}",
+          "say": "Camiseta"
         },
         {
-          "id": "perro",
-          "a": "{img:animals/perro}",
-          "b": "perro",
-          "say": "Perro",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "jeans",
+          "a": "{img:clothes/jeans}",
+          "say": "Pantalón vaquero"
         },
         {
-          "id": "vaca",
-          "a": "{img:animals/vaca}",
-          "b": "vaca",
-          "say": "Vaca",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "dress",
+          "a": "{img:clothes/dress}",
+          "say": "Vestido"
         },
         {
-          "id": "pato",
-          "a": "{img:animals/pato}",
-          "b": "pato",
-          "say": "Pato",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "cap",
+          "a": "{img:clothes/cap}",
+          "say": "Gorra"
         },
         {
-          "id": "oso",
-          "a": "{img:animals/oso}",
-          "b": "oso",
-          "say": "Oso",
-          "courses": [
-            "p1"
-          ]
+          "id": "socks",
+          "a": "{img:clothes/socks}",
+          "say": "Calcetines"
         },
         {
-          "id": "mono",
-          "a": "{img:animals/mono}",
-          "b": "mono",
-          "say": "Mono",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "shoe",
+          "a": "{img:clothes/shoe}",
+          "say": "Zapato"
         },
         {
-          "id": "rana",
-          "a": "{img:animals/rana}",
-          "b": "rana",
-          "say": "Rana",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "coat",
+          "a": "{img:clothes/coat}",
+          "say": "Abrigo"
         },
         {
-          "id": "pez",
-          "a": "{img:animals/pez}",
-          "b": "pez",
-          "say": "Pez",
-          "courses": [
-            "p1"
-          ]
+          "id": "gloves",
+          "a": "{img:clothes/gloves}",
+          "say": "Guantes"
         },
         {
-          "id": "foca",
-          "a": "{img:animals/foca}",
-          "b": "foca",
-          "say": "Foca",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "scarf",
+          "a": "{img:clothes/scarf}",
+          "say": "Bufanda"
         },
         {
-          "id": "lobo",
-          "a": "{img:animals/lobo}",
-          "b": "lobo",
-          "say": "Lobo",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "hat",
+          "a": "{img:objects/hat}",
+          "say": "Sombrero"
         },
         {
-          "id": "toro",
-          "a": "{img:animals/toro}",
-          "b": "toro",
-          "say": "Toro",
-          "courses": [
-            "p1"
-          ]
+          "id": "sunglasses",
+          "a": "{img:objects/sunglasses}",
+          "say": "Gafas de sol"
         },
         {
-          "id": "loro",
-          "a": "{img:animals/loro}",
-          "b": "loro",
-          "say": "Loro",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "jirafa",
-          "a": "{img:animals/jirafa}",
-          "b": "jirafa",
-          "say": "Jirafa",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "conejo",
-          "a": "{img:animals/conejo}",
-          "b": "conejo",
-          "say": "Conejo",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "caballo",
-          "a": "{img:animals/caballo}",
-          "b": "caballo",
-          "say": "Caballo",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "tortuga",
-          "a": "{img:animals/tortuga}",
-          "b": "tortuga",
-          "say": "Tortuga",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "elefante",
-          "a": "{img:animals/elefante}",
-          "b": "elefante",
-          "say": "Elefante",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "pinguino",
-          "a": "{img:animals/pinguino}",
-          "b": "pingüino",
-          "say": "Pingüino",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "ardilla",
-          "a": "{img:animals/ardilla}",
-          "b": "ardilla",
-          "say": "Ardilla",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "ballena",
-          "a": "{img:animals/ballena}",
-          "b": "ballena",
-          "say": "Ballena",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "caracol",
-          "a": "{img:animals/caracol}",
-          "b": "caracol",
-          "say": "Caracol",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "raton",
-          "a": "{img:animals/raton}",
-          "b": "ratón",
-          "say": "Ratón",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "cebra",
-          "a": "{img:animals/cebra}",
-          "b": "cebra",
-          "say": "Cebra",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "tigre",
-          "a": "{img:animals/tigre}",
-          "b": "tigre",
-          "say": "Tigre",
-          "courses": [
-            "p2"
-          ]
+          "id": "swimsuit",
+          "a": "{img:objects/swimsuit}",
+          "say": "Bañador"
         }
-      ],
-      "prompt": "Une cada animal con su nombre",
-      "explain": "Cada dibujo tiene su palabra: leerla te ayuda a recordarla."
+      ]
     },
     {
-      "id": "comida-palabras",
-      "title": "Frutas y comida",
-      "kind": "word",
+      "id": "casa",
+      "title": "Cosas de casa",
       "courses": [
+        "inf5",
         "p1",
         "p2"
       ],
+      "prompt": "Busca las parejas de cosas de casa iguales.",
+      "explain": "Has encontrado todas las parejas de cosas de casa.",
       "pairs": [
         {
-          "id": "pan",
-          "a": "{img:food/bread}",
-          "b": "pan",
-          "say": "Pan",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "bed",
+          "a": "{img:objects/bed}",
+          "say": "Cama"
         },
         {
-          "id": "uvas",
-          "a": "{img:food/grapes}",
-          "b": "uvas",
-          "say": "Uvas",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "chair",
+          "a": "{img:objects/chair}",
+          "say": "Silla"
         },
         {
-          "id": "pera",
+          "id": "umbrella",
+          "a": "{img:objects/umbrella}",
+          "say": "Paraguas"
+        },
+        {
+          "id": "key",
+          "a": "{img:home/key}",
+          "say": "Llave"
+        },
+        {
+          "id": "door",
+          "a": "{img:home/door}",
+          "say": "Puerta"
+        },
+        {
+          "id": "clock",
+          "a": "{img:home/clock}",
+          "say": "Reloj"
+        },
+        {
+          "id": "telephone",
+          "a": "{img:objects/telephone}",
+          "say": "Teléfono"
+        },
+        {
+          "id": "scissors",
+          "a": "{img:objects/scissors}",
+          "say": "Tijeras"
+        },
+        {
+          "id": "bell",
+          "a": "{img:objects/bell}",
+          "say": "Campana"
+        },
+        {
+          "id": "candle",
+          "a": "{img:objects/candle}",
+          "say": "Vela"
+        },
+        {
+          "id": "bucket",
+          "a": "{img:objects/bucket}",
+          "say": "Cubo"
+        },
+        {
+          "id": "spoon",
+          "a": "{img:objects/spoon}",
+          "say": "Cuchara"
+        },
+        {
+          "id": "cup",
+          "a": "{img:objects/cup}",
+          "say": "Taza"
+        },
+        {
+          "id": "backpack",
+          "a": "{img:objects/backpack}",
+          "say": "Mochila"
+        },
+        {
+          "id": "sofa",
+          "a": "{img:home/sofa}",
+          "say": "Sofá"
+        },
+        {
+          "id": "tv",
+          "a": "{img:home/tv}",
+          "say": "Televisión"
+        },
+        {
+          "id": "mirror",
+          "a": "{img:home/mirror}",
+          "say": "Espejo"
+        },
+        {
+          "id": "broom",
+          "a": "{img:objects/broom}",
+          "say": "Escoba"
+        }
+      ]
+    },
+    {
+      "id": "naturaleza",
+      "title": "Naturaleza",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "prompt": "Busca las parejas de la naturaleza iguales.",
+      "explain": "Has encontrado todas las parejas de la naturaleza.",
+      "pairs": [
+        {
+          "id": "sun",
+          "a": "{img:nature/sun}",
+          "say": "Sol"
+        },
+        {
+          "id": "moon-crescent",
+          "a": "{img:nature/moon_crescent}",
+          "say": "Luna"
+        },
+        {
+          "id": "rainbow",
+          "a": "{img:nature/rainbow}",
+          "say": "Arcoíris"
+        },
+        {
+          "id": "cloud",
+          "a": "{img:nature/cloud}",
+          "say": "Nube"
+        },
+        {
+          "id": "rain",
+          "a": "{img:nature/rain}",
+          "say": "Lluvia"
+        },
+        {
+          "id": "snowflake",
+          "a": "{img:nature/snowflake}",
+          "say": "Copo de nieve"
+        },
+        {
+          "id": "snowman",
+          "a": "{img:nature/snowman}",
+          "say": "Muñeco de nieve"
+        },
+        {
+          "id": "tree",
+          "a": "{img:nature/tree}",
+          "say": "Árbol"
+        },
+        {
+          "id": "flower",
+          "a": "{img:nature/flower}",
+          "say": "Flor"
+        },
+        {
+          "id": "leaf",
+          "a": "{img:nature/leaf}",
+          "say": "Hoja"
+        },
+        {
+          "id": "fire",
+          "a": "{img:nature/fire}",
+          "say": "Fuego"
+        },
+        {
+          "id": "mountain",
+          "a": "{img:nature/mountain}",
+          "say": "Montaña"
+        },
+        {
+          "id": "volcano",
+          "a": "{img:nature/volcano}",
+          "say": "Volcán"
+        },
+        {
+          "id": "cactus",
+          "a": "{img:nature/cactus}",
+          "say": "Cactus"
+        },
+        {
+          "id": "island",
+          "a": "{img:nature/island}",
+          "say": "Isla"
+        },
+        {
+          "id": "sunflower",
+          "a": "{img:nature/sunflower}",
+          "say": "Girasol"
+        }
+      ]
+    },
+    {
+      "id": "musica",
+      "title": "Instrumentos musicales",
+      "courses": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "prompt": "Busca las parejas de instrumentos iguales.",
+      "explain": "Has encontrado todas las parejas de instrumentos.",
+      "pairs": [
+        {
+          "id": "guitar",
+          "a": "{img:music/guitar}",
+          "say": "Guitarra"
+        },
+        {
+          "id": "violin",
+          "a": "{img:music/violin}",
+          "say": "Violín"
+        },
+        {
+          "id": "drum",
+          "a": "{img:music/drum}",
+          "say": "Tambor"
+        },
+        {
+          "id": "trumpet",
+          "a": "{img:music/trumpet}",
+          "say": "Trompeta"
+        },
+        {
+          "id": "piano",
+          "a": "{img:music/piano}",
+          "say": "Piano"
+        },
+        {
+          "id": "saxophone",
+          "a": "{img:music/saxophone}",
+          "say": "Saxofón"
+        },
+        {
+          "id": "bell",
+          "a": "{img:objects/bell}",
+          "say": "Campana"
+        },
+        {
+          "id": "music-note",
+          "a": "{img:objects/music_note}",
+          "say": "Nota musical"
+        }
+      ]
+    },
+    {
+      "id": "frutas",
+      "title": "Frutas",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "prompt": "Busca las parejas de frutas iguales: ¡fíjate bien, algunas se parecen!",
+      "explain": "Has encontrado todas las parejas de frutas.",
+      "pairs": [
+        {
+          "id": "apple",
+          "a": "{img:food/apple}",
+          "say": "Manzana"
+        },
+        {
+          "id": "pear",
           "a": "{img:food/pear}",
-          "b": "pera",
-          "say": "Pera",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "say": "Pera"
+        },
+        {
+          "id": "peach",
+          "a": "{img:food/peach}",
+          "say": "Melocotón"
+        },
+        {
+          "id": "orange",
+          "a": "{img:food/orange}",
+          "say": "Naranja"
+        },
+        {
+          "id": "lemon",
+          "a": "{img:food/lemon}",
+          "say": "Limón"
+        },
+        {
+          "id": "banana",
+          "a": "{img:food/banana}",
+          "say": "Plátano"
+        },
+        {
+          "id": "grapes",
+          "a": "{img:food/grapes}",
+          "say": "Uvas"
+        },
+        {
+          "id": "cherries",
+          "a": "{img:food/cherries}",
+          "say": "Cerezas"
+        },
+        {
+          "id": "strawberry",
+          "a": "{img:food/strawberry}",
+          "say": "Fresa"
+        },
+        {
+          "id": "blueberries",
+          "a": "{img:food/blueberries}",
+          "say": "Arándanos"
+        },
+        {
+          "id": "watermelon",
+          "a": "{img:food/watermelon}",
+          "say": "Sandía"
+        },
+        {
+          "id": "pineapple",
+          "a": "{img:food/pineapple}",
+          "say": "Piña"
         },
         {
           "id": "kiwi",
           "a": "{img:food/kiwi}",
-          "b": "kiwi",
-          "say": "Kiwi",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "say": "Kiwi"
         },
         {
-          "id": "pina",
-          "a": "{img:food/pineapple}",
-          "b": "piña",
-          "say": "Piña",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "avocado",
+          "a": "{img:food/avocado}",
+          "say": "Aguacate"
+        }
+      ]
+    },
+    {
+      "id": "verduras",
+      "title": "Verduras y hortalizas",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "prompt": "Busca las parejas de verduras iguales.",
+      "explain": "Has encontrado todas las parejas de verduras y hortalizas.",
+      "pairs": [
+        {
+          "id": "broccoli",
+          "a": "{img:food/broccoli}",
+          "say": "Brócoli"
         },
         {
-          "id": "limon",
-          "a": "{img:food/lemon}",
-          "b": "limón",
-          "say": "Limón",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "huevo",
-          "a": "{img:food/egg}",
-          "b": "huevo",
-          "say": "Huevo",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "queso",
-          "a": "{img:food/cheese}",
-          "b": "queso",
-          "say": "Queso",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "leche",
-          "a": "{img:food/milk}",
-          "b": "leche",
-          "say": "Leche",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "seta",
-          "a": "{img:food/mushroom}",
-          "b": "seta",
-          "say": "Seta",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "miel",
-          "a": "{img:food/honey}",
-          "b": "miel",
-          "say": "Miel",
-          "courses": [
-            "p1"
-          ]
-        },
-        {
-          "id": "maiz",
-          "a": "{img:food/corn}",
-          "b": "maíz",
-          "say": "Maíz",
-          "courses": [
-            "p1"
-          ]
-        },
-        {
-          "id": "fresa",
-          "a": "{img:food/strawberry}",
-          "b": "fresa",
-          "say": "Fresa",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "platano",
-          "a": "{img:food/banana}",
-          "b": "plátano",
-          "say": "Plátano",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "naranja",
-          "a": "{img:food/orange}",
-          "b": "naranja",
-          "say": "Naranja",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "sandia",
-          "a": "{img:food/watermelon}",
-          "b": "sandía",
-          "say": "Sandía",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "tomate",
-          "a": "{img:food/tomato}",
-          "b": "tomate",
-          "say": "Tomate",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "zanahoria",
+          "id": "carrot",
           "a": "{img:food/carrot}",
-          "b": "zanahoria",
-          "say": "Zanahoria",
-          "courses": [
-            "p2"
-          ]
+          "say": "Zanahoria"
         },
         {
-          "id": "manzana",
-          "a": "{img:food/apple}",
-          "b": "manzana",
-          "say": "Manzana",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "patata",
+          "id": "potato",
           "a": "{img:food/potato}",
-          "b": "patata",
-          "say": "Patata",
-          "courses": [
-            "p2"
-          ]
+          "say": "Patata"
+        },
+        {
+          "id": "corn",
+          "a": "{img:food/corn}",
+          "say": "Maíz"
+        },
+        {
+          "id": "tomato",
+          "a": "{img:food/tomato}",
+          "say": "Tomate"
+        },
+        {
+          "id": "lettuce",
+          "a": "{img:food/lettuce}",
+          "say": "Lechuga"
+        },
+        {
+          "id": "onion",
+          "a": "{img:food/onion}",
+          "say": "Cebolla"
+        },
+        {
+          "id": "cucumber",
+          "a": "{img:food/cucumber}",
+          "say": "Pepino"
+        },
+        {
+          "id": "mushroom",
+          "a": "{img:food/mushroom}",
+          "say": "Champiñón"
+        },
+        {
+          "id": "eggplant",
+          "a": "{img:food/eggplant}",
+          "say": "Berenjena"
+        },
+        {
+          "id": "pumpkin",
+          "a": "{img:food/pumpkin}",
+          "say": "Calabaza"
+        },
+        {
+          "id": "beans",
+          "a": "{img:food/beans}",
+          "say": "Judías"
         }
-      ],
-      "prompt": "Une cada alimento con su nombre",
-      "explain": "Cada dibujo tiene su palabra: leerla te ayuda a recordarla."
+      ]
     },
     {
-      "id": "objetos-palabras",
-      "title": "Objetos de casa y del cole",
-      "kind": "word",
+      "id": "dulces",
+      "title": "Dulces",
       "courses": [
-        "p1",
-        "p2"
+        "p3",
+        "p4",
+        "p5",
+        "p6"
       ],
+      "prompt": "Busca las parejas de dulces iguales.",
+      "explain": "Has encontrado todas las parejas de dulces.",
       "pairs": [
         {
-          "id": "sofa",
-          "a": "{img:home/sofa}",
-          "b": "sofá",
-          "say": "Sofá",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "cake",
+          "a": "{img:food/cake}",
+          "say": "Tarta"
         },
         {
-          "id": "taza",
-          "a": "{img:objects/cup}",
-          "b": "taza",
-          "say": "Taza",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "icecream",
+          "a": "{img:food/icecream}",
+          "say": "Helado de cucurucho"
         },
         {
-          "id": "vela",
-          "a": "{img:objects/candle}",
-          "b": "vela",
-          "say": "Vela",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "cookie",
+          "a": "{img:food/cookie}",
+          "say": "Galleta"
         },
         {
-          "id": "dado",
-          "a": "{img:objects/dice}",
-          "b": "dado",
-          "say": "Dado",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "candy",
+          "a": "{img:food/candy}",
+          "say": "Caramelo"
         },
         {
-          "id": "llave",
-          "a": "{img:objects/key}",
-          "b": "llave",
-          "say": "Llave",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "donut",
+          "a": "{img:food/donut}",
+          "say": "Rosquilla"
         },
         {
-          "id": "reloj",
-          "a": "{img:objects/watch}",
-          "b": "reloj",
-          "say": "Reloj",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "chocolate",
+          "a": "{img:food/chocolate}",
+          "say": "Chocolate"
         },
         {
-          "id": "libro",
-          "a": "{img:objects/book}",
-          "b": "libro",
-          "say": "Libro",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "cupcake",
+          "a": "{img:food/cupcake}",
+          "say": "Magdalena"
         },
         {
-          "id": "lapiz",
-          "a": "{img:objects/pencil}",
-          "b": "lápiz",
-          "say": "Lápiz",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "lollipop",
+          "a": "{img:food/lollipop}",
+          "say": "Piruleta"
         },
         {
-          "id": "globo",
-          "a": "{img:objects/balloon}",
-          "b": "globo",
-          "say": "Globo",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "pancakes",
+          "a": "{img:food/pancakes}",
+          "say": "Tortitas"
         },
         {
-          "id": "cama",
-          "a": "{img:objects/bed}",
-          "b": "cama",
-          "say": "Cama",
-          "courses": [
-            "p1",
-            "p2"
-          ]
+          "id": "croissant",
+          "a": "{img:food/croissant}",
+          "say": "Cruasán"
         },
         {
-          "id": "cubo",
-          "a": "{img:objects/bucket}",
-          "b": "cubo",
-          "say": "Cubo",
-          "courses": [
-            "p1"
-          ]
+          "id": "popcorn",
+          "a": "{img:food/popcorn}",
+          "say": "Palomitas"
         },
         {
-          "id": "silla",
-          "a": "{img:objects/chair}",
-          "b": "silla",
-          "say": "Silla",
-          "courses": [
-            "p1"
-          ]
-        },
-        {
-          "id": "tijeras",
-          "a": "{img:objects/scissors}",
-          "b": "tijeras",
-          "say": "Tijeras",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "mochila",
-          "a": "{img:objects/backpack}",
-          "b": "mochila",
-          "say": "Mochila",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "cuchara",
-          "a": "{img:objects/spoon}",
-          "b": "cuchara",
-          "say": "Cuchara",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "paraguas",
-          "a": "{img:objects/umbrella}",
-          "b": "paraguas",
-          "say": "Paraguas",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "escoba",
-          "a": "{img:objects/broom}",
-          "b": "escoba",
-          "say": "Escoba",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "regalo",
-          "a": "{img:objects/gift}",
-          "b": "regalo",
-          "say": "Regalo",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "campana",
-          "a": "{img:objects/bell}",
-          "b": "campana",
-          "say": "Campana",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "sombrero",
-          "a": "{img:objects/hat}",
-          "b": "sombrero",
-          "say": "Sombrero",
-          "courses": [
-            "p2"
-          ]
+          "id": "honey-pot",
+          "a": "{img:food/honey_pot}",
+          "say": "Tarro de miel"
         }
-      ],
-      "prompt": "Une cada objeto con su nombre",
-      "explain": "Cada dibujo tiene su palabra: leerla te ayuda a recordarla."
+      ]
     },
     {
-      "id": "transportes-palabras",
-      "title": "Transportes",
-      "kind": "word",
+      "id": "granja",
+      "title": "Animales de granja",
       "courses": [
-        "p1",
-        "p2"
+        "p3",
+        "p4",
+        "p5",
+        "p6"
       ],
+      "prompt": "Busca las parejas de animales de granja iguales.",
+      "explain": "Has encontrado todas las parejas de animales de granja.",
       "pairs": [
-        {
-          "id": "tren",
-          "a": "{img:transport/train}",
-          "b": "tren",
-          "say": "Tren",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "moto",
-          "a": "{img:transport/motorbike}",
-          "b": "moto",
-          "say": "Moto",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "taxi",
-          "a": "{img:transport/taxi}",
-          "b": "taxi",
-          "say": "Taxi",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "barco",
-          "a": "{img:transport/ship}",
-          "b": "barco",
-          "say": "Barco",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "avion",
-          "a": "{img:transport/plane}",
-          "b": "avión",
-          "say": "Avión",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "coche",
-          "a": "{img:places/car}",
-          "b": "coche",
-          "say": "Coche",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "bici",
-          "a": "{img:transport/bicycle}",
-          "b": "bici",
-          "say": "Bici",
-          "courses": [
-            "p1"
-          ]
-        },
-        {
-          "id": "canoa",
-          "a": "{img:transport/canoe}",
-          "b": "canoa",
-          "say": "Canoa",
-          "courses": [
-            "p1"
-          ]
-        },
-        {
-          "id": "cohete",
-          "a": "{img:transport/rocket}",
-          "b": "cohete",
-          "say": "Cohete",
-          "courses": [
-            "p1",
-            "p2"
-          ]
-        },
-        {
-          "id": "tractor",
-          "a": "{img:transport/tractor}",
-          "b": "tractor",
-          "say": "Tractor",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "velero",
-          "a": "{img:transport/sailboat}",
-          "b": "velero",
-          "say": "Velero",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "helicoptero",
-          "a": "{img:transport/helicopter}",
-          "b": "helicóptero",
-          "say": "Helicóptero",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "ambulancia",
-          "a": "{img:places/ambulance}",
-          "b": "ambulancia",
-          "say": "Ambulancia",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "autobus",
-          "a": "{img:transport/bus}",
-          "b": "autobús",
-          "say": "Autobús",
-          "courses": [
-            "p2"
-          ]
-        },
-        {
-          "id": "lancha",
-          "a": "{img:transport/speedboat}",
-          "b": "lancha",
-          "say": "Lancha",
-          "courses": [
-            "p2"
-          ]
-        }
-      ],
-      "prompt": "Une cada transporte con su nombre",
-      "explain": "Cada dibujo tiene su palabra: leerla te ayuda a recordarla."
-    },
-    {
-      "id": "habitats",
-      "title": "¿Dónde vive?",
-      "kind": "relation",
-      "courses": [
-        "p3"
-      ],
-      "pairs": [
-        {
-          "id": "camello",
-          "a": "{img:animals/camello}",
-          "b": "{img:habitats/desert} desierto",
-          "group": "desierto",
-          "name": "camello",
-          "say": "El camello vive en el desierto."
-        },
-        {
-          "id": "fenec",
-          "a": "{img:animals/fenec}",
-          "b": "{img:habitats/desert} desierto",
-          "group": "desierto",
-          "name": "fénec",
-          "say": "El fénec vive en el desierto."
-        },
-        {
-          "id": "escorpion",
-          "a": "{img:animals/escorpion}",
-          "b": "{img:habitats/desert} desierto",
-          "group": "desierto",
-          "name": "escorpión",
-          "say": "El escorpión vive en el desierto."
-        },
-        {
-          "id": "pinguino",
-          "a": "{img:animals/pinguino}",
-          "b": "{img:habitats/ice} polo",
-          "group": "polo",
-          "name": "pingüino",
-          "say": "El pingüino vive en el polo."
-        },
-        {
-          "id": "oso_polar",
-          "a": "{img:animals/oso_polar}",
-          "b": "{img:habitats/ice} polo",
-          "group": "polo",
-          "name": "oso polar",
-          "say": "El oso polar vive en el polo."
-        },
-        {
-          "id": "zorro_artico",
-          "a": "{img:animals/zorro_artico}",
-          "b": "{img:habitats/ice} polo",
-          "group": "polo",
-          "name": "zorro ártico",
-          "say": "El zorro ártico vive en el polo."
-        },
-        {
-          "id": "mono",
-          "a": "{img:animals/mono}",
-          "b": "{img:habitats/palm} selva",
-          "group": "selva",
-          "name": "mono",
-          "say": "El mono vive en la selva."
-        },
-        {
-          "id": "jaguar",
-          "a": "{img:animals/jaguar}",
-          "b": "{img:habitats/palm} selva",
-          "group": "selva",
-          "name": "jaguar",
-          "say": "El jaguar vive en la selva."
-        },
-        {
-          "id": "loro",
-          "a": "{img:animals/loro}",
-          "b": "{img:habitats/palm} selva",
-          "group": "selva",
-          "name": "loro",
-          "say": "El loro vive en la selva."
-        },
-        {
-          "id": "perezoso",
-          "a": "{img:animals/perezoso}",
-          "b": "{img:habitats/palm} selva",
-          "group": "selva",
-          "name": "perezoso",
-          "say": "El perezoso vive en la selva."
-        },
-        {
-          "id": "orangutan",
-          "a": "{img:animals/orangutan}",
-          "b": "{img:habitats/palm} selva",
-          "group": "selva",
-          "name": "orangután",
-          "say": "El orangután vive en la selva."
-        },
-        {
-          "id": "leon",
-          "a": "{img:animals/leon}",
-          "b": "{img:habitats/grass} sabana",
-          "group": "sabana",
-          "name": "león",
-          "say": "El león vive en la sabana."
-        },
-        {
-          "id": "cebra",
-          "a": "{img:animals/cebra}",
-          "b": "{img:habitats/grass} sabana",
-          "group": "sabana",
-          "name": "cebra",
-          "say": "La cebra vive en la sabana."
-        },
-        {
-          "id": "jirafa",
-          "a": "{img:animals/jirafa}",
-          "b": "{img:habitats/grass} sabana",
-          "group": "sabana",
-          "name": "jirafa",
-          "say": "La jirafa vive en la sabana."
-        },
-        {
-          "id": "rinoceronte",
-          "a": "{img:animals/rinoceronte}",
-          "b": "{img:habitats/grass} sabana",
-          "group": "sabana",
-          "name": "rinoceronte",
-          "say": "El rinoceronte vive en la sabana."
-        },
-        {
-          "id": "ballena",
-          "a": "{img:animals/ballena}",
-          "b": "{img:habitats/wave} mar",
-          "group": "mar",
-          "name": "ballena",
-          "say": "La ballena vive en el mar."
-        },
-        {
-          "id": "pulpo",
-          "a": "{img:animals/pulpo}",
-          "b": "{img:habitats/wave} mar",
-          "group": "mar",
-          "name": "pulpo",
-          "say": "El pulpo vive en el mar."
-        },
-        {
-          "id": "delfin",
-          "a": "{img:animals/delfin}",
-          "b": "{img:habitats/wave} mar",
-          "group": "mar",
-          "name": "delfín",
-          "say": "El delfín vive en el mar."
-        },
-        {
-          "id": "tiburon",
-          "a": "{img:animals/tiburon}",
-          "b": "{img:habitats/wave} mar",
-          "group": "mar",
-          "name": "tiburón",
-          "say": "El tiburón vive en el mar."
-        },
-        {
-          "id": "cangrejo",
-          "a": "{img:animals/cangrejo}",
-          "b": "{img:habitats/wave} mar",
-          "group": "mar",
-          "name": "cangrejo",
-          "say": "El cangrejo vive en el mar."
-        },
         {
           "id": "vaca",
           "a": "{img:animals/vaca}",
-          "b": "{img:habitats/tractor} granja",
-          "group": "granja",
-          "name": "vaca",
-          "say": "La vaca vive en la granja."
+          "say": "Vaca"
+        },
+        {
+          "id": "toro",
+          "a": "{img:animals/toro}",
+          "say": "Toro"
         },
         {
           "id": "cerdo",
           "a": "{img:animals/cerdo}",
-          "b": "{img:habitats/tractor} granja",
-          "group": "granja",
-          "name": "cerdo",
-          "say": "El cerdo vive en la granja."
+          "say": "Cerdo"
         },
         {
           "id": "oveja",
           "a": "{img:animals/oveja}",
-          "b": "{img:habitats/tractor} granja",
-          "group": "granja",
-          "name": "oveja",
-          "say": "La oveja vive en la granja."
+          "say": "Oveja"
+        },
+        {
+          "id": "cabra",
+          "a": "{img:animals/cabra}",
+          "say": "Cabra"
+        },
+        {
+          "id": "caballo",
+          "a": "{img:animals/caballo}",
+          "say": "Caballo"
         },
         {
           "id": "gallina",
           "a": "{img:animals/gallina}",
-          "b": "{img:habitats/tractor} granja",
-          "group": "granja",
-          "name": "gallina",
-          "say": "La gallina vive en la granja."
+          "say": "Gallina"
         },
         {
-          "id": "ardilla",
-          "a": "{img:animals/ardilla}",
-          "b": "{img:habitats/pine} bosque",
-          "group": "bosque",
-          "name": "ardilla",
-          "say": "La ardilla vive en el bosque."
+          "id": "gallo",
+          "a": "{img:animals/gallo}",
+          "say": "Gallo"
         },
         {
-          "id": "ciervo",
-          "a": "{img:animals/ciervo}",
-          "b": "{img:habitats/pine} bosque",
-          "group": "bosque",
-          "name": "ciervo",
-          "say": "El ciervo vive en el bosque."
+          "id": "pollito",
+          "a": "{img:animals/pollito}",
+          "say": "Pollito"
         },
         {
-          "id": "jabali",
-          "a": "{img:animals/jabali}",
-          "b": "{img:habitats/pine} bosque",
-          "group": "bosque",
-          "name": "jabalí",
-          "say": "El jabalí vive en el bosque."
+          "id": "pato",
+          "a": "{img:animals/pato}",
+          "say": "Pato"
         },
         {
-          "id": "buho",
-          "a": "{img:animals/buho}",
-          "b": "{img:habitats/pine} bosque",
-          "group": "bosque",
-          "name": "búho",
-          "say": "El búho vive en el bosque."
+          "id": "pavo",
+          "a": "{img:animals/pavo}",
+          "say": "Pavo"
         },
+        {
+          "id": "conejo",
+          "a": "{img:animals/conejo}",
+          "say": "Conejo"
+        }
+      ]
+    },
+    {
+      "id": "salvajes",
+      "title": "Animales salvajes",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "prompt": "Busca las parejas de animales salvajes iguales.",
+      "explain": "Has encontrado todas las parejas de animales salvajes.",
+      "pairs": [
+        {
+          "id": "leon",
+          "a": "{img:animals/leon}",
+          "say": "León"
+        },
+        {
+          "id": "tigre",
+          "a": "{img:animals/tigre}",
+          "say": "Tigre"
+        },
+        {
+          "id": "leopardo",
+          "a": "{img:animals/leopardo}",
+          "say": "Leopardo"
+        },
+        {
+          "id": "panda",
+          "a": "{img:animals/panda}",
+          "say": "Oso panda"
+        },
+        {
+          "id": "jirafa",
+          "a": "{img:animals/jirafa}",
+          "say": "Jirafa"
+        },
+        {
+          "id": "cebra",
+          "a": "{img:animals/cebra}",
+          "say": "Cebra"
+        },
+        {
+          "id": "elefante",
+          "a": "{img:animals/elefante}",
+          "say": "Elefante"
+        },
+        {
+          "id": "rinoceronte",
+          "a": "{img:animals/rinoceronte}",
+          "say": "Rinoceronte"
+        },
+        {
+          "id": "hipopotamo",
+          "a": "{img:animals/hipopotamo}",
+          "say": "Hipopótamo"
+        },
+        {
+          "id": "gorila",
+          "a": "{img:animals/gorila}",
+          "say": "Gorila"
+        },
+        {
+          "id": "orangutan",
+          "a": "{img:animals/orangutan}",
+          "say": "Orangután"
+        },
+        {
+          "id": "mono",
+          "a": "{img:animals/mono}",
+          "say": "Mono"
+        }
+      ]
+    },
+    {
+      "id": "mar",
+      "title": "Animales del mar",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "prompt": "Busca las parejas de animales del mar iguales.",
+      "explain": "Has encontrado todas las parejas de animales del mar.",
+      "pairs": [
+        {
+          "id": "pez",
+          "a": "{img:animals/pez}",
+          "say": "Pez"
+        },
+        {
+          "id": "pez-tropical",
+          "a": "{img:animals/pez_tropical}",
+          "say": "Pez tropical"
+        },
+        {
+          "id": "pez-globo",
+          "a": "{img:animals/pez_globo}",
+          "say": "Pez globo"
+        },
+        {
+          "id": "delfin",
+          "a": "{img:animals/delfin}",
+          "say": "Delfín"
+        },
+        {
+          "id": "ballena",
+          "a": "{img:animals/ballena}",
+          "say": "Ballena"
+        },
+        {
+          "id": "tiburon",
+          "a": "{img:animals/tiburon}",
+          "say": "Tiburón"
+        },
+        {
+          "id": "pulpo",
+          "a": "{img:animals/pulpo}",
+          "say": "Pulpo"
+        },
+        {
+          "id": "calamar",
+          "a": "{img:animals/calamar}",
+          "say": "Calamar"
+        },
+        {
+          "id": "cangrejo",
+          "a": "{img:animals/cangrejo}",
+          "say": "Cangrejo"
+        },
+        {
+          "id": "langosta",
+          "a": "{img:animals/langosta}",
+          "say": "Langosta"
+        },
+        {
+          "id": "gamba",
+          "a": "{img:animals/gamba}",
+          "say": "Gamba"
+        },
+        {
+          "id": "foca",
+          "a": "{img:animals/foca}",
+          "say": "Foca"
+        }
+      ]
+    },
+    {
+      "id": "bichos",
+      "title": "Bichos",
+      "courses": [
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "prompt": "Busca las parejas de bichos iguales.",
+      "explain": "Has encontrado todas las parejas de bichos.",
+      "pairs": [
         {
           "id": "abeja",
           "a": "{img:animals/abeja}",
-          "b": "colmena",
-          "group": "colmena",
-          "name": "abeja",
-          "say": "La abeja vive en una colmena."
-        },
-        {
-          "id": "murcielago",
-          "a": "{img:animals/murcielago}",
-          "b": "cueva",
-          "group": "cueva",
-          "name": "murciélago",
-          "say": "El murciélago vive en una cueva."
+          "say": "Abeja"
         },
         {
           "id": "hormiga",
           "a": "{img:animals/hormiga}",
-          "b": "hormiguero",
-          "group": "hormiguero",
-          "name": "hormiga",
-          "say": "La hormiga vive en un hormiguero."
+          "say": "Hormiga"
         },
         {
-          "id": "cocodrilo",
-          "a": "{img:animals/cocodrilo}",
-          "b": "río",
-          "group": "rio",
-          "name": "cocodrilo",
-          "say": "El cocodrilo vive en el río."
+          "id": "mariquita",
+          "a": "{img:animals/mariquita}",
+          "say": "Mariquita"
+        },
+        {
+          "id": "arana",
+          "a": "{img:animals/arana}",
+          "say": "Araña"
+        },
+        {
+          "id": "caracol",
+          "a": "{img:animals/caracol}",
+          "say": "Caracol"
+        },
+        {
+          "id": "escorpion",
+          "a": "{img:animals/escorpion}",
+          "say": "Escorpión"
+        },
+        {
+          "id": "grillo",
+          "a": "{img:animals/grillo}",
+          "say": "Grillo"
+        },
+        {
+          "id": "mosquito",
+          "a": "{img:animals/mosquito}",
+          "say": "Mosquito"
+        },
+        {
+          "id": "butterfly",
+          "a": "{img:nature/butterfly}",
+          "say": "Mariposa"
+        },
+        {
+          "id": "caterpillar",
+          "a": "{img:nature/caterpillar}",
+          "say": "Oruga"
         }
-      ],
-      "prompt": "Une cada animal con el lugar donde vive",
-      "explain": "Cada animal vive en el lugar que mejor se adapta a su cuerpo y a lo que come."
+      ]
     },
     {
-      "id": "origen",
-      "title": "¿De dónde viene?",
-      "kind": "relation",
+      "id": "aves",
+      "title": "Aves",
       "courses": [
-        "p3"
-      ],
-      "pairs": [
-        {
-          "id": "leche",
-          "name": "leche",
-          "a": "{img:food/milk}",
-          "b": "{img:animals/vaca} vaca",
-          "group": "vaca",
-          "say": "La leche nos la da la vaca."
-        },
-        {
-          "id": "queso",
-          "name": "queso",
-          "a": "{img:food/cheese}",
-          "b": "{img:animals/vaca} vaca",
-          "group": "vaca",
-          "say": "El queso se hace con leche de vaca."
-        },
-        {
-          "id": "mantequilla",
-          "name": "mantequilla",
-          "a": "{img:food/butter}",
-          "b": "{img:animals/vaca} vaca",
-          "group": "vaca",
-          "say": "La mantequilla se hace con leche de vaca."
-        },
-        {
-          "id": "miel",
-          "name": "miel",
-          "a": "{img:food/honey}",
-          "b": "{img:animals/abeja} abeja",
-          "group": "abeja",
-          "say": "La miel la hacen las abejas."
-        },
-        {
-          "id": "huevo",
-          "name": "huevos",
-          "a": "{img:food/egg}",
-          "b": "{img:animals/gallina} gallina",
-          "group": "gallina",
-          "say": "Los huevos los pone la gallina."
-        },
-        {
-          "id": "fritas",
-          "name": "patatas fritas",
-          "a": "{img:food/french_fries}",
-          "b": "{img:food/potato} patata",
-          "group": "patata",
-          "say": "Las patatas fritas se hacen con patatas."
-        },
-        {
-          "id": "zumo",
-          "name": "zumo",
-          "a": "{img:food/juice_box}",
-          "b": "{img:food/orange} naranja",
-          "group": "naranja",
-          "say": "El zumo se exprime de las naranjas."
-        },
-        {
-          "id": "palomitas",
-          "name": "palomitas",
-          "a": "{img:food/popcorn}",
-          "b": "{img:food/corn} maíz",
-          "group": "maiz",
-          "say": "Las palomitas se hacen con granos de maíz."
-        },
-        {
-          "id": "papel",
-          "name": "papel",
-          "a": "{img:objects/paper}",
-          "b": "{img:nature/tree} árbol",
-          "group": "arbol",
-          "say": "El papel se fabrica con la madera de los árboles."
-        },
-        {
-          "id": "pan",
-          "name": "pan",
-          "a": "{img:food/bread}",
-          "b": "trigo",
-          "group": "trigo",
-          "say": "El pan se hace con harina de trigo."
-        },
-        {
-          "id": "chocolate",
-          "name": "chocolate",
-          "a": "{img:food/chocolate}",
-          "b": "cacao",
-          "group": "cacao",
-          "say": "El chocolate se hace con semillas de cacao."
-        }
-      ],
-      "prompt": "Une cada alimento u objeto con lo que lo origina",
-      "explain": "Muchos alimentos y objetos vienen de animales y plantas."
-    },
-    {
-      "id": "sinonimos",
-      "title": "Sinónimos",
-      "kind": "synonym",
-      "courses": [
-        "p4"
-      ],
-      "pairs": [
-        {
-          "id": "contento-alegre",
-          "a": "contento",
-          "b": "alegre"
-        },
-        {
-          "id": "rápido-veloz",
-          "a": "rápido",
-          "b": "veloz"
-        },
-        {
-          "id": "bonito-precioso",
-          "a": "bonito",
-          "b": "precioso"
-        },
-        {
-          "id": "empezar-comenzar",
-          "a": "empezar",
-          "b": "comenzar"
-        },
-        {
-          "id": "enorme-gigante",
-          "a": "enorme",
-          "b": "gigante"
-        },
-        {
-          "id": "terminar-acabar",
-          "a": "terminar",
-          "b": "acabar"
-        },
-        {
-          "id": "mirar-observar",
-          "a": "mirar",
-          "b": "observar"
-        },
-        {
-          "id": "casa-hogar",
-          "a": "casa",
-          "b": "hogar"
-        },
-        {
-          "id": "cara-rostro",
-          "a": "cara",
-          "b": "rostro"
-        },
-        {
-          "id": "coche-automóvil",
-          "a": "coche",
-          "b": "automóvil"
-        },
-        {
-          "id": "listo-inteligente",
-          "a": "listo",
-          "b": "inteligente"
-        },
-        {
-          "id": "tranquilo-sereno",
-          "a": "tranquilo",
-          "b": "sereno"
-        },
-        {
-          "id": "regalo-obsequio",
-          "a": "regalo",
-          "b": "obsequio"
-        },
-        {
-          "id": "caminar-andar",
-          "a": "caminar",
-          "b": "andar"
-        },
-        {
-          "id": "cansado-agotado",
-          "a": "cansado",
-          "b": "agotado"
-        },
-        {
-          "id": "delgado-flaco",
-          "a": "delgado",
-          "b": "flaco"
-        },
-        {
-          "id": "cariño-afecto",
-          "a": "cariño",
-          "b": "afecto"
-        },
-        {
-          "id": "alumno-estudiante",
-          "a": "alumno",
-          "b": "estudiante"
-        },
-        {
-          "id": "maestro-profesor",
-          "a": "maestro",
-          "b": "profesor"
-        },
-        {
-          "id": "barco-navío",
-          "a": "barco",
-          "b": "navío"
-        },
-        {
-          "id": "tirar-lanzar",
-          "a": "tirar",
-          "b": "lanzar"
-        },
-        {
-          "id": "anciano-viejo",
-          "a": "anciano",
-          "b": "viejo"
-        },
-        {
-          "id": "sitio-lugar",
-          "a": "sitio",
-          "b": "lugar"
-        },
-        {
-          "id": "gritar-chillar",
-          "a": "gritar",
-          "b": "chillar"
-        },
-        {
-          "id": "pelo-cabello",
-          "a": "pelo",
-          "b": "cabello"
-        },
-        {
-          "id": "fácil-sencillo",
-          "a": "fácil",
-          "b": "sencillo"
-        }
-      ],
-      "prompt": "Une cada palabra con su sinónimo",
-      "explain": "Los sinónimos son palabras que significan lo mismo o casi lo mismo.",
-      "pairExplain": "«{a}» y «{b}» significan casi lo mismo."
-    },
-    {
-      "id": "antonimos",
-      "title": "Antónimos",
-      "kind": "antonym",
-      "courses": [
-        "p5"
-      ],
-      "pairs": [
-        {
-          "id": "antiguo-moderno",
-          "a": "antiguo",
-          "b": "moderno"
-        },
-        {
-          "id": "alto-bajo",
-          "a": "alto",
-          "b": "bajo"
-        },
-        {
-          "id": "rápido-lento",
-          "a": "rápido",
-          "b": "lento",
-          "group": "velocidad"
-        },
-        {
-          "id": "abrir-cerrar",
-          "a": "abrir",
-          "b": "cerrar"
-        },
-        {
-          "id": "entrar-salir",
-          "a": "entrar",
-          "b": "salir"
-        },
-        {
-          "id": "caliente-frío",
-          "a": "caliente",
-          "b": "frío"
-        },
-        {
-          "id": "lleno-vacío",
-          "a": "lleno",
-          "b": "vacío"
-        },
-        {
-          "id": "día-noche",
-          "a": "día",
-          "b": "noche"
-        },
-        {
-          "id": "dulce-salado",
-          "a": "dulce",
-          "b": "salado"
-        },
-        {
-          "id": "ganar-perder",
-          "a": "ganar",
-          "b": "perder"
-        },
-        {
-          "id": "limpio-sucio",
-          "a": "limpio",
-          "b": "sucio"
-        },
-        {
-          "id": "fuerte-débil",
-          "a": "fuerte",
-          "b": "débil"
-        },
-        {
-          "id": "encender-apagar",
-          "a": "encender",
-          "b": "apagar"
-        },
-        {
-          "id": "duro-blando",
-          "a": "duro",
-          "b": "blando"
-        },
-        {
-          "id": "rico-pobre",
-          "a": "rico",
-          "b": "pobre"
-        },
-        {
-          "id": "mojado-seco",
-          "a": "mojado",
-          "b": "seco"
-        },
-        {
-          "id": "ancho-estrecho",
-          "a": "ancho",
-          "b": "estrecho"
-        },
-        {
-          "id": "alegre-triste",
-          "a": "alegre",
-          "b": "triste"
-        },
-        {
-          "id": "valiente-cobarde",
-          "a": "valiente",
-          "b": "cobarde"
-        },
-        {
-          "id": "recordar-olvidar",
-          "a": "recordar",
-          "b": "olvidar"
-        },
-        {
-          "id": "comprar-vender",
-          "a": "comprar",
-          "b": "vender"
-        },
-        {
-          "id": "verdad-mentira",
-          "a": "verdad",
-          "b": "mentira"
-        },
-        {
-          "id": "temprano-tarde",
-          "a": "temprano",
-          "b": "tarde"
-        },
-        {
-          "id": "aparecer-desaparecer",
-          "a": "aparecer",
-          "b": "desaparecer"
-        },
-        {
-          "id": "amigo-enemigo",
-          "a": "amigo",
-          "b": "enemigo"
-        },
-        {
-          "id": "pesado-ligero",
-          "a": "pesado",
-          "b": "ligero",
-          "group": "velocidad"
-        },
-        {
-          "id": "ruido-silencio",
-          "a": "ruido",
-          "b": "silencio"
-        },
-        {
-          "id": "claro-oscuro",
-          "a": "claro",
-          "b": "oscuro"
-        },
-        {
-          "id": "dentro-fuera",
-          "a": "dentro",
-          "b": "fuera"
-        },
-        {
-          "id": "primero-último",
-          "a": "primero",
-          "b": "último"
-        }
-      ],
-      "prompt": "Une cada palabra con su antónimo",
-      "explain": "Los antónimos son palabras de significado contrario.",
-      "pairExplain": "«{a}» es lo contrario de «{b}»."
-    },
-    {
-      "id": "familias",
-      "title": "Familias de palabras",
-      "kind": "family",
-      "courses": [
+        "p3",
+        "p4",
+        "p5",
         "p6"
       ],
+      "prompt": "Busca las parejas de aves iguales.",
+      "explain": "Has encontrado todas las parejas de aves.",
       "pairs": [
         {
-          "id": "panadería-panadero",
-          "a": "panadería",
-          "b": "panadero"
+          "id": "pajaro",
+          "a": "{img:animals/pajaro}",
+          "say": "Pájaro"
         },
         {
-          "id": "zapatería-zapatero",
-          "a": "zapatería",
-          "b": "zapatero"
+          "id": "aguila",
+          "a": "{img:animals/aguila}",
+          "say": "Águila"
         },
         {
-          "id": "floristería-florista",
-          "a": "floristería",
-          "b": "florista"
+          "id": "loro",
+          "a": "{img:animals/loro}",
+          "say": "Loro"
         },
         {
-          "id": "mar-submarino",
-          "a": "mar",
-          "b": "submarino"
+          "id": "buho",
+          "a": "{img:animals/buho}",
+          "say": "Búho"
         },
         {
-          "id": "jardín-jardinero",
-          "a": "jardín",
-          "b": "jardinero"
+          "id": "paloma",
+          "a": "{img:animals/paloma}",
+          "say": "Paloma"
         },
         {
-          "id": "libro-librería",
-          "a": "libro",
-          "b": "librería"
+          "id": "pinguino",
+          "a": "{img:animals/pinguino}",
+          "say": "Pingüino"
         },
         {
-          "id": "leche-lechero",
-          "a": "leche",
-          "b": "lechero"
+          "id": "flamenco",
+          "a": "{img:animals/flamenco}",
+          "say": "Flamenco"
         },
         {
-          "id": "pescado-pescadería",
-          "a": "pescado",
-          "b": "pescadería"
+          "id": "cisne",
+          "a": "{img:animals/cisne}",
+          "say": "Cisne"
         },
         {
-          "id": "fruta-frutería",
-          "a": "fruta",
-          "b": "frutería"
+          "id": "pavo-real",
+          "a": "{img:animals/pavo_real}",
+          "say": "Pavo real"
         },
         {
-          "id": "hierro-herrero",
-          "a": "hierro",
-          "b": "herrero"
+          "id": "canario",
+          "a": "{img:animals/canario}",
+          "say": "Canario"
         },
         {
-          "id": "casa-casero",
-          "a": "casa",
-          "b": "casero"
+          "id": "pavo",
+          "a": "{img:animals/pavo}",
+          "say": "Pavo"
         },
         {
-          "id": "tierra-terrestre",
-          "a": "tierra",
-          "b": "terrestre"
-        },
-        {
-          "id": "sol-solar",
-          "a": "sol",
-          "b": "solar"
-        },
-        {
-          "id": "luna-lunar",
-          "a": "luna",
-          "b": "lunar"
-        },
-        {
-          "id": "agua-acuático",
-          "a": "agua",
-          "b": "acuático"
-        },
-        {
-          "id": "nieve-nevada",
-          "a": "nieve",
-          "b": "nevada"
-        },
-        {
-          "id": "lluvia-lluvioso",
-          "a": "lluvia",
-          "b": "lluvioso"
-        },
-        {
-          "id": "dibujo-dibujante",
-          "a": "dibujo",
-          "b": "dibujante"
-        },
-        {
-          "id": "nube-nublado",
-          "a": "nube",
-          "b": "nublado"
-        },
-        {
-          "id": "papel-papelera",
-          "a": "papel",
-          "b": "papelera"
-        },
-        {
-          "id": "reloj-relojería",
-          "a": "reloj",
-          "b": "relojería"
-        },
-        {
-          "id": "carne-carnicero",
-          "a": "carne",
-          "b": "carnicero"
-        },
-        {
-          "id": "joya-joyería",
-          "a": "joya",
-          "b": "joyería"
-        },
-        {
-          "id": "pintura-pintor",
-          "a": "pintura",
-          "b": "pintor"
-        },
-        {
-          "id": "nadar-nadador",
-          "a": "nadar",
-          "b": "nadador"
-        },
-        {
-          "id": "cocina-cocinero",
-          "a": "cocina",
-          "b": "cocinero"
-        },
-        {
-          "id": "diente-dentista",
-          "a": "diente",
-          "b": "dentista"
-        },
-        {
-          "id": "hoja-hojarasca",
-          "a": "hoja",
-          "b": "hojarasca"
+          "id": "gallo",
+          "a": "{img:animals/gallo}",
+          "say": "Gallo"
         }
+      ]
+    },
+    {
+      "id": "vehiculos",
+      "title": "Vehículos",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
       ],
-      "prompt": "Une cada palabra con otra de su familia",
-      "explain": "Las palabras de una misma familia comparten la raíz y tienen significados relacionados.",
-      "pairExplain": "«{a}» y «{b}» son de la misma familia."
+      "prompt": "Busca las parejas de vehículos iguales: ¡hay algunos muy parecidos!",
+      "explain": "Has encontrado todas las parejas de vehículos.",
+      "pairs": [
+        {
+          "id": "bus",
+          "a": "{img:transport/bus}",
+          "say": "Autobús"
+        },
+        {
+          "id": "taxi",
+          "a": "{img:transport/taxi}",
+          "say": "Taxi"
+        },
+        {
+          "id": "van",
+          "a": "{img:transport/van}",
+          "say": "Furgoneta"
+        },
+        {
+          "id": "car",
+          "a": "{img:places/car}",
+          "say": "Coche"
+        },
+        {
+          "id": "police-car",
+          "a": "{img:places/police_car}",
+          "say": "Coche de policía"
+        },
+        {
+          "id": "ambulance",
+          "a": "{img:places/ambulance}",
+          "say": "Ambulancia"
+        },
+        {
+          "id": "fire-truck",
+          "a": "{img:places/fire_truck}",
+          "say": "Camión de bomberos"
+        },
+        {
+          "id": "tractor",
+          "a": "{img:transport/tractor}",
+          "say": "Tractor"
+        },
+        {
+          "id": "motorbike",
+          "a": "{img:transport/motorbike}",
+          "say": "Moto"
+        },
+        {
+          "id": "ship",
+          "a": "{img:transport/ship}",
+          "say": "Barco"
+        },
+        {
+          "id": "sailboat",
+          "a": "{img:transport/sailboat}",
+          "say": "Velero"
+        },
+        {
+          "id": "speedboat",
+          "a": "{img:transport/speedboat}",
+          "say": "Lancha"
+        },
+        {
+          "id": "canoe",
+          "a": "{img:transport/canoe}",
+          "say": "Canoa"
+        },
+        {
+          "id": "plane",
+          "a": "{img:transport/plane}",
+          "say": "Avión"
+        },
+        {
+          "id": "small-airplane",
+          "a": "{img:transport/small_airplane}",
+          "say": "Avioneta"
+        },
+        {
+          "id": "helicopter",
+          "a": "{img:transport/helicopter}",
+          "say": "Helicóptero"
+        }
+      ]
+    },
+    {
+      "id": "colores",
+      "title": "Colores y formas",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "prompt": "Busca las parejas de formas del mismo color: ¡mira bien la forma y el color!",
+      "explain": "Has encontrado todas las parejas de colores y formas.",
+      "pairs": [
+        {
+          "id": "red-circle",
+          "a": "{img:symbols/red_circle}",
+          "say": "Círculo rojo"
+        },
+        {
+          "id": "blue-circle",
+          "a": "{img:symbols/blue_circle}",
+          "say": "Círculo azul"
+        },
+        {
+          "id": "green-circle",
+          "a": "{img:symbols/green_circle}",
+          "say": "Círculo verde"
+        },
+        {
+          "id": "yellow-circle",
+          "a": "{img:symbols/yellow_circle}",
+          "say": "Círculo amarillo"
+        },
+        {
+          "id": "orange-circle",
+          "a": "{img:symbols/orange_circle}",
+          "say": "Círculo naranja"
+        },
+        {
+          "id": "purple-circle",
+          "a": "{img:symbols/purple_circle}",
+          "say": "Círculo morado"
+        },
+        {
+          "id": "red-square",
+          "a": "{img:symbols/red_square}",
+          "say": "Cuadrado rojo"
+        },
+        {
+          "id": "blue-square",
+          "a": "{img:symbols/blue_square}",
+          "say": "Cuadrado azul"
+        },
+        {
+          "id": "green-square",
+          "a": "{img:symbols/green_square}",
+          "say": "Cuadrado verde"
+        },
+        {
+          "id": "yellow-square",
+          "a": "{img:symbols/yellow_square}",
+          "say": "Cuadrado amarillo"
+        },
+        {
+          "id": "white-square",
+          "a": "{img:symbols/white_square}",
+          "say": "Cuadrado blanco"
+        }
+      ]
+    },
+    {
+      "id": "caras",
+      "title": "Caras y emociones",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "prompt": "Busca las parejas de caras iguales: ¡fíjate en los ojos y en la boca!",
+      "explain": "Has encontrado todas las parejas de caras.",
+      "pairs": [
+        {
+          "id": "happy",
+          "a": "{img:symbols/happy}",
+          "say": "Cara contenta"
+        },
+        {
+          "id": "sad",
+          "a": "{img:symbols/sad}",
+          "say": "Cara triste"
+        },
+        {
+          "id": "angry",
+          "a": "{img:symbols/angry}",
+          "say": "Cara enfadada"
+        },
+        {
+          "id": "crying",
+          "a": "{img:symbols/crying}",
+          "say": "Cara llorando"
+        },
+        {
+          "id": "fearful",
+          "a": "{img:symbols/fearful}",
+          "say": "Cara con miedo"
+        },
+        {
+          "id": "surprised",
+          "a": "{img:symbols/surprised}",
+          "say": "Cara sorprendida"
+        },
+        {
+          "id": "sleeping",
+          "a": "{img:symbols/sleeping}",
+          "say": "Cara dormida"
+        },
+        {
+          "id": "laugh",
+          "a": "{img:symbols/laugh}",
+          "say": "Cara riendo"
+        },
+        {
+          "id": "worried",
+          "a": "{img:symbols/worried}",
+          "say": "Cara preocupada"
+        },
+        {
+          "id": "calm",
+          "a": "{img:symbols/calm}",
+          "say": "Cara tranquila"
+        },
+        {
+          "id": "sick",
+          "a": "{img:symbols/sick}",
+          "say": "Cara enferma"
+        },
+        {
+          "id": "shy",
+          "a": "{img:symbols/shy}",
+          "say": "Cara tímida"
+        },
+        {
+          "id": "thinking",
+          "a": "{img:symbols/thinking}",
+          "say": "Cara pensativa"
+        },
+        {
+          "id": "cool",
+          "a": "{img:symbols/cool}",
+          "say": "Cara con gafas de sol"
+        },
+        {
+          "id": "sleepy",
+          "a": "{img:symbols/sleepy}",
+          "say": "Cara con sueño"
+        },
+        {
+          "id": "yum",
+          "a": "{img:symbols/yum}",
+          "say": "Cara relamiéndose"
+        }
+      ]
     }
   ]
 }

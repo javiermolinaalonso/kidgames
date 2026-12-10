@@ -3,16 +3,12 @@
  * Usa startEngine() de QuizEngine.test.js.
  */
 describe('MemoryEngine', () => {
-  const card = (html, label, text = label) => ({ html, label, text });
+  // carta de imagen: las dos cartas de una pareja son la misma
+  const pair = (id, label) => { const c = { html: `<span class="mem-img"><span class="emoji-img" data-id="${id}"></span></span>`, label }; return { id, a: c, b: c, say: label }; };
   // 3 parejas; cartas en este orden: A0 B1 A1 B0 A2 B2
   const rounds = (extra = {}) => [{
-    prompt: 'Une cada palabra con su sinónimo', say: 'Memory', explanation: 'Muy bien.',
-    kind: 'synonym',
-    pairs: [
-      { id: 'c', a: card('<span class="mem-text">contento</span>', 'contento'), b: card('<span class="mem-text">alegre</span>', 'alegre'), say: 'Contento y alegre', explain: '«contento» y «alegre» significan casi lo mismo.' },
-      { id: 'r', a: card('<span class="mem-text">rápido</span>', 'rápido'), b: card('<span class="mem-text">veloz</span>', 'veloz'), say: 'Rápido y veloz', explain: 'x' },
-      { id: 'e', a: card('<span class="mem-text">enorme</span>', 'enorme'), b: card('<span class="mem-text">gigante</span>', 'gigante'), say: 'Enorme y gigante', explain: 'y' }
-    ],
+    prompt: 'Busca las parejas de animales iguales.', say: 'Memory', explanation: 'Muy bien.',
+    pairs: [pair('gato', 'Gato'), pair('perro', 'Perro'), pair('vaca', 'Vaca')],
     cards: [{ pair: 0, side: 'a' }, { pair: 1, side: 'b' }, { pair: 1, side: 'a' }, { pair: 0, side: 'b' }, { pair: 2, side: 'a' }, { pair: 2, side: 'b' }],
     columns: 3, preview: 0, stars: [1.5, 2.5],
     texts: { pairs: 'Parejas: {found} de {total}', tries: 'Intentos: {tries}', found: 'Parejas encontradas', preview: 'Mira', detail: 'Has encontrado las {total} parejas en {tries} intentos.' },
@@ -38,14 +34,16 @@ describe('MemoryEngine', () => {
     const engine = startEngine(MemoryEngine, 'memory', rounds());
     tap(0);
     expect(el(0).classList.contains('is-up')).toBe(true);
-    expect(el(0).getAttribute('aria-label')).toBe('Carta 1: contento');
+    expect(el(0).getAttribute('aria-label')).toBe('Carta 1: Gato');
+    // la cara de la carta es solo imagen, sin texto
+    expect(el(0).querySelector('.mem-front').textContent.trim()).toBe('');
     tap(3);
     expect(el(0).classList.contains('is-matched')).toBe(true);
     expect(el(3).classList.contains('is-matched')).toBe(true);
     expect(document.getElementById('mem-pairs').textContent).toBe('Parejas: 1 de 3');
     expect(document.getElementById('mem-tries').textContent).toBe('Intentos: 1');
     expect(document.getElementById('mem-found').hidden).toBe(false);
-    expect(document.getElementById('mem-found-list').textContent).toContain('significan casi lo mismo');
+    expect(document.querySelector('#mem-found-list .mem-mini').getAttribute('aria-label')).toBe('Gato');
     expect(engine.attemptsThisRound).toBe(0);
   });
 
@@ -127,7 +125,7 @@ describe('Generador de memory', () => {
   const seeded = seed => () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
   const data = readGameData('memory');
 
-  it('cada curso genera un memory con sus parejas, una por grupo y cartas barajadas', () => {
+  it('cada curso genera un memory de imágenes iguales: sus parejas, sin texto y sin imágenes repetidas', () => {
     MemoryGame.courses.forEach(course => {
       const level = data.config.memory.byCourse[course];
       for (let i = 0; i < 5; i++) {
@@ -136,18 +134,18 @@ describe('Generador de memory', () => {
         const r = rounds[0];
         expect(r.pairs.length).toBe(level.pairs);
         expect(r.cards.length).toBe(level.pairs * 2);
-        expect(r.kind).toBe(level.kind);
-        // ningún contenido de carta se repite entre parejas distintas
-        const owner = new Map();
-        r.pairs.forEach((p, k) => [p.a.html, p.b.html].forEach(h => {
-          expect(owner.has(h) && owner.get(h) !== k).toBe(false);
-          owner.set(h, k);
-        }));
+        expect(r.preview).toBe(level.preview);
+        // las dos cartas de cada pareja son la misma imagen, y ninguna imagen se repite entre parejas
+        expect(new Set(r.pairs.map(p => p.a.html)).size).toBe(r.pairs.length);
         r.pairs.forEach(p => {
-          expect(p.a.label.length > 0 && p.b.label.length > 0).toBe(true);
-          if (level.kind !== 'same' && level.kind !== 'word') expect(p.explain.length).toBeGreaterThan(3);
+          expect(p.b.html).toBe(p.a.html);
+          expect(p.a.html).toContain('mem-img');
+          expect(p.a.html.replace(/<[^>]*>/g, '').trim()).toBe('');
+          expect(p.a.label.length).toBeGreaterThan(0);
         });
-        expect(/\{|\}|undefined/.test(r.prompt + r.say + r.explanation + JSON.stringify(r.pairs.map(p => p.say + p.explain)))).toBe(false);
+        // cada pareja aparece exactamente dos veces en el tablero
+        r.pairs.forEach((p, k) => expect(r.cards.filter(c => c.pair === k).length).toBe(2));
+        expect(/\{|\}|undefined/.test(r.prompt + r.say + r.explanation + JSON.stringify(r.pairs.map(p => p.say + p.a.html)))).toBe(false);
       }
     });
   });

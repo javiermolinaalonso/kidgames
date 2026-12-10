@@ -1154,19 +1154,14 @@ function generateColoringRounds(data, courseId, rng = Math.random) {
 }
 
 /* ==========================================================================
-   Memory (MemoryEngine, config.memory). Una baraja del tipo de pareja del curso
-   (iguales, dibujo-palabra, relación, sinónimos, antónimos, familias), N parejas
-   al azar con como mucho una por grupo (así ninguna carta empareja con otra que
-   no sea su compañera) y las cartas barajadas.
+   Memory (MemoryEngine, config.memory). Parejas de imágenes iguales: una baraja
+   del curso al azar, N parejas distintas (N según el curso) y las cartas
+   barajadas. En los cursos altos las barajas son de imágenes parecidas entre sí.
    ========================================================================== */
 
-/** Contenido de una carta: imágenes (tokens) y texto por separado, con etiqueta accesible. */
-function memoryCard(content, fallbackLabel) {
-  const raw = String(content || '');
-  const imgs = (raw.match(/\{img:[^}]+\}/g) || []).join('');
-  const text = raw.replace(/\{img:[^}]+\}/g, '').trim();
-  const html = `${imgs ? `<span class="mem-img">${resolveTokens(imgs)}</span>` : ''}${text ? `<span class="mem-text" style="--len:${Math.max(4, Math.max(...text.split(' ').map(w => w.length)))}">${Cole.escapeHTML(text)}</span>` : ''}`;
-  return { html, label: text || fallbackLabel || '', text, hasImg: !!imgs };
+/** Carta de memory: solo imagen (tokens {img:…}), con su nombre como etiqueta accesible. */
+function memoryCard(content, label) {
+  return { html: `<span class="mem-img">${resolveTokens(String(content || ''))}</span>`, label: label || '' };
 }
 
 function generateMemoryRounds(data, courseId, rng = Math.random) {
@@ -1180,38 +1175,22 @@ function generateMemoryRounds(data, courseId, rng = Math.random) {
   };
   const fill = (text, vars) => Object.keys(vars).reduce((acc, k) => acc.split(`{${k}}`).join(vars[k]), text || '');
   const usable = deck => deck.pairs.filter(p => isAvailableFor(p, courseId));
-  const groups = deck => new Set(usable(deck).map(p => p.group || p.id)).size;
-  const decks = shuffle((data.decks || []).filter(d => d.kind === level.kind && isAvailableFor(d, courseId) && groups(d) >= level.pairs));
+  const decks = shuffle((data.decks || []).filter(d => isAvailableFor(d, courseId) && usable(d).length >= level.pairs));
   const count = (data.config && data.config.roundCount) || 1;
-  if (decks.length < 1) throw new Error(`config.memory: no hay baraja de tipo ${level.kind} para ${courseId}`);
+  if (decks.length < 1) throw new Error(`config.memory: no hay baraja con ${level.pairs} parejas para ${courseId}`);
   return Array.from({ length: count }, (_, r) => {
     const deck = decks[r % decks.length];
-    const used = new Set();
-    const chosen = [];
-    for (const p of shuffle(usable(deck))) {
-      const g = p.group || p.id;
-      if (used.has(g)) continue;
-      used.add(g);
-      chosen.push(p);
-      if (chosen.length >= level.pairs) break;
-    }
-    const pairs = chosen.map(p => {
-      const a = memoryCard(p.a, p.name || p.say);
-      const b = memoryCard(p.b === undefined ? p.a : p.b, p.name || p.say);
-      const say = p.say || fill(deck.pairExplain, { a: a.label, b: b.label });
-      return {
-        id: p.id, a, b, say,
-        explain: level.kind === 'same' || level.kind === 'word' ? '' : (p.explain || say)
-      };
+    // las dos cartas de cada pareja son la misma imagen
+    const pairs = shuffle(usable(deck)).slice(0, level.pairs).map(p => {
+      const card = memoryCard(p.a, p.say);
+      return { id: p.id, a: card, b: card, say: p.say };
     });
     const cards = shuffle(pairs.flatMap((p, i) => [{ pair: i, side: 'a' }, { pair: i, side: 'b' }]));
-    const list = joinWordList(pairs.map(p => (level.kind === 'same' ? p.a.label.toLowerCase() : level.kind === 'word' ? p.b.label : `${p.a.label}-${p.b.label}`)));
     return {
       prompt: deck.prompt,
       say: fill(cfg.texts.say, { prompt: deck.prompt }),
-      explanation: fill(cfg.texts.explain, { deck: deck.explain, list }),
+      explanation: fill(cfg.texts.explain, { deck: deck.explain, list: joinWordList(pairs.map(p => p.say.toLowerCase())) }),
       deck: { id: deck.id, title: deck.title },
-      kind: level.kind,
       pairs, cards,
       columns: level.columns,
       preview: level.preview || 0,

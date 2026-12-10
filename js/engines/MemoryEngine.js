@@ -17,8 +17,8 @@
  *
  * Formato de ronda (lo genera generateMemoryRounds en js/data/rounds.js):
  * {
- *   prompt, say, explanation, kind,
- *   pairs: [{ id, a: {html, label}, b: {html, label}, say, explain }],
+ *   prompt, say, explanation,
+ *   pairs: [{ id, a: {html, label}, b: {html, label}, say }]   (a y b: la misma imagen),
  *   cards: [{ pair: 0, side: 'a' }, ...],     // ya barajadas
  *   columns: 4, preview: 2, stars: [1.5, 2.5],  // 3★ si intentos ≤ parejas×1,5; 2★ si ≤ ×2,5
  *   texts: { pairs, tries, found, preview, detail }
@@ -61,7 +61,7 @@ class MemoryEngine extends GameEngine {
       return `<button class="mem-card" type="button" data-i="${i}" data-pair="${card.pair}" aria-label="${this.cardLabel(i)}">
           <span class="mem-inner">
             <span class="mem-face mem-back" aria-hidden="true"><span class="mem-q">?</span></span>
-            <span class="mem-face mem-front${content.text && content.html.includes('mem-img') ? ' has-both' : ''}${content.text && !content.html.includes('mem-img') ? ' is-text' : ''}" aria-hidden="true">${content.html}</span>
+            <span class="mem-face mem-front" aria-hidden="true">${content.html}</span>
           </span>
         </button>`;
     }).join('');
@@ -69,7 +69,7 @@ class MemoryEngine extends GameEngine {
     this.mountRound(this.roundShell({
       prompt: round.prompt,
       say: round.say || round.prompt,
-      body: `<div class="mem-wrap mem-kind-${round.kind}">
+      body: `<div class="mem-wrap">
           <div class="mem-counters" aria-live="polite">
             <span class="mem-counter" id="mem-pairs"></span>
             <span class="mem-counter" id="mem-tries"></span>
@@ -177,9 +177,8 @@ class MemoryEngine extends GameEngine {
     const p = this.round.pairs[pair];
     const found = document.getElementById('mem-found');
     found.hidden = false;
-    const same = this.round.kind === 'same';
     document.getElementById('mem-found-list').insertAdjacentHTML('beforeend',
-      `<li class="mem-found-item"><span class="mem-mini">${p.a.html}</span>${same ? '' : `<span class="mem-mini">${p.b.html}</span>`}${p.explain ? `<span class="mem-found-text">${Cole.escapeHTML(p.explain)}</span>` : ''}</li>`);
+      `<li class="mem-found-item"><span class="mem-mini" aria-label="${Cole.escapeHTML(p.say)}">${p.a.html}</span></li>`);
 
     if (this.matched.size === this.round.pairs.length) {
       this.totalTries += this.tries;
