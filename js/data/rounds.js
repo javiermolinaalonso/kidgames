@@ -1022,16 +1022,57 @@ function generateSudokuRounds(data, courseId, rng = Math.random) {
 const MANDALA_R = 96;   // radio exterior en el viewBox 0..200
 
 /**
+ * Contorno de un mandala como función radial: f(a) ∈ (0, 1] escala el radio en el
+ * ángulo a (0 = arriba, sentido horario). Sin contorno, f = 1 (círculo).
+ * outline: { type: 'polygon', sides, turn? } | { type: 'star', points, inner, turn? } | { type: 'scallop', bumps, depth, turn? }
+ * turn: giro en fracciones del periodo (0 = un vértice/lóbulo arriba).
+ * @returns {{ f: (a:number)=>number, corners: number[] }} corners: ángulos de las esquinas en [0, 2π)
+ */
+function mandalaOutline(outline) {
+  const TAU = Math.PI * 2;
+  if (!outline) return { f: () => 1, corners: [] };
+  const mod = (x, m) => ((x % m) + m) % m;
+  if (outline.type === 'scallop') {
+    const n = outline.bumps, d = outline.depth, period = TAU / n, o = (outline.turn || 0) * period;
+    const corners = Array.from({ length: n }, (_, k) => mod(o + (k + 0.5) * period, TAU));
+    return { f: a => (1 - d) + d * Math.abs(Math.cos(n * (a - o) / 2)), corners };
+  }
+  // polígono o estrella: vértices (ángulo, radio) unidos por segmentos rectos
+  const star = outline.type === 'star';
+  const n = star ? outline.points : outline.sides, period = TAU / n, o = (outline.turn || 0) * period;
+  const verts = star
+    ? Array.from({ length: 2 * n }, (_, j) => [o + j * period / 2, j % 2 ? outline.inner : 1])
+    : Array.from({ length: n }, (_, j) => [o + j * period, 1]);
+  const half = star ? period / 2 : period;
+  const f = a => {
+    const t = mod(a - o, TAU), j = Math.min(verts.length - 1, Math.floor(t / half));
+    const [a1, r1] = verts[j], [, r2] = verts[(j + 1) % verts.length];
+    const u = t - j * half;   // ángulo desde el vértice j
+    return r1 * r2 * Math.sin(half) / (r1 * Math.sin(u) + r2 * Math.sin(half - u));
+  };
+  return { f, corners: verts.map(([a]) => mod(a, TAU)) };
+}
+
+/**
  * Construye las secciones de un mandala.
- * def: { center: 0.2, rotation?: 0, rings: [{ radius: 0.5, petals: 6, shape: 'sector'|'wave'|'petal', width?: 0.8, twist?: 0.3, offset?: 0.5, dots?: true }] }
+ * def: { center: 0.2, rotation?: 0, outline?: {…}, rings: [{ radius: 0.5, petals: 6, shape: 'sector'|'wave'|'petal', width?: 0.8, twist?: 0.3, offset?: 0.5, dots?: true }] }
+ * Con outline, cada anillo sigue la forma del contorno (cuadrado, estrella…) en lugar del círculo.
  * @returns {{ sections: {id, d, area, thickness}[] }}
  */
 function buildMandala(def) {
   const C = 100, R = MANDALA_R, TAU = Math.PI * 2;
-  const pt = (r, a) => [C + r * Math.cos(a - Math.PI / 2), C + r * Math.sin(a - Math.PI / 2)];
+  const shape = mandalaOutline(def.outline);
+  const pt = (r, a) => { const s = r * shape.f(a); return [C + s * Math.cos(a - Math.PI / 2), C + s * Math.sin(a - Math.PI / 2)]; };
   const arc = (r, a, b) => {
     const n = Math.max(2, Math.ceil(Math.abs(b - a) / (Math.PI / 48)));
-    return Array.from({ length: n + 1 }, (_, k) => pt(r, a + (b - a) * k / n));
+    const angles = Array.from({ length: n + 1 }, (_, k) => a + (b - a) * k / n);
+    // las esquinas del contorno se añaden como puntos para que queden afiladas
+    const lo = Math.min(a, b), hi = Math.max(a, b);
+    shape.corners.forEach(c => {
+      for (let x = c + Math.ceil((lo - c) / TAU) * TAU; x < hi; x += TAU) if (x > lo) angles.push(x);
+    });
+    angles.sort((x, y) => (b >= a ? x - y : y - x));
+    return angles.filter((x, i) => i === 0 || Math.abs(x - angles[i - 1]) > 1e-9).map(x => pt(r, x));
   };
   const curve = (f, from, to, n = 14) => Array.from({ length: n + 1 }, (_, k) => f(from + (to - from) * k / n));
   const area = poly => Math.abs(poly.reduce((s, [x, y], i) => { const [x2, y2] = poly[(i + 1) % poly.length]; return s + x * y2 - x2 * y; }, 0)) / 2;
@@ -1064,7 +1105,7 @@ function buildMandala(def) {
         let hole = null;
         if (ring.dots) {
           const t = 0.4, rm = rin + (rout - rin) * t;
-          const rd = 0.42 * Math.min(rm * Math.sin(w * (1 - t * t)) * 0.8, (rout - rin) * t);
+          const rd = 0.42 * shape.f(c) * Math.min(rm * Math.sin(w * (1 - t * t)) * 0.8, (rout - rin) * t);
           hole = Array.from({ length: 24 }, (_, i) => [pt(rm, c)[0] + rd * Math.cos(-i * TAU / 24), pt(rm, c)[1] + rd * Math.sin(-i * TAU / 24)]);
         }
         add(petal, hole);

@@ -139,6 +139,26 @@ describe('Generador de mandalas', () => {
     });
   });
 
+  it('con contorno (polígono, estrella, festón) las secciones cubren la figura sin huecos', () => {
+    const outlines = [
+      { type: 'polygon', sides: 4, turn: 0.5 },
+      { type: 'star', points: 5, inner: 0.55 },
+      { type: 'scallop', bumps: 8, depth: 0.2 }
+    ];
+    outlines.forEach(outline => {
+      const def = { center: 0.25, outline, rings: [{ radius: 0.6, petals: 8, shape: 'petal', dots: true }, { radius: 1, petals: 8, shape: 'sector' }] };
+      const s = buildMandala(def).sections;
+      const total = s.reduce((a, x) => a + x.area, 0);
+      // área de la figura por integración polar: ½ ∫ (R·f(a))² da
+      const { f } = mandalaOutline(outline), N = 20000;
+      let figure = 0;
+      for (let k = 0; k < N; k++) figure += 0.5 * Math.pow(MANDALA_R * f((k + 0.5) * 2 * Math.PI / N), 2) * 2 * Math.PI / N;
+      expect(Math.abs(total - figure) / figure < 0.01).toBe(true);
+      // la figura no se sale del lienzo y no es un círculo
+      expect(Math.abs(figure - Math.PI * MANDALA_R * MANDALA_R) / figure > 0.05).toBe(true);
+    });
+  });
+
   it('cada mandala de cada curso tiene las secciones de su nivel y ninguna demasiado pequeña', () => {
     MandalasGame.courses.forEach(course => {
       const lvl = cfg.byCourse[course];
