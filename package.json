@@ -17,6 +17,7 @@
     "test": "node tests/run.js",
     "test:data": "node tests/validate-data.js",
     "smoke": "node tests/smoke.js",
+    "og": "node scripts/og.js",
     "new:engine": "node scripts/new-engine.js"
   },
   "devDependencies": {

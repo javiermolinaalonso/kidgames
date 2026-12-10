@@ -16,7 +16,7 @@ const CHECK = process.argv.includes('--check');
 const pages = {
   'index.html': [...sets.list, 'js/app.js'],
   'juegos.html': [...sets.list, 'js/app.js'],
-  'contenido.html': [...sets.list, 'js/data/upcoming.js', 'js/contenido.js'],
+  'contenido.html': [...sets.list, 'js/contenido.js'],
   'juego.html': sets.play
 };
 
@@ -30,7 +30,9 @@ Object.assign(areas, ctx.AREAS_);
 gameFiles.forEach(f => vm.runInContext(read(f), ctx, { filename: f }));
 
 const changed = [];
+const generated = {};   // contenido de cada página generada (para el lastmod del sitemap)
 function write(file, content) {
+  generated[file] = content;
   const abs = path.join(ROOT, file);
   const current = fs.existsSync(abs) ? fs.readFileSync(abs, 'utf8') : null;
   if (current === content) return;
@@ -65,7 +67,39 @@ const withAnalytics = html => {
 };
 
 const { createSeo } = require('./lib/seo');
-const seo = createSeo({ SITE, courses, areas, games, styles, analytics });
+// imagen para compartir de cada ficha y curso (la dibuja scripts/og.js): solo si está al día
+const ogByPage = new Map();
+const seo = createSeo({ SITE, courses, areas, games, styles, analytics, ogImage: p => ogByPage.get(p) || null });
+{
+  const { ogSpecs, hashOf, STATE } = require('./lib/og');
+  const state = fs.existsSync(path.join(ROOT, STATE)) ? JSON.parse(read(STATE)) : {};
+  const stale = [];
+  for (const spec of ogSpecs({ courses, areas, games, paths: seo.paths })) {
+    if (state[spec.out] === hashOf(spec) && fs.existsSync(path.join(ROOT, spec.out))) ogByPage.set(spec.page, spec.out);
+    else stale.push(spec.out);
+  }
+  if (stale.length) {
+    changed.push(`${stale.length} imagen(es) para compartir desactualizadas (${stale[0]}…): ejecuta npm run og`);
+    if (!CHECK) console.warn(`⚠ ${stale.length} imagen(es) para compartir sin dibujar o desactualizadas: ejecuta npm run og (usan img/og.png mientras tanto)`);
+  }
+}
+
+// --- portada y catálogo con su contenido en el HTML (scripts/lib/catalog.js)
+vm.runInContext(read('js/data/upcoming.js') + ';this.UPCOMING_=UPCOMING_GAMES;', ctx);
+const catalog = require('./lib/catalog').createCatalog({ courses, areas, games, upcoming: ctx.UPCOMING_, paths: seo.paths });
+const FILLS = {
+  'index.html': { courses: catalog.homeCourses(), areas: catalog.homeAreas() },
+  'contenido.html': {
+    available: catalog.catalogAvailable(), coverage: catalog.catalogCoverage(), upcoming: catalog.catalogUpcoming(),
+    'stat-games': catalog.stats.games, 'stat-games2': catalog.stats.games, 'stat-courses': catalog.stats.courses,
+    'stat-areas': catalog.stats.areas, 'stat-upcoming': catalog.catalogUpcomingStat()
+  }
+};
+const fill = (html, name, content) => {
+  const re = new RegExp(`<!-- build:${name} -->[\\s\\S]*?<!-- /build:${name} -->`);
+  if (!re.test(html)) throw new Error(`falta la marca build:${name}`);
+  return html.replace(re, () => `<!-- build:${name} -->${content}<!-- /build:${name} -->`);
+};
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function withShareMeta(file, html) {
   const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || 'ColeJuegos';
@@ -86,6 +120,11 @@ function withShareMeta(file, html) {
     `<link rel="manifest" href="manifest.webmanifest">`,
     `<link rel="apple-touch-icon" href="img/apple-touch-icon.png">`
   ];
+  // portada: datos estructurados del sitio
+  if (file === 'index.html') lines.push(`<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'WebSite', name: 'ColeJuegos', url: SITE, inLanguage: 'es-ES',
+    description: desc, audience: { '@type': 'EducationalAudience', educationalRole: 'student' }
+  })}</script>`);
   const block = `  <!-- build:meta -->\n${lines.map(l => '  ' + l).join('\n')}\n  <!-- /build:meta -->\n`;
   if (html.includes('<!-- build:meta -->')) return html.replace(/ {2}<!-- build:meta -->[\s\S]*?<!-- \/build:meta -->\n/, block);
   return html.replace(/ {2}<link rel="icon"/, block + '  <link rel="icon"');
@@ -97,6 +136,7 @@ for (const [file, scripts] of Object.entries(pages)) {
   const styleBlock = `  <!-- build:styles -->\n${styles('')}\n  <!-- /build:styles -->`;
   if (html.includes('<!-- build:styles -->')) html = html.replace(/ {2}<!-- build:styles -->[\s\S]*?<!-- \/build:styles -->/, styleBlock);
   else html = html.replace(/ {2}<link rel="stylesheet" href="css\/styles\.css">/, styleBlock);
+  for (const [name, content] of Object.entries(FILLS[file] || {})) html = fill(html, name, content);
   if (SHARE_PAGES.includes(file)) html = withShareMeta(file, html);
   html = withAnalytics(html);
   // enlaces rastreables a las páginas de cada curso, en el pie
@@ -184,8 +224,30 @@ write('404.html', withAnalytics(`<!DOCTYPE html>
 // clave de IndexNow: el buscador comprueba que <clave>.txt contiene la clave (scripts/indexnow.js)
 if (CONFIG.indexnow) write(`${CONFIG.indexnow}.txt`, CONFIG.indexnow);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
-const sitemapUrls = [SITE, SITE + 'contenido.html', ...listings.map(l => SITE + l.p), ...[...expected].sort().map(f => SITE + f)];
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(u => `  <url><loc>${attr(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+
+// --- sitemap con <lastmod>: la fecha cambia solo cuando cambia lo que se lee en la página
+// (título, descripción y cuerpo sin scripts; en las fichas, también los datos y el .game.js del juego).
+// scripts/lastmod.json guarda la huella y la fecha de cada página.
+const LASTMOD = 'scripts/lastmod.json';
+const lastmodState = fs.existsSync(path.join(ROOT, LASTMOD)) ? JSON.parse(read(LASTMOD)) : {};
+const today = new Date().toISOString().slice(0, 10);
+const gameOfFile = {};
+for (const game of Object.values(games)) for (const c of game.courses) gameOfFile[seo.paths.game(game.id, c)] = game;
+function lastmodOf(file) {
+  const html = generated[file] || read(file);
+  const meta = (html.match(/<title>[\s\S]*?<\/title>/) || [''])[0] + (html.match(/<meta name="description"[^>]*>/) || [''])[0];
+  const body = html.slice(html.indexOf('<body')).replace(/<script[\s\S]*?<\/script>/g, '');
+  const game = gameOfFile[file];
+  const extra = game ? [`js/games/${game.id}.game.js`, game.dataSource && `data/games/${game.dataSource}.json`].filter(Boolean).map(f => fs.existsSync(path.join(ROOT, f)) ? read(f) : '') : [];
+  const hash = require('crypto').createHash('sha1').update([meta, body, ...extra].join('\u0000')).digest('hex').slice(0, 16);
+  const prev = lastmodState[file];
+  return { hash, date: prev && prev.hash === hash ? prev.date : today };
+}
+const sitemapFiles = ['index.html', 'contenido.html', ...listings.map(l => seo.fileOf(l.p)), ...[...expected].sort()];
+const urlOfFile = f => SITE + f.replace(/(^|\/)index\.html$/, '$1');
+const lastmods = Object.fromEntries(sitemapFiles.map(f => [f, lastmodOf(f)]));
+write(LASTMOD, JSON.stringify(lastmods, null, 2) + '\n');
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapFiles.map(f => `  <url><loc>${attr(urlOfFile(f))}</loc><lastmod>${lastmods[f].date}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 
 if (CHECK) {
   if (changed.length) { console.error(`✗ Desactualizado: ${changed.length} archivo(s). Ejecuta: npm run build\n  ` + changed.slice(0, 8).join('\n  ')); process.exit(1); }

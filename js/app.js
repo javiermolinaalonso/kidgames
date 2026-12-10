@@ -19,29 +19,15 @@
     const tabs = Array.from(document.querySelectorAll('[data-stage-tab]'));
     let activeStage = 'Infantil';
 
-    function courseCard(course) {
-      const games = Cole.gamesForCourse(course.id);
-      const areas = [...new Set(games.map(game => game.area))].slice(0, 4);
-      const stars = Cole.totalStars(course.id);
-      return `
-        <a class="course-card" href="${courseUrl(course.id)}" style="--c:${course.color};--soft:${course.soft}">
-          <span class="course-card__top">
-            <span class="course-emoji" aria-hidden="true">${course.emoji}</span>
-            <span class="course-stars" aria-label="${stars} estrellas conseguidas">${stars > 0 ? `★ ${stars}` : '★ 0'}</span>
-          </span>
-          <span class="course-name">${course.name}</span>
-          <span class="course-meta">${course.stage} · ${course.cycle}</span>
-          <span class="course-tagline">${course.tagline}</span>
-          <span class="course-footer">
-            <span class="course-areas" aria-hidden="true">${areas.map(area => AREAS[area].emoji).join(' ')}</span>
-            <span class="course-count">${games.length} juegos <span aria-hidden="true">→</span></span>
-          </span>
-        </a>`;
-    }
-
+    // Las tarjetas vienen en el HTML (las genera scripts/build.js): aquí solo se elige la etapa
+    // visible y se ponen las estrellas guardadas en este dispositivo.
     function render() {
-      const courses = COURSES.filter(course => course.stage === activeStage);
-      grid.innerHTML = courses.map(courseCard).join('');
+      grid.querySelectorAll('[data-stage]').forEach(card => { card.hidden = card.dataset.stage !== activeStage; });
+      grid.querySelectorAll('[data-course-stars]').forEach(el => {
+        const stars = Cole.totalStars(el.dataset.courseStars);
+        el.textContent = `★ ${stars}`;
+        el.setAttribute('aria-label', `${stars} estrellas conseguidas`);
+      });
       tabs.forEach(tab => {
         const isActive = tab.dataset.stageTab === activeStage;
         tab.classList.toggle('is-active', isActive);
@@ -98,7 +84,7 @@
       hero.innerHTML = `
         <div class="lobby-hero__copy">
           <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Cambiar de curso</a>
-          <span class="eyebrow">${course.stage} · ${course.cycle}</span>
+          <span class="eyebrow">${course.stage}${course.stage === 'Infantil' ? '' : ` · ${course.cycle}`}</span>
           <h1>${course.name}</h1>
           <p>${course.tagline}. Elige un juego y practica lo que estás aprendiendo en el cole.</p>
           <div class="lobby-stats">

@@ -23,7 +23,7 @@
   <!-- /build:meta -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎒</text></svg>">
   <!-- build:styles -->
-  <link rel="stylesheet" href="css/colejuegos.css?v=44d983da">
+  <link rel="stylesheet" href="css/colejuegos.css?v=554fc8f5">
   <!-- /build:styles -->
   <!-- build:analytics -->
   <script>
@@ -77,7 +77,6 @@
           <p class="catalog-hero__lead">
             Este es el catálogo completo de ColeJuegos. Aquí puedes ver los juegos que ya
             funcionan, para qué curso sirve cada uno y qué trabaja detrás de cada partida.
-            También te contamos qué juegos tenemos en preparación.
           </p>
           <div class="catalog-actions">
             <a class="btn btn-primary btn-lg" href="#disponibles">Ver juegos disponibles <span aria-hidden="true">↓</span></a>
@@ -88,20 +87,17 @@
           <dl class="catalog-stats" aria-label="Resumen del catálogo">
             <div class="catalog-stat">
               <dt>Juegos listos</dt>
-              <dd data-stat="games">13</dd>
+              <dd data-stat="games"><!-- build:stat-games -->43<!-- /build:stat-games --></dd>
             </div>
             <div class="catalog-stat">
               <dt>Cursos</dt>
-              <dd data-stat="courses">9</dd>
+              <dd data-stat="courses"><!-- build:stat-courses -->9<!-- /build:stat-courses --></dd>
             </div>
             <div class="catalog-stat">
               <dt>Áreas</dt>
-              <dd data-stat="areas">9</dd>
+              <dd data-stat="areas"><!-- build:stat-areas -->10<!-- /build:stat-areas --></dd>
             </div>
-            <div class="catalog-stat">
-              <dt>En preparación</dt>
-              <dd data-stat="upcoming">15</dd>
-            </div>
+            <!-- build:stat-upcoming --><!-- /build:stat-upcoming -->
           </dl>
         </div>
 
@@ -133,7 +129,7 @@
               curricular completa.
             </p>
           </div>
-          <span class="catalog-count"><strong data-stat="games">13</strong> listos para jugar</span>
+          <span class="catalog-count"><strong data-stat="games"><!-- build:stat-games2 -->43<!-- /build:stat-games2 --></strong> listos para jugar</span>
         </div>
 
         <p class="catalog-legend">
@@ -144,14 +140,1359 @@
           <span aria-hidden="true">🔒</span> Progreso solo en tu navegador
         </p>
 
-        <div id="available-catalog"></div>
-
-        <noscript>
-          <div class="empty-state">
-            <strong>Activa JavaScript para ver el catálogo completo</strong>
-            <p>Los juegos y sus fichas se cargan desde los datos de la aplicación.</p>
+        <div id="available-catalog">
+          <!-- build:available -->
+        <section class="catalog-group" aria-labelledby="catalog-infantil">
+          <div class="catalog-group__head">
+            <h3 id="catalog-infantil">Infantil</h3>
+            <span>3 a 5 años · 15 juegos</span>
           </div>
-        </noscript>
+          <div class="catalog-grid">
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:0">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🐄</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔎</span> Entorno</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>¿Quién hace muuu?</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Escucha y encuentra al animal</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Identifica animales por su sonido.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3, 4 y 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="¿Quién hace muuu? por curso">
+                <li><a href="cursos/infantil-3-anos/animales.html">3 años</a></li><li><a href="cursos/infantil-4-anos/animales.html">4 años</a></li><li><a href="cursos/infantil-5-anos/animales.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/animales.html" aria-label="Jugar a ¿Quién hace muuu?">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="animales" aria-label="Ver ficha curricular de ¿Quién hace muuu?" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#F26B2A;--soft:#FFEADF;--btn-ink:#1B1830;--i:1">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🎨</span>
+              <span class="game-area-pill"><span aria-hidden="true">🎨</span> Artística</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Colorear mandalas</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Pinta mandalas con el bote de pintura</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Explora el color, la forma y la simetría creando tu propia composición, sin respuestas buenas ni malas.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> Infantil 3 años a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Colorear mandalas por curso">
+                <li><a href="cursos/infantil-3-anos/mandalas.html">3 años</a></li><li><a href="cursos/infantil-4-anos/mandalas.html">4 años</a></li><li><a href="cursos/infantil-5-anos/mandalas.html">5 años</a></li><li><a href="cursos/1-primaria/mandalas.html">1º</a></li><li><a href="cursos/2-primaria/mandalas.html">2º</a></li><li><a href="cursos/3-primaria/mandalas.html">3º</a></li><li><a href="cursos/4-primaria/mandalas.html">4º</a></li><li><a href="cursos/5-primaria/mandalas.html">5º</a></li><li><a href="cursos/6-primaria/mandalas.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 1 reto</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/mandalas.html" aria-label="Jugar a Colorear mandalas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="mandalas" aria-label="Ver ficha curricular de Colorear mandalas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:2">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔢</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔎</span> Entorno</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Contar hasta 10</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Cuenta, compara y ordena cantidades</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Cuenta, compara y ordena cantidades hasta 10.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3, 4 y 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Contar hasta 10 por curso">
+                <li><a href="cursos/infantil-3-anos/contar.html">3 años</a></li><li><a href="cursos/infantil-4-anos/contar.html">4 años</a></li><li><a href="cursos/infantil-5-anos/contar.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/contar.html" aria-label="Jugar a Contar hasta 10">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="contar" aria-label="Ver ficha curricular de Contar hasta 10" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:3">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">📚</span>
+              <span class="game-area-pill"><span aria-hidden="true">💬</span> Comunicación</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Cuentos con pictogramas</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Sigue la historia y anticipa qué pasa</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Sigue una historia con pictogramas y anticipa qué pasa.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3, 4 y 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Cuentos con pictogramas por curso">
+                <li><a href="cursos/infantil-3-anos/cuentos.html">3 años</a></li><li><a href="cursos/infantil-4-anos/cuentos.html">4 años</a></li><li><a href="cursos/infantil-5-anos/cuentos.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/cuentos.html" aria-label="Jugar a Cuentos con pictogramas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="cuentos" aria-label="Ver ficha curricular de Cuentos con pictogramas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#D18A00;--soft:#FFF3CC;--btn-ink:#1B1830;--i:4">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">💛</span>
+              <span class="game-area-pill"><span aria-hidden="true">💛</span> Crecimiento</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>El termómetro de las emociones</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Pon nombre a lo que sientes</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Pone nombre a las emociones y practica la calma.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3, 4 y 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="El termómetro de las emociones por curso">
+                <li><a href="cursos/infantil-3-anos/emociones.html">3 años</a></li><li><a href="cursos/infantil-4-anos/emociones.html">4 años</a></li><li><a href="cursos/infantil-5-anos/emociones.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/emociones.html" aria-label="Jugar a El termómetro de las emociones">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="emociones" aria-label="Ver ficha curricular de El termómetro de las emociones" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:5">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔺</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔎</span> Entorno</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Formas y colores</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Toca la forma que te pido</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Reconoce círculo, cuadrado, triángulo y estrella, y asocia colores básicos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3, 4 y 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Formas y colores por curso">
+                <li><a href="cursos/infantil-3-anos/formas.html">3 años</a></li><li><a href="cursos/infantil-4-anos/formas.html">4 años</a></li><li><a href="cursos/infantil-5-anos/formas.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/formas.html" aria-label="Jugar a Formas y colores">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="formas" aria-label="Ver ficha curricular de Formas y colores" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:6">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">📏</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔎</span> Entorno</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Grande y pequeño</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Ordena por tamaño</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Compara tamaños y ordénalos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3 años, 4 años, 5 años, 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Grande y pequeño por curso">
+                <li><a href="cursos/infantil-3-anos/ordenar-tamanos.html">3 años</a></li><li><a href="cursos/infantil-4-anos/ordenar-tamanos.html">4 años</a></li><li><a href="cursos/infantil-5-anos/ordenar-tamanos.html">5 años</a></li><li><a href="cursos/1-primaria/ordenar-tamanos.html">1º</a></li><li><a href="cursos/2-primaria/ordenar-tamanos.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/ordenar-tamanos.html" aria-label="Jugar a Grande y pequeño">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="ordenar-tamanos" aria-label="Ver ficha curricular de Grande y pequeño" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:7">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🃏</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Memory de parejas</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Encuentra las parejas de imágenes iguales</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Entrena la atención y la memoria visual: recuerda dónde está cada imagen para encontrar su pareja.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> Infantil 3 años a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Memory de parejas por curso">
+                <li><a href="cursos/infantil-3-anos/memory.html">3 años</a></li><li><a href="cursos/infantil-4-anos/memory.html">4 años</a></li><li><a href="cursos/infantil-5-anos/memory.html">5 años</a></li><li><a href="cursos/1-primaria/memory.html">1º</a></li><li><a href="cursos/2-primaria/memory.html">2º</a></li><li><a href="cursos/3-primaria/memory.html">3º</a></li><li><a href="cursos/4-primaria/memory.html">4º</a></li><li><a href="cursos/5-primaria/memory.html">5º</a></li><li><a href="cursos/6-primaria/memory.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 1 reto</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/memory.html" aria-label="Jugar a Memory de parejas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="memory" aria-label="Ver ficha curricular de Memory de parejas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:8">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔢</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Ordena los números</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Del más pequeño al más grande</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Ordena números según su tamaño.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> Infantil 3 años a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Ordena los números por curso">
+                <li><a href="cursos/infantil-3-anos/ordenar-numeros.html">3 años</a></li><li><a href="cursos/infantil-4-anos/ordenar-numeros.html">4 años</a></li><li><a href="cursos/infantil-5-anos/ordenar-numeros.html">5 años</a></li><li><a href="cursos/1-primaria/ordenar-numeros.html">1º</a></li><li><a href="cursos/2-primaria/ordenar-numeros.html">2º</a></li><li><a href="cursos/3-primaria/ordenar-numeros.html">3º</a></li><li><a href="cursos/4-primaria/ordenar-numeros.html">4º</a></li><li><a href="cursos/5-primaria/ordenar-numeros.html">5º</a></li><li><a href="cursos/6-primaria/ordenar-numeros.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-3-anos/ordenar-numeros.html" aria-label="Jugar a Ordena los números">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="ordenar-numeros" aria-label="Ver ficha curricular de Ordena los números" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:9">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔍</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔎</span> Entorno</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>¿Cuál es el intruso?</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Encuentra el que no es como los demás</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Clasifica y encuentra el elemento que no pertenece al grupo.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 4 años, 5 años, 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="¿Cuál es el intruso? por curso">
+                <li><a href="cursos/infantil-4-anos/intruso.html">4 años</a></li><li><a href="cursos/infantil-5-anos/intruso.html">5 años</a></li><li><a href="cursos/1-primaria/intruso.html">1º</a></li><li><a href="cursos/2-primaria/intruso.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-4-anos/intruso.html" aria-label="Jugar a ¿Cuál es el intruso?">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="intruso" aria-label="Ver ficha curricular de ¿Cuál es el intruso?" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:10">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">♻️</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔎</span> Entorno</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Patrulla del reciclaje</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Cada residuo a su contenedor</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Clasifica residuos en orgánico, envases, papel y vidrio.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 4 y 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Patrulla del reciclaje por curso">
+                <li><a href="cursos/infantil-4-anos/reciclaje.html">4 años</a></li><li><a href="cursos/infantil-5-anos/reciclaje.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-4-anos/reciclaje.html" aria-label="Jugar a Patrulla del reciclaje">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="reciclaje" aria-label="Ver ficha curricular de Patrulla del reciclaje" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:11">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🚦</span>
+              <span class="game-area-pill"><span aria-hidden="true">🌍</span> Medio</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>El semáforo de los alimentos</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Todos los días, a veces o de vez en cuando</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Clasifica alimentos según cada cuánto conviene tomarlos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5 años, 1º, 2º, 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="El semáforo de los alimentos por curso">
+                <li><a href="cursos/infantil-5-anos/comida-sana.html">5 años</a></li><li><a href="cursos/1-primaria/comida-sana.html">1º</a></li><li><a href="cursos/2-primaria/comida-sana.html">2º</a></li><li><a href="cursos/3-primaria/comida-sana.html">3º</a></li><li><a href="cursos/4-primaria/comida-sana.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-5-anos/comida-sana.html" aria-label="Jugar a El semáforo de los alimentos">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="comida-sana" aria-label="Ver ficha curricular de El semáforo de los alimentos" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:12">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔤</span>
+              <span class="game-area-pill"><span aria-hidden="true">💬</span> Comunicación</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>¿Con qué empieza?</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Escucha la palabra y busca su letra</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Relaciona el sonido inicial de una palabra con su letra.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5 años</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="¿Con qué empieza? por curso">
+                <li><a href="cursos/infantil-5-anos/sonidos.html">5 años</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-5-anos/sonidos.html" aria-label="Jugar a ¿Con qué empieza?">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="sonidos" aria-label="Ver ficha curricular de ¿Con qué empieza?" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:13">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔤</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Como en el diccionario</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Ordena palabras por el abecedario</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Ordena palabras alfabéticamente.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5 años, 1º, 2º, 3º, 4º, 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Como en el diccionario por curso">
+                <li><a href="cursos/infantil-5-anos/ordenar-alfabeto.html">5 años</a></li><li><a href="cursos/1-primaria/ordenar-alfabeto.html">1º</a></li><li><a href="cursos/2-primaria/ordenar-alfabeto.html">2º</a></li><li><a href="cursos/3-primaria/ordenar-alfabeto.html">3º</a></li><li><a href="cursos/4-primaria/ordenar-alfabeto.html">4º</a></li><li><a href="cursos/5-primaria/ordenar-alfabeto.html">5º</a></li><li><a href="cursos/6-primaria/ordenar-alfabeto.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-5-anos/ordenar-alfabeto.html" aria-label="Jugar a Como en el diccionario">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="ordenar-alfabeto" aria-label="Ver ficha curricular de Como en el diccionario" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:14">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🧩</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Sudoku</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Sin repetir en filas, columnas ni bloques</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Razona con reglas lógicas: cada fila, columna y bloque lleva cada número una sola vez.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5 años, 1º, 2º, 3º, 4º, 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Sudoku por curso">
+                <li><a href="cursos/infantil-5-anos/sudoku.html">5 años</a></li><li><a href="cursos/1-primaria/sudoku.html">1º</a></li><li><a href="cursos/2-primaria/sudoku.html">2º</a></li><li><a href="cursos/3-primaria/sudoku.html">3º</a></li><li><a href="cursos/4-primaria/sudoku.html">4º</a></li><li><a href="cursos/5-primaria/sudoku.html">5º</a></li><li><a href="cursos/6-primaria/sudoku.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 1 reto</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/infantil-5-anos/sudoku.html" aria-label="Jugar a Sudoku">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="sudoku" aria-label="Ver ficha curricular de Sudoku" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="catalog-group" aria-labelledby="catalog-primaria">
+          <div class="catalog-group__head">
+            <h3 id="catalog-primaria">Primaria</h3>
+            <span>1º a 6º de Primaria · 28 juegos</span>
+          </div>
+          <div class="catalog-grid">
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:0">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">👏</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Detective de sílabas</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Aplaude y cuenta las sílabas</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Cuenta sílabas y descubre palabras del día a día.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Detective de sílabas por curso">
+                <li><a href="cursos/1-primaria/silabas.html">1º</a></li><li><a href="cursos/2-primaria/silabas.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/silabas.html" aria-label="Jugar a Detective de sílabas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="silabas" aria-label="Ver ficha curricular de Detective de sílabas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#F26B2A;--soft:#FFEADF;--btn-ink:#1B1830;--i:1">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🖌️</span>
+              <span class="game-area-pill"><span aria-hidden="true">🎨</span> Artística</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>El taller de colores</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Mezcla pintura y descubre el color</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Experimenta con mezclas de pintura y descubre colores nuevos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="El taller de colores por curso">
+                <li><a href="cursos/1-primaria/colores.html">1º</a></li><li><a href="cursos/2-primaria/colores.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/colores.html" aria-label="Jugar a El taller de colores">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="colores" aria-label="Ver ficha curricular de El taller de colores" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#6C5CE7;--soft:#ECE9FF;--btn-ink:#FFFFFF;--i:2">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🎨</span>
+              <span class="game-area-pill"><span aria-hidden="true">🇬🇧</span> Inglés</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4 lang="en">Listen &amp; Find: Colours</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Escucha y toca el color en inglés</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Aprende los colores en inglés con instrucciones orales.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Listen &amp; Find: Colours por curso">
+                <li><a href="cursos/1-primaria/english.html">1º</a></li><li><a href="cursos/2-primaria/english.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/english.html" aria-label="Jugar a Listen &amp; Find: Colours">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="english" aria-label="Ver ficha curricular de Listen &amp; Find: Colours" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#6C5CE7;--soft:#ECE9FF;--btn-ink:#FFFFFF;--i:3">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🏠</span>
+              <span class="game-area-pill"><span aria-hidden="true">🇬🇧</span> Inglés</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4 lang="en">My House</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Vocabulario de casa en inglés</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Amplía vocabulario de la casa y la familia en inglés.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º, 2º y 3º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="My House por curso">
+                <li><a href="cursos/1-primaria/vocabulario.html">1º</a></li><li><a href="cursos/2-primaria/vocabulario.html">2º</a></li><li><a href="cursos/3-primaria/vocabulario.html">3º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/vocabulario.html" aria-label="Jugar a My House">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="vocabulario" aria-label="Ver ficha curricular de My House" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#18B99A;--soft:#DFF8F1;--btn-ink:#1B1830;--i:4">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🤸</span>
+              <span class="game-area-pill"><span aria-hidden="true">🤸</span> Ed. Física</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Pausa activa: ¡Muévete!</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Cinco retos para despejar el cuerpo</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Pausa activa con equilibrio, saltos, estiramientos y coordinación.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Pausa activa: ¡Muévete! por curso">
+                <li><a href="cursos/1-primaria/pausa-activa.html">1º</a></li><li><a href="cursos/2-primaria/pausa-activa.html">2º</a></li><li><a href="cursos/3-primaria/pausa-activa.html">3º</a></li><li><a href="cursos/4-primaria/pausa-activa.html">4º</a></li><li><a href="cursos/5-primaria/pausa-activa.html">5º</a></li><li><a href="cursos/6-primaria/pausa-activa.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 5 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/pausa-activa.html" aria-label="Jugar a Pausa activa: ¡Muévete!">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="pausa-activa" aria-label="Ver ficha curricular de Pausa activa: ¡Muévete!" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#6C5CE7;--soft:#ECE9FF;--btn-ink:#FFFFFF;--i:5">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔤</span>
+              <span class="game-area-pill"><span aria-hidden="true">🇬🇧</span> Inglés</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4 lang="en">Phonics: primer sonido</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Escucha y elige la letra</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Asocia sonidos y grafías del inglés.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Phonics: primer sonido por curso">
+                <li><a href="cursos/1-primaria/primer-sonido.html">1º</a></li><li><a href="cursos/2-primaria/primer-sonido.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/primer-sonido.html" aria-label="Jugar a Phonics: primer sonido">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="primer-sonido" aria-label="Ver ficha curricular de Phonics: primer sonido" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#F26B2A;--soft:#FFEADF;--btn-ink:#1B1830;--i:6">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🦋</span>
+              <span class="game-area-pill"><span aria-hidden="true">🎨</span> Artística</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Simetría y patrones</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Completa la figura</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Completa figuras simétricas y descubre patrones.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º, 2º y 3º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Simetría y patrones por curso">
+                <li><a href="cursos/1-primaria/simetria.html">1º</a></li><li><a href="cursos/2-primaria/simetria.html">2º</a></li><li><a href="cursos/3-primaria/simetria.html">3º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/simetria.html" aria-label="Jugar a Simetría y patrones">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="simetria" aria-label="Ver ficha curricular de Simetría y patrones" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:7">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔤</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Sopa de letras</h4>
+                <span class="level" aria-label="Nivel 1 de 3"><span class="level-dot is-on"></span><span class="level-dot "></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Encuentra las palabras escondidas</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Reconoce palabras escritas y amplía el vocabulario de cada tema buscando palabras escondidas.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Sopa de letras por curso">
+                <li><a href="cursos/1-primaria/sopa-letras.html">1º</a></li><li><a href="cursos/2-primaria/sopa-letras.html">2º</a></li><li><a href="cursos/3-primaria/sopa-letras.html">3º</a></li><li><a href="cursos/4-primaria/sopa-letras.html">4º</a></li><li><a href="cursos/5-primaria/sopa-letras.html">5º</a></li><li><a href="cursos/6-primaria/sopa-letras.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 3 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/sopa-letras.html" aria-label="Jugar a Sopa de letras">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="sopa-letras" aria-label="Ver ficha curricular de Sopa de letras" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:8">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🕒</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>¿Qué hora es?</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Lee la hora en el reloj</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Aprende a leer la hora en un reloj de agujas.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º, 2º y 3º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="¿Qué hora es? por curso">
+                <li><a href="cursos/1-primaria/reloj.html">1º</a></li><li><a href="cursos/2-primaria/reloj.html">2º</a></li><li><a href="cursos/3-primaria/reloj.html">3º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/reloj.html" aria-label="Jugar a ¿Qué hora es?">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="reloj" aria-label="Ver ficha curricular de ¿Qué hora es?" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:9">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔢</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>2048: dobla y suma</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Junta fichas iguales y llega a la meta</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Practica el cálculo mental de dobles y las potencias de 2 mientras planificas cada movimiento.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="2048: dobla y suma por curso">
+                <li><a href="cursos/1-primaria/suma-dobles.html">1º</a></li><li><a href="cursos/2-primaria/suma-dobles.html">2º</a></li><li><a href="cursos/3-primaria/suma-dobles.html">3º</a></li><li><a href="cursos/4-primaria/suma-dobles.html">4º</a></li><li><a href="cursos/5-primaria/suma-dobles.html">5º</a></li><li><a href="cursos/6-primaria/suma-dobles.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 1 reto</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/suma-dobles.html" aria-label="Jugar a 2048: dobla y suma">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="suma-dobles" aria-label="Ver ficha curricular de 2048: dobla y suma" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:10">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">✏️</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Crucigrama</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Escribe las palabras que se cruzan</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Amplía el vocabulario de cada tema y practica la escritura correcta de las palabras a partir de dibujos y definiciones.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Crucigrama por curso">
+                <li><a href="cursos/1-primaria/crucigrama.html">1º</a></li><li><a href="cursos/2-primaria/crucigrama.html">2º</a></li><li><a href="cursos/3-primaria/crucigrama.html">3º</a></li><li><a href="cursos/4-primaria/crucigrama.html">4º</a></li><li><a href="cursos/5-primaria/crucigrama.html">5º</a></li><li><a href="cursos/6-primaria/crucigrama.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 1 reto</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/crucigrama.html" aria-label="Jugar a Crucigrama">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="crucigrama" aria-label="Ver ficha curricular de Crucigrama" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:11">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🪙</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>La compra de Lucas</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Paga con el dinero justo</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Cuenta monedas y billetes y paga el importe exacto.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º y 2º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="La compra de Lucas por curso">
+                <li><a href="cursos/1-primaria/mercado.html">1º</a></li><li><a href="cursos/2-primaria/mercado.html">2º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 5 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/mercado.html" aria-label="Jugar a La compra de Lucas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="mercado" aria-label="Ver ficha curricular de La compra de Lucas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:12">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔢</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Series numéricas</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Descubre la regla y completa la serie</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Descubre el patrón de una serie de números y elige el que falta.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 1º a 6º de Primaria</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Series numéricas por curso">
+                <li><a href="cursos/1-primaria/series.html">1º</a></li><li><a href="cursos/2-primaria/series.html">2º</a></li><li><a href="cursos/3-primaria/series.html">3º</a></li><li><a href="cursos/4-primaria/series.html">4º</a></li><li><a href="cursos/5-primaria/series.html">5º</a></li><li><a href="cursos/6-primaria/series.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 8 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/1-primaria/series.html" aria-label="Jugar a Series numéricas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="series" aria-label="Ver ficha curricular de Series numéricas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:13">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🔍</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>¿Qué ha pasado?</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Comprensión lectora en pequeño</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Lee un texto corto y responde sobre lo que ha pasado.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 2º y 3º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="¿Qué ha pasado? por curso">
+                <li><a href="cursos/2-primaria/lectura.html">2º</a></li><li><a href="cursos/3-primaria/lectura.html">3º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/2-primaria/lectura.html" aria-label="Jugar a ¿Qué ha pasado?">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="lectura" aria-label="Ver ficha curricular de ¿Qué ha pasado?" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#F26B2A;--soft:#FFEADF;--btn-ink:#1B1830;--i:14">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🥁</span>
+              <span class="game-area-pill"><span aria-hidden="true">🎨</span> Artística</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Ritmo y figuras musicales</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Marca el pulso y sigue el compás</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Reconoce figuras musicales y marca el pulso.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 2º, 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Ritmo y figuras musicales por curso">
+                <li><a href="cursos/2-primaria/ritmo.html">2º</a></li><li><a href="cursos/3-primaria/ritmo.html">3º</a></li><li><a href="cursos/4-primaria/ritmo.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 3 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/2-primaria/ritmo.html" aria-label="Jugar a Ritmo y figuras musicales">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="ritmo" aria-label="Ver ficha curricular de Ritmo y figuras musicales" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#B8860B;--soft:#FFF3CC;--btn-ink:#1B1830;--i:15">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🚦</span>
+              <span class="game-area-pill"><span aria-hidden="true">🤝</span> Valores</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Seguridad vial</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Señales y normas para ir al cole</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Aprende señales y normas básicas de seguridad vial.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 2º, 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Seguridad vial por curso">
+                <li><a href="cursos/2-primaria/vial.html">2º</a></li><li><a href="cursos/3-primaria/vial.html">3º</a></li><li><a href="cursos/4-primaria/vial.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/2-primaria/vial.html" aria-label="Jugar a Seguridad vial">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="vial" aria-label="Ver ficha curricular de Seguridad vial" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:16">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">✖️</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Tablas de multiplicar</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Repasa las tablas con retos rápidos</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Repasa las tablas de multiplicar con retos rápidos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 2º, 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Tablas de multiplicar por curso">
+                <li><a href="cursos/2-primaria/tablas.html">2º</a></li><li><a href="cursos/3-primaria/tablas.html">3º</a></li><li><a href="cursos/4-primaria/tablas.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/2-primaria/tablas.html" aria-label="Jugar a Tablas de multiplicar">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="tablas" aria-label="Ver ficha curricular de Tablas de multiplicar" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:17">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🌍</span>
+              <span class="game-area-pill"><span aria-hidden="true">🌍</span> Medio</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>¿Dónde vivo?</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Descubre el ecosistema de cada animal</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Relaciona cada animal con su ecosistema.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="¿Dónde vivo? por curso">
+                <li><a href="cursos/3-primaria/habitats.html">3º</a></li><li><a href="cursos/4-primaria/habitats.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/3-primaria/habitats.html" aria-label="Jugar a ¿Dónde vivo?">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="habitats" aria-label="Ver ficha curricular de ¿Dónde vivo?" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:18">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🏡</span>
+              <span class="game-area-pill"><span aria-hidden="true">🌍</span> Medio</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Cada animal a su casa</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Arrastra cada animal a su ecosistema</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Relaciona animales con su ecosistema arrastrándolos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Cada animal a su casa por curso">
+                <li><a href="cursos/3-primaria/casa-animal.html">3º</a></li><li><a href="cursos/4-primaria/casa-animal.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 4 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/3-primaria/casa-animal.html" aria-label="Jugar a Cada animal a su casa">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="casa-animal" aria-label="Ver ficha curricular de Cada animal a su casa" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:19">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🫀</span>
+              <span class="game-area-pill"><span aria-hidden="true">🌍</span> Medio</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>El cuerpo humano</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Órganos, huesos y hábitos</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Descubre órganos, huesos y hábitos saludables.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="El cuerpo humano por curso">
+                <li><a href="cursos/3-primaria/cuerpo.html">3º</a></li><li><a href="cursos/4-primaria/cuerpo.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/3-primaria/cuerpo.html" aria-label="Jugar a El cuerpo humano">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="cuerpo" aria-label="Ver ficha curricular de El cuerpo humano" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:20">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🍕</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Pizza de fracciones</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">¿Qué parte de la pizza está tomada?</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Lee fracciones sencillas y compara partes de un todo.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3º y 4º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Pizza de fracciones por curso">
+                <li><a href="cursos/3-primaria/pizza.html">3º</a></li><li><a href="cursos/4-primaria/pizza.html">4º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/3-primaria/pizza.html" aria-label="Jugar a Pizza de fracciones">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="pizza" aria-label="Ver ficha curricular de Pizza de fracciones" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:21">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🧮</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Problemas del día a día</h4>
+                <span class="level" aria-label="Nivel 2 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot "></span></span>
+              </div>
+              <p class="catalog-card__sub">Suma, resta y calcula el cambio</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Resuelve problemas cotidianos con sumas, restas y dinero.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 3º, 4º y 5º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Problemas del día a día por curso">
+                <li><a href="cursos/3-primaria/problemas.html">3º</a></li><li><a href="cursos/4-primaria/problemas.html">4º</a></li><li><a href="cursos/5-primaria/problemas.html">5º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/3-primaria/problemas.html" aria-label="Jugar a Problemas del día a día">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="problemas" aria-label="Ver ficha curricular de Problemas del día a día" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:22">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">✏️</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Cazador de erratas</h4>
+                <span class="level" aria-label="Nivel 3 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot is-on"></span></span>
+              </div>
+              <p class="catalog-card__sub">B/V, G/J y H en su sitio</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Detecta errores de b/v, g/j y h.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 4º, 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Cazador de erratas por curso">
+                <li><a href="cursos/4-primaria/ortografia.html">4º</a></li><li><a href="cursos/5-primaria/ortografia.html">5º</a></li><li><a href="cursos/6-primaria/ortografia.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/4-primaria/ortografia.html" aria-label="Jugar a Cazador de erratas">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="ortografia" aria-label="Ver ficha curricular de Cazador de erratas" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#3D8BFF;--soft:#E3F1FF;--btn-ink:#1B1830;--i:23">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🗺️</span>
+              <span class="game-area-pill"><span aria-hidden="true">🔢</span> Mates</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Coordenadas y laberintos</h4>
+                <span class="level" aria-label="Nivel 3 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot is-on"></span></span>
+              </div>
+              <p class="catalog-card__sub">Oriéntate en la cuadrícula</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Orienta en una cuadrícula y sigue instrucciones.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 4º, 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Coordenadas y laberintos por curso">
+                <li><a href="cursos/4-primaria/coordenadas.html">4º</a></li><li><a href="cursos/5-primaria/coordenadas.html">5º</a></li><li><a href="cursos/6-primaria/coordenadas.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/4-primaria/coordenadas.html" aria-label="Jugar a Coordenadas y laberintos">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="coordenadas" aria-label="Ver ficha curricular de Coordenadas y laberintos" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#E84A8A;--soft:#FFE4EE;--btn-ink:#1B1830;--i:24">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🎯</span>
+              <span class="game-area-pill"><span aria-hidden="true">📖</span> Lengua</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Cazador de acentos</h4>
+                <span class="level" aria-label="Nivel 3 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot is-on"></span></span>
+              </div>
+              <p class="catalog-card__sub">Aguda, llana o esdrújula</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Clasifica palabras en agudas, llanas y esdrújulas.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Cazador de acentos por curso">
+                <li><a href="cursos/5-primaria/acentos.html">5º</a></li><li><a href="cursos/6-primaria/acentos.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/5-primaria/acentos.html" aria-label="Jugar a Cazador de acentos">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="acentos" aria-label="Ver ficha curricular de Cazador de acentos" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:25">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🗺️</span>
+              <span class="game-area-pill"><span aria-hidden="true">🌍</span> Medio</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Comunidades y capitales</h4>
+                <span class="level" aria-label="Nivel 3 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot is-on"></span></span>
+              </div>
+              <p class="catalog-card__sub">Une cada comunidad con su capital</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Relaciona comunidades autónomas con sus capitales y provincias.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Comunidades y capitales por curso">
+                <li><a href="cursos/5-primaria/comunidades.html">5º</a></li><li><a href="cursos/6-primaria/comunidades.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 4 min</span>
+                <span>🎯 4 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/5-primaria/comunidades.html" aria-label="Jugar a Comunidades y capitales">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="comunidades" aria-label="Ver ficha curricular de Comunidades y capitales" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#159B57;--soft:#DFF7E9;--btn-ink:#1B1830;--i:26">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🏛️</span>
+              <span class="game-area-pill"><span aria-hidden="true">🌍</span> Medio</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Línea del tiempo</h4>
+                <span class="level" aria-label="Nivel 3 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot is-on"></span></span>
+              </div>
+              <p class="catalog-card__sub">Ordena etapas y descubre el pasado</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Ordena etapas históricas y descubre cómo se vivía antes.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Línea del tiempo por curso">
+                <li><a href="cursos/5-primaria/historia.html">5º</a></li><li><a href="cursos/6-primaria/historia.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 6 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/5-primaria/historia.html" aria-label="Jugar a Línea del tiempo">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="historia" aria-label="Ver ficha curricular de Línea del tiempo" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          <article class="catalog-card" style="--c:#B8860B;--soft:#FFF3CC;--btn-ink:#1B1830;--i:27">
+            <div class="catalog-card__art">
+              <span class="catalog-card__pattern" aria-hidden="true"></span>
+              <span class="catalog-card__emoji" aria-hidden="true">🤝</span>
+              <span class="game-area-pill"><span aria-hidden="true">🤝</span> Valores</span>
+            </div>
+            <div class="catalog-card__body">
+              <div class="catalog-card__top">
+                <h4>Ponte en su lugar</h4>
+                <span class="level" aria-label="Nivel 3 de 3"><span class="level-dot is-on"></span><span class="level-dot is-on"></span><span class="level-dot is-on"></span></span>
+              </div>
+              <p class="catalog-card__sub">Elige la respuesta más justa</p>
+              <p class="catalog-learn"><strong>Qué trabaja:</strong> Practica la empatía y la resolución justa de conflictos.</p>
+              <div class="catalog-courses">
+                <span class="catalog-course-pill"><span aria-hidden="true">🎓</span> 5º y 6º</span>
+              </div>
+              <ul class="catalog-course-links" aria-label="Ponte en su lugar por curso">
+                <li><a href="cursos/5-primaria/valores.html">5º</a></li><li><a href="cursos/6-primaria/valores.html">6º</a></li>
+              </ul>
+              <div class="catalog-meta">
+                <span>⏱ 5 min</span>
+                <span>🎯 5 retos</span>
+              </div>
+              <div class="catalog-actions">
+                <a class="btn btn-play" href="cursos/5-primaria/valores.html" aria-label="Jugar a Ponte en su lugar">
+                  Jugar <span aria-hidden="true">▶</span>
+                </a>
+                <button class="btn btn-icon" type="button" data-open-curriculum="valores" aria-label="Ver ficha curricular de Ponte en su lugar" title="Qué se aprende">ⓘ</button>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <!-- /build:available -->
+        </div>
       </div>
     </section>
 
@@ -168,33 +1509,104 @@
             </p>
           </div>
         </div>
-        <div class="coverage-grid" id="course-coverage"></div>
-      </div>
-    </section>
-
-    <!-- Próximos juegos -->
-    <section class="catalog-section" id="proximos">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Hoja de ruta</span>
-            <h2>Juegos en preparación</h2>
-            <p>
-              Estas son las ideas que estamos diseñando para ampliar la ludoteca.
-              Todavía no se pueden jugar, no tienen fecha cerrada y pueden cambiar.
-            </p>
-          </div>
-          <span class="catalog-count catalog-count--soft"><strong data-stat="upcoming">15</strong> propuestas</span>
+        <div class="coverage-grid" id="course-coverage">
+          <!-- build:coverage -->
+          <a class="coverage-card" href="cursos/infantil-3-anos/" style="--c:#FF7FA8;--soft:#FFE4ED">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🧸</span>
+              <span class="coverage-card__stage">Infantil</span>
+            </span>
+            <strong>3 años</strong>
+            <span class="coverage-card__meta">9 juegos · 3 años</span>
+            <span class="coverage-card__areas">Entorno, Artística +3</span>
+            <span class="coverage-card__link">Ver juegos de Infantil 3 años <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/infantil-4-anos/" style="--c:#FFA62B;--soft:#FFF0D6">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🐣</span>
+              <span class="coverage-card__stage">Infantil</span>
+            </span>
+            <strong>4 años</strong>
+            <span class="coverage-card__meta">11 juegos · 4 años</span>
+            <span class="coverage-card__areas">Entorno, Artística +3</span>
+            <span class="coverage-card__link">Ver juegos de Infantil 4 años <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/infantil-5-anos/" style="--c:#E0A800;--soft:#FFF6CC">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🦊</span>
+              <span class="coverage-card__stage">Infantil</span>
+            </span>
+            <strong>5 años</strong>
+            <span class="coverage-card__meta">15 juegos · 5 años</span>
+            <span class="coverage-card__areas">Entorno, Artística +5</span>
+            <span class="coverage-card__link">Ver juegos de Infantil 5 años <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/1-primaria/" style="--c:#3D8BFF;--soft:#E3F1FF">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🚀</span>
+              <span class="coverage-card__stage">Primaria</span>
+            </span>
+            <strong>1º de Primaria</strong>
+            <span class="coverage-card__meta">21 juegos · 6-7 años</span>
+            <span class="coverage-card__areas">Entorno, Artística +5</span>
+            <span class="coverage-card__link">Ver juegos de 1º de Primaria <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/2-primaria/" style="--c:#18B99A;--soft:#DFF8F1">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🌈</span>
+              <span class="coverage-card__stage">Primaria</span>
+            </span>
+            <strong>2º de Primaria</strong>
+            <span class="coverage-card__meta">25 juegos · 7-8 años</span>
+            <span class="coverage-card__areas">Entorno, Artística +6</span>
+            <span class="coverage-card__link">Ver juegos de 2º de Primaria <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/3-primaria/" style="--c:#6C5CE7;--soft:#ECE9FF">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🦁</span>
+              <span class="coverage-card__stage">Primaria</span>
+            </span>
+            <strong>3º de Primaria</strong>
+            <span class="coverage-card__meta">23 juegos · 8-9 años</span>
+            <span class="coverage-card__areas">Artística, Medio +5</span>
+            <span class="coverage-card__link">Ver juegos de 3º de Primaria <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/4-primaria/" style="--c:#E84A8A;--soft:#FFE4EE">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🪐</span>
+              <span class="coverage-card__stage">Primaria</span>
+            </span>
+            <strong>4º de Primaria</strong>
+            <span class="coverage-card__meta">21 juegos · 9-10 años</span>
+            <span class="coverage-card__areas">Artística, Medio +4</span>
+            <span class="coverage-card__link">Ver juegos de 4º de Primaria <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/5-primaria/" style="--c:#F26B2A;--soft:#FFEADF">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">⚡</span>
+              <span class="coverage-card__stage">Primaria</span>
+            </span>
+            <strong>5º de Primaria</strong>
+            <span class="coverage-card__meta">17 juegos · 10-11 años</span>
+            <span class="coverage-card__areas">Artística, Mates +4</span>
+            <span class="coverage-card__link">Ver juegos de 5º de Primaria <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="coverage-card" href="cursos/6-primaria/" style="--c:#159B57;--soft:#DFF7E9">
+            <span class="coverage-card__top">
+              <span class="coverage-card__emoji" aria-hidden="true">🎓</span>
+              <span class="coverage-card__stage">Primaria</span>
+            </span>
+            <strong>6º de Primaria</strong>
+            <span class="coverage-card__meta">16 juegos · 11-12 años</span>
+            <span class="coverage-card__areas">Artística, Mates +4</span>
+            <span class="coverage-card__link">Ver juegos de 6º de Primaria <span aria-hidden="true">→</span></span>
+          </a>
+        <!-- /build:coverage -->
         </div>
-
-        <div class="upcoming-grid" id="upcoming-grid"></div>
-
-        <p class="catalog-footnote">
-          ¿Echas en falta algo? Este catálogo es un mockup educativo: las propuestas
-          sirven para imaginar la aplicación completa, no son un compromiso de entrega.
-        </p>
       </div>
     </section>
+
+    <!-- build:upcoming --><!-- /build:upcoming -->
 
     <!-- Cómo leer el catálogo -->
     <section class="catalog-section catalog-section--alt" id="como-leer">
@@ -321,7 +1733,6 @@
   <script src="js/games/valores.game.js" defer></script>
   <script src="js/games/vial.game.js" defer></script>
   <script src="js/games/vocabulario.game.js" defer></script>
-  <script src="js/data/upcoming.js" defer></script>
   <script src="js/contenido.js" defer></script>
   <!-- /build:scripts -->
 </body>

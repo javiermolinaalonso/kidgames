@@ -52,7 +52,17 @@ de retos del curso (sacados del JSON), currículo LOMLOE filtrado al ciclo, enla
 relacionados, canonical, Open Graph y JSON-LD. Todo sale de los `.game.js` y los JSON: no hay
 texto a mano por juego. La URL pública es `homepage` de `package.json` (al cambiar de dominio,
 basta con cambiarla y ejecutar `npm run build`). `tests/check-seo.js` comprueba canonical,
-`<h1>`, JSON-LD, títulos y descripciones únicos, enlaces internos y sitemap.
+`<h1>`, JSON-LD, títulos y descripciones únicos, enlaces internos, `og:image` y sitemap.
+
+La portada (tarjetas de curso y juegos por área) y el catálogo (`contenido.html`) también salen
+en el HTML: `scripts/lib/catalog.js` los rellena entre marcas `<!-- build:<nombre> -->`; el JS solo
+cambia de etapa y pone las estrellas. El sitemap lleva `<lastmod>`: `scripts/lastmod.json` guarda
+una huella de lo que se lee en cada página (y de los datos del juego) y la fecha solo cambia si cambia.
+
+**Imágenes para compartir:** `npm run og` dibuja con Chrome una imagen 1200×630 por ficha y por curso
+(`img/og/<curso>/<juego>.png`, con Twemoji) y vuelve a hacer el build. `scripts/og.json` guarda su
+huella: si cambias título, subtítulo, emoji, área o curso de un juego, `npm test` avisa hasta que
+ejecutes `npm run og` (solo redibuja las que han cambiado; `-- --all` para todas).
 Dentro de la app, enlaza a los juegos con `gameUrl(id, curso)` (no con `juego.html`, que es `noindex`).
 
 **Estilos:** `npm run build` junta todas las hojas de `css/**` en `css/colejuegos.css` (una sola
@@ -72,6 +82,7 @@ navegador o un servicio externo, actualiza `STORAGE` y los textos de legal.js.**
 |---|---|
 | `npm start` | Servidor local sin caché (`--port N`) |
 | `npm run build` | Regenera páginas y listas de scripts |
+| `npm run og` | Dibuja las imágenes para compartir que falten o hayan cambiado y hace el build |
 | `npm test` | Sintaxis, build, datos, tests unitarios y partida completa de cada juego×curso |
 | `npm run test:data` | Solo valida `data/games/*.json` |
 | `npm run smoke` | Navegador real (Chrome, `CHROME_PATH` si no está en la ruta típica) |

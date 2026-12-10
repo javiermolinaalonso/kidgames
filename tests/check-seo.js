@@ -5,7 +5,9 @@
  *  - JSON-LD que se puede leer
  *  - títulos y descripciones sin repetir entre páginas
  *  - ningún enlace interno roto
- *  - el sitemap lista todas y solo páginas que existen
+ *  - imagen para compartir (og:image) que existe
+ *  - el sitemap lista todas y solo páginas que existen, con lastmod
+ *  - la portada enlaza a todos los cursos y el catálogo a todas las fichas, en el HTML
  */
 const fs = require('fs'), path = require('path');
 const { ROOT } = require('../scripts/lib/manifest');
@@ -43,6 +45,9 @@ for (const rel of pages) {
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   if (!blocks.length) err('sin JSON-LD');
   blocks.forEach(b => { try { JSON.parse(b[1]); } catch (e) { err(`JSON-LD inválido: ${e.message}`); } });
+  // imagen para compartir: tiene que existir (la propia de la página o la general)
+  const og = (html.match(/<meta property="og:image" content="([^"]*)"/) || [])[1] || '';
+  if (!og.startsWith(SITE) || !fs.existsSync(path.join(ROOT, og.slice(SITE.length)))) err(`og:image ${og} no existe`);
   // enlaces internos (relativos) que no llevan a ningún archivo
   for (const [, href] of html.matchAll(/<a [^>]*href="([^"]+)"/g)) {
     if (/^(https?:|mailto:|#)/.test(href)) continue;
@@ -57,6 +62,20 @@ for (const rel of pages) {
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 for (const rel of pages) if (!locs.includes(urlOf(rel))) errors.push(`sitemap: falta ${urlOf(rel)}`);
+// cada URL con su fecha de última modificación (AAAA-MM-DD)
+const entries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1]);
+entries.forEach(e => { if (!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(e)) errors.push(`sitemap: sin lastmod en ${(e.match(/<loc>([^<]+)/) || [])[1]}`); });
+
+// portada y catálogo: los enlaces a cursos y fichas están en el HTML, sin depender de JavaScript
+const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const catalogHtml = fs.readFileSync(path.join(ROOT, 'contenido.html'), 'utf8');
+for (const rel of pages) {
+  const href = rel.replace(/index\.html$/, '');
+  const isCourse = /^cursos\/[^/]+\/$/.test(href);
+  if (isCourse && !home.includes(`href="${href}"`)) errors.push(`index.html: falta el enlace a ${href}`);
+  if (!isCourse && !href.endsWith('/') && !catalogHtml.includes(`href="${href}"`)) errors.push(`contenido.html: falta el enlace a ${href}`);
+}
+
 for (const loc of locs) {
   const rel = loc.slice(SITE.length);
   const file = rel === '' || rel.endsWith('/') ? rel + 'index.html' : rel;
