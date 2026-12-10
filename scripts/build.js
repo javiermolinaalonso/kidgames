@@ -38,15 +38,34 @@ function write(file, content) {
   if (!CHECK) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, content); }
 }
 
-const cssTag = (src, prefix) => `  <link rel="stylesheet" href="${prefix}${src}">`;
 const tag = (src, prefix) => `  <script src="${prefix}${src}" defer></script>`;
 
 
 // --- compartir y móvil: Open Graph, iconos y manifiesto (la URL pública sale de "homepage" en package.json)
 const SITE = String(JSON.parse(read('package.json')).homepage || '').replace(/\/?$/, '/');
 const SHARE_PAGES = ['index.html', 'juegos.html', 'contenido.html'];
+const CONFIG = JSON.parse(read('package.json')).config || {};
+
+// --- estilos: todas las hojas en un solo archivo (una petición en lugar de ~35), con versión para la caché
+const BUNDLE = 'css/colejuegos.css';
+const bundle = `/* GENERADO por scripts/build.js a partir de css/** (no editar: edita las hojas de origen) */\n` +
+  CSS.map(c => `\n/* ---- ${c} ---- */\n${read(c).trim()}\n`).join('');
+write(BUNDLE, bundle);
+const cssVersion = require('crypto').createHash('sha1').update(bundle).digest('hex').slice(0, 8);
+const styles = prefix => `  <link rel="stylesheet" href="${prefix}${BUNDLE}?v=${cssVersion}">`;
+
+// --- estadísticas sin cookies y páginas legales (scripts/lib/legal.js)
+const { analyticsSnippet, legalPages } = require('./lib/legal');
+const analytics = analyticsSnippet(CONFIG);
+const withAnalytics = html => {
+  if (!analytics) return html;
+  const block = `  <!-- build:analytics -->\n${analytics}\n  <!-- /build:analytics -->\n`;
+  if (html.includes('<!-- build:analytics -->')) return html.replace(/ {2}<!-- build:analytics -->[\s\S]*?<!-- \/build:analytics -->\n/, block);
+  return html.replace('</head>', block + '</head>');
+};
+
 const { createSeo } = require('./lib/seo');
-const seo = createSeo({ SITE, courses, areas, games, CSS });
+const seo = createSeo({ SITE, courses, areas, games, styles, analytics });
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function withShareMeta(file, html) {
   const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || 'ColeJuegos';
@@ -75,10 +94,11 @@ function withShareMeta(file, html) {
 // --- páginas raíz: reemplaza el bloque de <script src> existente
 for (const [file, scripts] of Object.entries(pages)) {
   let html = read(file);
-  const styleBlock = `  <!-- build:styles -->\n${CSS.map(c => cssTag(c, '')).join('\n')}\n  <!-- /build:styles -->`;
+  const styleBlock = `  <!-- build:styles -->\n${styles('')}\n  <!-- /build:styles -->`;
   if (html.includes('<!-- build:styles -->')) html = html.replace(/ {2}<!-- build:styles -->[\s\S]*?<!-- \/build:styles -->/, styleBlock);
   else html = html.replace(/ {2}<link rel="stylesheet" href="css\/styles\.css">/, styleBlock);
   if (SHARE_PAGES.includes(file)) html = withShareMeta(file, html);
+  html = withAnalytics(html);
   // enlaces rastreables a las páginas de cada curso, en el pie
   if (html.includes('<!-- build:sitenav -->')) html = html.replace(/<!-- build:sitenav -->[\s\S]*?<!-- \/build:sitenav -->/, `<!-- build:sitenav -->\n      ${seo.siteNav('')}\n      <!-- /build:sitenav -->`);
   const block = `  <!-- build:scripts -->\n${scripts.map(s => tag(s, '')).join('\n')}\n  <!-- /build:scripts -->`;
@@ -123,6 +143,9 @@ listings.forEach(l => write(seo.fileOf(l.p), l.html));
   }
 })('cursos');
 
+// --- páginas legales
+for (const page of legalPages(CONFIG, SITE)) write(page.p, seo.textPage(page));
+
 // --- archivos del sitio: manifiesto PWA, 404, robots y sitemap
 write('manifest.webmanifest', JSON.stringify({
   name: 'ColeJuegos', short_name: 'ColeJuegos', lang: 'es',
@@ -135,7 +158,7 @@ write('manifest.webmanifest', JSON.stringify({
     { src: 'img/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
   ]
 }, null, 2) + '\n');
-write('404.html', `<!DOCTYPE html>
+write('404.html', withAnalytics(`<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
@@ -157,7 +180,9 @@ write('404.html', `<!DOCTYPE html>
   </main>
 </body>
 </html>
-`);
+`));
+// clave de IndexNow: el buscador comprueba que <clave>.txt contiene la clave (scripts/indexnow.js)
+if (CONFIG.indexnow) write(`${CONFIG.indexnow}.txt`, CONFIG.indexnow);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 const sitemapUrls = [SITE, SITE + 'contenido.html', ...listings.map(l => SITE + l.p), ...[...expected].sort().map(f => SITE + f)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(u => `  <url><loc>${attr(u)}</loc></url>`).join('\n')}\n</urlset>\n`);

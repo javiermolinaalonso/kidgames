@@ -55,6 +55,17 @@ basta con cambiarla y ejecutar `npm run build`). `tests/check-seo.js` comprueba 
 `<h1>`, JSON-LD, títulos y descripciones únicos, enlaces internos y sitemap.
 Dentro de la app, enlaza a los juegos con `gameUrl(id, curso)` (no con `juego.html`, que es `noindex`).
 
+**Estilos:** `npm run build` junta todas las hojas de `css/**` en `css/colejuegos.css` (una sola
+petición, con `?v=<hash>` para la caché). Edita siempre las hojas de origen, nunca el paquete.
+
+**Legal y estadísticas** (`scripts/lib/legal.js`, datos en `config` de `package.json`):
+`aviso-legal.html`, `privacidad.html` y `cookies.html` se generan con el titular y el correo de
+contacto. La web no usa cookies; las visitas se cuentan con un píxel de GoatCounter
+(`config.goatcounter`) solo en `config.analyticsHost` y respetando Do Not Track / GPC, y
+`Cole.recordResult` manda el evento `completado/<ruta>`. **Si añades algo que se guarde en el
+navegador o un servicio externo, actualiza `STORAGE` y los textos de legal.js.**
+`scripts/indexnow.js` avisa a Bing y otros buscadores de las páginas cambiadas en cada despliegue.
+
 ## Comandos
 
 | Comando | Qué hace |
