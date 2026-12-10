@@ -127,7 +127,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 | `coins` | CoinsEngine | Pagar importes con monedas de 1, 2 y billete de 5 € |
 | `sort` | SortEngine | Clasificar en contenedores; textos configurables con `config.sort` (`prompt`, `say`, `binAria`, `hint`) |
 | `move` | MoveEngine | Pausas activas con temporizador |
-| `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar) |
+| `match` | MatchEngine | Arrastrar elementos a su destino (o tocar y colocar); `generateMatchRounds` en `js/data/rounds.js` según `config.match.kind`: animales y hábitats (por defecto), `pairs` (pares de texto) o `emotions` (situaciones de `entities[]` a `emotions[]`; `also` evita como destino otras emociones razonables) |
 | `order` | OrderEngine | Ordenar tocando en secuencia; builders `numbers`, `sizes`, `words`, `sequence` (viñetas de `sequences[]`) en `js/data/rounds.js` (`config.order.kind`) |
 | `wordsearch` | WordSearchEngine | Sopa de letras: arrastrar (o tocar primera y última letra) para encontrar palabras de un tema; generador `generateWordSearchRounds` en `js/data/rounds.js` (`config.wordsearch.byCourse`: tamaño, nº de palabras, direcciones, Ñ) |
 | `crossword` | CrosswordEngine | Crucigrama: tocar casilla o pista para elegir palabra (otra vez en un cruce cambia de dirección), teclado propio QWERTY (Ñ según curso) y físico; cada palabra se comprueba al llenarse; pista que revela una letra; generador `generateCrosswordRounds` (`buildCrossword`, `numberCrossword`) en `js/data/rounds.js` (`config.crossword.byCourse`: nº de palabras, longitudes, tamaño máximo, tipo de pista image / image+text / text, Ñ, margen de fallos) |
