@@ -2,7 +2,7 @@
   "name": "colejuegos",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://javiermolinaalonso.github.io/kidgames/",
+  "homepage": "https://colejuegos.es/",
   "description": "Juegos educativos LOMLOE para Infantil y Primaria",
   "scripts": {
     "start": "node scripts/serve.js",
