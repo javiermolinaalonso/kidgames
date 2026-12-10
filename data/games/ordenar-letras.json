@@ -1,0 +1,934 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-11",
+  "id": "ordenar-letras",
+  "config": {
+    "roundCount": 6,
+    "order": {
+      "kind": "letters",
+      "prompts": {
+        "asc": "Ordena las letras para escribir lo que ves en el dibujo"
+      },
+      "say": "Ordena las letras para escribir {word}",
+      "explain": "{Word} se escribe así: {list}.",
+      "byCourse": {
+        "inf5": {
+          "min": 3,
+          "max": 4,
+          "upper": true
+        },
+        "p1": {
+          "min": 4,
+          "max": 5
+        },
+        "p2": {
+          "min": 4,
+          "max": 8
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "word": "sol",
+      "img": "{img:nature/sun}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "pan",
+      "img": "{img:food/bread}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "pez",
+      "img": "{img:animals/pez}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "oso",
+      "img": "{img:animals/oso}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "ojo",
+      "img": "{img:body/eye}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "pie",
+      "img": "{img:body/foot}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "uva",
+      "img": "{img:food/grapes}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "sal",
+      "img": "{img:food/salt}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "ola",
+      "img": "{img:habitats/wave}",
+      "courses": [
+        "inf5"
+      ]
+    },
+    {
+      "word": "gato",
+      "img": "{img:animals/gato}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "pato",
+      "img": "{img:animals/pato}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "vaca",
+      "img": "{img:animals/vaca}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "mono",
+      "img": "{img:animals/mono}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "foca",
+      "img": "{img:animals/foca}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "rana",
+      "img": "{img:animals/rana}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "lobo",
+      "img": "{img:animals/lobo}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "toro",
+      "img": "{img:animals/toro}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "pavo",
+      "img": "{img:animals/pavo}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "rata",
+      "img": "{img:animals/rata}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "luna",
+      "img": "{img:nature/moon_crescent}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "boca",
+      "img": "{img:body/mouth}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "pera",
+      "img": "{img:food/pear}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "casa",
+      "img": "{img:places/house}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "dado",
+      "img": "{img:objects/dice}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "mano",
+      "img": "{img:people/hand}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "nube",
+      "img": "{img:nature/cloud}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "rosa",
+      "img": "{img:nature/rose}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "cama",
+      "img": "{img:objects/bed}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "seta",
+      "img": "{img:food/mushroom}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "moto",
+      "img": "{img:transport/motorbike}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "taza",
+      "img": "{img:objects/cup}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "vela",
+      "img": "{img:objects/candle}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "cubo",
+      "img": "{img:objects/bucket}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "pino",
+      "img": "{img:habitats/pine}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "hoja",
+      "img": "{img:nature/leaf}",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "word": "gallo",
+      "img": "{img:animals/gallo}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "perro",
+      "img": "{img:animals/perro}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "cerdo",
+      "img": "{img:animals/cerdo}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "zorro",
+      "img": "{img:animals/zorro}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "panda",
+      "img": "{img:animals/panda}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "oveja",
+      "img": "{img:animals/oveja}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pulpo",
+      "img": "{img:animals/pulpo}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "koala",
+      "img": "{img:animals/koala}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "abeja",
+      "img": "{img:animals/abeja}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "erizo",
+      "img": "{img:animals/erizo}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "cisne",
+      "img": "{img:animals/cisne}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "loro",
+      "img": "{img:animals/loro}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "queso",
+      "img": "{img:food/cheese}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "leche",
+      "img": "{img:food/milk}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "huevo",
+      "img": "{img:food/egg}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "pizza",
+      "img": "{img:food/pizza}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "arroz",
+      "img": "{img:food/rice}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "miel",
+      "img": "{img:food/honey}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "zumo",
+      "img": "{img:food/juice_box}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "lata",
+      "img": "{img:food/canned_food}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "tarta",
+      "img": "{img:food/cake}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "barco",
+      "img": "{img:transport/ship}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "coche",
+      "img": "{img:places/car}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "taxi",
+      "img": "{img:transport/taxi}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "reloj",
+      "img": "{img:objects/watch}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "llave",
+      "img": "{img:objects/key}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "gafas",
+      "img": "{img:objects/sunglasses}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "robot",
+      "img": "{img:objects/robot}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "hielo",
+      "img": "{img:habitats/ice}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "fuego",
+      "img": "{img:nature/fire}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "isla",
+      "img": "{img:nature/island}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "piano",
+      "img": "{img:music/piano}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "cesta",
+      "img": "{img:objects/basket}",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "word": "plato",
+      "img": "{img:food/plate}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "flor",
+      "img": "{img:nature/flower}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "globo",
+      "img": "{img:objects/balloon}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "libro",
+      "img": "{img:objects/book}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "regla",
+      "img": "{img:objects/ruler}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cabra",
+      "img": "{img:animals/cabra}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cebra",
+      "img": "{img:animals/cebra}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tigre",
+      "img": "{img:animals/tigre}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "fresa",
+      "img": "{img:food/strawberry}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tren",
+      "img": "{img:transport/train}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "playa",
+      "img": "{img:places/beach}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "grillo",
+      "img": "{img:animals/grillo}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cangrejo",
+      "img": "{img:animals/cangrejo}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tractor",
+      "img": "{img:transport/tractor}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "trompeta",
+      "img": "{img:music/trumpet}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "estrella",
+      "img": "{img:objects/star}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "abrigo",
+      "img": "{img:clothes/coat}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "conejo",
+      "img": "{img:animals/conejo}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tortuga",
+      "img": "{img:animals/tortuga}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "ardilla",
+      "img": "{img:animals/ardilla}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "jirafa",
+      "img": "{img:animals/jirafa}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "caballo",
+      "img": "{img:animals/caballo}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "ballena",
+      "img": "{img:animals/ballena}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "mariposa",
+      "img": "{img:nature/butterfly}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "elefante",
+      "img": "{img:animals/elefante}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "gallina",
+      "img": "{img:animals/gallina}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "canguro",
+      "img": "{img:animals/canguro}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "camello",
+      "img": "{img:animals/camello}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "gorila",
+      "img": "{img:animals/gorila}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "hormiga",
+      "img": "{img:animals/hormiga}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "caracol",
+      "img": "{img:animals/caracol}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "mochila",
+      "img": "{img:objects/backpack}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cohete",
+      "img": "{img:transport/rocket}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "campana",
+      "img": "{img:objects/bell}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cereza",
+      "img": "{img:food/cherries}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tomate",
+      "img": "{img:food/tomato}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "patata",
+      "img": "{img:food/potato}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cebolla",
+      "img": "{img:food/onion}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "pepino",
+      "img": "{img:food/cucumber}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "manzana",
+      "img": "{img:food/apple}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "naranja",
+      "img": "{img:food/orange}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "pelota",
+      "img": "{img:objects/soccer_ball}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "paraguas",
+      "img": "{img:objects/umbrella}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cuchara",
+      "img": "{img:objects/spoon}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tijeras",
+      "img": "{img:objects/scissors}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "escoba",
+      "img": "{img:objects/broom}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "maleta",
+      "img": "{img:objects/luggage}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "regalo",
+      "img": "{img:objects/gift}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "guitarra",
+      "img": "{img:music/guitar}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "tambor",
+      "img": "{img:music/drum}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "cometa",
+      "img": "{img:objects/kite}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "corona",
+      "img": "{img:objects/crown}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "vestido",
+      "img": "{img:clothes/dress}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "bufanda",
+      "img": "{img:clothes/scarf}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "guantes",
+      "img": "{img:clothes/gloves}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "galleta",
+      "img": "{img:food/cookie}",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "word": "helado",
+      "img": "{img:food/icecream}",
+      "courses": [
+        "p2"
+      ]
+    }
+  ]
+}
