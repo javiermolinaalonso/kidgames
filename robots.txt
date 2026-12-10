@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://javiermolinaalonso.github.io/kidgames/sitemap.xml
+Sitemap: https://colejuegos.es/sitemap.xml
