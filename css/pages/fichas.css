@@ -210,6 +210,35 @@
   color: var(--ink);
 }
 
+/* «Por dónde empezar» (página de Infantil 5 años) */
+.listing-start {
+  max-width: 70ch;
+  padding: 18px 22px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.listing-start p {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+}
+.start-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 1.4em;
+  line-height: 1.5;
+}
+.start-list a {
+  color: var(--ink);
+  font-weight: 800;
+}
+.start-note {
+  display: block;
+  color: var(--ink-soft);
+  font-size: .92rem;
+}
+
 /* Enlaces a los cursos en el pie */
 .site-courses {
   display: grid;

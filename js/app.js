@@ -19,8 +19,10 @@
     const tabs = Array.from(document.querySelectorAll('[data-stage-tab]'));
     let activeStage = 'Infantil';
 
-    // Las tarjetas vienen en el HTML (las genera scripts/build.js): aquí solo se elige la etapa
-    // visible y se ponen las estrellas guardadas en este dispositivo.
+    // Las tarjetas vienen todas visibles en el HTML, con un encabezado por etapa (las genera
+    // scripts/build.js): con JavaScript se usan las pestañas, así que se ocultan los encabezados
+    // y la etapa no elegida, y se ponen las estrellas guardadas en este dispositivo.
+    grid.querySelectorAll('[data-stage-heading]').forEach(heading => { heading.hidden = true; });
     function render() {
       grid.querySelectorAll('[data-stage]').forEach(card => { card.hidden = card.dataset.stage !== activeStage; });
       grid.querySelectorAll('[data-course-stars]').forEach(el => {
@@ -51,6 +53,7 @@
     }
 
     render();
+    grid.dataset.ready = 'true';
   }
 
   /* ================= LUDOTECA ================= */
@@ -61,7 +64,7 @@
     const courseId = param('curso');
     const course = COURSE_BY_ID[courseId];
     if (!course) {
-      window.location.replace('index.html');
+      window.location.replace('./');
       return;
     }
 
@@ -83,7 +86,7 @@
       const completed = Cole.completedCount(courseId);
       hero.innerHTML = `
         <div class="lobby-hero__copy">
-          <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Cambiar de curso</a>
+          <a class="back-link" href="./"><span aria-hidden="true">←</span> Cambiar de curso</a>
           <span class="eyebrow">${course.stage}${course.stage === 'Infantil' ? '' : ` · ${course.cycle}`}</span>
           <h1>${course.name}</h1>
           <p>${course.tagline}. Elige un juego y practica lo que estás aprendiendo en el cole.</p>

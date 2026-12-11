@@ -144,6 +144,30 @@ for (const rel of pages) {
   if (!isCourse && !href.endsWith('/') && !catalogHtml.includes(`href="${href}"`)) errors.push(`contenido.html: falta el enlace a ${href}`);
 }
 
+// portada navegable sin JavaScript (issue CJ-05): las 9 tarjetas de curso sin hidden, con encabezado por etapa
+{
+  const cards = [...home.matchAll(/<a class="course-card"[^>]*>/g)].map(m => m[0]);
+  if (cards.length !== 9) errors.push(`index.html: ${cards.length} tarjetas de curso (deben ser 9)`);
+  cards.filter(c => /\shidden\b/.test(c)).forEach(c => errors.push(`index.html: tarjeta de curso con hidden: ${(c.match(/href="([^"]*)"/) || [])[1]}`));
+  for (const st of ['Infantil', 'Primaria']) if (!home.includes(`data-stage-heading="${st}"`)) errors.push(`index.html: falta el encabezado de ${st}`);
+  if (!/<title>Juegos educativos online para Infantil y Primaria \| ColeJuegos<\/title>/.test(home)) errors.push('index.html: título');
+}
+// ningún enlace propio apunta a index.html (se usa ./ o la carpeta)
+for (const rel of [...pages, ...fs.readdirSync(ROOT).filter(f => f.endsWith('.html'))]) {
+  const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+  for (const [, href] of html.matchAll(/<a [^>]*href="([^"]*)"/g)) {
+    if (/(^|\/)index\.html([?#]|$)/.test(href) || href === '') errors.push(`${rel}: enlace propio a «${href}» (usa ./)`);
+  }
+}
+// Infantil 5 años: «Por dónde empezar» con 3 juegos que existen en el curso
+{
+  const inf5 = fs.readFileSync(path.join(ROOT, 'cursos/infantil-5-anos/index.html'), 'utf8');
+  const block = (inf5.match(/<h2>Por dónde empezar<\/h2>[\s\S]*?<\/section>/) || [''])[0];
+  const links = [...block.matchAll(/<li><a href="([^"]*)"/g)].map(m => m[1]);
+  if (links.length !== 3) errors.push(`infantil-5-anos: «Por dónde empezar» con ${links.length} juegos (deben ser 3)`);
+  links.forEach(h => { if (!/^\.\.\/\.\.\/cursos\/infantil-5-anos\/[a-z0-9-]+\.html$/.test(h) || !fs.existsSync(path.join(ROOT, h.replace(/^(\.\.\/)+/, '')))) errors.push(`infantil-5-anos: «Por dónde empezar» enlaza ${h}`); });
+}
+
 for (const loc of locs) {
   const rel = loc.slice(SITE.length);
   const file = rel === '' || rel.endsWith('/') ? rel + 'index.html' : rel;

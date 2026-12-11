@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#FFF7EA">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎒</text></svg>">
   <!-- build:styles -->
-  <link rel="stylesheet" href="css/colejuegos.css?v=66220b45">
+  <link rel="stylesheet" href="css/colejuegos.css?v=e582ac19">
   <!-- /build:styles -->
   <!-- build:analytics -->
   <script>
@@ -130,13 +130,13 @@
       const courseId = params.get('curso');
 
       if (!gameId) {
-        window.location.replace('index.html');
+        window.location.replace('./');
         return;
       }
 
       const game = GameRegistry.get(gameId);
       if (!game) {
-        window.location.replace('index.html');
+        window.location.replace('./');
         return;
       }
 
