@@ -184,6 +184,138 @@
     "fairy": {
       "emoji": "🧚",
       "status": "ready"
+    },
+    "man_dancing": {
+      "emoji": "🕺",
+      "status": "ready"
+    },
+    "woman_cook": {
+      "emoji": "👩‍🍳",
+      "status": "ready"
+    },
+    "man_cook": {
+      "emoji": "👨‍🍳",
+      "status": "ready"
+    },
+    "man_artist": {
+      "emoji": "👨‍🎨",
+      "status": "ready"
+    },
+    "man_singer": {
+      "emoji": "👨‍🎤",
+      "status": "ready"
+    },
+    "woman_singer": {
+      "emoji": "👩‍🎤",
+      "status": "ready"
+    },
+    "man_computer": {
+      "emoji": "👨‍💻",
+      "status": "ready"
+    },
+    "holding_hands": {
+      "emoji": "🧑‍🤝‍🧑",
+      "status": "ready"
+    },
+    "skier": {
+      "emoji": "⛷️",
+      "status": "ready"
+    },
+    "writing_hand": {
+      "emoji": "✍️",
+      "status": "ready"
+    },
+    "speaking": {
+      "emoji": "🗣️",
+      "status": "ready"
+    },
+    "bath": {
+      "emoji": "🛀",
+      "status": "ready"
+    },
+    "in_bed": {
+      "emoji": "🛌",
+      "status": "ready"
+    },
+    "woman_teacher": {
+      "emoji": "👩‍🏫",
+      "status": "ready"
+    },
+    "woman_feeding_baby": {
+      "emoji": "👩‍🍼",
+      "status": "ready"
+    },
+    "horse_racing": {
+      "emoji": "🏇",
+      "status": "ready"
+    },
+    "woman_swimming": {
+      "emoji": "🏊‍♀️",
+      "status": "ready"
+    },
+    "man_swimming": {
+      "emoji": "🏊‍♂️",
+      "status": "ready"
+    },
+    "man_cycling": {
+      "emoji": "🚴‍♂️",
+      "status": "ready"
+    },
+    "woman_cycling": {
+      "emoji": "🚴‍♀️",
+      "status": "ready"
+    },
+    "woman_climbing": {
+      "emoji": "🧗‍♀️",
+      "status": "ready"
+    },
+    "man_running": {
+      "emoji": "🏃‍♂️",
+      "status": "ready"
+    },
+    "woman_walking": {
+      "emoji": "🚶‍♀️",
+      "status": "ready"
+    },
+    "woman_yoga": {
+      "emoji": "🧘‍♀️",
+      "status": "ready"
+    },
+    "man_cartwheel": {
+      "emoji": "🤸‍♂️",
+      "status": "ready"
+    },
+    "woman_surfing": {
+      "emoji": "🏄‍♀️",
+      "status": "ready"
+    },
+    "woman_basketball": {
+      "emoji": "⛹️‍♀️",
+      "status": "ready"
+    },
+    "man_juggling": {
+      "emoji": "🤹‍♂️",
+      "status": "ready"
+    },
+    "man_rowing": {
+      "emoji": "🚣‍♂️",
+      "status": "ready"
+    },
+    "man_lifting": {
+      "emoji": "🏋️‍♂️",
+      "status": "ready"
+    },
+    "woman_raising_hand": {
+      "emoji": "🙋‍♀️",
+      "status": "ready"
+    },
+    "women_dancing": {
+      "emoji": "👯‍♀️",
+      "status": "ready"
+    },
+    "man_golf": {
+      "emoji": "🏌️‍♂️",
+      "status": "ready"
     }
   }
 }

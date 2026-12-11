@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "e26ef5a4494874c4",
+    "hash": "adf298b41f58b1b3",
     "date": "2026-12-11"
   },
   "contenido.html": {
-    "hash": "70860edadbca956b",
+    "hash": "f3a77668d507ccab",
     "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/index.html": {
@@ -148,7 +148,7 @@
     "date": "2026-12-10"
   },
   "cursos/4-primaria/index.html": {
-    "hash": "5d3a3245c6532f44",
+    "hash": "b043c6853c9b49d0",
     "date": "2026-12-11"
   },
   "cursos/4-primaria/conocimiento-del-medio/index.html": {
@@ -168,7 +168,7 @@
     "date": "2026-12-10"
   },
   "cursos/5-primaria/index.html": {
-    "hash": "2edbf4ba729a2f38",
+    "hash": "40f10d59663b8cb0",
     "date": "2026-12-11"
   },
   "cursos/5-primaria/matematicas/index.html": {
@@ -184,7 +184,7 @@
     "date": "2026-12-11"
   },
   "cursos/6-primaria/index.html": {
-    "hash": "a855014cfb012e10",
+    "hash": "2cd557e29f0f60bd",
     "date": "2026-12-11"
   },
   "cursos/6-primaria/matematicas/index.html": {
@@ -527,6 +527,10 @@
     "hash": "4d8864d82385a99f",
     "date": "2026-12-11"
   },
+  "cursos/4-primaria/acciones.html": {
+    "hash": "0ab47e956c051f94",
+    "date": "2026-12-11"
+  },
   "cursos/4-primaria/calculo-mental.html": {
     "hash": "91562a7b635e461f",
     "date": "2026-12-10"
@@ -623,6 +627,10 @@
     "hash": "0c12abdaf47972a8",
     "date": "2026-12-11"
   },
+  "cursos/5-primaria/acciones.html": {
+    "hash": "eeef5544b328aa41",
+    "date": "2026-12-11"
+  },
   "cursos/5-primaria/acentos.html": {
     "hash": "f62a09f4c415cfc0",
     "date": "2026-12-11"
@@ -697,6 +705,10 @@
   },
   "cursos/5-primaria/valores.html": {
     "hash": "57a2d668294c653b",
+    "date": "2026-12-11"
+  },
+  "cursos/6-primaria/acciones.html": {
+    "hash": "11de1ebc5c8103db",
     "date": "2026-12-11"
   },
   "cursos/6-primaria/acentos.html": {

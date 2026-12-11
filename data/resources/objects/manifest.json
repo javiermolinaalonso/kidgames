@@ -384,6 +384,46 @@
     "biberon": {
       "emoji": "🍼",
       "status": "ready"
+    },
+    "microphone": {
+      "emoji": "🎤",
+      "status": "ready"
+    },
+    "fork_knife": {
+      "emoji": "🍽️",
+      "status": "ready"
+    },
+    "skateboard": {
+      "emoji": "🛹",
+      "status": "ready"
+    },
+    "alarm_clock": {
+      "emoji": "⏰",
+      "status": "ready"
+    },
+    "camera": {
+      "emoji": "📷",
+      "status": "ready"
+    },
+    "tent": {
+      "emoji": "⛺",
+      "status": "ready"
+    },
+    "shopping_trolley": {
+      "emoji": "🛒",
+      "status": "ready"
+    },
+    "letter": {
+      "emoji": "✉️",
+      "status": "ready"
+    },
+    "sandcastle": {
+      "emoji": "🏰",
+      "status": "ready"
+    },
+    "open_book": {
+      "emoji": "📖",
+      "status": "ready"
     }
   }
 }
