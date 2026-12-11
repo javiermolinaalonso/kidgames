@@ -316,6 +316,34 @@
     "man_golf": {
       "emoji": "🏌️‍♂️",
       "status": "ready"
+    },
+    "farmer": {
+      "emoji": "🧑‍🌾",
+      "status": "ready"
+    },
+    "mechanic": {
+      "emoji": "🧑‍🔧",
+      "status": "ready"
+    },
+    "scientist": {
+      "emoji": "🧑‍🔬",
+      "status": "ready"
+    },
+    "builder": {
+      "emoji": "👷",
+      "status": "ready"
+    },
+    "office_worker": {
+      "emoji": "🧑‍💼",
+      "status": "ready"
+    },
+    "doctor": {
+      "emoji": "🧑‍⚕️",
+      "status": "ready"
+    },
+    "pilot": {
+      "emoji": "🧑‍✈️",
+      "status": "ready"
     }
   }
 }

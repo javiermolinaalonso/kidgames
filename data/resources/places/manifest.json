@@ -80,6 +80,42 @@
     "iglesia": {
       "emoji": "⛪",
       "status": "ready"
+    },
+    "bank": {
+      "emoji": "🏦",
+      "status": "ready"
+    },
+    "post_office": {
+      "emoji": "🏤",
+      "status": "ready"
+    },
+    "hotel": {
+      "emoji": "🏨",
+      "status": "ready"
+    },
+    "shop": {
+      "emoji": "🏪",
+      "status": "ready"
+    },
+    "department_store": {
+      "emoji": "🏬",
+      "status": "ready"
+    },
+    "stadium": {
+      "emoji": "🏟️",
+      "status": "ready"
+    },
+    "museum": {
+      "emoji": "🏛️",
+      "status": "ready"
+    },
+    "playground": {
+      "emoji": "🛝",
+      "status": "ready"
+    },
+    "supermarket": {
+      "emoji": "🛒",
+      "status": "ready"
     }
   }
 }
