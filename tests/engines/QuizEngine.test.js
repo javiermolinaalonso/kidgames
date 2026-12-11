@@ -95,6 +95,27 @@ describe('SortEngine', () => {
     expect(!!$('.feedback--reveal')).toBe(true);
     expect($('[data-bin="a"]').classList.contains('is-correct')).toBe(true);
   });
+
+  it('por defecto habla en castellano y sin atributo lang', () => {
+    startEngine(SortEngine, 'sort', rounds, { bins });
+    expect($('.speak-btn').dataset.lang).toBe('es-ES');
+    expect($('.speak-btn').dataset.speak).toBe('¿Dónde va Plátano?');
+    expect($('.waste-card').hasAttribute('lang')).toBe(false);
+  });
+
+  it('config.sort.lang cambia la voz y marca el idioma; round.say sustituye la frase', () => {
+    const data = { config: { sort: { prompt: 'Where?', say: '{name}. Where?', lang: 'en-GB' } } };
+    startEngine(SortEngine, 'sort', [{ name: 'apple', bin: 'a', explanation: 'e' }, { name: 'run', sentence: 'I run.', say: 'Is run a verb?', bin: 'b', explanation: 'e' }], { bins, data });
+    expect($('.speak-btn').dataset.lang).toBe('en-GB');
+    expect($('.speak-btn').dataset.speak).toBe('apple. Where?');
+    expect($('.waste-card').getAttribute('lang')).toBe('en');
+    expect($('[data-bin="a"]').getAttribute('lang')).toBe('en');
+    expect(!!$('.waste-emoji')).toBe(false);
+    $('[data-bin="a"]').click();
+    $('#next-round').click();
+    expect($('.speak-btn').dataset.speak).toBe('Is run a verb?');
+    expect($('.sort-sentence mark').textContent).toBe('run');
+  });
 });
 
 describe('CoinsEngine', () => {

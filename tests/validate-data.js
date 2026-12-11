@@ -536,7 +536,7 @@ for (const dataId of targets) {
         return;
       }
       if (!r.explanation) err(`${tag} sin explanation`);
-      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence, r.bin]);
+      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence, r.bin, r.name]);
       if (seen.has(sig)) err(`${tag} ronda duplicada`); seen.add(sig);
       if (game.mode === 'quiz') {
         if (typeof r.syllables === 'number') { if (!r.word || r.syllables < 1 || r.syllables > 4) err(`${tag} sílabas fuera de 1-4`); }
@@ -557,7 +557,9 @@ for (const dataId of targets) {
         }
       } else if (game.mode === 'sort') {
         const bin = (d.bins || []).find(b => b.id === r.bin);
-        if ((!r.item && !r.sentence) || !r.name || !bin) err(`${tag} sort inválido`);
+        // Sin dibujo ni frase solo en juegos de idiomas (config.sort.lang): la tarjeta muestra la palabra escrita
+        const textOnly = !r.item && !r.sentence;
+        if (!r.name || !bin || (textOnly && !(d.config && d.config.sort && d.config.sort.lang))) err(`${tag} sort inválido`);
         else {
           if (bin.courses) (r.courses || game.courses).forEach(c => { if (!bin.courses.includes(c)) err(`${tag} el contenedor ${bin.id} no está en ${c}`); });
           if (r.sentence && !new RegExp(`(^|[^\\p{L}])${r.name}(?![\\p{L}])`, 'iu').test(r.sentence)) err(`${tag} la frase no contiene «${r.name}»`);
