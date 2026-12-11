@@ -93,7 +93,24 @@ const STARTERS = {
   ]
 };
 
-function createSeo({ SITE, courses, areas, games, styles, analytics = '', ogImage = () => null }) {
+/**
+ * Entidad única del sitio para el JSON-LD de todas las páginas: el WebSite (@id <SITE>#website)
+ * y quien lo publica (@id <SITE>#organization). Solo datos confirmados: nombre, URL, contacto y
+ * titular, los mismos del aviso legal (config de package.json). Sin sameAs, logos ni reseñas.
+ */
+function siteGraph(SITE, config = {}, extra = {}) {
+  const ids = { website: SITE + '#website', organization: SITE + '#organization' };
+  return [
+    { '@type': 'WebSite', '@id': ids.website, name: 'ColeJuegos', url: SITE, inLanguage: 'es-ES', publisher: { '@id': ids.organization }, ...extra },
+    {
+      '@type': 'Organization', '@id': ids.organization, name: 'ColeJuegos', url: SITE,
+      ...(config.contact ? { email: config.contact } : {}),
+      ...(config.owner ? { founder: { '@type': 'Person', name: config.owner } } : {})
+    }
+  ];
+}
+
+function createSeo({ SITE, config = {}, courses, areas, games, styles, analytics = '', ogImage = () => null }) {
   const paths = makePaths(courses);
   const courseList = Object.values(courses);
   const gameList = Object.values(games).sort((a, b) => a.title.localeCompare(b.title, 'es'));
@@ -103,6 +120,8 @@ function createSeo({ SITE, courses, areas, games, styles, analytics = '', ogImag
   const hasAreaPage = (courseId, areaId) => gamesFor(courseId, areaId).length >= 2;
   const abs = p => SITE + (p === 'index.html' ? '' : p);
 
+  const site = siteGraph(SITE, config);
+  const WEBSITE = { '@id': SITE + '#website' }, PUBLISHER = { '@id': SITE + '#organization' };
   const ld = obj => `  <script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
   const breadcrumbLd = crumbs => ({
     '@type': 'BreadcrumbList',
@@ -152,7 +171,7 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
         <div><h2>Juegos de Primaria</h2><ul>${group('Primaria')}</ul></div>
       </nav>
       <nav class="site-legal" aria-label="Información legal">
-        <ul><li><a href="${pre}aviso-legal.html">Aviso legal</a></li><li><a href="${pre}privacidad.html">Privacidad</a></li><li><a href="${pre}cookies.html">Cookies</a></li></ul>
+        <ul><li><a href="${pre}aviso-legal.html">Aviso legal</a></li><li><a href="${pre}privacidad.html">Privacidad</a></li><li><a href="${pre}cookies.html">Cookies</a></li><li><a href="${pre}sobre.html">Sobre ColeJuegos</a></li></ul>
       </nav>`;
   }
 
@@ -239,9 +258,11 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
           about: area.name,
           ...(minutes ? { timeRequired: `PT${minutes}M` } : {}),
           ...(aligned.length ? { educationalAlignment: aligned } : {}),
-          publisher: { '@type': 'Organization', name: 'ColeJuegos', url: SITE }
+          isPartOf: WEBSITE,
+          publisher: PUBLISHER
         },
-        breadcrumbLd(crumbs)
+        breadcrumbLd(crumbs),
+        ...site
       ]
     };
     const list = items => `<ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>`;
@@ -358,9 +379,10 @@ ${scripts.map(s => `  <script src="${pre}${s}" defer></script>`).join('\n')}
     const jsonLd = {
       '@context': 'https://schema.org',
       '@graph': [
-        { '@type': 'CollectionPage', name: h1, description, url: abs(p), inLanguage: 'es-ES', isPartOf: { '@type': 'WebSite', name: 'ColeJuegos', url: SITE } },
+        { '@type': 'CollectionPage', name: h1, description, url: abs(p), inLanguage: 'es-ES', isPartOf: WEBSITE },
         { '@type': 'ItemList', itemListElement: itemList.map(([g, cid], i) => ({ '@type': 'ListItem', position: i + 1, name: g.title, url: abs(paths.game(g.id, cid)) })) },
-        breadcrumbLd(crumbs)
+        breadcrumbLd(crumbs),
+        ...site
       ]
     };
     return `<!DOCTYPE html>
@@ -472,12 +494,14 @@ ${sameArea.length ? `      <h2>${esc(area.name)} en otros cursos</h2>
   }
 
   /** Página de texto (aviso legal, privacidad…) con la cabecera y el pie del sitio */
-  function textPage({ p, title, description, h1, body }) {
+  function textPage({ p, title, description, h1, body, type }) {
     const pre = prefixOf(p);
+    // la página «Sobre» declara su tipo (AboutPage) y la entidad del sitio
+    const jsonLd = type ? `\n${ld({ '@context': 'https://schema.org', '@graph': [{ '@type': type, name: h1, description, url: abs(p), inLanguage: 'es-ES', isPartOf: WEBSITE, about: PUBLISHER }, ...site] })}` : '';
     return `<!DOCTYPE html>
 <html lang="es">
 <head>
-${head({ title, description, p })}
+${head({ title, description, p })}${jsonLd}
 </head>
 <body class="page-listing">
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -497,4 +521,4 @@ ${footer(pre)}
   return { gamePage, listingPages, textPage, siteNav, paths, fileOf };
 }
 
-module.exports = { createSeo, forCourse, slugify, courseSlug, plain, examplesFor };
+module.exports = { createSeo, siteGraph, forCourse, slugify, courseSlug, plain, examplesFor };

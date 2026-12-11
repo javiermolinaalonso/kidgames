@@ -57,7 +57,7 @@ const cssVersion = require('crypto').createHash('sha1').update(bundle).digest('h
 const styles = prefix => `  <link rel="stylesheet" href="${prefix}${BUNDLE}?v=${cssVersion}">`;
 
 // --- estadísticas sin cookies y páginas legales (scripts/lib/legal.js)
-const { analyticsSnippet, legalPages } = require('./lib/legal');
+const { analyticsSnippet, legalPages, aboutPage } = require('./lib/legal');
 const analytics = analyticsSnippet(CONFIG);
 const withAnalytics = html => {
   if (!analytics) return html;
@@ -66,10 +66,10 @@ const withAnalytics = html => {
   return html.replace('</head>', block + '</head>');
 };
 
-const { createSeo } = require('./lib/seo');
+const { createSeo, siteGraph } = require('./lib/seo');
 // imagen para compartir de cada ficha y curso (la dibuja scripts/og.js): solo si está al día
 const ogByPage = new Map();
-const seo = createSeo({ SITE, courses, areas, games, styles, analytics, ogImage: p => ogByPage.get(p) || null });
+const seo = createSeo({ SITE, config: CONFIG, courses, areas, games, styles, analytics, ogImage: p => ogByPage.get(p) || null });
 {
   const { ogSpecs, hashOf, STATE } = require('./lib/og');
   const state = fs.existsSync(path.join(ROOT, STATE)) ? JSON.parse(read(STATE)) : {};
@@ -122,9 +122,9 @@ function withShareMeta(file, html) {
   ];
   // portada: datos estructurados del sitio
   if (file === 'index.html') lines.push(`<script type="application/ld+json">${JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'WebSite', name: 'ColeJuegos', url: SITE, inLanguage: 'es-ES',
-    description: desc, audience: { '@type': 'EducationalAudience', educationalRole: 'student' }
-  })}</script>`);
+    '@context': 'https://schema.org',
+    '@graph': siteGraph(SITE, CONFIG, { description: desc, audience: { '@type': 'EducationalAudience', educationalRole: 'student' } })
+  }).replace(/</g, '\\u003c')}</script>`);
   const block = `  <!-- build:meta -->\n${lines.map(l => '  ' + l).join('\n')}\n  <!-- /build:meta -->\n`;
   if (html.includes('<!-- build:meta -->')) return html.replace(/ {2}<!-- build:meta -->[\s\S]*?<!-- \/build:meta -->\n/, block);
   return html.replace(/ {2}<link rel="icon"/, block + '  <link rel="icon"');
@@ -185,6 +185,9 @@ listings.forEach(l => write(seo.fileOf(l.p), l.html));
 
 // --- páginas legales
 for (const page of legalPages(CONFIG, SITE)) write(page.p, seo.textPage(page));
+// --- «Sobre ColeJuegos» (quién publica, cómo se eligen los juegos): indexable, en el sitemap
+const ABOUT = aboutPage(CONFIG, SITE);
+write(ABOUT.p, seo.textPage({ ...ABOUT, type: 'AboutPage' }));
 
 // --- archivos del sitio: manifiesto PWA, 404, robots y sitemap
 write('manifest.webmanifest', JSON.stringify({
@@ -243,7 +246,7 @@ function lastmodOf(file) {
   const prev = lastmodState[file];
   return { hash, date: prev && prev.hash === hash ? prev.date : today };
 }
-const sitemapFiles = ['index.html', 'contenido.html', ...listings.map(l => seo.fileOf(l.p)), ...[...expected].sort()];
+const sitemapFiles = ['index.html', 'contenido.html', ABOUT.p, ...listings.map(l => seo.fileOf(l.p)), ...[...expected].sort()];
 const urlOfFile = f => SITE + f.replace(/(^|\/)index\.html$/, '$1');
 const lastmods = Object.fromEntries(sitemapFiles.map(f => [f, lastmodOf(f)]));
 write(LASTMOD, JSON.stringify(lastmods, null, 2) + '\n');
