@@ -80,6 +80,19 @@ function examplesFor(game, courseId) {
   return null;
 }
 
+// «Por dónde empezar» en las páginas de curso: 3 juegos con una tarea que se comprueba al jugar.
+// La nota de voz y lectura se ha comprobado en la mecánica de cada juego (datos y motor) antes de escribirla.
+const STARTERS = {
+  inf5: [
+    { id: 'animales', task: 'Escucha «¿Quién dice muuu?» y toca el animal que hace ese sonido.',
+      note: 'Con voz: el navegador lee la pregunta y el altavoz la repite. Las respuestas son dibujos de animales con su nombre; no hace falta leer.' },
+    { id: 'contar', task: 'Cuenta los dibujos y toca el número que dice cuántos hay.',
+      note: 'Con voz que lee la pregunta. Hay que reconocer los números hasta el 10; en las rondas de comparar, las respuestas son palabras cortas («Flores», «Igual»).' },
+    { id: 'sonidos', task: 'Escucha una palabra, como «gato», y toca la letra con la que empieza.',
+      note: 'Con voz que dice la palabra, junto a su dibujo. Hay que reconocer letras, no leer palabras.' }
+  ]
+};
+
 function createSeo({ SITE, courses, areas, games, styles, analytics = '', ogImage = () => null }) {
   const paths = makePaths(courses);
   const courseList = Object.values(courses);
@@ -100,7 +113,7 @@ function createSeo({ SITE, courses, areas, games, styles, analytics = '', ogImag
       <ol>
         ${crumbs.map(([name, p], i) => i === crumbs.length - 1
           ? `<li><span aria-current="page">${esc(name)}</span></li>`
-          : `<li><a href="${pre}${p === 'index.html' ? '' : p}">${esc(name)}</a></li>`).join('\n        ')}
+          : `<li><a href="${p === 'index.html' ? pre || './' : pre + p}">${esc(name)}</a></li>`).join('\n        ')}
       </ol>
     </nav>`;
 
@@ -146,12 +159,12 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
   function header(pre) {
     return `  <header class="site-header">
     <div class="container site-header__inner">
-      <a class="brand" href="${pre}" aria-label="ColeJuegos, ir al inicio">
+      <a class="brand" href="${pre || './'}" aria-label="ColeJuegos, ir al inicio">
         <span class="brand-mark" aria-hidden="true">🎒</span>
         <span class="brand-name">Cole<span>Juegos</span></span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="${pre}#cursos">Cursos</a>
+        <a href="${pre || './'}#cursos">Cursos</a>
         <a href="${pre}contenido.html">Contenido</a>
       </nav>
     </div>
@@ -339,7 +352,7 @@ ${scripts.map(s => `  <script src="${pre}${s}" defer></script>`).join('\n')}
   }
 
   // ---------- página de curso y de curso × área ----------
-  function listingPage({ p, title, description, h1, lead, crumbs, sections, aside, color }) {
+  function listingPage({ p, title, description, h1, lead, crumbs, sections, aside, color, intro = () => '' }) {
     const pre = prefixOf(p);
     const itemList = sections.flatMap(s => s.games.map(g => [g, s.courseId]));
     const jsonLd = {
@@ -364,7 +377,7 @@ ${header(pre)}
 ${breadcrumbNav(crumbs, pre)}
     <h1>${esc(h1)}</h1>
     <p class="listing-lead">${lead}</p>
-${sections.map(s => `
+${intro(pre)}${sections.map(s => `
     <section class="listing-section" style="--c:${s.area.color};--soft:${s.area.soft}">
       <h2>${s.href ? `<a href="${pre}${s.href}">` : ''}<span aria-hidden="true">${s.area.emoji}</span> ${esc(s.heading)}${s.href ? '</a>' : ''}</h2>
       <ul class="seo-cards">
@@ -380,6 +393,21 @@ ${footer(pre)}
 `;
   }
 
+  function startHere(course, pre) {
+    const list = STARTERS[course.id];
+    if (!list) return '';
+    list.forEach(s => { if (!games[s.id] || !games[s.id].courses.includes(course.id)) throw new Error(`STARTERS: ${s.id} no está en ${course.id}`); });
+    return `
+    <section class="listing-section listing-start">
+      <h2>Por dónde empezar</h2>
+      <p>Tres juegos para la primera partida. Cada uno tiene una tarea que se ve enseguida si sale bien.</p>
+      <ol class="start-list">
+        ${list.map(s => { const g = games[s.id]; return `<li><a href="${pre}${paths.game(g.id, course.id)}"><span aria-hidden="true">${g.emoji}</span> ${esc(g.title)}</a>: ${esc(s.task)} <span class="start-note">${esc(s.note)}</span></li>`; }).join('\n        ')}
+      </ol>
+    </section>
+`;
+  }
+
   function coursePage(course) {
     const p = paths.course(course), label = course.stage === 'Infantil' ? `Infantil ${course.name}` : course.name;
     const games = gamesFor(course.id), areaIds = areasFor(course.id);
@@ -392,6 +420,7 @@ ${footer(pre)}
       title: `${h1} · Juegos gratis online · ColeJuegos`,
       lead: `${games.length} juegos cortos para ${esc(ageLabel(course))}, de ${esc(course.stage)}${course.stage === 'Infantil' ? '' : ` (${esc(course.cycle)})`}. ${esc(course.tagline)}: cada juego trabaja una parte del currículo LOMLOE de ${esc(join(areaNames))}. Se juega en el navegador, sin registro ni anuncios. <a href="${prefixOf(p)}juegos.html?curso=${course.id}">Abrir la ludoteca de ${esc(label)}</a> para ver tus estrellas.`,
       crumbs: [['Inicio', 'index.html'], [label, p]],
+      intro: pre => startHere(course, pre),
       sections: areaIds.map(a => ({
         area: areas[a], courseId: course.id, heading: areas[a].name,
         href: hasAreaPage(course.id, a) ? paths.courseArea(course, areas[a]) : null,

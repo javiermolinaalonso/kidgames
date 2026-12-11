@@ -694,6 +694,25 @@ a {
   gap: 20px;
 }
 
+/* Encabezado de etapa: solo sin JavaScript (con JS se eligen con las pestañas) */
+.course-stage {
+  grid-column: 1 / -1;
+  margin: 8px 0 -4px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+/* Sin JS las pestañas no hacen nada: se ven los dos grupos con su encabezado */
+html:not(.js) .stage-tabs {
+  display: none;
+}
+
+/* Con JS, mientras app.js arranca, se muestra ya solo Infantil (evita el salto de la rejilla) */
+.js .course-stage,
+.js .course-grid:not([data-ready]) .course-card[data-stage="Primaria"] {
+  display: none;
+}
+
 .course-card {
   display: flex;
   flex-direction: column;
@@ -4783,6 +4802,35 @@ a {
 }
 .listing-section h2 a {
   color: var(--ink);
+}
+
+/* «Por dónde empezar» (página de Infantil 5 años) */
+.listing-start {
+  max-width: 70ch;
+  padding: 18px 22px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.listing-start p {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+}
+.start-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 1.4em;
+  line-height: 1.5;
+}
+.start-list a {
+  color: var(--ink);
+  font-weight: 800;
+}
+.start-note {
+  display: block;
+  color: var(--ink-soft);
+  font-size: .92rem;
 }
 
 /* Enlaces a los cursos en el pie */

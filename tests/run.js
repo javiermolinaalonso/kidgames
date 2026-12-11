@@ -2,7 +2,7 @@
 /**
  * Ejecutor de tests: npm test
  *  1. Sintaxis de todos los .js (node --check)
- *  2. Páginas al día (scripts/build.js --check) y SEO de las páginas indexables (tests/check-seo.js)
+ *  2. Páginas al día (scripts/build.js --check), SEO de las páginas indexables (tests/check-seo.js) y portada (tests/check-home.js)
  *  3. Datos de los juegos (tests/validate-data.js)
  *  4. Tests unitarios y de motores (tests/**\/*.test.js) en jsdom
  *  5. Contrato: cada juego en cada curso se juega completo hasta los resultados
@@ -44,6 +44,8 @@ async function main() {
   build.ok ? ok(build.out.replace('✓ ', '')) : bad(build.out);
   const seo = sh('tests/check-seo.js', []);
   seo.ok ? ok(seo.out.replace('✓ ', '')) : bad('\n' + seo.out);
+  const home = sh('tests/check-home.js', []);
+  home.ok ? ok(home.out.replace('✓ ', '')) : bad('\n' + home.out);
 
   const { CSS } = require('../scripts/lib/manifest');
   const onDisk = walk(path.join(ROOT, 'css'), /\.css$/).map(f => path.relative(ROOT, f).split(path.sep).join('/'));

@@ -24,13 +24,19 @@ function createCatalog({ courses, areas, games, upcoming = [], paths }) {
     return joinList(ids.map(id => courses[id].short));
   }
 
-  // ---------- portada: tarjetas de curso (todas en el HTML; el JS solo muestra la etapa elegida y las estrellas)
+  // ---------- portada: tarjetas de curso, todas visibles en el HTML con un encabezado por etapa.
+  // Sin JavaScript se ven los dos grupos; js/app.js (initHome) oculta los encabezados y la etapa no elegida.
+  const STAGE_HEADINGS = { Infantil: ['🧸', 'Educación Infantil · 3 a 5 años'], Primaria: ['🚀', 'Educación Primaria · 1º a 6º'] };
   function homeCourses() {
+    let lastStage = null;
     return courseList.map(course => {
+      const heading = course.stage === lastStage ? '' : `
+          <h3 class="course-stage" data-stage-heading="${esc(course.stage)}"><span aria-hidden="true">${(STAGE_HEADINGS[course.stage] || [''])[0]}</span> ${esc((STAGE_HEADINGS[course.stage] || [, course.stage])[1])}</h3>`;
+      lastStage = course.stage;
       const list = gamesFor(course.id);
       const areaEmojis = [...new Set(list.map(g => g.area))].slice(0, 4).map(a => areas[a].emoji).join(' ');
-      return `
-          <a class="course-card" href="${paths.course(course)}" data-stage="${esc(course.stage)}"${course.stage === 'Infantil' ? '' : ' hidden'} style="--c:${course.color};--soft:${course.soft}">
+      return `${heading}
+          <a class="course-card" href="${paths.course(course)}" data-stage="${esc(course.stage)}" style="--c:${course.color};--soft:${course.soft}">
             <span class="course-card__top">
               <span class="course-emoji" aria-hidden="true">${course.emoji}</span>
               <span class="course-stars" data-course-stars="${course.id}" aria-label="0 estrellas conseguidas">★ 0</span>

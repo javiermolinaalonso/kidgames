@@ -288,6 +288,25 @@
   gap: 20px;
 }
 
+/* Encabezado de etapa: solo sin JavaScript (con JS se eligen con las pestañas) */
+.course-stage {
+  grid-column: 1 / -1;
+  margin: 8px 0 -4px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+/* Sin JS las pestañas no hacen nada: se ven los dos grupos con su encabezado */
+html:not(.js) .stage-tabs {
+  display: none;
+}
+
+/* Con JS, mientras app.js arranca, se muestra ya solo Infantil (evita el salto de la rejilla) */
+.js .course-stage,
+.js .course-grid:not([data-ready]) .course-card[data-stage="Primaria"] {
+  display: none;
+}
+
 .course-card {
   display: flex;
   flex-direction: column;
