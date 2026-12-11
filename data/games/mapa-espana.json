@@ -338,7 +338,7 @@
         "p4",
         "p5"
       ],
-      "explanation": "Álava es una provincia de País Vasco. Su capital es Vitoria-Gasteiz."
+      "explanation": "Álava es una provincia del País Vasco. Su capital es Vitoria-Gasteiz."
     },
     {
       "id": "prov-bizkaia",
@@ -350,7 +350,7 @@
         "p4",
         "p5"
       ],
-      "explanation": "Bizkaia es una provincia de País Vasco. Su capital es Bilbao."
+      "explanation": "Bizkaia es una provincia del País Vasco. Su capital es Bilbao."
     },
     {
       "id": "prov-gipuzkoa",
@@ -362,7 +362,7 @@
         "p4",
         "p5"
       ],
-      "explanation": "Gipuzkoa es una provincia de País Vasco. Su capital es San Sebastián."
+      "explanation": "Gipuzkoa es una provincia del País Vasco. Su capital es San Sebastián."
     },
     {
       "id": "prov-navarra",
@@ -480,7 +480,7 @@
         "p4",
         "p5"
       ],
-      "explanation": "Castellón es una provincia de Comunidad Valenciana. Su capital es Castellón de la Plana."
+      "explanation": "Castellón es una provincia de la Comunidad Valenciana. Su capital es Castellón de la Plana."
     },
     {
       "id": "prov-valencia",
@@ -492,7 +492,7 @@
         "p4",
         "p5"
       ],
-      "explanation": "Valencia es una provincia de Comunidad Valenciana, y su capital es la ciudad de Valencia."
+      "explanation": "Valencia es una provincia de la Comunidad Valenciana, y su capital es la ciudad de Valencia."
     },
     {
       "id": "prov-alicante",
@@ -504,7 +504,7 @@
         "p4",
         "p5"
       ],
-      "explanation": "Alicante es una provincia de Comunidad Valenciana, y su capital es la ciudad de Alicante."
+      "explanation": "Alicante es una provincia de la Comunidad Valenciana, y su capital es la ciudad de Alicante."
     },
     {
       "id": "prov-murcia",
@@ -520,13 +520,13 @@
     {
       "id": "prov-baleares",
       "name": "Islas Baleares",
-      "label": "la provincia de Islas Baleares",
+      "label": "la provincia de las Islas Baleares",
       "type": "provincia",
       "parent": "ccaa-baleares",
       "courses": [
         "p5"
       ],
-      "explanation": "La provincia de Islas Baleares es también una comunidad autónoma, formada por islas del Mediterráneo. Su capital es Palma."
+      "explanation": "La provincia de las Islas Baleares es también una comunidad autónoma, formada por islas del Mediterráneo. Su capital es Palma."
     },
     {
       "id": "prov-almeria",

@@ -95,14 +95,14 @@
   50% { opacity: .45; }
 }
 
-/* Controles de zoom */
+/* Controles de zoom: barra debajo del mapa, para no tapar regiones que se pueden tocar */
 .map-zoom {
-  position: absolute;
-  top: 10px;
-  right: 10px;
   display: flex;
-  flex-direction: column;
-  gap: 6px;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 8px 10px;
+  border-top: 2px solid var(--line);
+  background: #FFFFFF;
 }
 .map-zoom button {
   width: 44px;
