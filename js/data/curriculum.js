@@ -1,0 +1,79 @@
+/* ==========================================================================
+   ColeJuegos · Ficha curricular de un juego para un curso
+   Fuente única de la ficha estática (scripts/lib/seo.js), su JSON-LD y la
+   ficha modal (Cole.openCurriculum): las tres salen de curriculumFor().
+
+   En el .game.js, dentro de `curriculum`:
+     cursos: { p2: { ciclo, source, competencias, criterios, saberes, nota } }
+       sustituye esos campos solo en ese curso (p. ej. el ciclo y su enlace).
+     complementary: ['p2']
+       en esos cursos el juego es práctica complementaria: no se afirma
+       alineación con el currículo (sin educationalAlignment) y se muestra la nota.
+   ========================================================================== */
+
+const Curriculum = (() => {
+  const COMPLEMENTARY_NOTE = 'Práctica complementaria: en el currículo básico estatal estos contenidos no figuran en el ciclo de este curso.';
+
+  /**
+   * Del currículo de un juego que cubre varios cursos, lo que corresponde a un curso:
+   * quita lo marcado como "Infantil…" en Primaria (y al revés), y lo marcado "(3º-4º)" fuera de ese rango.
+   * Si el filtro lo dejara vacío, devuelve la lista entera.
+   */
+  function forCourse(list, course, text = x => x) {
+    if (!Array.isArray(list)) return [];
+    if (!course) return list;
+    const n = course.stage === 'Primaria' ? Number(course.id.slice(1)) : 0;
+    const isInf = x => /^Infantil\b/.test(text(x));
+    const anyInf = list.some(isInf);
+    const keep = list.filter(x => {
+      const t = text(x);
+      if (course.stage === 'Infantil') return anyInf ? isInf(x) : true;
+      if (isInf(x)) return false;
+      const m = t.match(/\((\d)º(?:\s*-\s*(\d)º)?\)/);
+      return !m || (n >= Number(m[1]) && n <= Number(m[2] || m[1]));
+    });
+    return keep.length ? keep : list;
+  }
+
+  /**
+   * Ficha de un juego para un curso (objeto de COURSES), o la general si no hay curso.
+   * @returns {{etapa, ciclo, area, source, clave, competencias, criterios, saberes,
+   *            complementary: boolean, complementaryCourses: string[], nota: string}}
+   */
+  function curriculumFor(game, course) {
+    const base = game.curriculum || {};
+    const own = (course && base.cursos && base.cursos[course.id]) || {};
+    const cur = { ...base, ...own };
+    const complementaryCourses = Array.isArray(base.complementary) ? base.complementary : [];
+    const complementary = !!course && complementaryCourses.includes(course.id);
+    return {
+      etapa: cur.etapa || '',
+      ciclo: cur.ciclo || '',
+      area: cur.area || '',
+      source: cur.source || '',
+      clave: Array.isArray(cur.clave) ? cur.clave : [],
+      competencias: forCourse(cur.competencias, course, k => k.code),
+      criterios: forCourse(cur.criterios, course),
+      saberes: forCourse(cur.saberes, course),
+      complementary,
+      complementaryCourses,
+      nota: own.nota || (complementary ? COMPLEMENTARY_NOTE : '')
+    };
+  }
+
+  /**
+   * Objetos AlignmentObject (schema.org) de la ficha: uno por competencia específica,
+   * de tipo "practices" (el juego practica, no enseña ni certifica). Ninguno si es práctica complementaria.
+   */
+  function alignments(c) {
+    if (c.complementary) return [];
+    return c.competencias.map(k => ({
+      '@type': 'AlignmentObject', alignmentType: 'practices', educationalFramework: 'LOMLOE',
+      targetName: `${c.area} ${k.code}`, targetDescription: k.text, ...(c.source ? { targetUrl: c.source } : {})
+    }));
+  }
+
+  return { forCourse, curriculumFor, alignments, COMPLEMENTARY_NOTE };
+})();
+
+if (typeof module !== 'undefined' && module.exports) module.exports = Curriculum;

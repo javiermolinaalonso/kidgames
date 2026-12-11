@@ -253,18 +253,32 @@ const Cole = (() => {
     return modal;
   }
 
-  function openCurriculum(gameId) {
+  /**
+   * Ficha curricular en ventana. Con curso, la misma ficha que la página del juego en ese curso
+   * (Curriculum.curriculumFor); sin curso (catálogo), la general del juego.
+   */
+  function openCurriculum(gameId, courseId) {
     const game = GameRegistry.get(gameId);
     if (!game) return;
-    const c = game.curriculum;
+    const course = (typeof COURSE_BY_ID !== 'undefined' && COURSE_BY_ID[courseId]) || null;
+    const c = Curriculum.curriculumFor(game, course);
     const modal = ensureModal();
     const content = modal.querySelector('#modal-content');
     const area = AREAS[game.area] || { name: c.area, emoji: '📚', color: '#5B5BD6', soft: '#EEEBFF' };
+    const list = (title, items, render) => (items.length ? `
+      <h3>${title}</h3>
+      <ul class="curriculum-list">
+        ${items.map(item => `<li>${render(item)}</li>`).join('')}
+      </ul>` : '');
+    const others = !course && c.complementaryCourses.length
+      ? `Práctica complementaria en ${c.complementaryCourses.map(id => (COURSE_BY_ID[id] || { name: id }).name).join(', ')}: en el currículo básico estatal estos contenidos son de otro ciclo.`
+      : '';
+    const note = c.nota || others;
     content.innerHTML = `
       <div class="modal-eyebrow" style="--pill:${area.color};--pill-soft:${area.soft}">
-        <span aria-hidden="true">${area.emoji}</span> Ficha curricular LOMLOE
+        <span aria-hidden="true">${area.emoji}</span> Currículo LOMLOE
       </div>
-      <h2 id="modal-title">${escapeHTML(game.title)}</h2>
+      <h2 id="modal-title">${escapeHTML(game.title)}${course ? ` · ${escapeHTML(course.name)}` : ''}</h2>
       <p class="modal-lead">${escapeHTML(game.subtitle)}</p>
 
       <div class="curriculum-grid">
@@ -272,30 +286,20 @@ const Cole = (() => {
         <div class="curriculum-item"><span>Ciclo</span><strong>${escapeHTML(c.ciclo)}</strong></div>
         <div class="curriculum-item curriculum-item--wide"><span>Área</span><strong>${escapeHTML(c.area)}</strong></div>
       </div>
-
-      <h3>Competencias específicas</h3>
-      <ul class="curriculum-list">
-        ${c.competencias.map(item => `<li><strong>${escapeHTML(item.code)}</strong> ${escapeHTML(item.text)}</li>`).join('')}
-      </ul>
-
-      <h3>Criterios de evaluación</h3>
-      <ul class="curriculum-list">
-        ${c.criterios.map(item => `<li>${escapeHTML(item)}</li>`).join('')}
-      </ul>
-
-      <h3>Saberes básicos</h3>
-      <ul class="curriculum-list">
-        ${c.saberes.map(item => `<li>${escapeHTML(item)}</li>`).join('')}
-      </ul>
-
+${note ? `
+      <p class="curriculum-complementary">${escapeHTML(note)}</p>` : ''}
+${list('Competencias específicas', c.competencias, item => `<strong>${escapeHTML(item.code)}</strong> ${escapeHTML(item.text)}`)}
+${list('Criterios de evaluación', c.criterios, escapeHTML)}
+${list('Saberes básicos', c.saberes, escapeHTML)}
+${c.clave.length ? `
       <h3>Competencias clave</h3>
       <div class="clave-row">
         ${c.clave.map(item => `<span class="clave-badge">${escapeHTML(item)}</span>`).join('')}
-      </div>
+      </div>` : ''}
 
       <div class="curriculum-note">
         <p><strong>Cómo se juega y qué se aprende.</strong> ${escapeHTML(game.instructions.join(' '))}</p>
-        <p class="curriculum-source">Referencia oficial: <a href="${c.source}" target="_blank" rel="noopener noreferrer">Currículo LOMLOE · Educagob</a>. Este mockup adapta el currículo a una experiencia de juego; no sustituye la programación didáctica del centro.</p>
+        <p class="curriculum-source">Referencia oficial: <a href="${escapeHTML(c.source)}" target="_blank" rel="noopener noreferrer">Currículo LOMLOE · Educagob</a>. El juego practica una parte de estos contenidos; no sustituye la programación didáctica del centro.</p>
       </div>
 
       <button class="btn btn-primary btn-block" type="button" data-modal-close>Entendido</button>`;

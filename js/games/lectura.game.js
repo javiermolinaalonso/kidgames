@@ -23,24 +23,47 @@ const LecturaGame = {
     'Piensa en lo que has leído.',
     'Toca la respuesta correcta.'
   ],
+  // Preguntas sobre un texto corto con una respuesta. En 2º son de información explícita
+  // (quién, qué, dónde, cuándo); en 3º se añaden inferencias sencillas (por qué, para qué, cómo se siente).
+  // Cada curso con el criterio y el saber de su ciclo, tal cual en Educagob.
   curriculum: {
     etapa: 'Educación Primaria',
-    ciclo: 'Primer y segundo ciclo (2º-3º)',
+    ciclo: 'Primer ciclo (2º) y segundo ciclo (3º)',
     area: 'Lengua castellana y Literatura',
     competencias: [
-      { code: 'CE4', text: 'Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita e implícita.' },
-      { code: 'CE7', text: 'Leer de manera autónoma obras diversas seleccionadas atendiendo a sus gustos e intereses, compartiendo las experiencias de lectura.' }
+      { code: 'CE4', text: 'Comprender e interpretar textos escritos y multimodales, reconociendo el sentido global, las ideas principales y la información explícita e implícita, y realizando con ayuda reflexiones elementales sobre aspectos formales y de contenido, para adquirir y construir conocimiento y para responder a necesidades e intereses comunicativos diversos.' }
     ],
     criterios: [
-      '4.1. Comprender el sentido global y la información relevante de textos cercanos, escritos y multimodales, a partir de estrategias básicas de comprensión.',
-      '4.2. Identificar, de manera guiada, el contenido y aspectos formales y no verbales elementales de textos escritos y multimodales.'
+      '4.1 (primer ciclo) Comprender el sentido global y la información relevante de textos cercanos, escritos y multimodales, a partir de estrategias básicas de comprensión antes, durante y después de la lectura.',
+      '4.1 (segundo ciclo) Comprender el sentido global y la información relevante de textos sencillos, escritos y multimodales, realizando inferencias a partir de estrategias básicas de comprensión antes, durante y después de la lectura.'
     ],
     saberes: [
-      'B. Comunicación: comprensión lectora; estrategias elementales de comprensión lectora antes, durante y después de la lectura.',
-      'C. Educación literaria: lectura acompañada de obras o fragmentos variados.'
+      'B. Comunicación · 3. Procesos · Comprensión lectora: Identificación de las ideas más relevantes e interpretación del sentido global.'
     ],
-    clave: ['CCL', 'CPSAA'],
-    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/lengua-castellana/criterios-evaluacion-primer-ciclo.html'
+    clave: ['CCL'],
+    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/lengua-castellana/criterios-evaluacion-primer-ciclo.html',
+    cursos: {
+      p2: {
+        ciclo: 'Primer ciclo (2º)',
+        criterios: [
+          '4.1. Comprender el sentido global y la información relevante de textos cercanos, escritos y multimodales, a partir de estrategias básicas de comprensión antes, durante y después de la lectura.'
+        ],
+        saberes: [
+          'B. Comunicación · 3. Procesos · Comprensión lectora: Identificación de las ideas más relevantes e interpretación del sentido global.'
+        ],
+        source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/lengua-castellana/criterios-evaluacion-primer-ciclo.html'
+      },
+      p3: {
+        ciclo: 'Segundo ciclo (3º)',
+        criterios: [
+          '4.1. Comprender el sentido global y la información relevante de textos sencillos, escritos y multimodales, realizando inferencias a partir de estrategias básicas de comprensión antes, durante y después de la lectura.'
+        ],
+        saberes: [
+          'B. Comunicación · 3. Procesos · Comprensión lectora: Identificación de las ideas más relevantes e interpretación del sentido global realizando las inferencias necesarias.'
+        ],
+        source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/lengua-castellana/criterios-evaluacion-segundo-ciclo.html'
+      }
+    }
   },
   dataSource: 'lectura',
   roundCount: 6,

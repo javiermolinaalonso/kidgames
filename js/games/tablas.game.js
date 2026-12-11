@@ -23,24 +23,30 @@ const TablasGame = {
     'Calcula el resultado mentalmente.',
     'Toca la respuesta correcta.'
   ],
+  // Multiplicación y tablas: saberes de 2.º ciclo en el currículo básico estatal (RD 157/2022).
+  // En 2º (1.er ciclo, que solo recoge suma y resta) el juego es práctica complementaria.
+  // El juego practica productos ya construidos: no se le atribuye la "construcción de las tablas".
   curriculum: {
     etapa: 'Educación Primaria',
-    ciclo: 'Primer y segundo ciclo (2º-4º)',
+    ciclo: 'Segundo ciclo (3º-4º)',
     area: 'Matemáticas',
-    competencias: [
-      { code: 'CE1', text: 'Interpretar situaciones de la vida cotidiana, proporcionando una representación matemática de las mismas mediante conceptos, herramientas y estrategias, para analizar la información más relevante.' },
-      { code: 'CE6', text: 'Comunicar y representar, de forma individual y colectiva, conceptos, procedimientos y resultados matemáticos, utilizando el lenguaje oral, escrito, gráfico, multimodal y la terminología apropiados.' }
-    ],
-    criterios: [
-      '1.1. Comprender las preguntas planteadas a través de diferentes estrategias o herramientas, reconociendo la información contenida en problemas de la vida cotidiana.',
-      '6.1. Explicar los procesos e ideas matemáticas, los pasos seguidos en la resolución de un problema o los resultados obtenidos, utilizando un lenguaje matemático sencillo.'
-    ],
+    competencias: [],
+    criterios: [],
     saberes: [
-      'A.3. Operaciones: estrategias de cálculo mental con números naturales; la multiplicación; automatización de las tablas de multiplicar.',
-      'A.4. Relaciones: relaciones entre la suma, la resta, la multiplicación y la división.'
+      'A. Sentido numérico · 3. Sentido de las operaciones: Estrategias de cálculo mental con números naturales y fracciones.'
     ],
-    clave: ['STEM', 'CCL'],
-    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas/criterios-evaluacion-primer-ciclo.html'
+    clave: ['STEM'],
+    source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas/criterios-evaluacion-segundo-ciclo.html',
+    complementary: ['p2'],
+    cursos: {
+      p2: {
+        ciclo: 'Primer ciclo (2º) · práctica complementaria de multiplicación',
+        nota: 'Práctica complementaria de multiplicación. En el currículo básico estatal (Real Decreto 157/2022) el primer ciclo trabaja la suma y la resta; la multiplicación y las tablas son saberes del segundo ciclo. El saber que aparece aquí es de segundo ciclo.',
+        saberes: [
+          'Segundo ciclo · A. Sentido numérico · 3. Sentido de las operaciones: Estrategias de cálculo mental con números naturales y fracciones.'
+        ]
+      }
+    }
   },
   dataSource: 'tablas',
   roundCount: 6,

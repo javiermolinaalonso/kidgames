@@ -2,7 +2,7 @@
 
 **Juegos para aprender, curso a curso.**
 
-Mockup de una aplicación web de juegos educativos para alumnado de **Educación Infantil (3, 4 y 5 años)** y **Educación Primaria (1º a 6º)**. La selección de juegos y las fichas curriculares están alineadas con el currículo **LOMLOE** publicado por el Ministerio de Educación, Formación Profesional y Deportes en [Educagob](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html).
+Mockup de una aplicación web de juegos educativos para alumnado de **Educación Infantil (3, 4 y 5 años)** y **Educación Primaria (1º a 6º)**. Las fichas curriculares toman como referencia el currículo **LOMLOE** publicado por el Ministerio de Educación, Formación Profesional y Deportes en [Educagob](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html).
 
 El objetivo de esta primera fase es validar la experiencia: menús por curso, filtros por área, fichas de currículo y varios juegos jugables de ejemplo.
 
