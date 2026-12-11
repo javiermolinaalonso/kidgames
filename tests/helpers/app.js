@@ -22,9 +22,15 @@ function createApp({ extra = [] } = {}) {
     const rel = new URL(url, 'http://localhost/').pathname.replace(/^\//, '');
     const file = path.join(ROOT, rel);
     if (!file.startsWith(ROOT) || !fs.existsSync(file)) return { ok: false, status: 404, json: async () => { throw new Error('404'); } };
-    return { ok: true, status: 200, json: async () => JSON.parse(fs.readFileSync(file, 'utf8')) };
+    return { ok: true, status: 200, json: async () => JSON.parse(fs.readFileSync(file, 'utf8')), text: async () => fs.readFileSync(file, 'utf8') };
   };
   window.readGameData = id => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/games', `${id}.json`), 'utf8'));
+  // texto de un archivo de data/ (p. ej. el SVG de un mapa) para los tests síncronos
+  window.readDataText = rel => {
+    const file = path.join(ROOT, rel);
+    if (!rel.startsWith('data/') || !file.startsWith(ROOT)) throw new Error(`fuera de data/: ${rel}`);
+    return fs.readFileSync(file, 'utf8');
+  };
   window.console = console;
   const context = dom.getInternalVMContext();
   const run = (file, source) => new vm.Script(source !== undefined ? source : fs.readFileSync(path.join(ROOT, file), 'utf8'), { filename: file }).runInContext(context);

@@ -144,6 +144,11 @@ const GameRegistry = {
       else if (game.mode === 'crossword' && data.config && data.config.crossword) {
         game.rounds = generateCrosswordRounds(game.data, course.id);
       }
+      // Mapas: tocar regiones o trazos de un SVG (data.map)
+      else if (game.mode === 'map' && data.config && data.config.map) {
+        game.mapSvg = await DataProvider.getText(data.map);
+        game.rounds = generateMapRounds(game.data, data.config.roundCount || 8, course.id);
+      }
       // Sopa de letras: una cuadrícula por tema
       else if (game.mode === 'wordsearch' && data.config && data.config.wordsearch) {
         game.rounds = generateWordSearchRounds(game.data, data.config.roundCount || 3, course.id);

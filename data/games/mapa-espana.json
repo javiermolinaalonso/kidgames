@@ -1,0 +1,1159 @@
+{
+  "id": "mapa-espana",
+  "map": "data/maps/espana.svg",
+  "credit": "Mapa: Natural Earth (dominio público), simplificado. Cordilleras: trazado esquemático.",
+  "config": {
+    "roundCount": 8,
+    "map": {
+      "attempts": 2,
+      "types": {
+        "comunidad": {
+          "kind": "provincia",
+          "match": "group",
+          "prompt": "¿Dónde {está} {label}?"
+        },
+        "provincia": {
+          "kind": "provincia",
+          "match": "id",
+          "prompt": "¿Dónde {está} {label}?"
+        },
+        "rio": {
+          "kind": "rio",
+          "match": "id",
+          "prompt": "¿Por dónde pasa {label}?"
+        },
+        "cordillera": {
+          "kind": "cordillera",
+          "match": "id",
+          "prompt": "¿Dónde {está} {label}?"
+        }
+      },
+      "byCourse": {
+        "p3": {
+          "types": [
+            "comunidad"
+          ],
+          "tones": "group",
+          "borders": "group",
+          "lines": false
+        },
+        "p4": {
+          "types": [
+            "provincia"
+          ],
+          "focus": "parent",
+          "perGroup": 4,
+          "tones": "item",
+          "borders": "all",
+          "lines": false
+        },
+        "p5": {
+          "types": [
+            "provincia"
+          ],
+          "tones": "item",
+          "borders": "all",
+          "lines": false
+        },
+        "p6": {
+          "types": [
+            "rio",
+            "cordillera"
+          ],
+          "tones": "group",
+          "borders": "group",
+          "lines": true
+        }
+      }
+    }
+  },
+  "regions": [
+    {
+      "id": "ccaa-andalucia",
+      "name": "Andalucía",
+      "label": "Andalucía",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Andalucía tiene ocho provincias y es la comunidad con más habitantes de España. Su capital es Sevilla."
+    },
+    {
+      "id": "ccaa-aragon",
+      "name": "Aragón",
+      "label": "Aragón",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Aragón tiene tres provincias: Huesca, Zaragoza y Teruel. El río Ebro la cruza y su capital es Zaragoza."
+    },
+    {
+      "id": "ccaa-asturias",
+      "name": "Asturias",
+      "label": "Asturias",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Asturias está en el norte, junto al mar Cantábrico, y tiene una sola provincia. Su capital es Oviedo."
+    },
+    {
+      "id": "ccaa-baleares",
+      "name": "Islas Baleares",
+      "label": "las Islas Baleares",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Las Islas Baleares están en el mar Mediterráneo: Mallorca, Menorca, Ibiza y Formentera son las mayores. Su capital es Palma.",
+      "plural": true
+    },
+    {
+      "id": "ccaa-canarias",
+      "name": "Canarias",
+      "label": "Canarias",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Canarias es un archipiélago del océano Atlántico, cerca de África, con dos provincias. Sus capitales son Santa Cruz de Tenerife y Las Palmas de Gran Canaria."
+    },
+    {
+      "id": "ccaa-cantabria",
+      "name": "Cantabria",
+      "label": "Cantabria",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Cantabria está en el norte, entre Asturias y el País Vasco, junto al mar Cantábrico. Su capital es Santander."
+    },
+    {
+      "id": "ccaa-castilla-leon",
+      "name": "Castilla y León",
+      "label": "Castilla y León",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Castilla y León es la comunidad más grande de España y tiene nueve provincias. Sus instituciones están en Valladolid."
+    },
+    {
+      "id": "ccaa-castilla-la-mancha",
+      "name": "Castilla-La Mancha",
+      "label": "Castilla-La Mancha",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Castilla-La Mancha está en el centro de la península y tiene cinco provincias. Su capital es Toledo."
+    },
+    {
+      "id": "ccaa-cataluna",
+      "name": "Cataluña",
+      "label": "Cataluña",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Cataluña está en el noreste, junto a Francia y el mar Mediterráneo, y tiene cuatro provincias. Su capital es Barcelona."
+    },
+    {
+      "id": "ccaa-valenciana",
+      "name": "Comunidad Valenciana",
+      "label": "la Comunidad Valenciana",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "La Comunidad Valenciana está junto al mar Mediterráneo y tiene tres provincias: Castellón, Valencia y Alicante. Su capital es Valencia."
+    },
+    {
+      "id": "ccaa-extremadura",
+      "name": "Extremadura",
+      "label": "Extremadura",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Extremadura está en el oeste, junto a Portugal, y tiene dos provincias: Cáceres y Badajoz. Su capital es Mérida."
+    },
+    {
+      "id": "ccaa-galicia",
+      "name": "Galicia",
+      "label": "Galicia",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Galicia está en el noroeste, entre el océano Atlántico y el mar Cantábrico, y tiene cuatro provincias. Su capital es Santiago de Compostela."
+    },
+    {
+      "id": "ccaa-madrid",
+      "name": "Comunidad de Madrid",
+      "label": "la Comunidad de Madrid",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "La Comunidad de Madrid está en el centro de la península y tiene una sola provincia. Su capital es Madrid, que también es la capital de España."
+    },
+    {
+      "id": "ccaa-murcia",
+      "name": "Región de Murcia",
+      "label": "la Región de Murcia",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "La Región de Murcia está en el sureste, junto al mar Mediterráneo, y tiene una sola provincia. Su capital es Murcia."
+    },
+    {
+      "id": "ccaa-navarra",
+      "name": "Navarra",
+      "label": "Navarra",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Navarra está en el norte, junto a Francia y los Pirineos, y tiene una sola provincia. Su capital es Pamplona."
+    },
+    {
+      "id": "ccaa-pais-vasco",
+      "name": "País Vasco",
+      "label": "el País Vasco",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "El País Vasco está en el norte, junto al mar Cantábrico, y tiene tres provincias: Álava, Bizkaia y Gipuzkoa. Sus instituciones están en Vitoria-Gasteiz."
+    },
+    {
+      "id": "ccaa-la-rioja",
+      "name": "La Rioja",
+      "label": "La Rioja",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "La Rioja es una comunidad pequeña del norte, junto al río Ebro, con una sola provincia. Su capital es Logroño."
+    },
+    {
+      "id": "ccaa-ceuta",
+      "name": "Ceuta",
+      "label": "la ciudad autónoma de Ceuta",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Ceuta es una ciudad autónoma española en el norte de África, junto al estrecho de Gibraltar."
+    },
+    {
+      "id": "ccaa-melilla",
+      "name": "Melilla",
+      "label": "la ciudad autónoma de Melilla",
+      "type": "comunidad",
+      "courses": [
+        "p3"
+      ],
+      "explanation": "Melilla es una ciudad autónoma española en el norte de África, junto al mar Mediterráneo."
+    },
+    {
+      "id": "prov-a-coruna",
+      "name": "A Coruña",
+      "label": "la provincia de A Coruña",
+      "type": "provincia",
+      "parent": "ccaa-galicia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "A Coruña es una provincia de Galicia, y su capital es la ciudad de A Coruña."
+    },
+    {
+      "id": "prov-lugo",
+      "name": "Lugo",
+      "label": "la provincia de Lugo",
+      "type": "provincia",
+      "parent": "ccaa-galicia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Lugo es una provincia de Galicia, y su capital es la ciudad de Lugo."
+    },
+    {
+      "id": "prov-ourense",
+      "name": "Ourense",
+      "label": "la provincia de Ourense",
+      "type": "provincia",
+      "parent": "ccaa-galicia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Ourense es una provincia de Galicia, y su capital es la ciudad de Ourense."
+    },
+    {
+      "id": "prov-pontevedra",
+      "name": "Pontevedra",
+      "label": "la provincia de Pontevedra",
+      "type": "provincia",
+      "parent": "ccaa-galicia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Pontevedra es una provincia de Galicia, y su capital es la ciudad de Pontevedra."
+    },
+    {
+      "id": "prov-asturias",
+      "name": "Asturias",
+      "label": "la provincia de Asturias",
+      "type": "provincia",
+      "parent": "ccaa-asturias",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "Asturias es una provincia y también una comunidad autónoma, porque solo tiene una provincia. Su capital es Oviedo."
+    },
+    {
+      "id": "prov-cantabria",
+      "name": "Cantabria",
+      "label": "la provincia de Cantabria",
+      "type": "provincia",
+      "parent": "ccaa-cantabria",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "Cantabria es una provincia y también una comunidad autónoma, porque solo tiene una provincia. Su capital es Santander."
+    },
+    {
+      "id": "prov-alava",
+      "name": "Álava",
+      "label": "la provincia de Álava",
+      "type": "provincia",
+      "parent": "ccaa-pais-vasco",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Álava es una provincia del País Vasco. Su capital es Vitoria-Gasteiz."
+    },
+    {
+      "id": "prov-bizkaia",
+      "name": "Bizkaia",
+      "label": "la provincia de Bizkaia",
+      "type": "provincia",
+      "parent": "ccaa-pais-vasco",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Bizkaia es una provincia del País Vasco. Su capital es Bilbao."
+    },
+    {
+      "id": "prov-gipuzkoa",
+      "name": "Gipuzkoa",
+      "label": "la provincia de Gipuzkoa",
+      "type": "provincia",
+      "parent": "ccaa-pais-vasco",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Gipuzkoa es una provincia del País Vasco. Su capital es San Sebastián."
+    },
+    {
+      "id": "prov-navarra",
+      "name": "Navarra",
+      "label": "la provincia de Navarra",
+      "type": "provincia",
+      "parent": "ccaa-navarra",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "Navarra es una provincia y también una comunidad autónoma, porque solo tiene una provincia. Su capital es Pamplona."
+    },
+    {
+      "id": "prov-la-rioja",
+      "name": "La Rioja",
+      "label": "la provincia de La Rioja",
+      "type": "provincia",
+      "parent": "ccaa-la-rioja",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "La Rioja es una provincia y también una comunidad autónoma, porque solo tiene una provincia. Su capital es Logroño."
+    },
+    {
+      "id": "prov-huesca",
+      "name": "Huesca",
+      "label": "la provincia de Huesca",
+      "type": "provincia",
+      "parent": "ccaa-aragon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Huesca es una provincia de Aragón, y su capital es la ciudad de Huesca."
+    },
+    {
+      "id": "prov-zaragoza",
+      "name": "Zaragoza",
+      "label": "la provincia de Zaragoza",
+      "type": "provincia",
+      "parent": "ccaa-aragon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Zaragoza es una provincia de Aragón, y su capital es la ciudad de Zaragoza."
+    },
+    {
+      "id": "prov-teruel",
+      "name": "Teruel",
+      "label": "la provincia de Teruel",
+      "type": "provincia",
+      "parent": "ccaa-aragon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Teruel es una provincia de Aragón, y su capital es la ciudad de Teruel."
+    },
+    {
+      "id": "prov-barcelona",
+      "name": "Barcelona",
+      "label": "la provincia de Barcelona",
+      "type": "provincia",
+      "parent": "ccaa-cataluna",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Barcelona es una provincia de Cataluña, y su capital es la ciudad de Barcelona."
+    },
+    {
+      "id": "prov-girona",
+      "name": "Girona",
+      "label": "la provincia de Girona",
+      "type": "provincia",
+      "parent": "ccaa-cataluna",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Girona es una provincia de Cataluña, y su capital es la ciudad de Girona."
+    },
+    {
+      "id": "prov-lleida",
+      "name": "Lleida",
+      "label": "la provincia de Lleida",
+      "type": "provincia",
+      "parent": "ccaa-cataluna",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Lleida es una provincia de Cataluña, y su capital es la ciudad de Lleida."
+    },
+    {
+      "id": "prov-tarragona",
+      "name": "Tarragona",
+      "label": "la provincia de Tarragona",
+      "type": "provincia",
+      "parent": "ccaa-cataluna",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Tarragona es una provincia de Cataluña, y su capital es la ciudad de Tarragona."
+    },
+    {
+      "id": "prov-castellon",
+      "name": "Castellón",
+      "label": "la provincia de Castellón",
+      "type": "provincia",
+      "parent": "ccaa-valenciana",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Castellón es una provincia de la Comunidad Valenciana. Su capital es Castellón de la Plana."
+    },
+    {
+      "id": "prov-valencia",
+      "name": "Valencia",
+      "label": "la provincia de Valencia",
+      "type": "provincia",
+      "parent": "ccaa-valenciana",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Valencia es una provincia de la Comunidad Valenciana, y su capital es la ciudad de Valencia."
+    },
+    {
+      "id": "prov-alicante",
+      "name": "Alicante",
+      "label": "la provincia de Alicante",
+      "type": "provincia",
+      "parent": "ccaa-valenciana",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Alicante es una provincia de la Comunidad Valenciana, y su capital es la ciudad de Alicante."
+    },
+    {
+      "id": "prov-murcia",
+      "name": "Murcia",
+      "label": "la provincia de Murcia",
+      "type": "provincia",
+      "parent": "ccaa-murcia",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "Murcia es una provincia y también una comunidad autónoma, porque solo tiene una provincia. Su capital es Murcia."
+    },
+    {
+      "id": "prov-baleares",
+      "name": "Islas Baleares",
+      "label": "la provincia de las Islas Baleares",
+      "type": "provincia",
+      "parent": "ccaa-baleares",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "La provincia de las Islas Baleares es también una comunidad autónoma, formada por islas del Mediterráneo. Su capital es Palma."
+    },
+    {
+      "id": "prov-almeria",
+      "name": "Almería",
+      "label": "la provincia de Almería",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Almería es una provincia de Andalucía, y su capital es la ciudad de Almería."
+    },
+    {
+      "id": "prov-cadiz",
+      "name": "Cádiz",
+      "label": "la provincia de Cádiz",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Cádiz es una provincia de Andalucía, y su capital es la ciudad de Cádiz."
+    },
+    {
+      "id": "prov-cordoba",
+      "name": "Córdoba",
+      "label": "la provincia de Córdoba",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Córdoba es una provincia de Andalucía, y su capital es la ciudad de Córdoba."
+    },
+    {
+      "id": "prov-granada",
+      "name": "Granada",
+      "label": "la provincia de Granada",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Granada es una provincia de Andalucía, y su capital es la ciudad de Granada."
+    },
+    {
+      "id": "prov-huelva",
+      "name": "Huelva",
+      "label": "la provincia de Huelva",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Huelva es una provincia de Andalucía, y su capital es la ciudad de Huelva."
+    },
+    {
+      "id": "prov-jaen",
+      "name": "Jaén",
+      "label": "la provincia de Jaén",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Jaén es una provincia de Andalucía, y su capital es la ciudad de Jaén."
+    },
+    {
+      "id": "prov-malaga",
+      "name": "Málaga",
+      "label": "la provincia de Málaga",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Málaga es una provincia de Andalucía, y su capital es la ciudad de Málaga."
+    },
+    {
+      "id": "prov-sevilla",
+      "name": "Sevilla",
+      "label": "la provincia de Sevilla",
+      "type": "provincia",
+      "parent": "ccaa-andalucia",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Sevilla es una provincia de Andalucía, y su capital es la ciudad de Sevilla."
+    },
+    {
+      "id": "prov-badajoz",
+      "name": "Badajoz",
+      "label": "la provincia de Badajoz",
+      "type": "provincia",
+      "parent": "ccaa-extremadura",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Badajoz es una provincia de Extremadura, y su capital es la ciudad de Badajoz."
+    },
+    {
+      "id": "prov-caceres",
+      "name": "Cáceres",
+      "label": "la provincia de Cáceres",
+      "type": "provincia",
+      "parent": "ccaa-extremadura",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Cáceres es una provincia de Extremadura, y su capital es la ciudad de Cáceres."
+    },
+    {
+      "id": "prov-avila",
+      "name": "Ávila",
+      "label": "la provincia de Ávila",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Ávila es una provincia de Castilla y León, y su capital es la ciudad de Ávila."
+    },
+    {
+      "id": "prov-burgos",
+      "name": "Burgos",
+      "label": "la provincia de Burgos",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Burgos es una provincia de Castilla y León, y su capital es la ciudad de Burgos."
+    },
+    {
+      "id": "prov-leon",
+      "name": "León",
+      "label": "la provincia de León",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "León es una provincia de Castilla y León, y su capital es la ciudad de León."
+    },
+    {
+      "id": "prov-palencia",
+      "name": "Palencia",
+      "label": "la provincia de Palencia",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Palencia es una provincia de Castilla y León, y su capital es la ciudad de Palencia."
+    },
+    {
+      "id": "prov-salamanca",
+      "name": "Salamanca",
+      "label": "la provincia de Salamanca",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Salamanca es una provincia de Castilla y León, y su capital es la ciudad de Salamanca."
+    },
+    {
+      "id": "prov-segovia",
+      "name": "Segovia",
+      "label": "la provincia de Segovia",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Segovia es una provincia de Castilla y León, y su capital es la ciudad de Segovia."
+    },
+    {
+      "id": "prov-soria",
+      "name": "Soria",
+      "label": "la provincia de Soria",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Soria es una provincia de Castilla y León, y su capital es la ciudad de Soria."
+    },
+    {
+      "id": "prov-valladolid",
+      "name": "Valladolid",
+      "label": "la provincia de Valladolid",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Valladolid es una provincia de Castilla y León, y su capital es la ciudad de Valladolid."
+    },
+    {
+      "id": "prov-zamora",
+      "name": "Zamora",
+      "label": "la provincia de Zamora",
+      "type": "provincia",
+      "parent": "ccaa-castilla-leon",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Zamora es una provincia de Castilla y León, y su capital es la ciudad de Zamora."
+    },
+    {
+      "id": "prov-madrid",
+      "name": "Madrid",
+      "label": "la provincia de Madrid",
+      "type": "provincia",
+      "parent": "ccaa-madrid",
+      "courses": [
+        "p5"
+      ],
+      "explanation": "Madrid es una provincia y también una comunidad autónoma, porque solo tiene una provincia. Su capital es Madrid."
+    },
+    {
+      "id": "prov-albacete",
+      "name": "Albacete",
+      "label": "la provincia de Albacete",
+      "type": "provincia",
+      "parent": "ccaa-castilla-la-mancha",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Albacete es una provincia de Castilla-La Mancha, y su capital es la ciudad de Albacete."
+    },
+    {
+      "id": "prov-ciudad-real",
+      "name": "Ciudad Real",
+      "label": "la provincia de Ciudad Real",
+      "type": "provincia",
+      "parent": "ccaa-castilla-la-mancha",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Ciudad Real es una provincia de Castilla-La Mancha, y su capital es la ciudad de Ciudad Real."
+    },
+    {
+      "id": "prov-cuenca",
+      "name": "Cuenca",
+      "label": "la provincia de Cuenca",
+      "type": "provincia",
+      "parent": "ccaa-castilla-la-mancha",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Cuenca es una provincia de Castilla-La Mancha, y su capital es la ciudad de Cuenca."
+    },
+    {
+      "id": "prov-guadalajara",
+      "name": "Guadalajara",
+      "label": "la provincia de Guadalajara",
+      "type": "provincia",
+      "parent": "ccaa-castilla-la-mancha",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Guadalajara es una provincia de Castilla-La Mancha, y su capital es la ciudad de Guadalajara."
+    },
+    {
+      "id": "prov-toledo",
+      "name": "Toledo",
+      "label": "la provincia de Toledo",
+      "type": "provincia",
+      "parent": "ccaa-castilla-la-mancha",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Toledo es una provincia de Castilla-La Mancha, y su capital es la ciudad de Toledo."
+    },
+    {
+      "id": "prov-las-palmas",
+      "name": "Las Palmas",
+      "label": "la provincia de Las Palmas",
+      "type": "provincia",
+      "parent": "ccaa-canarias",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Las Palmas es una provincia de Canarias. Su capital es Las Palmas de Gran Canaria."
+    },
+    {
+      "id": "prov-santa-cruz-de-tenerife",
+      "name": "Santa Cruz de Tenerife",
+      "label": "la provincia de Santa Cruz de Tenerife",
+      "type": "provincia",
+      "parent": "ccaa-canarias",
+      "courses": [
+        "p4",
+        "p5"
+      ],
+      "explanation": "Santa Cruz de Tenerife es una provincia de Canarias, y su capital es la ciudad de Santa Cruz de Tenerife."
+    },
+    {
+      "id": "rio-mino",
+      "name": "Miño",
+      "label": "el río Miño",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Miño nace en la provincia de Lugo y desemboca en el océano Atlántico. En su último tramo hace de frontera con Portugal."
+    },
+    {
+      "id": "rio-sil",
+      "name": "Sil",
+      "label": "el río Sil",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Sil nace en la Cordillera Cantábrica, en León, y es el afluente más importante del Miño."
+    },
+    {
+      "id": "rio-duero",
+      "name": "Duero",
+      "label": "el río Duero",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Duero nace en los Picos de Urbión, en Soria, cruza la Meseta Norte y desemboca en el océano Atlántico, en Oporto (Portugal)."
+    },
+    {
+      "id": "rio-pisuerga",
+      "name": "Pisuerga",
+      "label": "el río Pisuerga",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Pisuerga nace en la montaña de Palencia, pasa por Valladolid y es un afluente del Duero."
+    },
+    {
+      "id": "rio-esla",
+      "name": "Esla",
+      "label": "el río Esla",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Esla baja de la Cordillera Cantábrica por León y Zamora. Es el afluente del Duero que lleva más agua."
+    },
+    {
+      "id": "rio-tormes",
+      "name": "Tormes",
+      "label": "el río Tormes",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Tormes nace en la Sierra de Gredos, pasa por Salamanca y es un afluente del Duero."
+    },
+    {
+      "id": "rio-tajo",
+      "name": "Tajo",
+      "label": "el río Tajo",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Tajo es el río más largo de la península ibérica. Nace en los Montes Universales, en Teruel, y desemboca en el Atlántico, en Lisboa."
+    },
+    {
+      "id": "rio-alagon",
+      "name": "Alagón",
+      "label": "el río Alagón",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Alagón es un afluente del Tajo que baja desde Salamanca y cruza la provincia de Cáceres."
+    },
+    {
+      "id": "rio-tietar",
+      "name": "Tiétar",
+      "label": "el río Tiétar",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Tiétar es un afluente del Tajo que corre al sur de la Sierra de Gredos, entre Ávila, Toledo y Cáceres."
+    },
+    {
+      "id": "rio-henares",
+      "name": "Henares",
+      "label": "el río Henares",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Henares pertenece a la cuenca del Tajo y pasa por Guadalajara y por Alcalá de Henares."
+    },
+    {
+      "id": "rio-guadiana",
+      "name": "Guadiana",
+      "label": "el río Guadiana",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Guadiana nace cerca de las lagunas de Ruidera, cruza Extremadura y desemboca en el Atlántico, entre Huelva y Portugal."
+    },
+    {
+      "id": "rio-guadalquivir",
+      "name": "Guadalquivir",
+      "label": "el río Guadalquivir",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Guadalquivir nace en la Sierra de Cazorla, en Jaén, pasa por Córdoba y Sevilla, y desemboca en el Atlántico, en Sanlúcar de Barrameda."
+    },
+    {
+      "id": "rio-genil",
+      "name": "Genil",
+      "label": "el río Genil",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Genil nace en Sierra Nevada, pasa por Granada y es el afluente más largo del Guadalquivir."
+    },
+    {
+      "id": "rio-ebro",
+      "name": "Ebro",
+      "label": "el río Ebro",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Ebro nace en Cantabria, pasa por Logroño y Zaragoza, y desemboca en el mar Mediterráneo formando un delta en Tarragona. Es el río más largo que corre entero por España."
+    },
+    {
+      "id": "rio-segre",
+      "name": "Segre",
+      "label": "el río Segre",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Segre nace en los Pirineos, pasa por Lleida y es el afluente más largo del Ebro."
+    },
+    {
+      "id": "rio-jalon",
+      "name": "Jalón",
+      "label": "el río Jalón",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Jalón nace en Soria, cruza la provincia de Zaragoza y es un afluente del Ebro por la derecha."
+    },
+    {
+      "id": "rio-jucar",
+      "name": "Júcar",
+      "label": "el río Júcar",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Júcar nace en los Montes Universales, pasa por Cuenca y desemboca en el mar Mediterráneo, en Cullera (Valencia)."
+    },
+    {
+      "id": "rio-turia",
+      "name": "Turia",
+      "label": "el río Turia",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Turia nace en los Montes Universales, pasa por Teruel y desemboca en el mar Mediterráneo, en la ciudad de Valencia."
+    },
+    {
+      "id": "rio-segura",
+      "name": "Segura",
+      "label": "el río Segura",
+      "type": "rio",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Segura nace en la Sierra de Segura, en Jaén, pasa por Murcia y desemboca en el Mediterráneo, en Alicante."
+    },
+    {
+      "id": "cord-pirineos",
+      "name": "Pirineos",
+      "label": "los Pirineos",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "Los Pirineos separan España de Francia, desde el mar Cantábrico hasta el Mediterráneo. Su pico más alto es el Aneto.",
+      "plural": true
+    },
+    {
+      "id": "cord-cordillera-cantabrica",
+      "name": "Cordillera Cantábrica",
+      "label": "la Cordillera Cantábrica",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "La Cordillera Cantábrica corre paralela al mar Cantábrico, de Galicia al País Vasco. En ella están los Picos de Europa."
+    },
+    {
+      "id": "cord-montes-vascos",
+      "name": "Montes Vascos",
+      "label": "los Montes Vascos",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "Los Montes Vascos son montañas de poca altura que unen la Cordillera Cantábrica con los Pirineos.",
+      "plural": true
+    },
+    {
+      "id": "cord-macizo-galaico",
+      "name": "Macizo Galaico",
+      "label": "el Macizo Galaico",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Macizo Galaico ocupa gran parte de Galicia. Son montañas muy antiguas, desgastadas y de cimas redondeadas."
+    },
+    {
+      "id": "cord-sistema-iberico",
+      "name": "Sistema Ibérico",
+      "label": "el Sistema Ibérico",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Sistema Ibérico va de La Rioja y Burgos hacia Teruel y Castellón. En él nacen el Duero, el Tajo, el Júcar y el Turia."
+    },
+    {
+      "id": "cord-sistema-central",
+      "name": "Sistema Central",
+      "label": "el Sistema Central",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "El Sistema Central divide la Meseta en dos partes, norte y sur. En él están la Sierra de Gredos y la Sierra de Guadarrama."
+    },
+    {
+      "id": "cord-montes-de-toledo",
+      "name": "Montes de Toledo",
+      "label": "los Montes de Toledo",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "Los Montes de Toledo están en la Meseta Sur y separan las cuencas del Tajo y del Guadiana.",
+      "plural": true
+    },
+    {
+      "id": "cord-sierra-morena",
+      "name": "Sierra Morena",
+      "label": "Sierra Morena",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "Sierra Morena es el borde sur de la Meseta y la separa del valle del Guadalquivir."
+    },
+    {
+      "id": "cord-cordillera-penibetica",
+      "name": "Cordillera Penibética",
+      "label": "la Cordillera Penibética",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "La Cordillera Penibética corre cerca de la costa de Andalucía. En ella está Sierra Nevada, con el Mulhacén, el pico más alto de la península."
+    },
+    {
+      "id": "cord-cordillera-subbetica",
+      "name": "Cordillera Subbética",
+      "label": "la Cordillera Subbética",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "La Cordillera Subbética está al norte de la Penibética, entre el valle del Guadalquivir y las montañas de la costa."
+    },
+    {
+      "id": "cord-cordillera-costero-catalana",
+      "name": "Cordillera Costero-Catalana",
+      "label": "la Cordillera Costero-Catalana",
+      "type": "cordillera",
+      "courses": [
+        "p6"
+      ],
+      "explanation": "La Cordillera Costero-Catalana corre paralela a la costa de Cataluña. En ella están Montserrat y el Montseny."
+    }
+  ]
+}

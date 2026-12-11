@@ -460,6 +460,56 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [palabras:${total} ${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'map') {
+    // Mapas: regiones con id que exista en el SVG (id o data-group), tipos configurados y pool por curso
+    const m = d.config && d.config.map;
+    const regions = d.regions || [];
+    let svg = '';
+    if (!d.map || !/^data\/maps\/[a-z0-9-]+\.svg$/.test(d.map) || !fs.existsSync(path.join(ROOT, d.map))) err(`mapa inexistente: ${d.map}`);
+    else svg = read(d.map);
+    if (/<script|\son[a-z]+=|<foreignObject|href=/i.test(svg)) err('el SVG del mapa no puede llevar scripts, eventos ni enlaces');
+    const svgIds = new Set([...svg.matchAll(/<g id="([^"]+)" class="map-feature"/g)].map(x => x[1]));
+    const svgGroups = new Set([...svg.matchAll(/data-group="([^"]+)"/g)].map(x => x[1]));
+    const kindsInSvg = new Set([...svg.matchAll(/class="map-feature" data-kind="([^"]+)"/g)].map(x => x[1]));
+    if (!m || !m.types || !m.byCourse) err('falta config.map (types, byCourse)');
+    else {
+      const ids = new Set();
+      regions.forEach((r, i) => {
+        const tag = r.id || `#${i}`;
+        if (!r.id || !r.name || !r.label || !r.type || !r.explanation) err(`${tag}: falta id/name/label/type/explanation`);
+        if (ids.has(r.id)) err(`${tag}: id duplicado`); ids.add(r.id);
+        const t = m.types[r.type];
+        if (!t) { err(`${tag}: tipo desconocido ${r.type}`); return; }
+        if (!kindsInSvg.has(t.kind)) err(`${tag}: el SVG no tiene elementos de tipo ${t.kind}`);
+        if (t.match === 'group' ? !svgGroups.has(r.id) : !svgIds.has(r.id)) err(`${tag}: no está en el mapa`);
+        if (r.parent && !svgGroups.has(r.parent)) err(`${tag}: grupo ${r.parent} no está en el mapa`);
+        if (r.parent && svgIds.has(r.id) && !new RegExp(`<g id="${r.id}" class="map-feature" data-kind="[^"]+" data-group="${r.parent}"`).test(svg)) err(`${tag}: en el mapa no pertenece a ${r.parent}`);
+        (r.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${tag}: curso ${c} no pertenece al juego`); });
+        if (/^(los|las) /.test(r.label || '') !== !!r.plural) err(`${tag}: la etiqueta «${r.label}» y plural no concuerdan (se usa para «está/están», «es/son»)`);
+        if (/\{(está|es|pasa)\}/.test(r.explanation || '')) err(`${tag}: la explicación no admite verbos de plantilla`);
+        const words = (r.explanation || '').split(/\s+/).length;
+        if (words < 10 || words > 50) err(`${tag}: la explicación debe tener 10-50 palabras (${words})`);
+      });
+      if (regions.length < MIN_POOL) err(`solo ${regions.length} regiones (mínimo ${MIN_POOL})`);
+      for (const c of game.courses) {
+        const lvl = m.byCourse[c];
+        if (!lvl || !Array.isArray(lvl.types) || !lvl.types.length) { err(`sin nivel para ${c}`); continue; }
+        lvl.types.forEach(t => { if (!m.types[t]) err(`${c}: tipo desconocido ${t}`); });
+        const pool = regions.filter(r => lvl.types.includes(r.type) && (!r.courses || r.courses.includes(c)));
+        if (lvl.focus === 'parent') {
+          if (pool.some(r => !r.parent)) err(`${c}: con focus parent todas las regiones necesitan parent`);
+          const sizes = {};
+          pool.forEach(r => { sizes[r.parent] = (sizes[r.parent] || 0) + 1; });
+          Object.entries(sizes).forEach(([p, n]) => { if (n < 2) err(`${c}: ${p} solo tiene ${n} región (con focus no hay dónde elegir)`); });
+        }
+        if (pool.length < roundCount * 2) err(`${c}: solo ${pool.length} regiones (mínimo ${roundCount * 2})`);
+        info.push(`${c}:${pool.length}`);
+      }
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 20).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [regiones:${regions.length} ${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'order') {
     const o = d.config && d.config.order;
     const kinds = { numbers: null, sizes: 'objects', words: 'words', sequence: 'sequences', letters: 'words' };

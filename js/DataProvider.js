@@ -38,6 +38,20 @@ const DataProvider = {
   },
 
   /**
+   * Carga un archivo de texto del proyecto (p. ej. el SVG de un mapa) y lo cachea.
+   * @param {string} path - Ruta relativa a la raíz del proyecto (data/maps/espana.svg)
+   * @returns {Promise<string>}
+   */
+  async getText(path) {
+    const key = `text:${path}`;
+    if (this.cache[key]) return this.cache[key];
+    const response = await fetch(appUrl(path));
+    if (!response.ok) throw new Error(`Error cargando ${path} (${response.status})`);
+    this.cache[key] = await response.text();
+    return this.cache[key];
+  },
+
+  /**
    * Precarga datos de varios juegos en paralelo.
    * Útil para cargar todos los juegos de un curso.
    * @param {string[]} gameIds - Array de IDs de juegos
