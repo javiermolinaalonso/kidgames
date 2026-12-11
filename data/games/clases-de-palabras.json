@@ -1,0 +1,1207 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-11",
+  "id": "clases-de-palabras",
+  "config": {
+    "roundCount": 8,
+    "sort": {
+      "prompt": "¿Qué clase de palabra es?",
+      "say": "{sentence} ¿Qué clase de palabra es {name}?",
+      "binAria": "Cajón: {label}",
+      "hint": "Casi... lee otra vez la frase y piensa qué hace la palabra en ella."
+    }
+  },
+  "bins": [
+    {
+      "id": "sustantivo",
+      "label": "Sustantivo",
+      "emoji": "{img:places/house}",
+      "color": "#3D8BFF",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "verbo",
+      "label": "Verbo",
+      "emoji": "{img:people/running}",
+      "color": "#D64545",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "adjetivo",
+      "label": "Adjetivo",
+      "emoji": "{img:objects/palette}",
+      "color": "#159B57",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "determinante",
+      "label": "Determinante",
+      "emoji": "{img:people/hand}",
+      "color": "#8A5CD6",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "pronombre",
+      "label": "Pronombre",
+      "emoji": "{img:people/child}",
+      "color": "#D9A400",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "adverbio",
+      "label": "Adverbio",
+      "emoji": "{img:home/clock}",
+      "color": "#E07A1F",
+      "courses": [
+        "p6"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "item": "{img:animals/perro}",
+      "name": "perro",
+      "sentence": "El perro mueve la cola.",
+      "bin": "sustantivo",
+      "explanation": "«perro» es un sustantivo: nombra un animal.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/gato}",
+      "name": "gato",
+      "sentence": "Mi gato duerme en el sofá.",
+      "bin": "sustantivo",
+      "explanation": "«gato» es un sustantivo: nombra un animal.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:food/apple}",
+      "name": "manzana",
+      "sentence": "Lucía come una manzana roja.",
+      "bin": "sustantivo",
+      "explanation": "«manzana» es un sustantivo: nombra una fruta.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/book}",
+      "name": "libro",
+      "sentence": "El libro tiene muchos dibujos.",
+      "bin": "sustantivo",
+      "explanation": "«libro» es un sustantivo: nombra una cosa.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/soccer_ball}",
+      "name": "pelota",
+      "sentence": "Pablo chuta la pelota.",
+      "bin": "sustantivo",
+      "explanation": "«pelota» es un sustantivo: nombra una cosa.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:nature/tree}",
+      "name": "árbol",
+      "sentence": "El pájaro está en el árbol.",
+      "bin": "sustantivo",
+      "explanation": "«árbol» es un sustantivo: nombra una planta.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:nature/flower}",
+      "name": "flor",
+      "sentence": "La flor huele muy bien.",
+      "bin": "sustantivo",
+      "explanation": "«flor» es un sustantivo: nombra una planta.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:nature/sun}",
+      "name": "sol",
+      "sentence": "Hoy brilla el sol.",
+      "bin": "sustantivo",
+      "explanation": "«sol» es un sustantivo: nombra una cosa de la naturaleza.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:nature/moon_crescent}",
+      "name": "luna",
+      "sentence": "La luna sale por la noche.",
+      "bin": "sustantivo",
+      "explanation": "«luna» es un sustantivo: nombra una cosa de la naturaleza.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:places/car}",
+      "name": "coche",
+      "sentence": "El coche de papá es azul.",
+      "bin": "sustantivo",
+      "explanation": "«coche» es un sustantivo: nombra un vehículo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:transport/train}",
+      "name": "tren",
+      "sentence": "El tren llega a la estación.",
+      "bin": "sustantivo",
+      "explanation": "«tren» es un sustantivo: nombra un vehículo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/chair}",
+      "name": "silla",
+      "sentence": "Me siento en la silla.",
+      "bin": "sustantivo",
+      "explanation": "«silla» es un sustantivo: nombra un mueble.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/pencil}",
+      "name": "lápiz",
+      "sentence": "Escribo con mi lápiz.",
+      "bin": "sustantivo",
+      "explanation": "«lápiz» es un sustantivo: nombra una cosa.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:family/grandmother}",
+      "name": "abuela",
+      "sentence": "Mi abuela cuenta cuentos.",
+      "bin": "sustantivo",
+      "explanation": "«abuela» es un sustantivo: nombra una persona.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:family/baby}",
+      "name": "bebé",
+      "sentence": "El bebé toma su leche.",
+      "bin": "sustantivo",
+      "explanation": "«bebé» es un sustantivo: nombra una persona.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/backpack}",
+      "name": "mochila",
+      "sentence": "Llevo la mochila al cole.",
+      "bin": "sustantivo",
+      "explanation": "«mochila» es un sustantivo: nombra una cosa.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/pez}",
+      "name": "pez",
+      "sentence": "El pez vive en el agua.",
+      "bin": "sustantivo",
+      "explanation": "«pez» es un sustantivo: nombra un animal.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:places/beach}",
+      "name": "playa",
+      "sentence": "En verano vamos a la playa.",
+      "bin": "sustantivo",
+      "explanation": "«playa» es un sustantivo: nombra un lugar.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:places/school}",
+      "name": "colegio",
+      "sentence": "Mi colegio tiene un patio grande.",
+      "bin": "sustantivo",
+      "explanation": "«colegio» es un sustantivo: nombra un lugar.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/umbrella}",
+      "name": "paraguas",
+      "sentence": "Abro el paraguas porque llueve.",
+      "bin": "sustantivo",
+      "explanation": "«paraguas» es un sustantivo: nombra una cosa.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/swimmer}",
+      "name": "nada",
+      "sentence": "El niño nada en la piscina.",
+      "bin": "verbo",
+      "explanation": "«nada» es un verbo: dice lo que hace el niño.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/dancer}",
+      "name": "baila",
+      "sentence": "Marta baila en la fiesta.",
+      "bin": "verbo",
+      "explanation": "«baila» es un verbo: dice lo que hace Marta.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/walking}",
+      "name": "camina",
+      "sentence": "El abuelo camina por el parque.",
+      "bin": "verbo",
+      "explanation": "«camina» es un verbo: dice lo que hace el abuelo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/cook}",
+      "name": "cocina",
+      "sentence": "Papá cocina la cena.",
+      "bin": "verbo",
+      "explanation": "«cocina» es un verbo: dice lo que hace papá.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/clap}",
+      "name": "aplauden",
+      "sentence": "Los niños aplauden al final.",
+      "bin": "verbo",
+      "explanation": "«aplauden» es un verbo: dice lo que hacen los niños.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/sleeping}",
+      "name": "duerme",
+      "sentence": "El oso duerme en su cueva.",
+      "bin": "verbo",
+      "explanation": "«duerme» es un verbo: dice lo que hace el oso.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/laugh}",
+      "name": "ríe",
+      "sentence": "Ana ríe con el chiste.",
+      "bin": "verbo",
+      "explanation": "«ríe» es un verbo: dice lo que hace Ana.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/crying}",
+      "name": "llora",
+      "sentence": "El bebé llora porque tiene hambre.",
+      "bin": "verbo",
+      "explanation": "«llora» es un verbo: dice lo que hace el bebé.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/book}",
+      "name": "lee",
+      "sentence": "Mi hermana lee un cuento.",
+      "bin": "verbo",
+      "explanation": "«lee» es un verbo: dice lo que hace mi hermana.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/pencil}",
+      "name": "escribe",
+      "sentence": "Leo escribe su nombre.",
+      "bin": "verbo",
+      "explanation": "«escribe» es un verbo: dice lo que hace Leo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:school/paintbrush}",
+      "name": "pinta",
+      "sentence": "Sara pinta una casa.",
+      "bin": "verbo",
+      "explanation": "«pinta» es un verbo: dice lo que hace Sara.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/gallo}",
+      "name": "canta",
+      "sentence": "El gallo canta por la mañana.",
+      "bin": "verbo",
+      "explanation": "«canta» es un verbo: dice lo que hace el gallo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:transport/plane}",
+      "name": "vuela",
+      "sentence": "El avión vuela muy alto.",
+      "bin": "verbo",
+      "explanation": "«vuela» es un verbo: dice lo que hace el avión.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "salta",
+      "sentence": "La rana salta al agua.",
+      "bin": "verbo",
+      "explanation": "«salta» es un verbo: dice lo que hace la rana.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/conejo}",
+      "name": "come",
+      "sentence": "El conejo come una zanahoria.",
+      "bin": "verbo",
+      "explanation": "«come» es un verbo: dice lo que hace el conejo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/climber}",
+      "name": "trepa",
+      "sentence": "Ella trepa por la roca.",
+      "bin": "verbo",
+      "explanation": "«trepa» es un verbo: dice lo que hace ella.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:people/cyclist}",
+      "name": "pedalea",
+      "sentence": "Juan pedalea en su bici.",
+      "bin": "verbo",
+      "explanation": "«pedalea» es un verbo: dice lo que hace Juan.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/thinking}",
+      "name": "piensa",
+      "sentence": "Carlos piensa la respuesta.",
+      "bin": "verbo",
+      "explanation": "«piensa» es un verbo: dice lo que hace Carlos.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/hug}",
+      "name": "abraza",
+      "sentence": "Lola abraza a su perro.",
+      "bin": "verbo",
+      "explanation": "«abraza» es un verbo: dice lo que hace Lola.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:nature/rain}",
+      "name": "llueve",
+      "sentence": "Hoy llueve mucho.",
+      "bin": "verbo",
+      "explanation": "«llueve» es un verbo: dice lo que pasa con el tiempo.",
+      "courses": [
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "alegría",
+      "sentence": "Siento una gran alegría.",
+      "bin": "sustantivo",
+      "explanation": "«alegría» es un sustantivo: nombra un sentimiento.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "amistad",
+      "sentence": "Nuestra amistad es muy fuerte.",
+      "bin": "sustantivo",
+      "explanation": "«amistad» es un sustantivo: nombra algo que no se puede tocar.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "miedo",
+      "sentence": "Mi hermano tiene miedo a la tormenta.",
+      "bin": "sustantivo",
+      "explanation": "«miedo» es un sustantivo: nombra un sentimiento.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "canto",
+      "sentence": "Me gusta el canto de los pájaros.",
+      "bin": "sustantivo",
+      "explanation": "«canto» es un sustantivo en esta frase: va con «el» y nombra un sonido.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "canto",
+      "sentence": "Yo canto en el coro del cole.",
+      "bin": "verbo",
+      "explanation": "«canto» es un verbo en esta frase: dice lo que hago yo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "paseo",
+      "sentence": "Damos un paseo por el río.",
+      "bin": "sustantivo",
+      "explanation": "«paseo» es un sustantivo en esta frase: va con «un» y nombra una actividad.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "paseo",
+      "sentence": "Cada tarde paseo con mi perro.",
+      "bin": "verbo",
+      "explanation": "«paseo» es un verbo en esta frase: dice lo que hago yo.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "Madrid",
+      "sentence": "Madrid es la capital de España.",
+      "bin": "sustantivo",
+      "explanation": "«Madrid» es un sustantivo propio: nombra una ciudad y se escribe con mayúscula.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "estudiamos",
+      "sentence": "Nosotros estudiamos para el examen.",
+      "bin": "verbo",
+      "explanation": "«estudiamos» es un verbo: dice lo que hacemos nosotros.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "jugaron",
+      "sentence": "Ayer jugaron al fútbol en el patio.",
+      "bin": "verbo",
+      "explanation": "«jugaron» es un verbo en pasado: dice lo que hicieron.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "viviremos",
+      "sentence": "Algún día viviremos en el campo.",
+      "bin": "verbo",
+      "explanation": "«viviremos» es un verbo en futuro: dice lo que haremos.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "es",
+      "sentence": "Mi casa es pequeña.",
+      "bin": "verbo",
+      "explanation": "«es» es una forma del verbo ser: une a la casa con cómo es.",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/elefante}",
+      "name": "grande",
+      "sentence": "El elefante es grande.",
+      "bin": "adjetivo",
+      "explanation": "«grande» es un adjetivo: dice cómo es o cómo está el elefante.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/raton}",
+      "name": "pequeño",
+      "sentence": "El ratón es pequeño.",
+      "bin": "adjetivo",
+      "explanation": "«pequeño» es un adjetivo: dice cómo es o cómo está el ratón.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:food/strawberry}",
+      "name": "roja",
+      "sentence": "La fresa es roja.",
+      "bin": "adjetivo",
+      "explanation": "«roja» es un adjetivo: dice cómo es o cómo está la fresa.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:food/honey_pot}",
+      "name": "dulce",
+      "sentence": "La miel es dulce.",
+      "bin": "adjetivo",
+      "explanation": "«dulce» es un adjetivo: dice cómo es o cómo está la miel.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/jirafa}",
+      "name": "alta",
+      "sentence": "La jirafa es muy alta.",
+      "bin": "adjetivo",
+      "explanation": "«alta» es un adjetivo: dice cómo es o cómo está la jirafa.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:animals/tortuga}",
+      "name": "lenta",
+      "sentence": "La tortuga es lenta.",
+      "bin": "adjetivo",
+      "explanation": "«lenta» es un adjetivo: dice cómo es o cómo está la tortuga.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/happy}",
+      "name": "feliz",
+      "sentence": "Hoy estoy muy feliz.",
+      "bin": "adjetivo",
+      "explanation": "«feliz» es un adjetivo: dice cómo estoy.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:symbols/sad}",
+      "name": "triste",
+      "sentence": "El niño está triste.",
+      "bin": "adjetivo",
+      "explanation": "«triste» es un adjetivo: dice cómo es o cómo está el niño.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:nature/snowflake}",
+      "name": "fría",
+      "sentence": "La nieve está fría.",
+      "bin": "adjetivo",
+      "explanation": "«fría» es un adjetivo: dice cómo es o cómo está la nieve.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "item": "{img:objects/soccer_ball}",
+      "name": "redondo",
+      "sentence": "El balón es redondo.",
+      "bin": "adjetivo",
+      "explanation": "«redondo» es un adjetivo: dice cómo es o cómo está el balón.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "amarillo",
+      "sentence": "Tengo un lápiz amarillo.",
+      "bin": "adjetivo",
+      "explanation": "«amarillo» es un adjetivo: dice cómo es o cómo está el lápiz.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "valiente",
+      "sentence": "La bombera valiente apaga el fuego.",
+      "bin": "adjetivo",
+      "explanation": "«valiente» es un adjetivo: dice cómo es o cómo está la bombera.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "limpia",
+      "sentence": "Mi habitación está limpia.",
+      "bin": "adjetivo",
+      "explanation": "«limpia» es un adjetivo: dice cómo es o cómo está mi habitación.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "ruidosa",
+      "sentence": "La calle está muy ruidosa.",
+      "bin": "adjetivo",
+      "explanation": "«ruidosa» es un adjetivo: dice cómo es o cómo está la calle.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "simpáticos",
+      "sentence": "Mis vecinos son simpáticos.",
+      "bin": "adjetivo",
+      "explanation": "«simpáticos» es un adjetivo: dice cómo son o cómo están mis vecinos.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "suave",
+      "sentence": "El gatito tiene el pelo suave.",
+      "bin": "adjetivo",
+      "explanation": "«suave» es un adjetivo: dice cómo es o cómo está el pelo.",
+      "courses": [
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "el",
+      "sentence": "El perro ladra.",
+      "bin": "determinante",
+      "explanation": "«el» es un determinante artículo que acompaña a «perro».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "la",
+      "sentence": "La puerta está abierta.",
+      "bin": "determinante",
+      "explanation": "«la» es un determinante artículo que acompaña a «puerta».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "unos",
+      "sentence": "Compramos unos plátanos.",
+      "bin": "determinante",
+      "explanation": "«unos» es un determinante artículo que acompaña a «plátanos».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "una",
+      "sentence": "Tengo una bicicleta nueva.",
+      "bin": "determinante",
+      "explanation": "«una» es un determinante artículo que acompaña a «bicicleta».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "este",
+      "sentence": "Este libro es mío.",
+      "bin": "determinante",
+      "explanation": "«este» es un determinante demostrativo que acompaña a «libro».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "aquella",
+      "sentence": "Aquella montaña es muy alta.",
+      "bin": "determinante",
+      "explanation": "«aquella» es un determinante demostrativo que acompaña a «montaña».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "mi",
+      "sentence": "Mi mochila es verde.",
+      "bin": "determinante",
+      "explanation": "«mi» es un determinante posesivo que acompaña a «mochila».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "sus",
+      "sentence": "Marta guarda sus juguetes.",
+      "bin": "determinante",
+      "explanation": "«sus» es un determinante posesivo que acompaña a «juguetes».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "tres",
+      "sentence": "Tengo tres lápices de colores.",
+      "bin": "determinante",
+      "explanation": "«tres» es un determinante numeral que acompaña a «lápices».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "algunos",
+      "sentence": "Algunos niños llegan tarde.",
+      "bin": "determinante",
+      "explanation": "«algunos» es un determinante indefinido que acompaña a «niños».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "nuestro",
+      "sentence": "Nuestro equipo ganó el partido.",
+      "bin": "determinante",
+      "explanation": "«nuestro» es un determinante posesivo que acompaña a «equipo».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "esos",
+      "sentence": "Esos zapatos son nuevos.",
+      "bin": "determinante",
+      "explanation": "«esos» es un determinante demostrativo que acompaña a «zapatos».",
+      "courses": [
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "name": "yo",
+      "sentence": "Yo tengo dos hermanos.",
+      "bin": "pronombre",
+      "explanation": "«yo» es un pronombre: sustituye a la persona que habla.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "tú",
+      "sentence": "¿Tú vienes al parque?",
+      "bin": "pronombre",
+      "explanation": "«tú» es un pronombre: sustituye a la persona que escucha.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "él",
+      "sentence": "Él juega al baloncesto.",
+      "bin": "pronombre",
+      "explanation": "«él» es un pronombre: sustituye a un chico sin decir su nombre.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "ella",
+      "sentence": "Ella dibuja muy bien.",
+      "bin": "pronombre",
+      "explanation": "«ella» es un pronombre: sustituye a una chica sin decir su nombre.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "nosotros",
+      "sentence": "Nosotros vamos de excursión.",
+      "bin": "pronombre",
+      "explanation": "«nosotros» es un pronombre: sustituye a un grupo en el que estoy yo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "vosotras",
+      "sentence": "Vosotras sois las primeras.",
+      "bin": "pronombre",
+      "explanation": "«vosotras» es un pronombre: sustituye a un grupo de personas que escuchan.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "ellos",
+      "sentence": "Ellos llegan en autobús.",
+      "bin": "pronombre",
+      "explanation": "«ellos» es un pronombre: sustituye a un grupo sin decir sus nombres.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "este",
+      "sentence": "Me gusta este.",
+      "bin": "pronombre",
+      "explanation": "«este» es un pronombre: sustituye a una cosa que ya sabemos cuál es: no acompaña a ningún sustantivo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "nadie",
+      "sentence": "Nadie ha visto mi gorra.",
+      "bin": "pronombre",
+      "explanation": "«nadie» es un pronombre: sustituye a ninguna persona.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "algo",
+      "sentence": "¿Quieres algo de beber?",
+      "bin": "pronombre",
+      "explanation": "«algo» es un pronombre: sustituye a una cosa sin decir cuál.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "hoy",
+      "sentence": "Hoy vamos al museo.",
+      "bin": "adverbio",
+      "explanation": "«hoy» es un adverbio: dice cuándo ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "mañana",
+      "sentence": "Mañana iremos al cine.",
+      "bin": "adverbio",
+      "explanation": "«mañana» es un adverbio: dice cuándo ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "aquí",
+      "sentence": "Deja la mochila aquí.",
+      "bin": "adverbio",
+      "explanation": "«aquí» es un adverbio: dice dónde ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "lejos",
+      "sentence": "Mi abuela vive lejos.",
+      "bin": "adverbio",
+      "explanation": "«lejos» es un adverbio: dice dónde ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "despacio",
+      "sentence": "La tortuga camina despacio.",
+      "bin": "adverbio",
+      "explanation": "«despacio» es un adverbio: dice cómo ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "bien",
+      "sentence": "Mi hermano canta bien.",
+      "bin": "adverbio",
+      "explanation": "«bien» es un adverbio: dice cómo ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "siempre",
+      "sentence": "Siempre me lavo los dientes.",
+      "bin": "adverbio",
+      "explanation": "«siempre» es un adverbio: dice cuándo ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "nunca",
+      "sentence": "Nunca cruzo sin mirar.",
+      "bin": "adverbio",
+      "explanation": "«nunca» es un adverbio: dice cuándo ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "muy",
+      "sentence": "El café está muy caliente.",
+      "bin": "adverbio",
+      "explanation": "«muy» es un adverbio: dice cuánto, aumenta lo que dice «caliente».",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "cerca",
+      "sentence": "El parque está cerca.",
+      "bin": "adverbio",
+      "explanation": "«cerca» es un adverbio: dice dónde ocurre algo.",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}

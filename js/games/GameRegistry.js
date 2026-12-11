@@ -176,7 +176,7 @@ const GameRegistry = {
       }
 
       // Datos auxiliares del juego (contenedores, opciones de color...)
-      if (data.bins) game.bins = resolveTokens(data.bins);
+      if (data.bins) game.bins = resolveTokens(data.bins.filter(bin => isAvailableFor(bin, course.id)));
       if (data.colourOptions) game.colourOptions = data.colourOptions;
 
       return this._createAndStartEngine(game, course);

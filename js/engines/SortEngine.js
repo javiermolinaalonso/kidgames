@@ -28,16 +28,18 @@ class SortEngine extends GameEngine {
 
     // Textos configurables desde el JSON (config.sort); por defecto, los de reciclaje
     const cfg = (this.game.data && this.game.data.config && this.game.data.config.sort) || {};
-    const say = (cfg.say || '¿Dónde va {name}?').split('{name}').join(round.name);
+    const say = (cfg.say || '¿Dónde va {name}?').split('{name}').join(round.name).split('{sentence}').join(round.sentence || '');
     const binAria = bin => (cfg.binAria || 'Contenedor de {label}').split('{label}').join(bin.label);
+    const gridMod = { 2: ' bins-grid--two', 6: ' bins-grid--six' }[this.game.bins.length] || '';
     this.mountRound(this.roundShell({
       prompt: cfg.prompt || '¿Dónde va este residuo?',
       say,
       body: `<div class="waste-card">
-          <span class="waste-emoji" aria-hidden="true">${round.item}</span>
+          ${round.item ? `<span class="waste-emoji" aria-hidden="true">${round.item}</span>` : ''}
           <strong>${round.name}</strong>
+          ${round.sentence ? `<p class="sort-sentence">${SortEngine.markWord(round.sentence, round.name)}</p>` : ''}
         </div>
-        <div class="bins-grid" id="bins">
+        <div class="bins-grid${gridMod}" id="bins">
           ${this.game.bins.map(bin => `
             <button class="bin" type="button" data-bin="${bin.id}" style="--bin:${bin.color}" aria-label="${binAria(bin)}">
               <span class="bin-emoji" aria-hidden="true">${bin.emoji}</span>
@@ -49,6 +51,21 @@ class SortEngine extends GameEngine {
     this.stage().querySelectorAll('[data-bin]').forEach(button => {
       button.addEventListener('click', () => this.handleBinClick(button, round));
     });
+  }
+
+  /**
+   * Frase de ejemplo con la palabra resaltada (palabra completa, sin distinguir mayúsculas).
+   * @param {string} sentence
+   * @param {string} word
+   * @returns {string} HTML escapado con la palabra dentro de <mark>
+   */
+  static markWord(sentence, word) {
+    const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`(^|[^\\p{L}])(${esc(word)})(?![\\p{L}])`, 'iu');
+    const m = sentence.match(re);
+    if (!m) return Cole.escapeHTML(sentence);
+    const start = m.index + m[1].length, end = start + m[2].length;
+    return `${Cole.escapeHTML(sentence.slice(0, start))}<mark class="sort-word">${Cole.escapeHTML(sentence.slice(start, end))}</mark>${Cole.escapeHTML(sentence.slice(end))}`;
   }
 
   /**
