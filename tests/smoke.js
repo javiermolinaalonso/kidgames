@@ -20,6 +20,9 @@ const gamePages = fs.readdirSync(path.join(ROOT, 'cursos')).flatMap(dir =>
 );
 const pages = [...gamePages, 'cursos/3-primaria/', 'cursos/3-primaria/matematicas/'].filter(p => !only || p.includes(only));
 pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p => !only || p.includes(only)));
+// guías docentes: se abren sin JavaScript (todo el contenido está en el HTML)
+const guidePages = fs.existsSync(path.join(ROOT, 'guias')) ? fs.readdirSync(path.join(ROOT, 'guias')).filter(f => f.endsWith('.html')).map(f => `guias/${f}`) : [];
+pages.push(...guidePages.filter(p => !only || p.includes(only)));
 
 (async () => {
   const server = createServer();
@@ -30,6 +33,7 @@ pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p 
 
   for (const rel of pages) {
     const page = await browser.newPage();
+    if (guidePages.includes(rel)) await page.setJavaScriptEnabled(false);
     const problems = [];
     page.on('pageerror', e => problems.push(`error JS: ${e.message}`));
     page.on('console', m => { if (m.type() === 'error') problems.push(`consola: ${m.text()}`); });
@@ -45,6 +49,8 @@ pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p 
         problems.push(...await page.evaluate(`(${inspectRound})(document)`));
       }
       if (!(await page.$('.results-emoji')) && !problems.length) problems.push('no llegó a resultados');
+    } else if (guidePages.includes(rel)) {
+      if (!(await page.$('.guide h1')) || !(await page.$('.guide-review'))) problems.push('la guía no muestra contenido sin JavaScript');
     } else if (!(await page.$('.catalog-card, .game-card, .course-card, .seo-card'))) {
       problems.push('la página no muestra contenido');
     }

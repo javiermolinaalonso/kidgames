@@ -167,6 +167,9 @@ function aboutPage(config, SITE) {
     <p>Las fichas son referencias para orientar a familias y docentes: el Ministerio no ha revisado ColeJuegos ni lo respalda. Cada comunidad autónoma completa el currículo estatal con el suyo, y los juegos no sustituyen la programación del centro ni el criterio del profesorado.</p>
     <p>Antes de publicar un juego o un cambio se comprueban de forma automática sus datos y que cada juego se pueda jugar completo en cada curso. Los textos, las respuestas y las fichas se revisan a mano.</p>
 
+    <h2>Para docentes</h2>
+    <p>Además de los juegos, hay una <a href="guias/tablas-3-4-primaria.html">actividad para el aula para repasar las tablas en 3º y 4º de Primaria</a>, con objetivo, material, dinámica, apoyo y reflexión final.</p>
+
     <h2>Si encuentras un error</h2>
     <p>Si ves una respuesta equivocada, una palabra mal escrita o una referencia del currículo que no corresponde, escríbenos a ${mailto} indicando el juego y el curso, y lo corregiremos. Te pedimos que escriba una persona adulta.</p>
 

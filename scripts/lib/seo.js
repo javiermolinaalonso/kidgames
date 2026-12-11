@@ -110,7 +110,7 @@ function siteGraph(SITE, config = {}, extra = {}) {
   ];
 }
 
-function createSeo({ SITE, config = {}, courses, areas, games, styles, analytics = '', ogImage = () => null }) {
+function createSeo({ SITE, config = {}, courses, areas, games, guides = [], styles, analytics = '', ogImage = () => null }) {
   const paths = makePaths(courses);
   const courseList = Object.values(courses);
   const gameList = Object.values(games).sort((a, b) => a.title.localeCompare(b.title, 'es'));
@@ -162,6 +162,9 @@ function createSeo({ SITE, config = {}, courses, areas, games, styles, analytics
 ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
   }
 
+  // guías docentes que enlaza la ficha de un juego en un curso
+  const guidesFor = (gameId, courseId) => guides.filter(g => (g.games[gameId] || []).includes(courseId));
+
   /** Enlaces a todos los cursos: va en el pie de todas las páginas (rastreable sin JS) */
   function siteNav(pre) {
     const group = stage => courseList.filter(c => c.stage === stage)
@@ -169,7 +172,11 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
     return `<nav class="site-courses" aria-label="Juegos por curso">
         <div><h2>Juegos de Infantil</h2><ul>${group('Infantil')}</ul></div>
         <div><h2>Juegos de Primaria</h2><ul>${group('Primaria')}</ul></div>
-      </nav>
+      </nav>${guides.length ? `
+      <nav class="site-teachers" aria-label="Para docentes">
+        <h2>Para docentes</h2>
+        <ul>${guides.map(g => `<li><a href="${pre}${g.p}">${esc(g.h1)}</a></li>`).join('')}</ul>
+      </nav>` : ''}
       <nav class="site-legal" aria-label="Información legal">
         <ul><li><a href="${pre}aviso-legal.html">Aviso legal</a></li><li><a href="${pre}privacidad.html">Privacidad</a></li><li><a href="${pre}cookies.html">Cookies</a></li><li><a href="${pre}sobre.html">Sobre ColeJuegos</a></li></ul>
       </nav>`;
@@ -237,6 +244,7 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
     const at = game.courses.indexOf(courseId);
     const levels = copy ? [['Nivel anterior', game.courses[at - 1]], ['Nivel siguiente', game.courses[at + 1]]].filter(([, id]) => id) : [];
     const related = gamesFor(courseId, game.area).filter(g => g.id !== game.id);
+    const classroom = guidesFor(game.id, courseId);
     const moreCourse = related.length < 3 ? gamesFor(courseId).filter(g => g.area !== game.area).slice(0, 6 - related.length) : [];
     const rounds = game.roundCount || (game.rounds || []).length;
     const minutes = parseInt(game.duration, 10);
@@ -333,7 +341,12 @@ ${c.nota ? `      <p class="ficha-note">${esc(c.nota)}</p>
 ` : ''}${c.clave && c.clave.length ? `      <p><strong>Competencias clave:</strong> ${c.clave.map(esc).join(', ')}.</p>
 ` : ''}${c.source ? `      <p class="ficha-source">Fuente: <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">currículo LOMLOE en Educagob</a>.</p>
 ` : ''}    </section>
-${levels.length ? `
+${classroom.length ? `
+    <section class="ficha-classroom">
+      <h3>Actividad para el aula</h3>
+${classroom.map(g => `      <p><a href="${pre}${g.p}">${esc(g.h1)}</a>: ${esc(g.description)}</p>`).join('\n')}
+    </section>
+` : ''}${levels.length ? `
     <nav class="ficha-levels" aria-label="${esc(game.title)} en otros cursos">
       <ul class="ficha-pills">${levels.map(([label, id]) => `<li><a href="${pre}${paths.game(game.id, id)}">${label}: ${esc(courses[id].name)}</a></li>`).join('')}</ul>
     </nav>
@@ -518,7 +531,54 @@ ${footer(pre)}
 `;
   }
 
-  return { gamePage, listingPages, textPage, siteNav, paths, fileOf };
+  /** Guía docente (guias/<slug>.html): actividad para el aula, estática, imprimible y con su estado de revisión */
+  function guidePage(guide, reviewNotice) {
+    const { p, h1, title, description } = guide, pre = prefixOf(p);
+    const link = (gameId, courseId, text) => {
+      if (!games[gameId] || !games[gameId].courses.includes(courseId)) throw new Error(`guía ${p}: ${gameId} no está en ${courseId}`);
+      return `<a href="${pre}${paths.game(gameId, courseId)}">${esc(text)}</a>`;
+    };
+    const review = reviewNotice(guide.review);
+    const crumbs = [['Inicio', 'index.html'], [h1, p]];
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'LearningResource', name: h1, description, url: abs(p), inLanguage: 'es-ES',
+          isAccessibleForFree: true, learningResourceType: 'Actividad para el aula',
+          educationalLevel: guide.level, audience: { '@type': 'EducationalAudience', educationalRole: 'teacher' },
+          ...(guide.minutes ? { timeRequired: `PT${guide.minutes}M` } : {}),
+          isPartOf: WEBSITE, publisher: PUBLISHER
+        },
+        breadcrumbLd(crumbs),
+        ...site
+      ]
+    };
+    return `<!DOCTYPE html>
+<html lang="es">
+<head>
+${head({ title, description, p })}
+${ld(jsonLd)}
+</head>
+<body class="page-listing page-guide">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+${header(pre)}
+
+  <main id="main" class="container listing legal guide">
+${breadcrumbNav(crumbs, pre)}
+    <p class="guide-kicker">Para docentes · Actividad para el aula</p>
+    <h1>${esc(h1)}</h1>
+    <p class="${review.cls}" role="note">${review.text}</p>
+${guide.body(link, pre)}
+  </main>
+
+${footer(pre)}
+</body>
+</html>
+`;
+  }
+
+  return { gamePage, listingPages, textPage, guidePage, siteNav, paths, fileOf };
 }
 
 module.exports = { createSeo, siteGraph, forCourse, slugify, courseSlug, plain, examplesFor };

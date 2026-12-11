@@ -69,7 +69,8 @@ const withAnalytics = html => {
 const { createSeo, siteGraph } = require('./lib/seo');
 // imagen para compartir de cada ficha y curso (la dibuja scripts/og.js): solo si está al día
 const ogByPage = new Map();
-const seo = createSeo({ SITE, config: CONFIG, courses, areas, games, styles, analytics, ogImage: p => ogByPage.get(p) || null });
+const { GUIDES, reviewNotice } = require('./lib/guias');
+const seo = createSeo({ SITE, config: CONFIG, courses, areas, games, guides: GUIDES, styles, analytics, ogImage: p => ogByPage.get(p) || null });
 {
   const { ogSpecs, hashOf, STATE } = require('./lib/og');
   const state = fs.existsSync(path.join(ROOT, STATE)) ? JSON.parse(read(STATE)) : {};
@@ -188,6 +189,8 @@ for (const page of legalPages(CONFIG, SITE)) write(page.p, seo.textPage(page));
 // --- «Sobre ColeJuegos» (quién publica, cómo se eligen los juegos): indexable, en el sitemap
 const ABOUT = aboutPage(CONFIG, SITE);
 write(ABOUT.p, seo.textPage({ ...ABOUT, type: 'AboutPage' }));
+// --- guías docentes (guias/<slug>.html, scripts/lib/guias.js): indexables, en el sitemap
+for (const guide of GUIDES) write(guide.p, seo.guidePage(guide, reviewNotice));
 
 // --- archivos del sitio: manifiesto PWA, 404, robots y sitemap
 write('manifest.webmanifest', JSON.stringify({
@@ -246,7 +249,7 @@ function lastmodOf(file) {
   const prev = lastmodState[file];
   return { hash, date: prev && prev.hash === hash ? prev.date : today };
 }
-const sitemapFiles = ['index.html', 'contenido.html', ABOUT.p, ...listings.map(l => seo.fileOf(l.p)), ...[...expected].sort()];
+const sitemapFiles = ['index.html', 'contenido.html', ABOUT.p, ...GUIDES.map(g => g.p), ...listings.map(l => seo.fileOf(l.p)), ...[...expected].sort()];
 const urlOfFile = f => SITE + f.replace(/(^|\/)index\.html$/, '$1');
 const lastmods = Object.fromEntries(sitemapFiles.map(f => [f, lastmodOf(f)]));
 write(LASTMOD, JSON.stringify(lastmods, null, 2) + '\n');
