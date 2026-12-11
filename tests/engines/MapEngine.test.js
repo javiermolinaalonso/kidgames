@@ -10,7 +10,7 @@ describe('MapEngine', () => {
       <g id="prov-a2" class="map-feature" data-kind="provincia" data-group="ccaa-a"><path class="map-shape" d="M50 0l50 0 0 50z"/></g>
       <g id="prov-b1" class="map-feature" data-kind="provincia" data-group="ccaa-b"><path class="map-shape" d="M100 0l50 0 0 50z"/></g>
     </g>
-    <g class="map-rivers"><g id="rio-x" class="map-feature" data-kind="rio"><path class="map-hit" d="M0 80l200 0"/><path class="map-stroke" d="M0 80l200 0"/></g></g>
+ <g class="map-rivers"><g id="rio-y" class="map-feature" data-kind="rio"><path class="map-hit" d="M0 90l200 0"/></g><g id="rio-x" class="map-feature" data-kind="rio"><path class="map-hit" d="M0 80l200 0"/><path class="map-stroke" d="M0 80l200 0"/></g></g>
   </svg>`;
   const regions = [
     { id: 'ccaa-a', name: 'A', label: 'la comunidad A', type: 'comunidad' },
@@ -18,7 +18,8 @@ describe('MapEngine', () => {
     { id: 'prov-a1', name: 'A1', label: 'la provincia de A1', type: 'provincia', parent: 'ccaa-a' },
     { id: 'prov-a2', name: 'A2', label: 'la provincia de A2', type: 'provincia', parent: 'ccaa-a' },
     { id: 'prov-b1', name: 'B1', label: 'la provincia de B1', type: 'provincia', parent: 'ccaa-b' },
-    { id: 'rio-x', name: 'X', label: 'el río X', type: 'rio' }
+    { id: 'rio-x', name: 'X', label: 'el río X', type: 'rio' },
+    { id: 'rio-y', name: 'Y', label: 'los montes Y', type: 'rio', plural: true }
   ];
   const data = { regions, credit: 'Mapa de prueba', config: { map: { attempts: 2 } } };
   const round = (over = {}) => ({
@@ -88,9 +89,15 @@ describe('MapEngine', () => {
   it('en rondas de ríos se ven las líneas y se tocan los trazos', () => {
     const engine = start([round({ target: 'rio-x', live: ['rio'], view: { lines: true } })]);
     expect($('svg').dataset.showLines).toBe('true');
-    expect($$('.map-feature.is-live').map(f => f.id).join()).toBe('rio-x');
+    expect($$('.map-feature.is-live').map(f => f.id).join()).toBe('rio-y,rio-x');
     tap('rio-x');
     expect(engine.firstTryCorrect).toBe(1);
+  });
+
+  it('la pista concuerda en número con lo tocado («Eso son los montes Y»)', () => {
+    start([round({ target: 'rio-x', live: ['rio'], view: { lines: true } })]);
+    tap('rio-y');
+    expect($('.feedback--hint').textContent).toContain('Eso son los montes Y.');
   });
 
   it('Enter sobre una región la elige (teclado)', () => {
@@ -149,6 +156,12 @@ describe('generateMapRounds', () => {
       expect(focuses.filter(f => f === 'ccaa-a').length).toBe(3);
       expect(new Set(rounds.map(r => r.target)).size).toBe(6);
     }
+  });
+
+  it('los verbos de la plantilla concuerdan con plural', () => {
+    expect(fillMapText('¿Dónde {está} {label}?', { name: 'Pirineos', label: 'los Pirineos', plural: true })).toBe('¿Dónde están los Pirineos?');
+    expect(fillMapText('¿Dónde {está} {label}?', { name: 'Ebro', label: 'el río Ebro' })).toBe('¿Dónde está el río Ebro?');
+    expect(fillMapText('Eso {es} {label}. {pasa}', { name: 'B', label: 'las Islas B', plural: true })).toBe('Eso son las Islas B. pasan');
   });
 
   it('solo usa las regiones del curso y avisa si no hay bastantes', () => {

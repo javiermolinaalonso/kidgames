@@ -10,12 +10,12 @@
         "comunidad": {
           "kind": "provincia",
           "match": "group",
-          "prompt": "¿Dónde está {label}?"
+          "prompt": "¿Dónde {está} {label}?"
         },
         "provincia": {
           "kind": "provincia",
           "match": "id",
-          "prompt": "¿Dónde está {label}?"
+          "prompt": "¿Dónde {está} {label}?"
         },
         "rio": {
           "kind": "rio",
@@ -25,7 +25,7 @@
         "cordillera": {
           "kind": "cordillera",
           "match": "id",
-          "prompt": "¿Dónde está {label}?"
+          "prompt": "¿Dónde {está} {label}?"
         }
       },
       "byCourse": {
@@ -106,7 +106,8 @@
       "courses": [
         "p3"
       ],
-      "explanation": "Las Islas Baleares están en el mar Mediterráneo: Mallorca, Menorca, Ibiza y Formentera son las mayores. Su capital es Palma."
+      "explanation": "Las Islas Baleares están en el mar Mediterráneo: Mallorca, Menorca, Ibiza y Formentera son las mayores. Su capital es Palma.",
+      "plural": true
     },
     {
       "id": "ccaa-canarias",
@@ -1049,7 +1050,8 @@
       "courses": [
         "p6"
       ],
-      "explanation": "Los Pirineos separan España de Francia, desde el mar Cantábrico hasta el Mediterráneo. Su pico más alto es el Aneto."
+      "explanation": "Los Pirineos separan España de Francia, desde el mar Cantábrico hasta el Mediterráneo. Su pico más alto es el Aneto.",
+      "plural": true
     },
     {
       "id": "cord-cordillera-cantabrica",
@@ -1069,7 +1071,8 @@
       "courses": [
         "p6"
       ],
-      "explanation": "Los Montes Vascos son montañas de poca altura que unen la Cordillera Cantábrica con los Pirineos."
+      "explanation": "Los Montes Vascos son montañas de poca altura que unen la Cordillera Cantábrica con los Pirineos.",
+      "plural": true
     },
     {
       "id": "cord-macizo-galaico",
@@ -1109,7 +1112,8 @@
       "courses": [
         "p6"
       ],
-      "explanation": "Los Montes de Toledo están en la Meseta Sur y separan las cuencas del Tajo y del Guadiana."
+      "explanation": "Los Montes de Toledo están en la Meseta Sur y separan las cuencas del Tajo y del Guadiana.",
+      "plural": true
     },
     {
       "id": "cord-sierra-morena",

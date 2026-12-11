@@ -74,6 +74,20 @@ describe('Mapa de España', () => {
     }
   });
 
+  it('enunciados y pistas concuerdan en número: «¿Dónde están los Pirineos?», «Eso son las Islas Baleares»', () => {
+    const prompts = data.regions.map(r => fillMapText(data.config.map.types[r.type].prompt, r));
+    const hints = data.regions.map(r => fillMapText('Eso {es} {label}.', r));
+    for (const t of [...prompts, ...hints]) {
+      expect(/\{[^}]+\}/.test(t)).toBe(false);
+      expect(/ (está|es) (los|las) /.test(t)).toBe(false);
+      expect(/ (están|son) (el|la) /.test(t)).toBe(false);
+    }
+    expect(prompts).toContain('¿Dónde están las Islas Baleares?');
+    expect(prompts).toContain('¿Dónde están los Pirineos?');
+    expect(prompts).toContain('¿Dónde está la provincia de las Islas Baleares?');
+    expect(hints).toContain('Eso son los Montes de Toledo.');
+  });
+
   it('el mapa es SVG sin scripts y cita su fuente libre', () => {
     expect(/<script|\son[a-z]+=/i.test(svg)).toBe(false);
     expect(svg).toContain('Natural Earth');

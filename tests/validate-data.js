@@ -485,6 +485,8 @@ for (const dataId of targets) {
         if (r.parent && !svgGroups.has(r.parent)) err(`${tag}: grupo ${r.parent} no está en el mapa`);
         if (r.parent && svgIds.has(r.id) && !new RegExp(`<g id="${r.id}" class="map-feature" data-kind="[^"]+" data-group="${r.parent}"`).test(svg)) err(`${tag}: en el mapa no pertenece a ${r.parent}`);
         (r.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`${tag}: curso ${c} no pertenece al juego`); });
+        if (/^(los|las) /.test(r.label || '') !== !!r.plural) err(`${tag}: la etiqueta «${r.label}» y plural no concuerdan (se usa para «está/están», «es/son»)`);
+        if (/\{(está|es|pasa)\}/.test(r.explanation || '')) err(`${tag}: la explicación no admite verbos de plantilla`);
         const words = (r.explanation || '').split(/\s+/).length;
         if (words < 10 || words > 50) err(`${tag}: la explicación debe tener 10-50 palabras (${words})`);
       });

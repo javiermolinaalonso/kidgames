@@ -97,9 +97,13 @@ class MapEngine extends GameEngine {
 
   /** Cómo se nombra lo tocado: la comunidad entera si la ronda pregunta por grupos. */
   nameOf(el, round, field = 'name') {
-    const ids = round.match === 'group' ? [el.dataset.group, el.id] : [el.id, el.dataset.group];
-    const r = ids.map(id => id && this.region(id)).find(Boolean);
+    const r = this.regionOf(el, round);
     return r ? (r[field] || r.name) : '';
+  }
+
+  regionOf(el, round) {
+    const ids = round.match === 'group' ? [el.dataset.group, el.id] : [el.id, el.dataset.group];
+    return ids.map(id => id && this.region(id)).find(Boolean) || null;
   }
 
   isTarget(el, round) {
@@ -129,8 +133,8 @@ class MapEngine extends GameEngine {
       this.finish(round);
       this.revealRound(round.explanation);
     } else {
-      const label = this.nameOf(el, round, 'label');
-      const text = label ? `Eso es ${label}. Prueba otra vez.` : 'Casi. Prueba otra vez.';
+      const r = this.regionOf(el, round);
+      const text = r ? fillMapText('Eso {es} {label}. Prueba otra vez.', r) : 'Casi. Prueba otra vez.';
       this.showHint(text, text);
     }
   }

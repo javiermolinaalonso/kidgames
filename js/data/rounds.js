@@ -1915,11 +1915,23 @@ function generateCrosswordRounds(data, courseId, rng = Math.random) {
 /* ==========================================================================
    Mapas (motor map): tocar en un SVG la región o el trazo que se nombra.
    data.regions[]: { id, name, label, type, parent?, courses, explanation }
-   config.map.types[type]: { kind, match: 'id' | 'group', prompt }   ({label} y {name} en el texto)
+   config.map.types[type]: { kind, match: 'id' | 'group', prompt }   ({label}, {name} y {está}/{es}/{pasa}, que concuerdan con region.plural)
    config.map.byCourse[curso]: { types[], focus?: 'parent', perGroup?, tones, borders, lines }
    Con focus 'parent' las rondas van agrupadas por su región madre (p. ej. provincias de una comunidad)
    y el mapa se centra en ella.
    ========================================================================== */
+/**
+ * Rellena un texto de mapa con los datos de una región: {label}, {name} y los verbos
+ * {está}, {es} y {pasa}, que concuerdan en número (region.plural: «¿Dónde están los Pirineos?»).
+ */
+function fillMapText(text, region) {
+  const pl = !!region.plural;
+  const verbs = { 'está': pl ? 'están' : 'está', es: pl ? 'son' : 'es', pasa: pl ? 'pasan' : 'pasa' };
+  let out = String(text || '').split('{label}').join(region.label || region.name).split('{name}').join(region.name);
+  Object.keys(verbs).forEach(k => { out = out.split(`{${k}}`).join(verbs[k]); });
+  return out;
+}
+
 function generateMapRounds(data, count, courseId, rng = Math.random) {
   const cfg = (data.config && data.config.map) || {};
   const level = (cfg.byCourse || {})[courseId];
@@ -1943,13 +1955,13 @@ function generateMapRounds(data, count, courseId, rng = Math.random) {
     picked = shuffle(pool).slice(0, count);
   }
   if (picked.length < count) throw new Error(`config.map: solo ${picked.length} regiones para ${courseId} (se pedían ${count})`);
-  const fill = (text, r) => String(text || '').split('{label}').join(r.label || r.name).split('{name}').join(r.name);
+  const fill = (text, r) => fillMapText(text, r);
   // se pueden tocar todos los elementos de los tipos del curso (los distractores son el resto del mapa)
   const live = [...new Set(level.types.map(t => ((cfg.types || {})[t] || {}).kind || t))];
   const view = { tones: level.tones || '', borders: level.borders || 'all', lines: !!level.lines };
   return picked.map(r => {
     const type = (cfg.types || {})[r.type] || {};
-    const prompt = fill(type.prompt || '¿Dónde está {label}?', r);
+    const prompt = fill(type.prompt || '¿Dónde {está} {label}?', r);
     return {
       target: r.id,
       type: r.type,
