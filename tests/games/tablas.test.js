@@ -56,4 +56,20 @@ describe('Tablas de multiplicar', () => {
     });
   });
 
+  it('textos de búsqueda por curso: título, h1 y entradilla con el curso, sin cambiar el nombre', () => {
+    const seen = new Set();
+    ['p2', 'p3', 'p4'].forEach(id => {
+      const c = Curriculum.pageCopy(TablasGame, COURSE_BY_ID[id]);
+      const name = COURSE_BY_ID[id].name;
+      expect(c.title).toBe(`Tablas de multiplicar para ${name}: juego online | ColeJuegos`);
+      expect(c.h1).toBe(`Tablas de multiplicar para ${name}`);
+      expect(c.lead).toContain(name);
+      expect(c.lead).toContain('sin registro');
+      expect(/\{\w+\}/.test(c.title + c.h1 + c.lead + c.description + c.enCasa.join(''))).toBe(false);
+      expect(seen.has(c.description)).toBe(false);
+      seen.add(c.description);
+    });
+    expect(TablasGame.title).toBe('Tablas de multiplicar');
+    expect(Curriculum.pageCopy(TablasGame, COURSE_BY_ID.p1)).toBe(null);
+  });
 });

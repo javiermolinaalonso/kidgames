@@ -54,4 +54,17 @@ describe('¿Qué ha pasado?', () => {
     }));
   });
 
+  it('textos de búsqueda por curso, y el juego se sigue llamando «¿Qué ha pasado?»', () => {
+    ['p2', 'p3'].forEach(id => {
+      const c = Curriculum.pageCopy(LecturaGame, COURSE_BY_ID[id]);
+      const name = COURSE_BY_ID[id].name;
+      expect(c.title).toBe(`Juego de comprensión lectora para ${name} | ColeJuegos`);
+      expect(c.h1).toContain('Comprensión lectora');
+      expect(c.h1).toContain(name);
+      expect(c.lead).toContain('Lee un texto breve y responde preguntas');
+      expect(c.lead).toContain('sin registro');
+      expect(c.enCasa.length).toBeGreaterThan(0);
+    });
+    expect(LecturaGame.title).toBe('¿Qué ha pasado?');
+  });
 });

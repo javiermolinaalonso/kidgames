@@ -95,6 +95,33 @@ const PRIMER = /criterios-evaluacion-primer-ciclo\.html$/, SEGUNDO = /criterios-
     if (!al.length || !al.every(a => re.test(a.targetUrl))) errors.push(`lectura ${c}: alineación sin el ciclo correcto`);
   }
 }
+// fichas con textos de búsqueda (issue CJ-04): h1 con habilidad y curso, entradilla, ejemplos
+// distintos por curso, bloque «En casa y en el aula», nivel anterior/siguiente y enlace desde el área
+{
+  const text = h => h.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  for (const [game, skill, list] of [['tablas', 'Tablas de multiplicar', ['2-primaria', '3-primaria', '4-primaria']], ['lectura', 'Comprensión lectora', ['2-primaria', '3-primaria']]]) {
+    const seenEx = new Map();
+    list.forEach((c, i) => {
+      const rel = `cursos/${c}/${game}.html`, html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+      const n = c[0], err = m => errors.push(`${rel}: ${m}`);
+      const h1 = text((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '');
+      if (h1 !== `${skill} para ${n}º de Primaria`) err(`h1 «${h1}»`);
+      if (!/<p class="game-lead">[^<]*sin registro/.test(html)) err('falta la entradilla');
+      if (!html.includes('<h3>En casa y en el aula</h3>')) err('falta «En casa y en el aula»');
+      const ex = (html.match(/<h3>Ejemplos de retos[\s\S]*?<\/section>/) || [''])[0];
+      const items = [...ex.matchAll(/<li>([^<]*)<\/li>/g)].map(m => m[1]);
+      if (items.length < 3) err('pocos ejemplos');
+      items.forEach(it => { if (seenEx.has(it)) err(`ejemplo repetido con ${seenEx.get(it)}: ${it}`); else seenEx.set(it, rel); });
+      if (i > 0 && !html.includes(`>Nivel anterior: ${list[i - 1][0]}º de Primaria</a>`)) err('falta «Nivel anterior»');
+      if (i < list.length - 1 && !html.includes(`>Nivel siguiente: ${list[i + 1][0]}º de Primaria</a>`)) err('falta «Nivel siguiente»');
+      const areaDir = game === 'tablas' ? 'matematicas' : 'lengua-castellana';
+      const areaHtml = fs.readFileSync(path.join(ROOT, `cursos/${c}/${areaDir}/index.html`), 'utf8');
+      if (!new RegExp(`<a href="[^"]*${c}/${game}\\.html">[^<]*${skill.toLowerCase()} para`, 'i').test(areaHtml)) err(`la página de ${areaDir} no la enlaza con ancla descriptiva`);
+    });
+  }
+  if (!/Tablas de multiplicar para 3º de Primaria: juego online/.test(fs.readFileSync(path.join(ROOT, 'cursos/3-primaria/tablas.html'), 'utf8'))) errors.push('tablas 3º: título de búsqueda');
+  if (!/<title>Juego de comprensión lectora para 2º de Primaria/.test(fs.readFileSync(path.join(ROOT, 'cursos/2-primaria/lectura.html'), 'utf8'))) errors.push('lectura 2º: título de búsqueda');
+}
 for (const f of ['index.html', 'juegos.html', 'contenido.html']) {
   if (/alinead[oa]s?\b/i.test(fs.readFileSync(path.join(ROOT, f), 'utf8'))) errors.push(`${f}: dice «alineado»`);
 }

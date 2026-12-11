@@ -41,6 +41,22 @@
   font-size: 1.02rem;
 }
 
+/* Juegos con entradilla (textos de búsqueda): dibujo más pequeño en el móvil para que
+   «¡Empezar!» siga en la primera pantalla */
+@media (max-width: 480px) {
+  .intro-card--seo .intro-art {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 8px;
+  }
+  .intro-card--seo .intro-emoji {
+    font-size: 2.8rem;
+  }
+  .intro-card--seo h2 {
+    margin-top: 6px;
+  }
+}
+
 .instruction-list {
   display: grid;
   gap: 10px;

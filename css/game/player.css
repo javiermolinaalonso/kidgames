@@ -68,6 +68,10 @@
   text-overflow: ellipsis;
 }
 
+.game-heading h1.game-h1--seo {
+  white-space: normal;
+}
+
 .game-heading .game-area-pill {
   position: static;
   padding: .16rem .5rem;

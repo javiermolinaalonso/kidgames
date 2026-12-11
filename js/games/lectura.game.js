@@ -65,6 +65,33 @@ const LecturaGame = {
       }
     }
   },
+  // Textos de búsqueda de la ficha de cada curso (Curriculum.pageCopy). Los ejemplos salen de
+  // data/games/lectura.json: en 3º, solo los textos propios de 3º (con inferencias sencillas).
+  seo: {
+    title: 'Juego de comprensión lectora para {curso} | ColeJuegos',
+    h1: 'Comprensión lectora para {curso}',
+    lead: 'Lee un texto breve y responde preguntas. {curso} · {duracion} · sin registro.',
+    description: 'Juego de comprensión lectora para {curso}: lee un texto breve y responde {practica}. Gratis, sin registro ni anuncios.',
+    anchor: 'Juego de comprensión lectora para {curso}',
+    enCasa: [
+      'Una partida son 6 textos cortos y dura unos {duracion}: sirve para un rato de lectura en casa o en el aula.',
+      'Leed el texto en voz alta antes de elegir, o usad el botón de escuchar.',
+      'Después de cada respuesta, pedid que señale la frase del texto donde está la pista.'
+    ],
+    cursos: {
+      p2: {
+        practica: 'preguntas sobre lo que dice el texto: quién, qué, dónde, cuándo o cuántos',
+        ejemplos: [{ title: 'Textos y preguntas', answer: true, n: 4 }]
+      },
+      p3: {
+        practica: 'preguntas sobre lo que dice el texto y otras que piden deducir por qué, para qué o cómo se siente alguien',
+        ejemplos: [
+          { title: 'Preguntas para deducir', match: '¿(Por qué|Para qué|Cómo se siente)', only: true, answer: true, n: 3 },
+          { title: 'Otros textos de 3º', match: '¿(Qué|Quién|Dónde|De dónde) ', only: true, answer: true, n: 2 }
+        ]
+      }
+    }
+  },
   dataSource: 'lectura',
   roundCount: 6,
   rounds: []
