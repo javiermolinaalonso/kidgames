@@ -154,6 +154,14 @@ function playStep(doc) {
     return { t: 'error', msg: `la palabra ${key} no está en la sopa` };
   }
 
+  // mapa: toca el primer elemento tocable (los fallos acaban iluminando el correcto)
+  if (q('.map-board')) {
+    const feature = q('.map-feature.is-live');
+    if (!feature) return { t: 'wait' };
+    feature.dispatchEvent(new doc.defaultView.MouseEvent('click', { bubbles: true }));
+    return { t: 'map' };
+  }
+
   if (live('[data-bin]')) { live('[data-bin]').click(); return { t: 'sort' }; }
   if (live('[data-option]')) { live('[data-option]').click(); return { t: 'quiz' }; }
   return { t: 'wait' };
@@ -179,6 +187,10 @@ function inspectRound(doc) {
     const cards = doc.querySelectorAll('.mem-card');
     if (!cards.length || cards.length % 2) issues.push('memory con un número de cartas impar o sin cartas');
     cards.forEach(el => { if (!el.querySelector('.mem-front img, .mem-front .mem-text')) issues.push('carta de memory vacía'); });
+  }
+  if (doc.querySelector('.map-board')) {
+    if (!doc.querySelector('.map-board svg')) issues.push('mapa sin SVG');
+    else if (!doc.querySelector('.map-feature.is-live, .map-feature.is-correct')) issues.push('mapa sin elementos que tocar');
   }
   if (doc.querySelector('.clr-gallery') && doc.querySelectorAll('.clr-option').length < 2) issues.push('galería de mandalas vacía');
   if (doc.querySelector('.clr-main') && doc.querySelectorAll('.clr-color').length < 2) issues.push('paleta sin colores');

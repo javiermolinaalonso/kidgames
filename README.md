@@ -89,6 +89,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 - **Sopa de letras**: arrastra desde la primera letra hasta la última (o toca ambas) para encontrar las palabras de un tema; la cuadrícula, el número de palabras y las direcciones crecen con el curso.
 - **Colorear mandalas**: elige uno de 6 mandalas y píntalo con el bote de pintura (cada toque rellena una sección entera), con deshacer. No hay respuestas buenas ni malas; los mandalas se generan con simetría radial y tienen más secciones, y más finas, en cada curso.
 - **Sudoku**: toca una casilla y elige el número que va ahí, sin repetir en fila, columna ni bloque; si repite, se señala con qué casilla choca. De 4×4 con dibujos en Infantil a 9×9 en 6º.
+- **Mapa**: toca en el mapa lo que se nombra; si fallas, te dice qué has tocado y, al segundo fallo, se ilumina la respuesta. Se acerca con botones o con dos dedos. En el Mapa de España: comunidades en 3º, provincias de una comunidad en 4º, todas las provincias en 5º y ríos y cordilleras en 6º. El mapa sale de Natural Earth (dominio público).
 
 Cada partida tiene entre 5 y 7 retos y dura aproximadamente 3–5 minutos.
 

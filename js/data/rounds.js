@@ -1911,3 +1911,57 @@ function generateCrosswordRounds(data, courseId, rng = Math.random) {
   if (rounds.length < count) throw new Error(`config.crossword: solo ${rounds.length} crucigramas para ${courseId} (se pedían ${count})`);
   return rounds;
 }
+
+/* ==========================================================================
+   Mapas (motor map): tocar en un SVG la región o el trazo que se nombra.
+   data.regions[]: { id, name, label, type, parent?, courses, explanation }
+   config.map.types[type]: { kind, match: 'id' | 'group', prompt }   ({label} y {name} en el texto)
+   config.map.byCourse[curso]: { types[], focus?: 'parent', perGroup?, tones, borders, lines }
+   Con focus 'parent' las rondas van agrupadas por su región madre (p. ej. provincias de una comunidad)
+   y el mapa se centra en ella.
+   ========================================================================== */
+function generateMapRounds(data, count, courseId, rng = Math.random) {
+  const cfg = (data.config && data.config.map) || {};
+  const level = (cfg.byCourse || {})[courseId];
+  if (!level) throw new Error(`config.map: sin nivel para ${courseId}`);
+  const shuffle = list => {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  const pool = (data.regions || []).filter(r => level.types.includes(r.type) && isAvailableFor(r, courseId));
+  let picked;
+  if (level.focus === 'parent') {
+    const groups = {};
+    pool.forEach(r => { (groups[r.parent] = groups[r.parent] || []).push(r); });
+    picked = [];
+    for (const parent of shuffle(Object.keys(groups))) {
+      if (picked.length >= count) break;
+      picked.push(...shuffle(groups[parent]).slice(0, Math.min(level.perGroup || Infinity, count - picked.length)));
+    }
+  } else {
+    picked = shuffle(pool).slice(0, count);
+  }
+  if (picked.length < count) throw new Error(`config.map: solo ${picked.length} regiones para ${courseId} (se pedían ${count})`);
+  const fill = (text, r) => String(text || '').split('{label}').join(r.label || r.name).split('{name}').join(r.name);
+  // se pueden tocar todos los elementos de los tipos del curso (los distractores son el resto del mapa)
+  const live = [...new Set(level.types.map(t => ((cfg.types || {})[t] || {}).kind || t))];
+  const view = { tones: level.tones || '', borders: level.borders || 'all', lines: !!level.lines };
+  return picked.map(r => {
+    const type = (cfg.types || {})[r.type] || {};
+    const prompt = fill(type.prompt || '¿Dónde está {label}?', r);
+    return {
+      target: r.id,
+      type: r.type,
+      name: r.name,
+      kind: type.kind || r.type,
+      match: type.match || 'id',
+      focus: level.focus === 'parent' ? r.parent : '',
+      live,
+      view,
+      prompt,
+      say: prompt,
+      explanation: r.explanation
+    };
+  });
+}
