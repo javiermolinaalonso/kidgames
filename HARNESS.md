@@ -74,6 +74,9 @@ contacto. La web no usa cookies; las visitas se cuentan con un píxel de GoatCou
 (`config.goatcounter`) solo en `config.analyticsHost` y respetando Do Not Track / GPC, y
 `Cole.recordResult` manda el evento `completado/<ruta>`. **Si añades algo que se guarde en el
 navegador o un servicio externo, actualiza `STORAGE` y los textos de legal.js.**
+`sobre.html` («Sobre ColeJuegos», `aboutPage` en legal.js) va en el pie y en el sitemap; cambia
+`REVIEWED` cuando revises el contenido. El JSON-LD de todas las páginas comparte el mismo `WebSite`
+(`<SITE>#website`) y `Organization` (`<SITE>#organization`) de `siteGraph()` en `scripts/lib/seo.js`.
 `scripts/indexnow.js` avisa a Bing y otros buscadores de las páginas cambiadas en cada despliegue.
 
 ## Comandos

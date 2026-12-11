@@ -8,6 +8,7 @@
  *  - imagen para compartir (og:image) que existe
  *  - el sitemap lista todas y solo páginas que existen, con lastmod
  *  - la portada enlaza a todos los cursos y el catálogo a todas las fichas, en el HTML
+ *  - «Sobre ColeJuegos» (sobre.html) enlazada desde todas las páginas y una sola entidad de sitio en el JSON-LD
  */
 const fs = require('fs'), path = require('path');
 const { ROOT } = require('../scripts/lib/manifest');
@@ -166,6 +167,54 @@ for (const rel of [...pages, ...fs.readdirSync(ROOT).filter(f => f.endsWith('.ht
   const links = [...block.matchAll(/<li><a href="([^"]*)"/g)].map(m => m[1]);
   if (links.length !== 3) errors.push(`infantil-5-anos: «Por dónde empezar» con ${links.length} juegos (deben ser 3)`);
   links.forEach(h => { if (!/^\.\.\/\.\.\/cursos\/infantil-5-anos\/[a-z0-9-]+\.html$/.test(h) || !fs.existsSync(path.join(ROOT, h.replace(/^(\.\.\/)+/, '')))) errors.push(`infantil-5-anos: «Por dónde empezar» enlaza ${h}`); });
+}
+
+// «Sobre ColeJuegos» (issue CJ-06): página propia, enlazada desde todas, en el sitemap, y una sola entidad de sitio en el JSON-LD
+{
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+  const cfg = pkg.config || {};
+  const rel = 'sobre.html', err = m => errors.push(`${rel}: ${m}`);
+  const about = fs.existsSync(path.join(ROOT, rel)) ? fs.readFileSync(path.join(ROOT, rel), 'utf8') : '';
+  if (!about) err('no existe');
+  if ((about.match(/<link rel="canonical" href="([^"]*)"/) || [])[1] !== SITE + rel) err('canonical');
+  if (!/<title>[^<]*ColeJuegos[^<]*<\/title>/.test(about)) err('título');
+  if (((about.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '').length < 50) err('descripción');
+  if ((about.match(/<h1[\s>]/g) || []).length !== 1) err('debe tener exactamente un <h1>');
+  if (/<meta name="robots"[^>]*noindex/.test(about)) err('no debe ser noindex');
+  if (!locs.includes(SITE + rel)) err('falta en el sitemap');
+  if (cfg.contact && !about.includes(`mailto:${cfg.contact}`)) err('falta el contacto');
+  if (!/Última revisión del contenido: \d{1,2} de [a-z]+ de \d{4}\./.test(about)) err('falta la fecha de revisión');
+  for (const t of ['localStorage', 'GoatCounter', 'GitHub Pages', 'Educagob']) if (!about.includes(t)) err(`no menciona ${t}`);
+  // enlazada desde todas las páginas con pie: cursos/**, portada, catálogo y legales
+  const linked = [...pages, 'index.html', 'juegos.html', 'contenido.html', 'aviso-legal.html', 'privacidad.html', 'cookies.html'];
+  for (const f of linked) {
+    const h = fs.readFileSync(path.join(ROOT, f), 'utf8');
+    if (!new RegExp(`<a href="(\\.\\./)*sobre\\.html">`).test(h)) errors.push(`${f}: no enlaza a sobre.html`);
+  }
+  // JSON-LD: el mismo WebSite y la misma Organization (nombre «ColeJuegos») en portada, fichas, cursos y «Sobre»
+  const nodes = f => [...fs.readFileSync(path.join(ROOT, f), 'utf8').matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .flatMap(b => { const d = JSON.parse(b[1]); return d['@graph'] || [d]; });
+  const key = n => JSON.stringify(Object.keys(n).sort().filter(k => !['description', 'audience'].includes(k)).map(k => [k, n[k]]));
+  let ref = null;
+  for (const f of ['index.html', rel, 'cursos/2-primaria/tablas.html', 'cursos/infantil-5-anos/index.html']) {
+    const ns = nodes(f);
+    const web = ns.filter(n => n['@type'] === 'WebSite'), org = ns.filter(n => n['@type'] === 'Organization');
+    if (web.length !== 1 || org.length !== 1) { errors.push(`${f}: debe tener un WebSite y una Organization en el JSON-LD`); continue; }
+    if (web[0]['@id'] !== SITE + '#website' || web[0].name !== 'ColeJuegos' || (web[0].publisher || {})['@id'] !== org[0]['@id']) errors.push(`${f}: WebSite sin @id, nombre o publisher`);
+    if (org[0].name !== 'ColeJuegos' || org[0].url !== SITE) errors.push(`${f}: Organization sin nombre o URL`);
+    if (org[0].email && org[0].email !== cfg.contact) errors.push(`${f}: email distinto del aviso legal`);
+    if (org[0].founder && org[0].founder.name !== cfg.owner) errors.push(`${f}: titular distinto del aviso legal`);
+    for (const k of ['sameAs', 'logo', 'award', 'review', 'aggregateRating']) if (ns.some(n => k in n)) errors.push(`${f}: el JSON-LD no debe llevar ${k}`);
+    if (ns.some(n => n['@type'] === 'FAQPage')) errors.push(`${f}: sin FAQPage`);
+    const sig = key(web[0]) + key(org[0]);
+    if (ref && sig !== ref) errors.push(`${f}: la entidad del sitio no coincide con la de la portada`);
+    ref = ref || sig;
+    const res = ns.find(n => n['@type'] === 'LearningResource');
+    if (res && ((res.publisher || {})['@id'] !== org[0]['@id'] || (res.isPartOf || {})['@id'] !== web[0]['@id'])) errors.push(`${f}: LearningResource sin publisher/isPartOf del sitio`);
+  }
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.webmanifest'), 'utf8'));
+  if (manifest.name !== 'ColeJuegos') errors.push('manifest.webmanifest: name debe ser ColeJuegos');
+  for (const f of ['index.html', rel]) if (!fs.readFileSync(path.join(ROOT, f), 'utf8').includes('<meta property="og:site_name" content="ColeJuegos">')) errors.push(`${f}: og:site_name`);
 }
 
 for (const loc of locs) {

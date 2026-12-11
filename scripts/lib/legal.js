@@ -145,4 +145,51 @@ function legalPages(config, SITE) {
   ];
 }
 
-module.exports = { analyticsSnippet, legalPages, STORAGE };
+/**
+ * Fecha de la última revisión real del contenido (juegos, fichas y textos), no la del build.
+ * Cámbiala a mano cuando revises el contenido.
+ */
+const REVIEWED = '11 de diciembre de 2026';
+
+/** Página «Sobre ColeJuegos»: qué es, cómo se eligen los juegos, contacto y datos. Mismo formato que legalPages. */
+function aboutPage(config, SITE) {
+  const owner = esc(config.owner), mail = esc(config.contact);
+  const mailto = `<a href="mailto:${mail}">${mail}</a>`;
+  const educagob = '<a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>';
+  const body = `
+    <p class="legal-updated">Última revisión del contenido: ${REVIEWED}.</p>
+    <h2>Qué es ColeJuegos</h2>
+    <p>ColeJuegos es una colección de juegos educativos cortos y gratuitos para Educación Infantil (3, 4 y 5 años) y Primaria (de 1º a 6º) en España, organizados por curso y área. No hay registro, publicidad ni compras.</p>
+    <p>Está pensado para que niños y niñas practiquen acompañados de una persona adulta, en casa o en el aula, y para que familias y profesorado encuentren rápido un juego para cada curso. Es un proyecto personal, educativo y sin ánimo de lucro.</p>
+
+    <h2>Cómo se eligen y revisan los juegos</h2>
+    <p>Cada juego practica una destreza concreta de uno o varios cursos. Su ficha, en la página del juego, indica la etapa, el ciclo y el área, y las competencias específicas, criterios de evaluación y saberes básicos que practica, tomados del currículo básico estatal LOMLOE que publica el Ministerio en ${educagob}, con un enlace a la fuente. Si un juego practica contenidos que el currículo no sitúa en el ciclo de ese curso, la ficha lo indica como práctica complementaria.</p>
+    <p>Las fichas son referencias para orientar a familias y docentes: el Ministerio no ha revisado ColeJuegos ni lo respalda. Cada comunidad autónoma completa el currículo estatal con el suyo, y los juegos no sustituyen la programación del centro ni el criterio del profesorado.</p>
+    <p>Antes de publicar un juego o un cambio se comprueban de forma automática sus datos y que cada juego se pueda jugar completo en cada curso. Los textos, las respuestas y las fichas se revisan a mano.</p>
+
+    <h2>Si encuentras un error</h2>
+    <p>Si ves una respuesta equivocada, una palabra mal escrita o una referencia del currículo que no corresponde, escríbenos a ${mailto} indicando el juego y el curso, y lo corregiremos. Te pedimos que escriba una persona adulta.</p>
+
+    <h2>Qué se guarda y qué servicios reciben peticiones</h2>
+    <ul>
+      <li><strong>En tu dispositivo:</strong> las estrellas, récords y la preferencia de sonido se guardan en el almacenamiento local del navegador (localStorage). No se envían a ningún servidor. No usamos cookies.</li>
+      <li><strong>Estadísticas sin cookies:</strong> al abrir una página y al terminar un juego se envía un aviso a GoatCounter para contar visitas de forma agregada. No se cuenta si el navegador pide no ser rastreado (Do Not Track o Global Privacy Control).</li>
+      <li><strong>Alojamiento:</strong> la web y todos sus archivos (código, imágenes y datos de los juegos) se sirven desde GitHub Pages. Aparte del aviso de estadísticas, no cargamos fuentes, librerías ni imágenes de otros servidores.</li>
+      <li><strong>Voz:</strong> la lectura en voz alta usa la síntesis de voz de tu navegador, que según el navegador puede usar un servicio en línea de su fabricante.</li>
+    </ul>
+    <p>Los detalles están en la <a href="privacidad.html">política de privacidad</a> y en la <a href="cookies.html">política de cookies</a>.</p>
+
+    <h2>Responsable</h2>
+    <ul>
+      <li><strong>Titular:</strong> ${owner}</li>
+      <li><strong>Contacto:</strong> ${mailto}</li>
+    </ul>
+    <p>Más información en el <a href="aviso-legal.html">aviso legal</a>. Las imágenes de emojis son de Twemoji (© Twitter, Inc. y colaboradores, licencia CC-BY 4.0); esa licencia cubre solo esas imágenes.</p>`;
+  return {
+    p: 'sobre.html', h1: 'Sobre ColeJuegos', title: 'Sobre ColeJuegos: quién lo hace y cómo se eligen los juegos',
+    description: 'Qué es ColeJuegos, cómo se eligen y revisan sus juegos con el currículo LOMLOE como referencia, cómo avisar de un error y qué datos se guardan.',
+    body
+  };
+}
+
+module.exports = { analyticsSnippet, legalPages, aboutPage, STORAGE, REVIEWED };
