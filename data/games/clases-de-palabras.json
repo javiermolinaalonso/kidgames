@@ -394,7 +394,7 @@
       "name": "aplauden",
       "sentence": "Los niños aplauden al final.",
       "bin": "verbo",
-      "explanation": "«aplauden» es un verbo: dice lo que hace los niños.",
+      "explanation": "«aplauden» es un verbo: dice lo que hacen los niños.",
       "courses": [
         "p3",
         "p4",
@@ -885,7 +885,7 @@
       "name": "simpáticos",
       "sentence": "Mis vecinos son simpáticos.",
       "bin": "adjetivo",
-      "explanation": "«simpáticos» es un adjetivo: dice cómo es o cómo está mis vecinos.",
+      "explanation": "«simpáticos» es un adjetivo: dice cómo son o cómo están mis vecinos.",
       "courses": [
         "p4",
         "p5",
