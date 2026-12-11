@@ -1,0 +1,2534 @@
+{
+  "version": "1.0",
+  "id": "acciones",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/swimmer}</span>",
+      "options": [
+        {
+          "label": "swim",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "read",
+          "lang": "en"
+        },
+        {
+          "label": "sleep",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Swim es nadar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/running}</span>",
+      "options": [
+        {
+          "label": "run",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "sing",
+          "lang": "en"
+        },
+        {
+          "label": "write",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Run es correr.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/walking}</span>",
+      "options": [
+        {
+          "label": "walk",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "swim",
+          "lang": "en"
+        },
+        {
+          "label": "eat",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Walk es caminar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/climber}</span>",
+      "options": [
+        {
+          "label": "climb",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "cook",
+          "lang": "en"
+        },
+        {
+          "label": "drink",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Climb es escalar o trepar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/cyclist}</span>",
+      "options": [
+        {
+          "label": "ride a bike",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "fly a kite",
+          "lang": "en"
+        },
+        {
+          "label": "read a book",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Ride a bike es montar en bici.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/dancer}</span>",
+      "options": [
+        {
+          "label": "dance",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "sleep",
+          "lang": "en"
+        },
+        {
+          "label": "write",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Dance es bailar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/clap}</span>",
+      "options": [
+        {
+          "label": "clap",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "swim",
+          "lang": "en"
+        },
+        {
+          "label": "cook",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Clap es aplaudir.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:symbols/sleeping}</span>",
+      "options": [
+        {
+          "label": "sleep",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "run",
+          "lang": "en"
+        },
+        {
+          "label": "dance",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Sleep es dormir.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/open_book}</span>",
+      "options": [
+        {
+          "label": "read",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "jump",
+          "lang": "en"
+        },
+        {
+          "label": "ski",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Read es leer.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/cook}</span>",
+      "options": [
+        {
+          "label": "cook",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "climb",
+          "lang": "en"
+        },
+        {
+          "label": "surf",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Cook es cocinar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/fork_knife}</span>",
+      "options": [
+        {
+          "label": "eat",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "skate",
+          "lang": "en"
+        },
+        {
+          "label": "clap",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Eat es comer.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:food/cup_straw}</span>",
+      "options": [
+        {
+          "label": "drink",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "paint",
+          "lang": "en"
+        },
+        {
+          "label": "walk",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Drink es beber.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/microphone}</span>",
+      "options": [
+        {
+          "label": "sing",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "swim",
+          "lang": "en"
+        },
+        {
+          "label": "sleep",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Sing es cantar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/palette}</span>",
+      "options": [
+        {
+          "label": "paint",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "run",
+          "lang": "en"
+        },
+        {
+          "label": "drink",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Paint es pintar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/writing_hand}</span>",
+      "options": [
+        {
+          "label": "write",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "dance",
+          "lang": "en"
+        },
+        {
+          "label": "ski",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Write es escribir.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:animals/kangaroo}</span>",
+      "options": [
+        {
+          "label": "jump",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "read",
+          "lang": "en"
+        },
+        {
+          "label": "cook",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Jump es saltar. ¡Los canguros saltan mucho!",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/soccer_ball}</span>",
+      "options": [
+        {
+          "label": "play football",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "ride a bike",
+          "lang": "en"
+        },
+        {
+          "label": "brush your teeth",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Play football es jugar al fútbol.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:symbols/crying}</span>",
+      "options": [
+        {
+          "label": "cry",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "sing",
+          "lang": "en"
+        },
+        {
+          "label": "eat",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Cry es llorar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:symbols/laugh}</span>",
+      "options": [
+        {
+          "label": "laugh",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "sleep",
+          "lang": "en"
+        },
+        {
+          "label": "climb",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Laugh es reír.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:toys/kite}</span>",
+      "options": [
+        {
+          "label": "fly a kite",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "play football",
+          "lang": "en"
+        },
+        {
+          "label": "wash",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Fly a kite es volar una cometa.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:body/ear}</span>",
+      "options": [
+        {
+          "label": "listen",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "paint",
+          "lang": "en"
+        },
+        {
+          "label": "jump",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Listen es escuchar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:body/eye}</span>",
+      "options": [
+        {
+          "label": "look",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "drink",
+          "lang": "en"
+        },
+        {
+          "label": "swim",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Look es mirar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/toothbrush}</span>",
+      "options": [
+        {
+          "label": "brush your teeth",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "play the guitar",
+          "lang": "en"
+        },
+        {
+          "label": "fly a kite",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Brush your teeth es lavarse los dientes.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/soap}</span>",
+      "options": [
+        {
+          "label": "wash",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "climb",
+          "lang": "en"
+        },
+        {
+          "label": "sing",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Wash es lavar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:objects/skateboard}</span>",
+      "options": [
+        {
+          "label": "skate",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "cook",
+          "lang": "en"
+        },
+        {
+          "label": "write",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Skate es patinar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/skier}</span>",
+      "options": [
+        {
+          "label": "ski",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "paint",
+          "lang": "en"
+        },
+        {
+          "label": "clap",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Ski es esquiar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/speaking}</span>",
+      "options": [
+        {
+          "label": "talk",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "swim",
+          "lang": "en"
+        },
+        {
+          "label": "skate",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Talk es hablar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:symbols/thinking}</span>",
+      "options": [
+        {
+          "label": "think",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "dance",
+          "lang": "en"
+        },
+        {
+          "label": "run",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Think es pensar.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What's the action?</span>",
+      "say": "Look at the picture. What's the action?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:music/guitar}</span>",
+      "options": [
+        {
+          "label": "play the guitar",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "brush your teeth",
+          "lang": "en"
+        },
+        {
+          "label": "ride a bike",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Play the guitar es tocar la guitarra.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">Which action is it?</span>",
+      "say": "Look at the picture. Which action is it?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:home/tv}</span>",
+      "options": [
+        {
+          "label": "watch TV",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "fly a kite",
+          "lang": "en"
+        },
+        {
+          "label": "play football",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Watch TV es ver la tele.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_swimming}</span>",
+      "options": [
+        {
+          "label": "She is swimming.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is cooking.",
+          "lang": "en"
+        },
+        {
+          "label": "She is reading.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is swimming: ella está nadando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_cycling}</span>",
+      "options": [
+        {
+          "label": "He is riding a bike.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is flying a kite.",
+          "lang": "en"
+        },
+        {
+          "label": "He is sleeping.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is riding a bike: él está montando en bici.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_climbing}</span>",
+      "options": [
+        {
+          "label": "She is climbing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is singing.",
+          "lang": "en"
+        },
+        {
+          "label": "She is eating.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is climbing: ella está escalando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_running}</span>",
+      "options": [
+        {
+          "label": "He is running.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is writing.",
+          "lang": "en"
+        },
+        {
+          "label": "He is drinking.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is running: él está corriendo.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_walking}</span>",
+      "options": [
+        {
+          "label": "She is walking.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is painting.",
+          "lang": "en"
+        },
+        {
+          "label": "She is swimming.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is walking: ella está caminando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_dancing}</span>",
+      "options": [
+        {
+          "label": "He is dancing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is reading.",
+          "lang": "en"
+        },
+        {
+          "label": "He is cooking.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is dancing: él está bailando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_yoga}</span>",
+      "options": [
+        {
+          "label": "She is doing yoga.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is playing tennis.",
+          "lang": "en"
+        },
+        {
+          "label": "She is watching TV.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is doing yoga: ella está haciendo yoga.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_cartwheel}</span>",
+      "options": [
+        {
+          "label": "He is doing a cartwheel.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is having a bath.",
+          "lang": "en"
+        },
+        {
+          "label": "He is drinking milk.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is doing a cartwheel: él está haciendo la rueda.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_cook}</span>",
+      "options": [
+        {
+          "label": "She is cooking.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is skiing.",
+          "lang": "en"
+        },
+        {
+          "label": "She is climbing.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is cooking: ella está cocinando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_artist}</span>",
+      "options": [
+        {
+          "label": "He is painting.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is swimming.",
+          "lang": "en"
+        },
+        {
+          "label": "He is running.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is painting: él está pintando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_singer}</span>",
+      "options": [
+        {
+          "label": "She is singing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is sleeping.",
+          "lang": "en"
+        },
+        {
+          "label": "She is skating.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is singing: ella está cantando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_surfing}</span>",
+      "options": [
+        {
+          "label": "She is surfing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is writing.",
+          "lang": "en"
+        },
+        {
+          "label": "She is eating.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is surfing: ella está haciendo surf.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_basketball}</span>",
+      "options": [
+        {
+          "label": "She is playing basketball.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is playing the piano.",
+          "lang": "en"
+        },
+        {
+          "label": "She is brushing her teeth.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is playing basketball: ella está jugando al baloncesto.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_juggling}</span>",
+      "options": [
+        {
+          "label": "He is juggling.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is swimming.",
+          "lang": "en"
+        },
+        {
+          "label": "He is reading.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is juggling: él está haciendo malabares.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_rowing}</span>",
+      "options": [
+        {
+          "label": "He is rowing a boat.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is riding a horse.",
+          "lang": "en"
+        },
+        {
+          "label": "He is cooking.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is rowing a boat: él está remando en una barca.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_computer}</span>",
+      "options": [
+        {
+          "label": "He is using a computer.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is playing football.",
+          "lang": "en"
+        },
+        {
+          "label": "He is dancing.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is using a computer: él está usando un ordenador.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_lifting}</span>",
+      "options": [
+        {
+          "label": "He is lifting weights.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is singing.",
+          "lang": "en"
+        },
+        {
+          "label": "He is sleeping.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is lifting weights: él está levantando pesas.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_raising_hand}</span>",
+      "options": [
+        {
+          "label": "She is raising her hand.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is running.",
+          "lang": "en"
+        },
+        {
+          "label": "She is cooking.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is raising her hand: ella está levantando la mano.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What are they doing?</span>",
+      "say": "Look. What are they doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/holding_hands}</span>",
+      "options": [
+        {
+          "label": "They are holding hands.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "They are swimming.",
+          "lang": "en"
+        },
+        {
+          "label": "They are eating.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "They are holding hands: ellos están dándose la mano.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What are they doing?</span>",
+      "say": "Look. What are they doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/women_dancing}</span>",
+      "options": [
+        {
+          "label": "They are dancing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "They are skiing.",
+          "lang": "en"
+        },
+        {
+          "label": "They are reading.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "They are dancing: ellas están bailando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_teacher}</span>",
+      "options": [
+        {
+          "label": "She is teaching.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is swimming.",
+          "lang": "en"
+        },
+        {
+          "label": "She is skating.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is teaching: ella está dando clase.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_golf}</span>",
+      "options": [
+        {
+          "label": "He is playing golf.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is having a bath.",
+          "lang": "en"
+        },
+        {
+          "label": "He is writing.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is playing golf: él está jugando al golf.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/horse_racing}</span>",
+      "options": [
+        {
+          "label": "He is riding a horse.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is swimming.",
+          "lang": "en"
+        },
+        {
+          "label": "He is cooking.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is riding a horse: él está montando a caballo.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is she doing?</span>",
+      "say": "Look. What is she doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_feeding_baby}</span>",
+      "options": [
+        {
+          "label": "She is feeding the baby.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is playing football.",
+          "lang": "en"
+        },
+        {
+          "label": "She is climbing.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "She is feeding the baby: ella está dando de comer al bebé.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_cook}</span>",
+      "options": [
+        {
+          "label": "He is cooking.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is surfing.",
+          "lang": "en"
+        },
+        {
+          "label": "He is painting.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is cooking: él está cocinando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is he doing?</span>",
+      "say": "Look. What is he doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_singer}</span>",
+      "options": [
+        {
+          "label": "He is singing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is running.",
+          "lang": "en"
+        },
+        {
+          "label": "He is drinking.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "He is singing: él está cantando.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the girl doing?</span>",
+      "say": "Look. What is the girl doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:objects/toothbrush}</span>",
+      "options": [
+        {
+          "label": "She is brushing her teeth.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is playing the guitar.",
+          "lang": "en"
+        },
+        {
+          "label": "She is riding a bike.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Brushing her teeth: se está lavando los dientes.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the boy doing?</span>",
+      "say": "Look. What is the boy doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:objects/open_book}</span>",
+      "options": [
+        {
+          "label": "He is reading a book.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is flying a kite.",
+          "lang": "en"
+        },
+        {
+          "label": "He is having a shower.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Reading a book: está leyendo un libro.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the baby doing?</span>",
+      "say": "Look. What is the baby doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/baby}</span><span class=\"big-emoji\">{img:symbols/zzz}</span>",
+      "options": [
+        {
+          "label": "The baby is sleeping.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "The baby is singing.",
+          "lang": "en"
+        },
+        {
+          "label": "The baby is running.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Sleeping: el bebé está durmiendo.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the girl doing?</span>",
+      "say": "Look. What is the girl doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:home/tv}</span>",
+      "options": [
+        {
+          "label": "She is watching TV.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is swimming.",
+          "lang": "en"
+        },
+        {
+          "label": "She is writing a letter.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Watching TV: está viendo la tele.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the boy doing?</span>",
+      "say": "Look. What is the boy doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:music/piano}</span>",
+      "options": [
+        {
+          "label": "He is playing the piano.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is playing football.",
+          "lang": "en"
+        },
+        {
+          "label": "He is drinking juice.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Playing the piano: está tocando el piano.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the girl doing?</span>",
+      "say": "Look. What is the girl doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:food/apple}</span>",
+      "options": [
+        {
+          "label": "She is eating an apple.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She is climbing a tree.",
+          "lang": "en"
+        },
+        {
+          "label": "She is washing her hands.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Eating an apple: está comiendo una manzana.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What is the boy doing?</span>",
+      "say": "Look. What is the boy doing?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:toys/kite}</span>",
+      "options": [
+        {
+          "label": "He is flying a kite.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He is reading a comic.",
+          "lang": "en"
+        },
+        {
+          "label": "He is having a bath.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Flying a kite: está volando una cometa.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at seven o'clock every morning?</span>",
+      "say": "Look. What does Tom do at seven o'clock every morning?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:objects/alarm_clock}</span>",
+      "options": [
+        {
+          "label": "He gets up at seven o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He goes to bed at seven o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "He plays football at seven o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Gets up: Tom se levanta a las siete.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Lucy do at half past seven?</span>",
+      "say": "Look. What does Lucy do at half past seven?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:home/shower}</span>",
+      "options": [
+        {
+          "label": "She has a shower at half past seven.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She plays tennis at half past seven.",
+          "lang": "en"
+        },
+        {
+          "label": "She does her homework at half past seven.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Has a shower: Lucy se ducha a las siete y media.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at quarter to eight?</span>",
+      "say": "Look. What does Tom do at quarter to eight?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:clothes/tshirt}</span>",
+      "options": [
+        {
+          "label": "He gets dressed at quarter to eight.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He goes to bed at quarter to eight.",
+          "lang": "en"
+        },
+        {
+          "label": "He has a bath at quarter to eight.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Gets dressed: Tom se viste a las ocho menos cuarto.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at eight o'clock?</span>",
+      "say": "Look. What does Tom do at eight o'clock?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:food/bowl_spoon}</span>",
+      "options": [
+        {
+          "label": "He has breakfast at eight o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He goes to bed at eight o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "He plays the guitar at eight o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Has breakfast: Tom desayuna a las ocho.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Lucy do at quarter past eight?</span>",
+      "say": "Look. What does Lucy do at quarter past eight?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:objects/toothbrush}</span>",
+      "options": [
+        {
+          "label": "She brushes her teeth at quarter past eight.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She watches TV at quarter past eight.",
+          "lang": "en"
+        },
+        {
+          "label": "She goes swimming at quarter past eight.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Brushes her teeth: Lucy se lava los dientes a las ocho y cuarto.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at half past eight?</span>",
+      "say": "Look. What does Tom do at half past eight?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:transport/bus}</span>",
+      "options": [
+        {
+          "label": "He catches the bus at half past eight.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He reads a book at half past eight.",
+          "lang": "en"
+        },
+        {
+          "label": "He has a bath at half past eight.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Catches the bus: Tom coge el autobús a las ocho y media.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Lucy do at nine o'clock?</span>",
+      "say": "Look. What does Lucy do at nine o'clock?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:school/school}</span>",
+      "options": [
+        {
+          "label": "She goes to school at nine o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She goes to bed at nine o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "She has dinner at nine o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Goes to school: Lucy va al colegio a las nueve.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at two o'clock?</span>",
+      "say": "Look. What does Tom do at two o'clock?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:food/plate}</span>",
+      "options": [
+        {
+          "label": "He has lunch at two o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He gets up at two o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "He brushes his teeth at two o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Has lunch: Tom come a las dos.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Lucy do at five o'clock?</span>",
+      "say": "Look. What does Lucy do at five o'clock?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:school/notebook}</span>",
+      "options": [
+        {
+          "label": "She does her homework at five o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She has a shower at five o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "She goes to bed at five o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Does her homework: Lucy hace los deberes a las cinco.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at six o'clock?</span>",
+      "say": "Look. What does Tom do at six o'clock?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:objects/soccer_ball}</span>",
+      "options": [
+        {
+          "label": "He plays football at six o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He has breakfast at six o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "He gets dressed at six o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Plays football: Tom juega al fútbol a las seis.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Lucy do at seven o'clock in the evening?</span>",
+      "say": "Look. What does Lucy do at seven o'clock in the evening?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:home/tv}</span>",
+      "options": [
+        {
+          "label": "She watches TV at seven o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She goes to school at seven o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "She gets up at seven o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Watches TV: Lucy ve la tele a las siete.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Mum do at half past eight in the evening?</span>",
+      "say": "Look. What does Mum do at half past eight in the evening?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_cook}</span>",
+      "options": [
+        {
+          "label": "She cooks dinner at half past eight.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She goes to school at half past eight.",
+          "lang": "en"
+        },
+        {
+          "label": "She plays basketball at half past eight.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Cooks dinner: mamá prepara la cena a las ocho y media.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Tom do at eight o'clock in the evening?</span>",
+      "say": "Look. What does Tom do at eight o'clock in the evening?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/bath}</span>",
+      "options": [
+        {
+          "label": "He has a bath at eight o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "He goes to school at eight o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "He plays football at eight o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Has a bath: Tom se baña a las ocho.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What does Lucy do at nine o'clock at night?</span>",
+      "say": "Look. What does Lucy do at nine o'clock at night?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/in_bed}</span>",
+      "options": [
+        {
+          "label": "She goes to bed at nine o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "She has breakfast at nine o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "She goes to school at nine o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Goes to bed: Lucy se acuesta a las nueve.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_swimming}</span>",
+      "options": [
+        {
+          "label": "Yesterday he swam in the pool.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he wrote a letter.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he sang a song.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Swim es irregular: en pasado es swam. Ayer nadó en la piscina.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_cycling}</span>",
+      "options": [
+        {
+          "label": "Yesterday she rode her bike.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she rided her bike.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she ride her bike.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Ride es irregular: en pasado es rode, no rided.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:food/pizza}</span>",
+      "options": [
+        {
+          "label": "Yesterday he ate a pizza.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he eated a pizza.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he eats a pizza.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Eat es irregular: en pasado es ate, no eated.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:food/milk}</span>",
+      "options": [
+        {
+          "label": "Yesterday she drank some milk.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she drove a car.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she flew a kite.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Drink es irregular: en pasado es drank. Ayer bebió leche.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/writing_hand}</span><span class=\"big-emoji\">{img:objects/letter}</span>",
+      "options": [
+        {
+          "label": "Yesterday he wrote a letter.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he writed a letter.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he writes a letter.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Write es irregular: en pasado es wrote, no writed.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman_singer}</span>",
+      "options": [
+        {
+          "label": "Yesterday she sang a song.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she singed a song.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she sings a song.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Sing es irregular: en pasado es sang, no singed.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do last Sunday?</span>",
+      "say": "Look. What did he do last Sunday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:places/beach}</span>",
+      "options": [
+        {
+          "label": "Last Sunday he went to the beach.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last Sunday he made a cake.",
+          "lang": "en"
+        },
+        {
+          "label": "Last Sunday he bought a bike.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Go es irregular: en pasado es went. El domingo pasado fue a la playa.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_running}</span>",
+      "options": [
+        {
+          "label": "Yesterday he ran in the park.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he runned in the park.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he runs in the park.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Run es irregular: en pasado es ran, no runned.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do last night?</span>",
+      "say": "Look. What did she do last night?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:symbols/sleeping}</span>",
+      "options": [
+        {
+          "label": "Last night she slept ten hours.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last night she sleeped ten hours.",
+          "lang": "en"
+        },
+        {
+          "label": "Last night she sleeps ten hours.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Sleep es irregular: en pasado es slept, no sleeped.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/woman}</span><span class=\"big-emoji\">{img:objects/shopping_trolley}</span>",
+      "options": [
+        {
+          "label": "Yesterday she bought some fruit.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she swam in the sea.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she wrote a story.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Buy es irregular: en pasado es bought. Ayer compró fruta.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man_cook}</span><span class=\"big-emoji\">{img:food/cake}</span>",
+      "options": [
+        {
+          "label": "Yesterday he made a cake.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he maked a cake.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he makes a cake.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Make es irregular: en pasado es made, no maked.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:school/paintbrush}</span>",
+      "options": [
+        {
+          "label": "Yesterday she drew a picture.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she drawed a picture.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she draws a picture.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Draw es irregular: en pasado es drew, no drawed.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:toys/kite}</span>",
+      "options": [
+        {
+          "label": "Yesterday he flew a kite.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he flied a kite.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he flies a kite.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Fly es irregular: en pasado es flew, no flied.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do yesterday?</span>",
+      "say": "Look. What did he do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/man}</span><span class=\"big-emoji\">{img:places/car}</span>",
+      "options": [
+        {
+          "label": "Yesterday he drove his car to work.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday he caught a fish.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday he read a comic.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Drive es irregular: en pasado es drove. Ayer fue en coche al trabajo.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do last summer?</span>",
+      "say": "Look. What did he do last summer?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:objects/fishing_pole}</span>",
+      "options": [
+        {
+          "label": "Last summer he caught a fish.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last summer he catched a fish.",
+          "lang": "en"
+        },
+        {
+          "label": "Last summer he catches a fish.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Catch es irregular: en pasado es caught, no catched.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:objects/camera}</span>",
+      "options": [
+        {
+          "label": "Yesterday she took a photo.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she taked a photo.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she takes a photo.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Take es irregular: en pasado es took, no taked.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do last night?</span>",
+      "say": "Look. What did she do last night?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:objects/open_book}</span>",
+      "options": [
+        {
+          "label": "Last night she read a book.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last night she ran a race.",
+          "lang": "en"
+        },
+        {
+          "label": "Last night she broke a glass.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Read es irregular: se escribe igual en pasado, pero se pronuncia como red.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do this morning?</span>",
+      "say": "Look. What did he do this morning?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:objects/alarm_clock}</span>",
+      "options": [
+        {
+          "label": "This morning he woke up at seven o'clock.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "This morning he waked up at seven o'clock.",
+          "lang": "en"
+        },
+        {
+          "label": "This morning he wakes up at seven o'clock.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Wake up es irregular: en pasado es woke up, no waked up.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:objects/gift}</span>",
+      "options": [
+        {
+          "label": "Yesterday she gave a present to her friend.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she gived a present to her friend.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she gives a present to her friend.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Give es irregular: en pasado es gave, no gived.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did they do last summer?</span>",
+      "say": "Look. What did they do last summer?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/holding_hands}</span><span class=\"big-emoji\">{img:objects/sandcastle}</span>",
+      "options": [
+        {
+          "label": "Last summer they built a sandcastle.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last summer they builded a sandcastle.",
+          "lang": "en"
+        },
+        {
+          "label": "Last summer they build a sandcastle.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Build es irregular: en pasado es built, no builded.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do last winter?</span>",
+      "say": "Look. What did he do last winter?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/skier}</span>",
+      "options": [
+        {
+          "label": "Last winter he went skiing.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last winter he sang in a choir.",
+          "lang": "en"
+        },
+        {
+          "label": "Last winter he wrote a poem.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Go es irregular: en pasado es went. El invierno pasado fue a esquiar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did he do last weekend?</span>",
+      "say": "Look. What did he do last weekend?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:people/boy}</span><span class=\"big-emoji\">{img:objects/tent}</span>",
+      "options": [
+        {
+          "label": "Last weekend he slept in a tent.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Last weekend he sleeped in a tent.",
+          "lang": "en"
+        },
+        {
+          "label": "Last weekend he sleep in a tent.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Sleep es irregular: en pasado es slept, no sleeped.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:food/ice_cream}</span>",
+      "options": [
+        {
+          "label": "Yesterday she had an ice cream.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she haved an ice cream.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she has an ice cream.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Have es irregular: en pasado es had, no haved.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "prompt": "<span lang=\"en\">What did she do yesterday?</span>",
+      "say": "Look. What did she do yesterday?",
+      "lang": "en-GB",
+      "visual": "<span class=\"big-emoji\">{img:family/girl}</span><span class=\"big-emoji\">{img:transport/train}</span>",
+      "options": [
+        {
+          "label": "Yesterday she took the train.",
+          "lang": "en",
+          "correct": true
+        },
+        {
+          "label": "Yesterday she made a sandwich.",
+          "lang": "en"
+        },
+        {
+          "label": "Yesterday she slept in a tent.",
+          "lang": "en"
+        }
+      ],
+      "explanation": "Take es irregular: en pasado es took. Ayer cogió el tren.",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}

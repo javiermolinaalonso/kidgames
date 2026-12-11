@@ -392,6 +392,10 @@
     "cucaracha": {
       "emoji": "🪳",
       "status": "ready"
+    },
+    "kangaroo": {
+      "emoji": "🦘",
+      "status": "ready"
     }
   }
 }
