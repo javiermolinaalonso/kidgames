@@ -746,7 +746,7 @@
       "item": "{img:animals/vaca}",
       "name": "Vaca",
       "bin": "animal",
-      "explanation": "La vaca es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La vaca es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -764,7 +764,7 @@
       "item": "{img:animals/oveja}",
       "name": "Oveja",
       "bin": "animal",
-      "explanation": "La oveja es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La oveja es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -791,7 +791,7 @@
       "item": "{img:animals/jirafa}",
       "name": "Jirafa",
       "bin": "animal",
-      "explanation": "La jirafa es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La jirafa es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -818,7 +818,7 @@
       "item": "{img:animals/gallina}",
       "name": "Gallina",
       "bin": "animal",
-      "explanation": "La gallina es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La gallina es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -845,7 +845,7 @@
       "item": "{img:animals/tortuga}",
       "name": "Tortuga",
       "bin": "animal",
-      "explanation": "La tortuga es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La tortuga es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -854,7 +854,7 @@
       "item": "{img:animals/rana}",
       "name": "Rana",
       "bin": "animal",
-      "explanation": "La rana es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La rana es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -863,7 +863,7 @@
       "item": "{img:animals/serpiente}",
       "name": "Serpiente",
       "bin": "animal",
-      "explanation": "La serpiente es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "explanation": "La serpiente es un animal: se mueve por sí misma y se alimenta comiendo plantas u otros animales.",
       "courses": [
         "p2"
       ]
@@ -1322,7 +1322,7 @@
       "item": "{img:nature/butterfly}",
       "name": "Mariposa",
       "bin": "invertebrado",
-      "explanation": "La mariposa es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "explanation": "La mariposa es invertebrada: es un insecto y no tiene huesos ni columna vertebral.",
       "courses": [
         "p3"
       ]
@@ -1358,7 +1358,7 @@
       "item": "{img:animals/mariquita}",
       "name": "Mariquita",
       "bin": "invertebrado",
-      "explanation": "La mariquita es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "explanation": "La mariquita es invertebrada: es un insecto y no tiene huesos ni columna vertebral.",
       "courses": [
         "p3"
       ]
@@ -1367,7 +1367,7 @@
       "item": "{img:animals/mosquito}",
       "name": "Mosquito",
       "bin": "invertebrado",
-      "explanation": "El mosquito es invertebrado: es un insecto: no tiene huesos ni columna vertebral.",
+      "explanation": "El mosquito es invertebrado: es un insecto y no tiene huesos ni columna vertebral.",
       "courses": [
         "p3"
       ]
@@ -1376,7 +1376,7 @@
       "item": "{img:animals/mosca}",
       "name": "Mosca",
       "bin": "invertebrado",
-      "explanation": "La mosca es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "explanation": "La mosca es invertebrada: es un insecto y no tiene huesos ni columna vertebral.",
       "courses": [
         "p3"
       ]
@@ -1394,7 +1394,7 @@
       "item": "{img:animals/grillo}",
       "name": "Grillo",
       "bin": "invertebrado",
-      "explanation": "El grillo es invertebrado: es un insecto: no tiene huesos ni columna vertebral.",
+      "explanation": "El grillo es invertebrado: es un insecto y no tiene huesos ni columna vertebral.",
       "courses": [
         "p3"
       ]
@@ -1457,7 +1457,7 @@
       "item": "{img:animals/cucaracha}",
       "name": "Cucaracha",
       "bin": "invertebrado",
-      "explanation": "La cucaracha es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "explanation": "La cucaracha es invertebrada: es un insecto y no tiene huesos ni columna vertebral.",
       "courses": [
         "p3"
       ]
@@ -1709,7 +1709,7 @@
       "item": "{img:animals/pez}",
       "name": "Pez",
       "bin": "pez",
-      "explanation": "El pez es un pez: vive en el agua, respira por branquias y nada con aletas.",
+      "explanation": "Este pez vive en el agua, respira por branquias y nada con aletas.",
       "courses": [
         "p4"
       ]
