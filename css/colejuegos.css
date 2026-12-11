@@ -1581,6 +1581,10 @@ a {
   text-overflow: ellipsis;
 }
 
+.game-heading h1.game-h1--seo {
+  white-space: normal;
+}
+
 .game-heading .game-area-pill {
   position: static;
   padding: .16rem .5rem;
@@ -2387,6 +2391,22 @@ a {
   margin-top: 6px;
   color: var(--ink-soft);
   font-size: 1.02rem;
+}
+
+/* Juegos con entradilla (textos de búsqueda): dibujo más pequeño en el móvil para que
+   «¡Empezar!» siga en la primera pantalla */
+@media (max-width: 480px) {
+  .intro-card--seo .intro-art {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 8px;
+  }
+  .intro-card--seo .intro-emoji {
+    font-size: 2.8rem;
+  }
+  .intro-card--seo h2 {
+    margin-top: 6px;
+  }
 }
 
 .instruction-list {
@@ -4561,6 +4581,18 @@ a {
   text-align: center;
   color: var(--ink-soft);
   font-weight: 700;
+}
+
+/* Entradilla del juego antes de que cargue (fichas con textos de búsqueda) */
+.game-lead {
+  margin: 16px 0 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Nivel anterior / siguiente */
+.ficha-levels {
+  margin-top: 28px;
 }
 
 /* Migas de pan */

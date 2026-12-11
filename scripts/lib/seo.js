@@ -24,7 +24,7 @@ const fileOf = p => (p.endsWith('/') ? p + 'index.html' : p);
 const prefixOf = p => '../'.repeat(fileOf(p).split('/').length - 1);
 
 // Ficha curricular por curso: la misma fuente que la ficha modal (js/data/curriculum.js)
-const { forCourse, curriculumFor, alignments } = require('../../js/data/curriculum.js');
+const { forCourse, curriculumFor, alignments, pageCopy } = require('../../js/data/curriculum.js');
 
 /** Hasta n elementos repartidos por la lista (estable entre builds, sin azar) */
 function spread(list, n) {
@@ -40,6 +40,25 @@ function gameData(game) {
     dataCache[game.dataSource] = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
   }
   return dataCache[game.dataSource];
+}
+
+/**
+ * Ejemplos elegidos en el .game.js (seo.cursos[curso].ejemplos), sacados de las rondas reales del curso:
+ * [{ title, items[] }]. match: expresión sobre el enunciado; only: solo rondas exclusivas de ese curso;
+ * answer: añade la respuesta correcta.
+ */
+function chosenExamples(game, courseId, groups) {
+  const data = gameData(game);
+  const rounds = ((data && data.rounds) || game.rounds || []).filter(r => !r.courses || r.courses.includes(courseId));
+  return groups.map(g => {
+    const re = g.match ? new RegExp(g.match) : null;
+    const picked = rounds.filter(r => (!g.only || (r.courses && r.courses.length === 1)) && (!re || re.test(plain(r.prompt))));
+    const text = r => {
+      const ok = (r.options || []).find(o => o.correct);
+      return plain(r.prompt) + (g.answer && ok ? ` Respuesta: ${plain(ok.label)}.` : '');
+    };
+    return { title: g.title, items: spread([...new Set(picked.map(text))], g.n || 4) };
+  }).filter(g => g.items.length);
 }
 
 /** Ejemplos reales del curso sacados de los datos del juego: { title, items[] } o null */
@@ -171,13 +190,20 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
     const c = curriculumFor(game, course), aligned = alignments(c);
     const p = paths.game(game.id, courseId), pre = prefixOf(p);
     const cname = course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name;
-    const title = `${game.title} para ${cname} · Juego educativo · ColeJuegos`;
-    const description = `${game.learn} Juego gratis para ${ageLabel(course)}, sin registro ni anuncios.`;
+    // textos de búsqueda propios del juego en este curso (seo del .game.js), si los tiene
+    const copy = pageCopy(game, course);
+    const title = copy ? copy.title : `${game.title} para ${cname} · Juego educativo · ColeJuegos`;
+    const description = copy ? copy.description : `${game.learn} Juego gratis para ${ageLabel(course)}, sin registro ni anuncios.`;
+    const h1 = copy ? copy.h1 : game.title;
     const crumbs = [['Inicio', 'index.html'], [course.stage === 'Infantil' ? `Infantil ${course.name}` : course.name, paths.course(course)]];
     if (hasAreaPage(courseId, game.area)) crumbs.push([area.name, paths.courseArea(course, area)]);
     crumbs.push([game.title, p]);
-    const examples = examplesFor(game, courseId);
+    const examples = copy && copy.ejemplos.length ? null : examplesFor(game, courseId);
+    const chosen = copy && copy.ejemplos.length ? chosenExamples(game, courseId, copy.ejemplos) : [];
     const others = game.courses.filter(id => id !== courseId);
+    // con textos de búsqueda, los otros cursos van como nivel anterior / siguiente
+    const at = game.courses.indexOf(courseId);
+    const levels = copy ? [['Nivel anterior', game.courses[at - 1]], ['Nivel siguiente', game.courses[at + 1]]].filter(([, id]) => id) : [];
     const related = gamesFor(courseId, game.area).filter(g => g.id !== game.id);
     const moreCourse = related.length < 3 ? gamesFor(courseId).filter(g => g.area !== game.area).slice(0, 6 - related.length) : [];
     const rounds = game.roundCount || (game.rounds || []).length;
@@ -218,10 +244,11 @@ ${ld(jsonLd)}
     <div class="game-shell">
       <header class="game-header">
         <div class="game-heading">
-          <h1>${esc(game.title)}</h1>
-          <span class="game-course">${esc(course.name)} · ${esc(game.duration)}</span>
+          <h1${copy ? ' class="game-h1--seo"' : ''}>${esc(h1)}</h1>
+          <span class="game-course">${copy ? (h1.includes(game.title) ? '' : `${esc(game.title)} · `) : `${esc(course.name)} · `}${esc(game.duration)}</span>
         </div>
-      </header>
+      </header>${copy ? `
+      <p class="game-lead">${esc(copy.lead)}</p>` : ''}
       <p class="game-loading">Cargando el juego…</p>
       <noscript><p class="game-loading">Para jugar hay que activar JavaScript en el navegador.</p></noscript>
     </div>
@@ -229,7 +256,7 @@ ${ld(jsonLd)}
 
   <article class="ficha container" aria-labelledby="ficha-title" style="--c:${area.color};--soft:${area.soft}">
 ${breadcrumbNav(crumbs, pre)}
-    <h2 id="ficha-title">${esc(game.title)} para ${esc(cname)}</h2>
+    <h2 id="ficha-title">${copy ? `Ficha de «${esc(game.title)}» en ${esc(cname)}` : `${esc(game.title)} para ${esc(cname)}`}</h2>
     <p class="ficha-lead">${esc(game.subtitle)}. ${esc(game.learn)}</p>
     <dl class="ficha-facts">
       <div><dt>Curso</dt><dd>${esc(cname)}</dd></div>
@@ -247,6 +274,17 @@ ${examples ? `
       <h3>${esc(examples.title)} en ${esc(cname)}</h3>
       ${list(examples.items)}
     </section>
+` : ''}${chosen.length ? `
+    <section>
+      <h3>Ejemplos de retos en ${esc(cname)}</h3>
+${chosen.map(g => `      <h4>${esc(g.title)}</h4>
+      ${list(g.items)}`).join('\n')}
+    </section>
+` : ''}${copy && copy.enCasa.length ? `
+    <section>
+      <h3>En casa y en el aula</h3>
+      ${list(copy.enCasa)}
+    </section>
 ` : ''}
     <section>
       <h3>${c.complementary ? 'Referencias del currículo LOMLOE' : 'Qué se practica según el currículo LOMLOE'}</h3>
@@ -261,7 +299,11 @@ ${c.nota ? `      <p class="ficha-note">${esc(c.nota)}</p>
 ` : ''}${c.clave && c.clave.length ? `      <p><strong>Competencias clave:</strong> ${c.clave.map(esc).join(', ')}.</p>
 ` : ''}${c.source ? `      <p class="ficha-source">Fuente: <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">currículo LOMLOE en Educagob</a>.</p>
 ` : ''}    </section>
-${others.length ? `
+${levels.length ? `
+    <nav class="ficha-levels" aria-label="${esc(game.title)} en otros cursos">
+      <ul class="ficha-pills">${levels.map(([label, id]) => `<li><a href="${pre}${paths.game(game.id, id)}">${label}: ${esc(courses[id].name)}</a></li>`).join('')}</ul>
+    </nav>
+` : ''}${others.length && !copy ? `
     <section>
       <h3>${esc(game.title)} en otros cursos</h3>
       <ul class="ficha-pills">${others.map(id => `<li><a href="${pre}${paths.game(game.id, id)}">${esc(courses[id].name)}</a></li>`).join('')}</ul>
@@ -370,11 +412,13 @@ ${footer(pre)}
     const h1 = `Juegos de ${area.name} para ${course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name}`;
     const learn = games.map(g => g.title.toLowerCase());
     const sameArea = courseList.filter(c => c.id !== course.id && hasAreaPage(c.id, areaId));
+    // juegos con textos de búsqueda: enlace con ancla descriptiva antes del listado
+    const featured = games.map(g => [g, pageCopy(g, course)]).filter(([, c]) => c && c.anchor);
     return listingPage({
       p, h1, color: area.color,
       title: `${h1} · ColeJuegos`,
       description: `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y basados en el currículo LOMLOE.`,
-      lead: `${games.length} juegos de ${esc(area.name)} pensados para ${esc(ageLabel(course))}. Cada uno trae su ficha con las referencias del currículo LOMLOE que practica.`,
+      lead: `${games.length} juegos de ${esc(area.name)} pensados para ${esc(ageLabel(course))}. Cada uno trae su ficha con las referencias del currículo LOMLOE que practica.${featured.map(([g, c]) => ` Para empezar: <a href="${prefixOf(p)}${paths.game(g.id, course.id)}">${esc(c.anchor)}</a>.`).join('')}`,
       crumbs: [['Inicio', 'index.html'], [label, paths.course(course)], [area.name, p]],
       sections: [{ area, courseId: course.id, heading: `${area.name} en ${label}`, games }],
       aside: pre => `

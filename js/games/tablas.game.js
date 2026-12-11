@@ -48,6 +48,45 @@ const TablasGame = {
       }
     }
   },
+  // Textos de búsqueda de la ficha de cada curso (Curriculum.pageCopy). "practica" y los ejemplos
+  // describen lo que hay de verdad en data/games/tablas.json para ese curso.
+  seo: {
+    title: 'Tablas de multiplicar para {curso}: juego online | ColeJuegos',
+    h1: 'Tablas de multiplicar para {curso}',
+    lead: 'Practica {practica}. {curso} · {duracion} · sin registro.',
+    description: 'Juego online de tablas de multiplicar para {curso}: practica {practica}. Partidas cortas, gratis, sin registro ni anuncios.',
+    anchor: 'Tablas de multiplicar para {curso}',
+    enCasa: [
+      'Una partida son 6 retos y dura unos {duracion}: cabe al empezar la tarde o al cerrar la clase de Matemáticas.',
+      'Antes de tocar una respuesta, decidla en voz alta; si falla, se puede volver a intentar.',
+      'Al terminar, comentad qué reto ha costado más y repetid la partida otro día.'
+    ],
+    cursos: {
+      p2: {
+        practica: 'multiplicaciones sencillas de las tablas del 2, 3, 4, 5 y 10 y los dobles',
+        ejemplos: [
+          { title: 'Multiplicaciones sencillas', match: '^\\d+ × \\d+ =', only: true, n: 4 },
+          { title: 'Dobles', match: '^El doble', n: 2 }
+        ]
+      },
+      p3: {
+        practica: 'las tablas del 2, 3, 4 y 6, el factor que falta, divisiones sencillas, dobles y triples',
+        ejemplos: [
+          { title: 'El factor que falta', match: '\\?\\s*×|×\\s*\\?', only: true, n: 4 },
+          { title: 'Multiplicaciones', match: '^\\d+ × \\d+ =', only: true, n: 3 },
+          { title: 'Triples', match: '^El triple', n: 2 }
+        ]
+      },
+      p4: {
+        practica: 'las tablas del 6 al 9, el factor que falta, divisiones, dobles y triples',
+        ejemplos: [
+          { title: 'Divisiones', match: '÷', only: true, n: 4 },
+          { title: 'El factor que falta', match: '\\?\\s*×|×\\s*\\?', only: true, n: 3 },
+          { title: 'Multiplicaciones', match: '^\\d+ × \\d+ =', only: true, n: 3 }
+        ]
+      }
+    }
+  },
   dataSource: 'tablas',
   roundCount: 6,
   rounds: []

@@ -178,4 +178,27 @@ describe('Registro de motores', () => {
   it('cada modo usado por un juego tiene motor registrado', () => {
     GameRegistry.all().forEach(game => expect(typeof ENGINES[game.mode]).toBe('function'));
   });
+
+  it('con textos de búsqueda (seo): h1 con habilidad y curso, entradilla en el inicio y el nombre del juego intacto', () => {
+    document.getElementById('game-app').innerHTML = '';
+    const seo = { title: 'Juego de prueba para {curso} | ColeJuegos', h1: 'Habilidad para {curso}', lead: 'Practica cosas. {curso} · {duracion} · sin registro.' };
+    const game = {
+      id: 'fake-seo', title: 'Juego', subtitle: 'sub', learn: 'x', area: 'med', courses: ['p3'], duration: '1 min', level: 1,
+      emoji: 'x', mode: 'quiz', instructions: ['uno'], curriculum: { area: 'Área' }, rounds: quizRounds(), seo
+    };
+    new QuizEngine(game, COURSE_BY_ID.p3).start();
+    expect(document.querySelectorAll('h1').length).toBe(1);
+    expect($('h1').textContent).toBe('Habilidad para 3º de Primaria');
+    expect($('.game-course').textContent).toBe('Juego · 1 min');
+    expect($('.intro-card h2').textContent).toBe('Juego');
+    expect($('.intro-lead').textContent).toBe('Practica cosas. 3º de Primaria · 1 min · sin registro.');
+    expect(document.title).toBe('Juego de prueba para 3º de Primaria | ColeJuegos');
+  });
+
+  it('sin textos de búsqueda, la cabecera sigue igual', () => {
+    startEngine(QuizEngine, 'quiz', quizRounds());
+    expect($('h1').textContent).toBe('Juego');
+    expect($('.game-course').textContent).toBe('3º de Primaria · 1 min');
+    expect(!!$('.intro-lead')).toBe(false);
+  });
 });

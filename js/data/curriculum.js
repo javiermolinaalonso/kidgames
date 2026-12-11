@@ -9,6 +9,12 @@
      complementary: ['p2']
        en esos cursos el juego es práctica complementaria: no se afirma
        alineación con el currículo (sin educationalAlignment) y se muestra la nota.
+
+   Textos de búsqueda de la ficha (opcional, campo `seo` del .game.js): pageCopy().
+     seo: { title, h1, lead, description, anchor, enCasa: [],
+            cursos: { p3: { practica, ejemplos: [{ title, match, only, answer, n }] } } }
+     En los textos, {curso}, {duracion} y {practica} se sustituyen por los del curso.
+     El nombre del juego en su interfaz sigue siendo game.title.
    ========================================================================== */
 
 const Curriculum = (() => {
@@ -73,7 +79,25 @@ const Curriculum = (() => {
     }));
   }
 
-  return { forCourse, curriculumFor, alignments, COMPLEMENTARY_NOTE };
+  /**
+   * Textos de búsqueda de un juego en un curso (título, h1, entradilla…), o null si el juego no los tiene.
+   * Los usan la ficha estática (scripts/lib/seo.js) y la pantalla de inicio del juego (GameEngine).
+   */
+  function pageCopy(game, course) {
+    const s = game && game.seo;
+    if (!s || !course || !(game.courses || []).includes(course.id)) return null;
+    const own = (s.cursos && s.cursos[course.id]) || {};
+    const vars = { curso: course.name, duracion: game.duration || '', practica: own.practica || '' };
+    const fill = t => String(t || '').replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+    const pick = k => fill(own[k] || s[k]);
+    return {
+      title: pick('title'), h1: pick('h1'), lead: pick('lead'), description: pick('description'), anchor: pick('anchor'),
+      enCasa: (own.enCasa || s.enCasa || []).map(fill),
+      ejemplos: own.ejemplos || s.ejemplos || []
+    };
+  }
+
+  return { forCourse, curriculumFor, alignments, pageCopy, COMPLEMENTARY_NOTE };
 })();
 
 if (typeof module !== 'undefined' && module.exports) module.exports = Curriculum;

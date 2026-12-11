@@ -8,6 +8,18 @@
   font-weight: 700;
 }
 
+/* Entradilla del juego antes de que cargue (fichas con textos de búsqueda) */
+.game-lead {
+  margin: 16px 0 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Nivel anterior / siguiente */
+.ficha-levels {
+  margin-top: 28px;
+}
+
 /* Migas de pan */
 .breadcrumbs ol {
   display: flex;

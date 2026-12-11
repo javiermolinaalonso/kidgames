@@ -33,6 +33,8 @@ class GameEngine {
     this.attemptsThisRound = 0;
     this.locked = false;
     this.root = document.getElementById('game-app');
+    // textos de búsqueda del juego en este curso (seo del .game.js): h1 con habilidad y curso y entradilla
+    this.copy = typeof Curriculum !== 'undefined' && Curriculum.pageCopy ? Curriculum.pageCopy(game, course) : null;
   }
 
   /**
@@ -40,7 +42,8 @@ class GameEngine {
    */
   start() {
     // las fichas estáticas ya traen su título para buscadores: solo se pone si falta
-    if (!document.title.startsWith(this.game.title)) document.title = `${this.game.title} para ${this.course.name} · ColeJuegos`;
+    if (this.copy) document.title = this.copy.title;
+    else if (!document.title.startsWith(this.game.title)) document.title = `${this.game.title} para ${this.course.name} · ColeJuegos`;
     document.documentElement.style.setProperty('--c', this.area.color);
     document.documentElement.style.setProperty('--soft', this.area.soft);
     this.renderHeader();
@@ -61,8 +64,8 @@ class GameEngine {
             <span class="game-area-pill" style="--c:${this.area.color};--soft:${this.area.soft}">
               <span aria-hidden="true">${this.area.emoji}</span> ${this.area.short}
             </span>
-            <h1>${this.game.title}</h1>
-            <span class="game-course">${this.course.name} · ${this.game.duration}</span>
+            ${this.copy ? `<h1 class="game-h1--seo">${this.copy.h1}</h1>` : `<h1>${this.game.title}</h1>`}
+            <span class="game-course">${this.copy ? (this.copy.h1.includes(this.game.title) ? '' : `${this.game.title} · `) : `${this.course.name} · `}${this.game.duration}</span>
           </div>
           <div class="game-tools">
             <div class="game-progress-wrap">
@@ -145,7 +148,7 @@ class GameEngine {
     this.firstTryCorrect = 0;
     this.resetProgress();
     this.stage().innerHTML = `
-      <section class="stage-card intro-card">
+      <section class="stage-card intro-card${this.copy ? ' intro-card--seo' : ''}">
         <div class="intro-art" aria-hidden="true">
           <span class="intro-blob" style="--c:${this.area.color};--soft:${this.area.soft}"></span>
           <span class="intro-emoji">${this.game.emoji}</span>
@@ -154,7 +157,7 @@ class GameEngine {
           <span aria-hidden="true">${this.area.emoji}</span> ${this.area.name}
         </span>
         <h2>${this.game.title}</h2>
-        <p class="intro-subtitle">${this.game.subtitle}</p>
+        <p class="intro-subtitle${this.copy ? ' intro-lead' : ''}">${this.copy ? this.copy.lead : this.game.subtitle}</p>
         <ul class="instruction-list">
           ${this.game.instructions.map((item, index) => `<li><span class="step-num">${index + 1}</span><span>${item}</span></li>`).join('')}
         </ul>
