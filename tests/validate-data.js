@@ -536,7 +536,7 @@ for (const dataId of targets) {
         return;
       }
       if (!r.explanation) err(`${tag} sin explanation`);
-      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence]);
+      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence, r.bin]);
       if (seen.has(sig)) err(`${tag} ronda duplicada`); seen.add(sig);
       if (game.mode === 'quiz') {
         if (typeof r.syllables === 'number') { if (!r.word || r.syllables < 1 || r.syllables > 4) err(`${tag} sílabas fuera de 1-4`); }
