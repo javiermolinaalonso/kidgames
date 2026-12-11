@@ -224,6 +224,18 @@
     "huellas": {
       "emoji": "🐾",
       "status": "ready"
+    },
+    "umbrella_rain": {
+      "emoji": "☔",
+      "status": "ready"
+    },
+    "storm": {
+      "emoji": "⛈️",
+      "status": "ready"
+    },
+    "maple_leaf": {
+      "emoji": "🍁",
+      "status": "ready"
     }
   }
 }
