@@ -2,24 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://colejuegos.es/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/contenido.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/descubrimiento-del-entorno/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/descubrimiento-del-entorno/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/comunicacion-y-representacion/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/matematicas/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/crecimiento-en-armonia/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/descubrimiento-del-entorno/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/descubrimiento-del-entorno/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/comunicacion-y-representacion/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/matematicas/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/crecimiento-en-armonia/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/comunicacion-y-representacion/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/descubrimiento-del-entorno/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/descubrimiento-del-entorno/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/conocimiento-del-medio/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/lengua-castellana/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/matematicas/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/1-primaria/descubrimiento-del-entorno/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/1-primaria/descubrimiento-del-entorno/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/conocimiento-del-medio/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/matematicas/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/educacion-artistica/</loc><lastmod>2026-12-10</lastmod></url>
@@ -59,6 +59,7 @@
   <url><loc>https://colejuegos.es/cursos/1-primaria/como-se-siente.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/crucigrama.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/english.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/1-primaria/estaciones.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/intruso.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/mandalas.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/1-primaria/memory.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -202,45 +203,48 @@
   <url><loc>https://colejuegos.es/cursos/6-primaria/suma-dobles.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/6-primaria/valores.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/6-primaria/word-sort.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/animales.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/contar.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/animales.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/contar.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/cuentos.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/emociones.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/formas.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/estaciones.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/formas.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/mandalas.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/memory.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/ordenar-numeros.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/ordenar-tamanos.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-3-anos/ordenar-tamanos.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-3-anos/vocales.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/animales.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/animales.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/como-se-siente.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/contar.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/contar.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/cuentos.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/emociones.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/formas.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/intruso.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/estaciones.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/formas.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/intruso.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/mandalas.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/memory.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/ordenar-numeros.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/ordenar-tamanos.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/reciclaje.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/ordenar-tamanos.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-4-anos/reciclaje.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-4-anos/vocales.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/animales.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/animales.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/comida-sana.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/como-se-siente.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/contar.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/contar.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/cuentos.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/emociones.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/formas.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/intruso.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/estaciones.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/formas.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/intruso.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/mandalas.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/memory.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/ordenar-alfabeto.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/ordenar-historia.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/ordenar-letras.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/ordenar-numeros.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/ordenar-tamanos.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/reciclaje.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/ordenar-tamanos.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://colejuegos.es/cursos/infantil-5-anos/reciclaje.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/seres-vivos.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/sonidos.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://colejuegos.es/cursos/infantil-5-anos/sudoku.html</loc><lastmod>2026-12-11</lastmod></url>

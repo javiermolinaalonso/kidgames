@@ -304,6 +304,22 @@
     "salad": {
       "emoji": "🥗",
       "status": "ready"
+    },
+    "sweet_potato": {
+      "emoji": "🍠",
+      "status": "ready"
+    },
+    "melon": {
+      "emoji": "🍈",
+      "status": "ready"
+    },
+    "hot_drink": {
+      "emoji": "☕",
+      "status": "ready"
+    },
+    "soup": {
+      "emoji": "🍲",
+      "status": "ready"
     }
   }
 }

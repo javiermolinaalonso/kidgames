@@ -344,6 +344,10 @@
     "pilot": {
       "emoji": "🧑‍✈️",
       "status": "ready"
+    },
+    "santa": {
+      "emoji": "🎅",
+      "status": "ready"
     }
   }
 }

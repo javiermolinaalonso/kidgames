@@ -184,6 +184,10 @@
     "uno": {
       "emoji": "1️⃣",
       "status": "ready"
+    },
+    "hot_face": {
+      "emoji": "🥵",
+      "status": "ready"
     }
   }
 }

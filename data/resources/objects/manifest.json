@@ -424,6 +424,26 @@
     "open_book": {
       "emoji": "📖",
       "status": "ready"
+    },
+    "christmas_tree": {
+      "emoji": "🎄",
+      "status": "ready"
+    },
+    "ice_skate": {
+      "emoji": "⛸️",
+      "status": "ready"
+    },
+    "sled": {
+      "emoji": "🛷",
+      "status": "ready"
+    },
+    "jack_o_lantern": {
+      "emoji": "🎃",
+      "status": "ready"
+    },
+    "mask": {
+      "emoji": "🎭",
+      "status": "ready"
     }
   }
 }

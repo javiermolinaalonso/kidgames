@@ -1,0 +1,891 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-11",
+  "id": "estaciones",
+  "config": {
+    "roundCount": 6,
+    "sort": {
+      "prompt": "¿Con qué tiempo o en qué estación va?",
+      "binAria": "Grupo: {label}",
+      "hint": "Casi... piensa cuándo lo ves o lo usas, y prueba otra vez."
+    }
+  },
+  "bins": [
+    {
+      "id": "sol",
+      "label": "Sol",
+      "emoji": "{img:nature/sun}",
+      "color": "#E9A800",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "id": "lluvia",
+      "label": "Lluvia",
+      "emoji": "{img:nature/rain}",
+      "color": "#3D8BFF",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "id": "frio",
+      "label": "Frío",
+      "emoji": "{img:symbols/cold_face}",
+      "color": "#2F9FD0",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "id": "calor",
+      "label": "Calor",
+      "emoji": "{img:symbols/hot_face}",
+      "color": "#E0531F",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "id": "primavera",
+      "label": "Primavera",
+      "emoji": "{img:nature/flower}",
+      "color": "#D9548F",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "verano",
+      "label": "Verano",
+      "emoji": "{img:nature/sun}",
+      "color": "#E9A800",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "otono",
+      "label": "Otoño",
+      "emoji": "{img:nature/maple_leaf}",
+      "color": "#B8621B",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "invierno",
+      "label": "Invierno",
+      "emoji": "{img:nature/snowman}",
+      "color": "#4F74D1",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "item": "{img:objects/sunglasses}",
+      "name": "Gafas de sol",
+      "bin": "sol",
+      "say": "¿Dónde van las gafas de sol?",
+      "explanation": "Las gafas de sol nos protegen los ojos cuando hace sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:clothes/sun_hat}",
+      "name": "Sombrero",
+      "bin": "sol",
+      "say": "¿Dónde va el sombrero?",
+      "explanation": "Con el sombrero nos tapamos la cabeza cuando hace sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:food/icecream}",
+      "name": "Helado",
+      "bin": "sol",
+      "say": "¿Dónde va el helado?",
+      "explanation": "Un helado apetece en los días de sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:places/beach}",
+      "name": "Playa",
+      "bin": "sol",
+      "say": "¿Dónde va la playa?",
+      "explanation": "Vamos a la playa cuando hace sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:objects/sandcastle}",
+      "name": "Castillo de arena",
+      "bin": "sol",
+      "say": "¿Dónde va el castillo de arena?",
+      "explanation": "Hacemos castillos de arena en la playa los días de sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:nature/sunflower}",
+      "name": "Girasol",
+      "bin": "sol",
+      "say": "¿Dónde va el girasol?",
+      "explanation": "El girasol mira hacia el sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:clothes/swimsuit}",
+      "name": "Bañador",
+      "bin": "sol",
+      "say": "¿Dónde va el bañador?",
+      "explanation": "Nos ponemos el bañador para bañarnos los días de sol.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:clothes/sandals}",
+      "name": "Sandalias",
+      "bin": "sol",
+      "say": "¿Dónde van las sandalias?",
+      "explanation": "Llevamos sandalias cuando hace sol y buen tiempo.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:nature/umbrella_rain}",
+      "name": "Paraguas",
+      "bin": "lluvia",
+      "say": "¿Dónde va el paraguas?",
+      "explanation": "El paraguas nos protege de la lluvia.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:clothes/boots}",
+      "name": "Botas de agua",
+      "bin": "lluvia",
+      "say": "¿Dónde van las botas de agua?",
+      "explanation": "Con botas de agua saltamos en los charcos cuando llueve.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:nature/water}",
+      "name": "Gotas de agua",
+      "bin": "lluvia",
+      "say": "¿Dónde van las gotas de agua?",
+      "explanation": "Cuando llueve caen gotas de agua del cielo.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:animals/caracol}",
+      "name": "Caracol",
+      "bin": "lluvia",
+      "say": "¿Dónde va el caracol?",
+      "explanation": "Los caracoles salen cuando llueve.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "Rana",
+      "bin": "lluvia",
+      "say": "¿Dónde va la rana?",
+      "explanation": "A las ranas les gusta la lluvia y los charcos.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:nature/storm}",
+      "name": "Tormenta",
+      "bin": "lluvia",
+      "say": "¿Dónde va la tormenta?",
+      "explanation": "En una tormenta llueve mucho y hay truenos.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:animals/pato}",
+      "name": "Pato",
+      "bin": "lluvia",
+      "say": "¿Dónde va el pato?",
+      "explanation": "Al pato no le importa mojarse: le gusta la lluvia.",
+      "courses": [
+        "inf3"
+      ]
+    },
+    {
+      "item": "{img:clothes/coat}",
+      "name": "Abrigo",
+      "bin": "frio",
+      "say": "¿Dónde va el abrigo?",
+      "explanation": "Nos ponemos el abrigo cuando hace frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:clothes/scarf}",
+      "name": "Bufanda",
+      "bin": "frio",
+      "say": "¿Dónde va la bufanda?",
+      "explanation": "La bufanda nos abriga el cuello cuando hace frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:clothes/gloves}",
+      "name": "Guantes",
+      "bin": "frio",
+      "say": "¿Dónde van los guantes?",
+      "explanation": "Los guantes nos calientan las manos cuando hace frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:nature/snowman}",
+      "name": "Muñeco de nieve",
+      "bin": "frio",
+      "say": "¿Dónde va el muñeco de nieve?",
+      "explanation": "Hacemos muñecos de nieve cuando hace mucho frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:nature/snowflake}",
+      "name": "Copo de nieve",
+      "bin": "frio",
+      "say": "¿Dónde va el copo de nieve?",
+      "explanation": "La nieve cae cuando hace mucho frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:people/skier}",
+      "name": "Esquiar",
+      "bin": "frio",
+      "say": "¿Dónde va esquiar?",
+      "explanation": "Esquiamos en la nieve, donde hace frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:objects/sled}",
+      "name": "Trineo",
+      "bin": "frio",
+      "say": "¿Dónde va el trineo?",
+      "explanation": "Bajamos en trineo por la nieve, cuando hace frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:objects/ice_skate}",
+      "name": "Patines de hielo",
+      "bin": "frio",
+      "say": "¿Dónde van los patines de hielo?",
+      "explanation": "Patinamos sobre el hielo, que se forma con el frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:animals/oso_polar}",
+      "name": "Oso polar",
+      "bin": "frio",
+      "say": "¿Dónde va el oso polar?",
+      "explanation": "El oso polar vive donde hace muchísimo frío.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:food/icecream}",
+      "name": "Helado",
+      "bin": "calor",
+      "say": "¿Dónde va el helado?",
+      "explanation": "Un helado nos refresca cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:clothes/swimsuit}",
+      "name": "Bañador",
+      "bin": "calor",
+      "say": "¿Dónde va el bañador?",
+      "explanation": "Nos ponemos el bañador para bañarnos cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:objects/sunglasses}",
+      "name": "Gafas de sol",
+      "bin": "calor",
+      "say": "¿Dónde van las gafas de sol?",
+      "explanation": "Usamos gafas de sol cuando hace calor y mucho sol.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:clothes/sandals}",
+      "name": "Sandalias",
+      "bin": "calor",
+      "say": "¿Dónde van las sandalias?",
+      "explanation": "Con calor llevamos sandalias para no tener los pies calientes.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:clothes/shorts}",
+      "name": "Pantalón corto",
+      "bin": "calor",
+      "say": "¿Dónde va el pantalón corto?",
+      "explanation": "Llevamos pantalón corto cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:food/watermelon}",
+      "name": "Sandía",
+      "bin": "calor",
+      "say": "¿Dónde va la sandía?",
+      "explanation": "La sandía fresquita nos refresca cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:people/swimmer}",
+      "name": "Nadar en la piscina",
+      "bin": "calor",
+      "say": "¿Dónde va nadar en la piscina?",
+      "explanation": "Nos bañamos en la piscina cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:places/beach}",
+      "name": "Playa",
+      "bin": "calor",
+      "say": "¿Dónde va la playa?",
+      "explanation": "Vamos a la playa cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:clothes/sun_hat}",
+      "name": "Sombrero",
+      "bin": "calor",
+      "say": "¿Dónde va el sombrero?",
+      "explanation": "El sombrero nos protege la cabeza cuando hace calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:animals/camello}",
+      "name": "Camello",
+      "bin": "calor",
+      "say": "¿Dónde va el camello?",
+      "explanation": "El camello vive en el desierto, donde hace mucho calor.",
+      "courses": [
+        "inf4"
+      ]
+    },
+    {
+      "item": "{img:nature/tulipan}",
+      "name": "Tulipán",
+      "bin": "primavera",
+      "say": "¿Dónde va el tulipán?",
+      "explanation": "En primavera florecen los tulipanes.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/butterfly}",
+      "name": "Mariposa",
+      "bin": "primavera",
+      "say": "¿Dónde va la mariposa?",
+      "explanation": "En primavera vuelan las mariposas entre las flores.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/bee}",
+      "name": "Abeja",
+      "bin": "primavera",
+      "say": "¿Dónde va la abeja?",
+      "explanation": "En primavera las abejas visitan las flores.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/mariquita}",
+      "name": "Mariquita",
+      "bin": "primavera",
+      "say": "¿Dónde va la mariquita?",
+      "explanation": "Las mariquitas aparecen en primavera, con el buen tiempo.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/pollito}",
+      "name": "Pollito",
+      "bin": "primavera",
+      "say": "¿Dónde va el pollito?",
+      "explanation": "En primavera nacen muchos animales, como los pollitos.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/seedling}",
+      "name": "Brote",
+      "bin": "primavera",
+      "say": "¿Dónde va el brote?",
+      "explanation": "En primavera las plantas brotan y crecen.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/strawberry}",
+      "name": "Fresas",
+      "bin": "primavera",
+      "say": "¿Dónde van las fresas?",
+      "explanation": "Las fresas son una fruta de primavera.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/cherries}",
+      "name": "Cerezas",
+      "bin": "primavera",
+      "say": "¿Dónde van las cerezas?",
+      "explanation": "Las cerezas maduran al final de la primavera.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/rose}",
+      "name": "Rosa",
+      "bin": "primavera",
+      "say": "¿Dónde va la rosa?",
+      "explanation": "Los rosales se llenan de flores en primavera.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:clothes/swimsuit}",
+      "name": "Bañador",
+      "bin": "verano",
+      "say": "¿Dónde va el bañador?",
+      "explanation": "En verano nos ponemos el bañador para bañarnos.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/sunglasses}",
+      "name": "Gafas de sol",
+      "bin": "verano",
+      "say": "¿Dónde van las gafas de sol?",
+      "explanation": "En verano el sol brilla mucho: usamos gafas de sol.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:clothes/sun_hat}",
+      "name": "Sombrero",
+      "bin": "verano",
+      "say": "¿Dónde va el sombrero?",
+      "explanation": "En verano nos protegemos del sol con sombrero.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/icecream}",
+      "name": "Helado",
+      "bin": "verano",
+      "say": "¿Dónde va el helado?",
+      "explanation": "En verano hace calor y apetece un helado.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/watermelon}",
+      "name": "Sandía",
+      "bin": "verano",
+      "say": "¿Dónde va la sandía?",
+      "explanation": "La sandía es una fruta de verano.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:places/beach}",
+      "name": "Playa",
+      "bin": "verano",
+      "say": "¿Dónde va la playa?",
+      "explanation": "En verano vamos a la playa.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/sandcastle}",
+      "name": "Castillo de arena",
+      "bin": "verano",
+      "say": "¿Dónde va el castillo de arena?",
+      "explanation": "En verano hacemos castillos de arena en la playa.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:clothes/sandals}",
+      "name": "Sandalias",
+      "bin": "verano",
+      "say": "¿Dónde van las sandalias?",
+      "explanation": "En verano llevamos sandalias.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/melon}",
+      "name": "Melón",
+      "bin": "verano",
+      "say": "¿Dónde va el melón?",
+      "explanation": "El melón es una fruta de verano.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/peach}",
+      "name": "Melocotón",
+      "bin": "verano",
+      "say": "¿Dónde va el melocotón?",
+      "explanation": "Los melocotones maduran en verano.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/tent}",
+      "name": "Acampada",
+      "bin": "verano",
+      "say": "¿Dónde va la acampada?",
+      "explanation": "En las vacaciones de verano vamos de acampada.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/sunflower}",
+      "name": "Girasol",
+      "bin": "verano",
+      "say": "¿Dónde va el girasol?",
+      "explanation": "Los campos de girasoles florecen en verano.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/fallen_leaf}",
+      "name": "Hojas secas",
+      "bin": "otono",
+      "say": "¿Dónde van las hojas secas?",
+      "explanation": "En otoño las hojas de muchos árboles se secan y caen.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/chestnut}",
+      "name": "Castañas",
+      "bin": "otono",
+      "say": "¿Dónde van las castañas?",
+      "explanation": "En otoño asamos castañas.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/mushroom}",
+      "name": "Setas",
+      "bin": "otono",
+      "say": "¿Dónde van las setas?",
+      "explanation": "Las setas salen en otoño, con las primeras lluvias.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/pumpkin}",
+      "name": "Calabaza",
+      "bin": "otono",
+      "say": "¿Dónde va la calabaza?",
+      "explanation": "Las calabazas se recogen en otoño.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/ardilla}",
+      "name": "Ardilla",
+      "bin": "otono",
+      "say": "¿Dónde va la ardilla?",
+      "explanation": "En otoño la ardilla guarda frutos para el invierno.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/sweet_potato}",
+      "name": "Boniato asado",
+      "bin": "otono",
+      "say": "¿Dónde va el boniato asado?",
+      "explanation": "En otoño comemos boniatos asados.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/jack_o_lantern}",
+      "name": "Calabaza con cara",
+      "bin": "otono",
+      "say": "¿Dónde va la calabaza con cara?",
+      "explanation": "Halloween se celebra en otoño, el 31 de octubre.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:clothes/coat}",
+      "name": "Abrigo",
+      "bin": "invierno",
+      "say": "¿Dónde va el abrigo?",
+      "explanation": "En invierno hace frío y nos ponemos el abrigo.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:clothes/scarf}",
+      "name": "Bufanda",
+      "bin": "invierno",
+      "say": "¿Dónde va la bufanda?",
+      "explanation": "En invierno nos abrigamos con bufanda.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:clothes/gloves}",
+      "name": "Guantes",
+      "bin": "invierno",
+      "say": "¿Dónde van los guantes?",
+      "explanation": "En invierno usamos guantes para no tener frío.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/snowflake}",
+      "name": "Nieve",
+      "bin": "invierno",
+      "say": "¿Dónde va la nieve?",
+      "explanation": "En invierno nieva en muchos lugares.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:people/skier}",
+      "name": "Esquiar",
+      "bin": "invierno",
+      "say": "¿Dónde va esquiar?",
+      "explanation": "En invierno se esquía en la nieve.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/sled}",
+      "name": "Trineo",
+      "bin": "invierno",
+      "say": "¿Dónde va el trineo?",
+      "explanation": "En invierno bajamos en trineo por la nieve.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/christmas_tree}",
+      "name": "Árbol de Navidad",
+      "bin": "invierno",
+      "say": "¿Dónde va el árbol de Navidad?",
+      "explanation": "La Navidad se celebra en invierno, en diciembre.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:people/santa}",
+      "name": "Papá Noel",
+      "bin": "invierno",
+      "say": "¿Dónde va Papá Noel?",
+      "explanation": "Papá Noel llega en Navidad, en invierno.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/ice_skate}",
+      "name": "Patines de hielo",
+      "bin": "invierno",
+      "say": "¿Dónde van los patines de hielo?",
+      "explanation": "En invierno hace tanto frío que el agua se hiela.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/crown}",
+      "name": "Reyes Magos",
+      "bin": "invierno",
+      "say": "¿Dónde van los Reyes Magos?",
+      "explanation": "Los Reyes Magos llegan el 6 de enero, en invierno.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/orange}",
+      "name": "Naranjas",
+      "bin": "invierno",
+      "say": "¿Dónde van las naranjas?",
+      "explanation": "Las naranjas y las mandarinas son frutas de invierno.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/soup}",
+      "name": "Sopa caliente",
+      "bin": "invierno",
+      "say": "¿Dónde va la sopa caliente?",
+      "explanation": "En invierno nos calienta una sopa.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/hot_drink}",
+      "name": "Chocolate caliente",
+      "bin": "invierno",
+      "say": "¿Dónde va el chocolate caliente?",
+      "explanation": "En invierno tomamos chocolate caliente para entrar en calor.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/mask}",
+      "name": "Carnaval",
+      "bin": "invierno",
+      "say": "¿Dónde va el Carnaval?",
+      "explanation": "El Carnaval se celebra en febrero, en invierno.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/oso}",
+      "name": "Oso dormilón",
+      "bin": "invierno",
+      "say": "¿Dónde va el oso dormilón?",
+      "explanation": "En invierno el oso duerme en su cueva: hiberna.",
+      "courses": [
+        "p1"
+      ]
+    }
+  ]
+}

@@ -1,19 +1,19 @@
 {
   "index.html": {
-    "hash": "0d76896b4538be55",
+    "hash": "52c57b9b1bb2247a",
     "date": "2026-12-11"
   },
   "contenido.html": {
-    "hash": "3a3747d50e962b03",
+    "hash": "9c3a1776a0cdae51",
     "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/index.html": {
-    "hash": "af7182f6e3b84a62",
-    "date": "2026-12-10"
+    "hash": "af5cd2fe3a80e657",
+    "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/descubrimiento-del-entorno/index.html": {
-    "hash": "f00e3698dc0aa517",
-    "date": "2026-12-10"
+    "hash": "5fd0bd299ca5f89f",
+    "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/comunicacion-y-representacion/index.html": {
     "hash": "6a5ce018482093fa",
@@ -24,16 +24,16 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/index.html": {
-    "hash": "d632f97bfc366564",
-    "date": "2026-12-10"
+    "hash": "b0a2f58d3355cd62",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/crecimiento-en-armonia/index.html": {
     "hash": "cdc13f02f8f54f61",
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/descubrimiento-del-entorno/index.html": {
-    "hash": "80d796f3a7ad55b9",
-    "date": "2026-12-10"
+    "hash": "a860a5ae36b8f416",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/comunicacion-y-representacion/index.html": {
     "hash": "5b2a929a004eda94",
@@ -44,7 +44,7 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/index.html": {
-    "hash": "90768f04944f82ee",
+    "hash": "69bfb46da3398173",
     "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/crecimiento-en-armonia/index.html": {
@@ -56,8 +56,8 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/descubrimiento-del-entorno/index.html": {
-    "hash": "2acfa745226720f6",
-    "date": "2026-12-10"
+    "hash": "5509008610671495",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/conocimiento-del-medio/index.html": {
     "hash": "9fe93a3d8bb54ae3",
@@ -72,12 +72,12 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/index.html": {
-    "hash": "32a79d35f17e5903",
+    "hash": "a0d4988aebc30fc2",
     "date": "2026-12-11"
   },
   "cursos/1-primaria/descubrimiento-del-entorno/index.html": {
-    "hash": "522309105432f3b8",
-    "date": "2026-12-10"
+    "hash": "d8848c8b4a1da552",
+    "date": "2026-12-11"
   },
   "cursos/1-primaria/conocimiento-del-medio/index.html": {
     "hash": "f21ebd176c098d53",
@@ -235,8 +235,12 @@
     "hash": "66935aabaf8047c5",
     "date": "2026-12-11"
   },
+  "cursos/1-primaria/estaciones.html": {
+    "hash": "538441778ce65907",
+    "date": "2026-12-11"
+  },
   "cursos/1-primaria/intruso.html": {
-    "hash": "eb6bfc56208c0f85",
+    "hash": "74366525a4cac1a6",
     "date": "2026-12-11"
   },
   "cursos/1-primaria/mandalas.html": {
@@ -268,7 +272,7 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/ordenar-tamanos.html": {
-    "hash": "62e053c58cbdcd94",
+    "hash": "5dd44f663a28db21",
     "date": "2026-12-11"
   },
   "cursos/1-primaria/pausa-activa.html": {
@@ -808,12 +812,12 @@
     "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/animales.html": {
-    "hash": "0a326e53170d2cb1",
-    "date": "2026-12-10"
+    "hash": "c4c51496a15cd099",
+    "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/contar.html": {
-    "hash": "3e59f7028f862311",
-    "date": "2026-12-10"
+    "hash": "3a05bafb0e211aa2",
+    "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/cuentos.html": {
     "hash": "64b5c4e77e8550ff",
@@ -823,9 +827,13 @@
     "hash": "6067d721bde78f36",
     "date": "2026-12-10"
   },
+  "cursos/infantil-3-anos/estaciones.html": {
+    "hash": "910b531d9f5058b2",
+    "date": "2026-12-11"
+  },
   "cursos/infantil-3-anos/formas.html": {
-    "hash": "d4248d87ccc18099",
-    "date": "2026-12-10"
+    "hash": "db9e59307d2d1a0b",
+    "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/mandalas.html": {
     "hash": "29df1fd9784e9ab3",
@@ -840,24 +848,24 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-3-anos/ordenar-tamanos.html": {
-    "hash": "51cf6d53bc6b204f",
-    "date": "2026-12-10"
+    "hash": "fbd178684b183b74",
+    "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/vocales.html": {
     "hash": "5b2a8a0969936a26",
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/animales.html": {
-    "hash": "93f28a0fb135b6b9",
-    "date": "2026-12-10"
+    "hash": "c1e9269ab8fb0cff",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/como-se-siente.html": {
     "hash": "7cd3bd1e93911f1b",
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/contar.html": {
-    "hash": "4bc082328cab85b9",
-    "date": "2026-12-10"
+    "hash": "b0643b3bf5817aeb",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/cuentos.html": {
     "hash": "9aa544e5fd25b12b",
@@ -867,13 +875,17 @@
     "hash": "f87dab46ad1deaa2",
     "date": "2026-12-10"
   },
+  "cursos/infantil-4-anos/estaciones.html": {
+    "hash": "e9391b20e1a4cc4c",
+    "date": "2026-12-11"
+  },
   "cursos/infantil-4-anos/formas.html": {
-    "hash": "55e6f7a25d16372d",
-    "date": "2026-12-10"
+    "hash": "b37d937e462edacb",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/intruso.html": {
-    "hash": "45f2ccccf187eb9b",
-    "date": "2026-12-10"
+    "hash": "cd92b9452bd2c3e2",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/mandalas.html": {
     "hash": "cf59cfc692fd8bbe",
@@ -888,20 +900,20 @@
     "date": "2026-12-10"
   },
   "cursos/infantil-4-anos/ordenar-tamanos.html": {
-    "hash": "d6a3f658b357d034",
-    "date": "2026-12-10"
+    "hash": "64d1ffd73a2bf41b",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/reciclaje.html": {
-    "hash": "8b86590c7941c6e3",
-    "date": "2026-12-10"
+    "hash": "593cf97a45039fb9",
+    "date": "2026-12-11"
   },
   "cursos/infantil-4-anos/vocales.html": {
     "hash": "36a87479e1306e3b",
     "date": "2026-12-10"
   },
   "cursos/infantil-5-anos/animales.html": {
-    "hash": "a8b47742336b8e9f",
-    "date": "2026-12-10"
+    "hash": "a2e918b2f3f7f3a2",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/comida-sana.html": {
     "hash": "d499128893e816cf",
@@ -912,8 +924,8 @@
     "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/contar.html": {
-    "hash": "0756253ecba75420",
-    "date": "2026-12-10"
+    "hash": "46e1e306fbc601f8",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/cuentos.html": {
     "hash": "551b01b677bd2b71",
@@ -923,13 +935,17 @@
     "hash": "c347097603c2ca04",
     "date": "2026-12-11"
   },
+  "cursos/infantil-5-anos/estaciones.html": {
+    "hash": "3a2aa3f1c8c6f7d7",
+    "date": "2026-12-11"
+  },
   "cursos/infantil-5-anos/formas.html": {
-    "hash": "bbe537e51f22ef71",
-    "date": "2026-12-10"
+    "hash": "7f3cd452ade06c9c",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/intruso.html": {
-    "hash": "776e4d755beb85d6",
-    "date": "2026-12-10"
+    "hash": "e83b7e02ae1bd3a4",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/mandalas.html": {
     "hash": "0772f1bed13449c9",
@@ -956,12 +972,12 @@
     "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/ordenar-tamanos.html": {
-    "hash": "42ceae4f998e17cf",
-    "date": "2026-12-10"
+    "hash": "9fe45510acc8cba3",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/reciclaje.html": {
-    "hash": "82aa87e0c87d8494",
-    "date": "2026-12-10"
+    "hash": "177594ea6189c2d9",
+    "date": "2026-12-11"
   },
   "cursos/infantil-5-anos/seres-vivos.html": {
     "hash": "288e76dc8eec3e4a",
