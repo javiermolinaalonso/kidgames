@@ -7,7 +7,7 @@ const list = (dir, re) => fs.readdirSync(path.join(ROOT, dir)).filter(f => re.te
 
 const engines = ['GameEngine.js', ...list('js/engines', /\.js$/).filter(f => f !== 'GameEngine.js')].map(f => `js/engines/${f}`);
 const gameFiles = list('js/games', /\.game\.js$/).map(f => `js/games/${f}`);
-const DATA = ['js/data/paths.js', 'js/data/courses.js', 'js/data/areas.js'];
+const DATA = ['js/data/paths.js', 'js/data/courses.js', 'js/data/areas.js', 'js/data/curriculum.js'];
 const GAME_DATA = ['js/data/visuals.js', 'js/data/tokens.js', 'js/data/rounds.js', 'js/DataProvider.js'];
 const REGISTRY = 'js/games/GameRegistry.js';
 

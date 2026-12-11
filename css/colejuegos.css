@@ -2696,6 +2696,15 @@ a {
   color: var(--ink-soft);
 }
 
+.curriculum-complementary {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border: 2px solid #E6CE83;
+  border-radius: var(--radius-xs);
+  background: #FFF6D9;
+  font-size: .86rem;
+}
+
 .curriculum-source a {
   color: var(--violet);
   font-weight: 800;
@@ -4637,6 +4646,13 @@ a {
 .ficha-source {
   font-size: .92rem;
   color: var(--ink-soft);
+}
+/* Aviso de práctica complementaria (contenido de otro ciclo) */
+.ficha-note {
+  padding: 10px 14px;
+  border: 2px solid #E6CE83;
+  border-radius: var(--radius-xs);
+  background: #FFF6D9;
 }
 
 /* Pastillas de enlace (otros cursos) */

@@ -23,25 +23,8 @@ const fileOf = p => (p.endsWith('/') ? p + 'index.html' : p);
 // Prefijo relativo hasta la raíz desde una ruta
 const prefixOf = p => '../'.repeat(fileOf(p).split('/').length - 1);
 
-/**
- * Del currículo de un juego que cubre varios cursos, lo que corresponde a un curso:
- * quita lo marcado como "Infantil…" en Primaria (y al revés), y lo marcado "(3º-4º)" fuera de ese rango.
- * Si el filtro lo dejara vacío, devuelve la lista entera.
- */
-function forCourse(list, course, text = x => x) {
-  if (!Array.isArray(list)) return [];
-  const n = course.stage === 'Primaria' ? Number(course.id.slice(1)) : 0;
-  const isInf = x => /^Infantil\b/.test(text(x));
-  const anyInf = list.some(isInf);
-  const keep = list.filter(x => {
-    const t = text(x);
-    if (course.stage === 'Infantil') return anyInf ? isInf(x) : true;
-    if (isInf(x)) return false;
-    const m = t.match(/\((\d)º(?:\s*-\s*(\d)º)?\)/);
-    return !m || (n >= Number(m[1]) && n <= Number(m[2] || m[1]));
-  });
-  return keep.length ? keep : list;
-}
+// Ficha curricular por curso: la misma fuente que la ficha modal (js/data/curriculum.js)
+const { forCourse, curriculumFor, alignments } = require('../../js/data/curriculum.js');
 
 /** Hasta n elementos repartidos por la lista (estable entre builds, sin azar) */
 function spread(list, n) {
@@ -184,11 +167,8 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
 
   // ---------- ficha de juego (cursos/<curso>/<juego>.html) ----------
   function gamePage(game, courseId, scripts) {
-    const course = courses[courseId], area = areas[game.area], cur = game.curriculum;
-    const c = { ...cur,
-      competencias: forCourse(cur.competencias, course, k => k.code),
-      criterios: forCourse(cur.criterios, course),
-      saberes: forCourse(cur.saberes, course) };
+    const course = courses[courseId], area = areas[game.area];
+    const c = curriculumFor(game, course), aligned = alignments(c);
     const p = paths.game(game.id, courseId), pre = prefixOf(p);
     const cname = course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name;
     const title = `${game.title} para ${cname} · Juego educativo · ColeJuegos`;
@@ -219,10 +199,7 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
           teaches: game.learn,
           about: area.name,
           ...(minutes ? { timeRequired: `PT${minutes}M` } : {}),
-          educationalAlignment: (c.competencias || []).map(k => ({
-            '@type': 'AlignmentObject', alignmentType: 'teaches', educationalFramework: 'LOMLOE',
-            targetName: `${c.area} ${k.code}`, targetDescription: k.text, ...(c.source ? { targetUrl: c.source } : {})
-          })),
+          ...(aligned.length ? { educationalAlignment: aligned } : {}),
           publisher: { '@type': 'Organization', name: 'ColeJuegos', url: SITE }
         },
         breadcrumbLd(crumbs)
@@ -272,13 +249,14 @@ ${examples ? `
     </section>
 ` : ''}
     <section>
-      <h3>Qué se aprende según el currículo LOMLOE</h3>
+      <h3>${c.complementary ? 'Referencias del currículo LOMLOE' : 'Qué se practica según el currículo LOMLOE'}</h3>
       <p>${esc(c.etapa)} · ${esc(c.ciclo)} · ${esc(c.area)}.</p>
-      <h4>Competencias específicas</h4>
+${c.nota ? `      <p class="ficha-note">${esc(c.nota)}</p>
+` : ''}${c.competencias.length ? `      <h4>Competencias específicas</h4>
       <ul>${c.competencias.map(k => `<li><strong>${esc(k.code)}.</strong> ${esc(k.text)}</li>`).join('')}</ul>
-      <h4>Criterios de evaluación</h4>
+` : ''}${c.criterios.length ? `      <h4>Criterios de evaluación</h4>
       ${list(c.criterios)}
-${c.saberes && c.saberes.length ? `      <h4>Saberes básicos</h4>
+` : ''}${c.saberes && c.saberes.length ? `      <h4>Saberes básicos</h4>
       ${list(c.saberes)}
 ` : ''}${c.clave && c.clave.length ? `      <p><strong>Competencias clave:</strong> ${c.clave.map(esc).join(', ')}.</p>
 ` : ''}${c.source ? `      <p class="ficha-source">Fuente: <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">currículo LOMLOE en Educagob</a>.</p>
@@ -366,7 +344,7 @@ ${footer(pre)}
     const areaNames = areaIds.map(a => areas[a].name.toLowerCase());
     const join = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} y ${l[l.length - 1]}` : l[0]);
     const h1 = `Juegos educativos para ${course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name}`;
-    const description = `${games.length} juegos educativos online y gratis para ${ageLabel(course)}: ${join(areaNames)}. Alineados con la LOMLOE, sin registro ni anuncios.`;
+    const description = `${games.length} juegos educativos online y gratis para ${ageLabel(course)}: ${join(areaNames)}. Basados en el currículo LOMLOE, sin registro ni anuncios.`;
     return listingPage({
       p, h1, description, color: course.color,
       title: `${h1} · Juegos gratis online · ColeJuegos`,
@@ -395,8 +373,8 @@ ${footer(pre)}
     return listingPage({
       p, h1, color: area.color,
       title: `${h1} · ColeJuegos`,
-      description: `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y alineados con la LOMLOE.`,
-      lead: `${games.length} juegos de ${esc(area.name)} pensados para ${esc(ageLabel(course))}. Cada uno trae su ficha con las competencias y criterios de evaluación de la LOMLOE que trabaja.`,
+      description: `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y basados en el currículo LOMLOE.`,
+      lead: `${games.length} juegos de ${esc(area.name)} pensados para ${esc(ageLabel(course))}. Cada uno trae su ficha con las referencias del currículo LOMLOE que practica.`,
       crumbs: [['Inicio', 'index.html'], [label, paths.course(course)], [area.name, p]],
       sections: [{ area, courseId: course.id, heading: `${area.name} en ${label}`, games }],
       aside: pre => `

@@ -39,4 +39,19 @@ describe('¿Qué ha pasado?', () => {
     expect(LecturaGame.curriculum.source).toContain('educagob');
   });
 
+  it('cada curso cita su ciclo: 2º primer ciclo, 3º segundo ciclo con inferencias', () => {
+    const p2 = Curriculum.curriculumFor(LecturaGame, COURSE_BY_ID.p2);
+    const p3 = Curriculum.curriculumFor(LecturaGame, COURSE_BY_ID.p3);
+    expect(p2.ciclo).toContain('Primer ciclo');
+    expect(p2.source).toContain('primer-ciclo');
+    expect(p2.criterios.join(' ').includes('inferencias')).toBe(false);
+    expect(p3.ciclo).toContain('Segundo ciclo');
+    expect(p3.source).toContain('segundo-ciclo');
+    expect(p3.criterios.join(' ')).toContain('inferencias');
+    [p2, p3].forEach(c => Curriculum.alignments(c).forEach(a => {
+      expect(a.alignmentType).toBe('practices');
+      expect(a.targetUrl).toBe(c.source);
+    }));
+  });
+
 });

@@ -133,7 +133,7 @@ class GameEngine {
       });
     });
     this.stage().querySelectorAll('[data-open-curriculum]').forEach(btn => {
-      btn.addEventListener('click', () => Cole.openCurriculum(this.game.id));
+      btn.addEventListener('click', () => Cole.openCurriculum(this.game.id, this.course.id));
     });
   }
 

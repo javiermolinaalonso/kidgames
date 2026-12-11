@@ -167,7 +167,7 @@
       if (empty) empty.hidden = visible.length > 0;
       if (grid) {
         grid.querySelectorAll('[data-open-curriculum]').forEach(btn => {
-          btn.addEventListener('click', () => Cole.openCurriculum(btn.dataset.openCurriculum));
+          btn.addEventListener('click', () => Cole.openCurriculum(btn.dataset.openCurriculum, courseId));
         });
       }
     }

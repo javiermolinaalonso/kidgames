@@ -34,10 +34,26 @@ describe('Tablas de multiplicar', () => {
   it('tiene curriculum LOMLOE completo', () => {
     expect(TablasGame.curriculum).toBeDefined();
     expect(TablasGame.curriculum.etapa).toBe('Educación Primaria');
-    expect(TablasGame.curriculum.competencias.length).toBeGreaterThan(0);
-    expect(TablasGame.curriculum.criterios.length).toBeGreaterThan(0);
     expect(TablasGame.curriculum.saberes.length).toBeGreaterThan(0);
-    expect(TablasGame.curriculum.source).toContain('educagob');
+    expect(TablasGame.curriculum.source).toContain('segundo-ciclo');
+  });
+
+  it('en 2º es práctica complementaria, sin alineación con el primer ciclo', () => {
+    const c = Curriculum.curriculumFor(TablasGame, COURSE_BY_ID.p2);
+    expect(c.complementary).toBe(true);
+    expect(c.nota).toContain('Práctica complementaria');
+    expect(Curriculum.alignments(c).length).toBe(0);
+    expect(c.source.includes('primer-ciclo')).toBe(false);
+  });
+
+  it('en 3º y 4º cita el segundo ciclo y no la construcción de las tablas', () => {
+    ['p3', 'p4'].forEach(id => {
+      const c = Curriculum.curriculumFor(TablasGame, COURSE_BY_ID[id]);
+      expect(c.complementary).toBe(false);
+      expect(c.ciclo).toContain('Segundo ciclo');
+      expect(c.source).toContain('segundo-ciclo');
+      expect(c.saberes.join(' ').includes('Construcción')).toBe(false);
+    });
   });
 
 });

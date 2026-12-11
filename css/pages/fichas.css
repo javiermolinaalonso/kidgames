@@ -92,6 +92,13 @@
   font-size: .92rem;
   color: var(--ink-soft);
 }
+/* Aviso de práctica complementaria (contenido de otro ciclo) */
+.ficha-note {
+  padding: 10px 14px;
+  border: 2px solid #E6CE83;
+  border-radius: var(--radius-xs);
+  background: #FFF6D9;
+}
 
 /* Pastillas de enlace (otros cursos) */
 .ficha-pills {

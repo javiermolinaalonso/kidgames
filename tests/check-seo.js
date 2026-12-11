@@ -45,6 +45,20 @@ for (const rel of pages) {
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   if (!blocks.length) err('sin JSON-LD');
   blocks.forEach(b => { try { JSON.parse(b[1]); } catch (e) { err(`JSON-LD inválido: ${e.message}`); } });
+  // currículo: el JSON-LD solo afirma lo que se ve en la ficha (mismo registro, js/data/curriculum.js)
+  if (/alinead[oa]s?\b|aval|certificad/i.test(html.replace(/<script[\s\S]*?<\/script>/g, ''))) err('dice «alineado», «aval» o «certificado»');
+  blocks.forEach(b => {
+    let data; try { data = JSON.parse(b[1]); } catch (e) { return; }
+    const res = (data['@graph'] || [data]).find(n => n['@type'] === 'LearningResource');
+    if (!res) return;
+    const visibleSource = (html.match(/<p class="ficha-source">Fuente: <a href="([^"]*)"/) || [])[1];
+    for (const a of res.educationalAlignment || []) {
+      if (a.alignmentType !== 'practices') err(`alignmentType ${a.alignmentType} (debe ser practices)`);
+      const shown = String(a.targetDescription).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      if (!html.includes(`</strong> ${shown}</li>`)) err(`JSON-LD cita ${a.targetName} y la ficha no lo muestra`);
+      if (a.targetUrl && a.targetUrl !== visibleSource) err(`JSON-LD enlaza ${a.targetUrl} y la ficha ${visibleSource}`);
+    }
+  });
   // imagen para compartir: tiene que existir (la propia de la página o la general)
   const og = (html.match(/<meta property="og:image" content="([^"]*)"/) || [])[1] || '';
   if (!og.startsWith(SITE) || !fs.existsSync(path.join(ROOT, og.slice(SITE.length)))) err(`og:image ${og} no existe`);
@@ -56,6 +70,33 @@ for (const rel of pages) {
     if (clean === '' || clean.endsWith('/') || target === '.') target = path.posix.join(target === '.' ? '' : target, 'index.html');
     if (!fs.existsSync(path.join(ROOT, target))) err(`enlace roto ${href}`);
   }
+}
+
+// fichas piloto del currículo (issue CJ-03): ciclo y enlace correctos por curso
+const ldOf = rel => {
+  const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+  const graph = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(b => JSON.parse(b[1])['@graph'] || []);
+  return { html, res: graph.find(n => n['@type'] === 'LearningResource') || {} };
+};
+const PRIMER = /criterios-evaluacion-primer-ciclo\.html$/, SEGUNDO = /criterios-evaluacion-segundo-ciclo\.html$/;
+{
+  const { html, res } = ldOf('cursos/2-primaria/tablas.html');
+  if ((res.educationalAlignment || []).length) errors.push('tablas 2º: no debe tener educationalAlignment (práctica complementaria)');
+  if (PRIMER.test(html)) errors.push('tablas 2º: no debe citar el primer ciclo de Matemáticas');
+  if (!html.includes('Práctica complementaria de multiplicación')) errors.push('tablas 2º: falta el aviso de práctica complementaria');
+  for (const c of ['3-primaria', '4-primaria']) {
+    const t = ldOf(`cursos/${c}/tablas.html`).html;
+    if (!/Segundo ciclo/.test(t) || PRIMER.test(t)) errors.push(`tablas ${c}: debe ser de segundo ciclo`);
+    if (/Construcción de las tablas/.test(t)) errors.push(`tablas ${c}: el juego no construye las tablas`);
+  }
+  for (const [c, re] of [['2-primaria', PRIMER], ['3-primaria', SEGUNDO]]) {
+    const { res: r } = ldOf(`cursos/${c}/lectura.html`);
+    const al = r.educationalAlignment || [];
+    if (!al.length || !al.every(a => re.test(a.targetUrl))) errors.push(`lectura ${c}: alineación sin el ciclo correcto`);
+  }
+}
+for (const f of ['index.html', 'juegos.html', 'contenido.html']) {
+  if (/alinead[oa]s?\b/i.test(fs.readFileSync(path.join(ROOT, f), 'utf8'))) errors.push(`${f}: dice «alineado»`);
 }
 
 // sitemap: todas las páginas indexables y ninguna que no exista
