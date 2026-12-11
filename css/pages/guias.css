@@ -1,0 +1,113 @@
+/* ---------- Guías docentes (guias/*.html) ---------- */
+.guide-kicker {
+  margin: 0 0 4px;
+  color: var(--ink-soft);
+  font-size: .92rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.guide-review {
+  margin: 0 0 22px;
+  padding: 10px 14px;
+  border: 2px solid #E6CE83;
+  border-radius: var(--radius-xs);
+  background: #FFF6D9;
+}
+.guide-review--ok {
+  border-color: var(--green);
+  background: var(--mint);
+}
+.guide-key {
+  margin: 24px 0;
+  padding: 4px 18px 8px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--sky);
+}
+.guide-key h2 {
+  margin-top: 14px;
+  font-size: 1.15rem;
+}
+.guide ol li + li {
+  margin-top: 8px;
+}
+.guide-print-note {
+  color: var(--ink-soft);
+  font-size: .92rem;
+}
+
+/* Pie: «Para docentes» */
+.site-teachers {
+  margin-bottom: 22px;
+}
+.site-teachers h2 {
+  margin: 0 0 8px;
+  font-size: .95rem;
+}
+.site-teachers ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-teachers a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Versión imprimible de la guía: solo el contenido, en negro sobre blanco */
+@media print {
+  @page {
+    margin: 15mm;
+  }
+
+  html:has(.page-guide),
+  .page-guide {
+    background: #fff !important;
+    background-image: none !important;
+    color: #000;
+  }
+
+  .page-guide .skip-link,
+  .page-guide .site-header,
+  .page-guide .site-footer,
+  .page-guide .breadcrumbs,
+  .page-guide .guide-print-note {
+    display: none !important;
+  }
+
+  .page-guide .guide {
+    max-width: none;
+    padding: 0;
+    font-size: 11pt;
+  }
+
+  .page-guide h1 {
+    font-size: 18pt;
+    margin: 0 0 8pt;
+  }
+
+  .page-guide h2 {
+    margin: 14pt 0 6pt;
+    font-size: 13pt;
+    break-after: avoid;
+  }
+
+  .page-guide li,
+  .page-guide .guide-key {
+    break-inside: avoid;
+  }
+
+  .page-guide .guide-review,
+  .page-guide .guide-key {
+    border: 1px solid #000;
+    background: none;
+  }
+
+  /* las direcciones de los enlaces, para leerlas en papel */
+  .page-guide .guide a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    word-break: break-all;
+  }
+}

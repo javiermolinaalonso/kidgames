@@ -9,6 +9,7 @@
  *  - el sitemap lista todas y solo páginas que existen, con lastmod
  *  - la portada enlaza a todos los cursos y el catálogo a todas las fichas, en el HTML
  *  - «Sobre ColeJuegos» (sobre.html) enlazada desde todas las páginas y una sola entidad de sitio en el JSON-LD
+ *  - guías docentes (guias/*.html): actividad para el aula, aviso de revisión, enlazadas desde fichas, pie y «Sobre»
  */
 const fs = require('fs'), path = require('path');
 const { ROOT } = require('../scripts/lib/manifest');
@@ -25,10 +26,11 @@ const walk = (dir, out = []) => {
   return out;
 };
 const pages = walk('cursos');
+const guides = walk('guias');
 const seen = { title: new Map(), description: new Map() };
 const urlOf = rel => SITE + rel.replace(/index\.html$/, '');
 
-for (const rel of pages) {
+for (const rel of [...pages, ...guides]) {
   const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
   const err = m => errors.push(`${rel}: ${m}`);
   const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1];
@@ -130,7 +132,7 @@ for (const f of ['index.html', 'juegos.html', 'contenido.html']) {
 // sitemap: todas las páginas indexables y ninguna que no exista
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-for (const rel of pages) if (!locs.includes(urlOf(rel))) errors.push(`sitemap: falta ${urlOf(rel)}`);
+for (const rel of [...pages, ...guides]) if (!locs.includes(urlOf(rel))) errors.push(`sitemap: falta ${urlOf(rel)}`);
 // cada URL con su fecha de última modificación (AAAA-MM-DD)
 const entries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1]);
 entries.forEach(e => { if (!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(e)) errors.push(`sitemap: sin lastmod en ${(e.match(/<loc>([^<]+)/) || [])[1]}`); });
@@ -154,7 +156,7 @@ for (const rel of pages) {
   if (!/<title>Juegos educativos online para Infantil y Primaria \| ColeJuegos<\/title>/.test(home)) errors.push('index.html: título');
 }
 // ningún enlace propio apunta a index.html (se usa ./ o la carpeta)
-for (const rel of [...pages, ...fs.readdirSync(ROOT).filter(f => f.endsWith('.html'))]) {
+for (const rel of [...pages, ...guides, ...fs.readdirSync(ROOT).filter(f => f.endsWith('.html'))]) {
   const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
   for (const [, href] of html.matchAll(/<a [^>]*href="([^"]*)"/g)) {
     if (/(^|\/)index\.html([?#]|$)/.test(href) || href === '') errors.push(`${rel}: enlace propio a «${href}» (usa ./)`);
@@ -186,7 +188,7 @@ for (const rel of [...pages, ...fs.readdirSync(ROOT).filter(f => f.endsWith('.ht
   if (!/Última revisión del contenido: \d{1,2} de [a-z]+ de \d{4}\./.test(about)) err('falta la fecha de revisión');
   for (const t of ['localStorage', 'GoatCounter', 'GitHub Pages', 'Educagob']) if (!about.includes(t)) err(`no menciona ${t}`);
   // enlazada desde todas las páginas con pie: cursos/**, portada, catálogo y legales
-  const linked = [...pages, 'index.html', 'juegos.html', 'contenido.html', 'aviso-legal.html', 'privacidad.html', 'cookies.html'];
+  const linked = [...pages, ...guides, 'index.html', 'juegos.html', 'contenido.html', 'aviso-legal.html', 'privacidad.html', 'cookies.html'];
   for (const f of linked) {
     const h = fs.readFileSync(path.join(ROOT, f), 'utf8');
     if (!new RegExp(`<a href="(\\.\\./)*sobre\\.html">`).test(h)) errors.push(`${f}: no enlaza a sobre.html`);
@@ -215,6 +217,53 @@ for (const rel of [...pages, ...fs.readdirSync(ROOT).filter(f => f.endsWith('.ht
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.webmanifest'), 'utf8'));
   if (manifest.name !== 'ColeJuegos') errors.push('manifest.webmanifest: name debe ser ColeJuegos');
   for (const f of ['index.html', rel]) if (!fs.readFileSync(path.join(ROOT, f), 'utf8').includes('<meta property="og:site_name" content="ColeJuegos">')) errors.push(`${f}: og:site_name`);
+}
+
+// guía docente de tablas (issue CJ-07): actividad para el aula, sin JavaScript, imprimible, con el aviso de
+// revisión que sale de un solo campo (review en scripts/lib/guias.js) y enlazada desde fichas, pie y «Sobre»
+{
+  const rel = 'guias/tablas-3-4-primaria.html', err = m => errors.push(`${rel}: ${m}`);
+  const { GUIDES, reviewNotice } = require('../scripts/lib/guias');
+  const guide = GUIDES.find(g => g.p === rel);
+  const html = guide && fs.existsSync(path.join(ROOT, rel)) ? fs.readFileSync(path.join(ROOT, rel), 'utf8') : '';
+  if (!html) err('no existe');
+  else {
+    const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
+    const h1 = (html.match(/<h1>([^<]*)<\/h1>/) || [])[1] || '';
+    for (const [k, v] of [['title', title], ['h1', h1]]) {
+      if (!/Actividad para el aula/.test(v)) err(`${k} sin «Actividad para el aula»`);
+      if (/juego online/i.test(v)) err(`${k} no debe decir «juego online»`);
+    }
+    if (/<meta name="robots"[^>]*noindex/.test(html)) err('no debe ser noindex');
+    // sin JavaScript: el contenido está en el HTML y la página no carga scripts propios
+    const body = html.slice(html.indexOf('<body'));
+    if (/<script[\s>]/.test(body)) err('no debe cargar scripts en el cuerpo');
+    const order = ['1. Objetivo', '2. Nivel', '3. Material y tiempo', '4. Dinámica individual', '5. Juegos', '6. Adaptación', '7. Reflexión final'];
+    const at = order.map(t => body.indexOf(`<h2>${t}`));
+    if (at.some(i => i < 0) || at.some((i, k) => k && i < at[k - 1])) err('faltan apartados o no van en orden');
+    if (!body.includes('Explica cómo has obtenido el producto')) err('falta la reflexión final');
+    if (!body.includes('Memorizar no sustituye a construir las tablas') || !body.includes('criterios-evaluacion-segundo-ciclo.html')) err('falta el aviso de construir las tablas con enlace al 2.º ciclo');
+    for (const c of ['3-primaria', '4-primaria']) if (!body.includes(`href="../cursos/${c}/tablas.html"`)) err(`no enlaza a la ficha de ${c}`);
+    if (/pizarra digital/i.test(body)) err('sin dinámica de pizarra digital hasta que se pruebe');
+    // aviso de revisión: visible y generado solo desde guide.review
+    const notice = reviewNotice(guide.review);
+    if (!html.includes(`<p class="${notice.cls}" role="note">${notice.text}</p>`)) err('falta el aviso de revisión generado desde review');
+    if (guide.review.status !== 'revisada' && !html.includes('Propuesta pendiente de revisión docente')) err('falta «Propuesta pendiente de revisión docente»');
+    if (guide.review.status !== 'revisada' && /Revisada por una docente/.test(html)) err('dice «Revisada» sin estarlo');
+    if (!/Revisada por una docente de Primaria el 1 de enero de 2027\./.test(reviewNotice({ status: 'revisada', fecha: '1 de enero de 2027' }).text)) err('el texto de revisada no incluye la fecha');
+    if (/testimoni|reseña|pilotaje|aval|certificad|alinead/i.test(body.replace(/<[^>]*>/g, ' '))) err('afirmaciones no sostenibles');
+  }
+  const css = fs.readFileSync(path.join(ROOT, 'css/colejuegos.css'), 'utf8');
+  if (!/@media print\s*{[\s\S]*?\.page-guide \.site-footer/.test(css)) err('falta el CSS de impresión');
+  for (const c of ['3-primaria', '4-primaria']) {
+    const f = `cursos/${c}/tablas.html`, h = fs.readFileSync(path.join(ROOT, f), 'utf8');
+    if (!/<h3>Actividad para el aula<\/h3>\s*<p><a href="\.\.\/\.\.\/guias\/tablas-3-4-primaria\.html">/.test(h)) errors.push(`${f}: falta «Actividad para el aula»`);
+  }
+  if (fs.readFileSync(path.join(ROOT, 'cursos/2-primaria/tablas.html'), 'utf8').includes('<h3>Actividad para el aula</h3>')) errors.push('tablas 2º: la guía es de 3º y 4º');
+  if (!fs.readFileSync(path.join(ROOT, 'sobre.html'), 'utf8').includes(`<a href="${rel}">`)) errors.push('sobre.html: no enlaza a la guía');
+  for (const f of [...pages, 'index.html', 'juegos.html', 'contenido.html', 'sobre.html']) {
+    if (!new RegExp(`<nav class="site-teachers"[^>]*>[\\s\\S]*?<a href="(\\.\\./)*${rel.replace(/[./]/g, '\\$&')}">`).test(fs.readFileSync(path.join(ROOT, f), 'utf8'))) { errors.push(`${f}: falta «Para docentes» en el pie`); break; }
+  }
 }
 
 for (const loc of locs) {

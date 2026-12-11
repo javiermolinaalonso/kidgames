@@ -77,6 +77,10 @@ navegador o un servicio externo, actualiza `STORAGE` y los textos de legal.js.**
 `sobre.html` («Sobre ColeJuegos», `aboutPage` en legal.js) va en el pie y en el sitemap; cambia
 `REVIEWED` cuando revises el contenido. El JSON-LD de todas las páginas comparte el mismo `WebSite`
 (`<SITE>#website`) y `Organization` (`<SITE>#organization`) de `siteGraph()` en `scripts/lib/seo.js`.
+Las guías docentes (`guias/*.html`, «Actividad para el aula») salen de `GUIDES` en `scripts/lib/guias.js`
+con `seo.guidePage`: HTML sin JavaScript, imprimible (`css/pages/guias.css`), en el sitemap, en el pie
+(«Para docentes») y en las fichas que lista `games`. El aviso de revisión depende solo de `review`:
+`{ status: 'pendiente' }` o `{ status: 'revisada', fecha: '…' }`.
 `scripts/indexnow.js` avisa a Bing y otros buscadores de las páginas cambiadas en cada despliegue.
 
 ## Comandos
