@@ -160,6 +160,10 @@ const GameRegistry = {
       else if (data.config && data.config.sequence) {
         game.rounds = generateSequenceRounds(game.data, data.config.roundCount || 6, course.id);
       }
+      // Cálculo mental (quiz con operaciones generadas por curso)
+      else if (data.config && data.config.calculo) {
+        game.rounds = generateCalcRounds(game.data, data.config.roundCount || 10, course.id);
+      }
       // Generar rondas dinamicamente si hay plantillas
       else if (data.roundTemplates && data.roundTemplates.length > 0) {
         const roundCount = (data.config && data.config.roundCount) || 10;

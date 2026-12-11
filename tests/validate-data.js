@@ -174,6 +174,33 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'quiz' && d.config && d.config.calculo) {
+    const o = d.config.calculo, w = o.words || {};
+    const NEED = { add: ['a', 'b'], sub: ['a', 'b'], double: ['n'], half: ['n'], mul: ['a', 'b'], div: ['divisor', 'quotient'], mul10: ['n', 'by'], div10: ['q', 'by'], fraction: ['fractions', 'n'], percent: ['percents', 'n'], combo: ['forms', 'a', 'b', 'c'] };
+    const EXPLAIN = ['add', 'addBridge', 'sub', 'subBridge', 'double', 'half', 'mul', 'mulTens', 'div', 'mul10', 'div10', 'decimal', 'fractionUnit', 'fraction', 'percent', 'combo', 'comboParen'];
+    if (!o.prompt || !o.say || !o.say.includes('{expr}')) err('config.calculo necesita prompt y say con {expr}');
+    for (const k of ['double', 'half', 'fraction', 'percent']) if (!(o.show || {})[k] || !w[k]) err(`config.calculo.show/words.${k} falta`);
+    for (const k of ['plus', 'minus', 'times', 'divide', '(', ')']) if (!w[k]) err(`config.calculo.words.${k} falta`);
+    for (const k of EXPLAIN) if (!(o.explain || {})[k]) err(`config.calculo.explain.${k} falta`);
+    for (const c of game.courses) {
+      const lvl = (o.byCourse && o.byCourse[c]) || o.default;
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!Array.isArray(lvl.ops) || lvl.ops.length < 4) { err(`${c}: necesita al menos 4 tipos de operación`); continue; }
+      for (const p of lvl.ops) {
+        if (!NEED[p.kind]) { err(`${c}: tipo de operación desconocido ${p.kind}`); continue; }
+        for (const k of NEED[p.kind]) if (!p[k]) err(`${c}/${p.kind}: falta ${k}`);
+        if (p.scale && ![10, 100].includes(p.scale)) err(`${c}/${p.kind}: scale debe ser 10 o 100`);
+        if (p.scale && !w.units?.[p.scale]) err(`config.calculo.words.units.${p.scale} falta`);
+        (p.fractions || []).forEach(([n, dd]) => { if (!w.fractions?.[`${n}/${dd}`]) err(`config.calculo.words.fractions.${n}/${dd} falta`); });
+        (p.percents || []).forEach(x => { if (!w.percentParts?.[x]) err(`config.calculo.words.percentParts.${x} falta`); });
+        (p.by || []).forEach(x => { if (!w.zeros?.[String(x).length - 1]) err(`config.calculo.words.zeros para ${x} falta`); });
+      }
+      info.push(`${c}:${lvl.ops.length}ops`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'sudoku') {
     const o = d.config && d.config.sudoku;
     const t = (o && o.texts) || {};
