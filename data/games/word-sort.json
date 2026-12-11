@@ -1,0 +1,1255 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-11",
+  "id": "word-sort",
+  "config": {
+    "roundCount": 8,
+    "sort": {
+      "prompt": "<span lang=\"en\">Which group does it go in?</span>",
+      "say": "{name}. Which group does it go in?",
+      "lang": "en-GB",
+      "binAria": "Group: {label}",
+      "hint": "Casi... piensa qué significa la palabra y prueba otra vez."
+    }
+  },
+  "bins": [
+    {
+      "id": "food",
+      "label": "Food",
+      "emoji": "{img:food/plate}",
+      "color": "#E07A1F",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "id": "clothes",
+      "label": "Clothes",
+      "emoji": "{img:clothes/blouse}",
+      "color": "#8A5CD6",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "id": "animals",
+      "label": "Animals",
+      "emoji": "{img:nature/huellas}",
+      "color": "#159B57",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "jobs",
+      "label": "Jobs",
+      "emoji": "{img:people/office_worker}",
+      "color": "#3D8BFF",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "id": "places",
+      "label": "Places in town",
+      "emoji": "{img:places/department_store}",
+      "color": "#D64545",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "id": "noun",
+      "label": "Noun",
+      "emoji": "{img:places/house}",
+      "color": "#3D8BFF",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "verb",
+      "label": "Verb",
+      "emoji": "{img:people/running}",
+      "color": "#D64545",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "id": "adjective",
+      "label": "Adjective",
+      "emoji": "{img:objects/palette}",
+      "color": "#159B57",
+      "courses": [
+        "p6"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "item": "{img:food/apple}",
+      "name": "apple",
+      "bin": "food",
+      "explanation": "«apple» significa manzana: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/banana}",
+      "name": "banana",
+      "bin": "food",
+      "explanation": "«banana» significa plátano: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/bread}",
+      "name": "bread",
+      "bin": "food",
+      "explanation": "«bread» significa pan: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/cheese}",
+      "name": "cheese",
+      "bin": "food",
+      "explanation": "«cheese» significa queso: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/egg}",
+      "name": "egg",
+      "bin": "food",
+      "explanation": "«egg» significa huevo: es comida (food).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/milk}",
+      "name": "milk",
+      "bin": "food",
+      "explanation": "«milk» significa leche: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/carrot}",
+      "name": "carrot",
+      "bin": "food",
+      "explanation": "«carrot» significa zanahoria: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/orange}",
+      "name": "orange",
+      "bin": "food",
+      "explanation": "«orange» significa naranja: es comida (food).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/pizza}",
+      "name": "pizza",
+      "bin": "food",
+      "explanation": "«pizza» significa pizza: es comida (food).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/strawberry}",
+      "name": "strawberry",
+      "bin": "food",
+      "explanation": "«strawberry» significa fresa: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/tomato}",
+      "name": "tomato",
+      "bin": "food",
+      "explanation": "«tomato» significa tomate: es comida (food).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/sandwich}",
+      "name": "sandwich",
+      "bin": "food",
+      "explanation": "«sandwich» significa sándwich: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/cake}",
+      "name": "cake",
+      "bin": "food",
+      "explanation": "«cake» significa tarta: es comida (food).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:food/ice_cream}",
+      "name": "ice cream",
+      "bin": "food",
+      "explanation": "«ice cream» significa helado: es comida (food).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/grapes}",
+      "name": "grapes",
+      "bin": "food",
+      "explanation": "«grapes» significa uvas: es comida (food).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/poultry_leg}",
+      "name": "chicken",
+      "bin": "food",
+      "explanation": "«chicken» significa pollo: es comida (food).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:food/rice}",
+      "name": "rice",
+      "bin": "food",
+      "explanation": "«rice» significa arroz: es comida (food).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "soup",
+      "bin": "food",
+      "explanation": "«soup» significa sopa: es comida (food).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/tshirt}",
+      "name": "T-shirt",
+      "bin": "clothes",
+      "explanation": "«T-shirt» significa camiseta: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/jeans}",
+      "name": "jeans",
+      "bin": "clothes",
+      "explanation": "«jeans» significa vaqueros: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/dress}",
+      "name": "dress",
+      "bin": "clothes",
+      "explanation": "«dress» significa vestido: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/cap}",
+      "name": "cap",
+      "bin": "clothes",
+      "explanation": "«cap» significa gorra: es ropa (clothes).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:clothes/socks}",
+      "name": "socks",
+      "bin": "clothes",
+      "explanation": "«socks» significa calcetines: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/shoe}",
+      "name": "trainers",
+      "bin": "clothes",
+      "explanation": "«trainers» significa zapatillas de deporte: es ropa (clothes).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:clothes/coat}",
+      "name": "coat",
+      "bin": "clothes",
+      "explanation": "«coat» significa abrigo: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/gloves}",
+      "name": "gloves",
+      "bin": "clothes",
+      "explanation": "«gloves» significa guantes: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/scarf}",
+      "name": "scarf",
+      "bin": "clothes",
+      "explanation": "«scarf» significa bufanda: es ropa (clothes).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:clothes/shorts}",
+      "name": "shorts",
+      "bin": "clothes",
+      "explanation": "«shorts» significa pantalón corto: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/boots}",
+      "name": "boots",
+      "bin": "clothes",
+      "explanation": "«boots» significa botas: es ropa (clothes).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:clothes/sun_hat}",
+      "name": "hat",
+      "bin": "clothes",
+      "explanation": "«hat» significa sombrero: es ropa (clothes).",
+      "courses": [
+        "p4",
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/sandals}",
+      "name": "sandals",
+      "bin": "clothes",
+      "explanation": "«sandals» significa sandalias: es ropa (clothes).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/tie}",
+      "name": "tie",
+      "bin": "clothes",
+      "explanation": "«tie» significa corbata: es ropa (clothes).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/swimsuit}",
+      "name": "swimsuit",
+      "bin": "clothes",
+      "explanation": "«swimsuit» significa bañador: es ropa (clothes).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:clothes/shoes}",
+      "name": "shoes",
+      "bin": "clothes",
+      "explanation": "«shoes» significa zapatos: es ropa (clothes).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "skirt",
+      "bin": "clothes",
+      "explanation": "«skirt» significa falda: es ropa (clothes).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "jumper",
+      "bin": "clothes",
+      "explanation": "«jumper» significa jersey: es ropa (clothes).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:animals/perro}",
+      "name": "dog",
+      "bin": "animals",
+      "explanation": "«dog» significa perro: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/gato}",
+      "name": "cat",
+      "bin": "animals",
+      "explanation": "«cat» significa gato: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/caballo}",
+      "name": "horse",
+      "bin": "animals",
+      "explanation": "«horse» significa caballo: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/vaca}",
+      "name": "cow",
+      "bin": "animals",
+      "explanation": "«cow» significa vaca: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/cerdo}",
+      "name": "pig",
+      "bin": "animals",
+      "explanation": "«pig» significa cerdo: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/oveja}",
+      "name": "sheep",
+      "bin": "animals",
+      "explanation": "«sheep» significa oveja: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pato}",
+      "name": "duck",
+      "bin": "animals",
+      "explanation": "«duck» significa pato: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/conejo}",
+      "name": "rabbit",
+      "bin": "animals",
+      "explanation": "«rabbit» significa conejo: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/elefante}",
+      "name": "elephant",
+      "bin": "animals",
+      "explanation": "«elephant» significa elefante: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/leon}",
+      "name": "lion",
+      "bin": "animals",
+      "explanation": "«lion» significa león: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/mono}",
+      "name": "monkey",
+      "bin": "animals",
+      "explanation": "«monkey» significa mono: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/jirafa}",
+      "name": "giraffe",
+      "bin": "animals",
+      "explanation": "«giraffe» significa jirafa: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "frog",
+      "bin": "animals",
+      "explanation": "«frog» significa rana: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pez}",
+      "name": "fish",
+      "bin": "animals",
+      "explanation": "«fish» significa pez: es un animal (animals).",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:people/doctor}",
+      "name": "doctor",
+      "bin": "jobs",
+      "explanation": "«doctor» significa médico: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/farmer}",
+      "name": "farmer",
+      "bin": "jobs",
+      "explanation": "«farmer» significa granjero: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/mechanic}",
+      "name": "mechanic",
+      "bin": "jobs",
+      "explanation": "«mechanic» significa mecánico: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/pilot}",
+      "name": "pilot",
+      "bin": "jobs",
+      "explanation": "«pilot» significa piloto: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/builder}",
+      "name": "builder",
+      "bin": "jobs",
+      "explanation": "«builder» significa albañil: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/firefighter}",
+      "name": "firefighter",
+      "bin": "jobs",
+      "explanation": "«firefighter» significa bombero: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/police}",
+      "name": "police officer",
+      "bin": "jobs",
+      "explanation": "«police officer» significa policía: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/cook}",
+      "name": "cook",
+      "bin": "jobs",
+      "explanation": "«cook» significa cocinero: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/woman_teacher}",
+      "name": "teacher",
+      "bin": "jobs",
+      "explanation": "«teacher» significa profesora: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/man_singer}",
+      "name": "singer",
+      "bin": "jobs",
+      "explanation": "«singer» significa cantante: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/man_artist}",
+      "name": "painter",
+      "bin": "jobs",
+      "explanation": "«painter» significa pintor: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/dancer}",
+      "name": "dancer",
+      "bin": "jobs",
+      "explanation": "«dancer» significa bailarina: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/scientist}",
+      "name": "scientist",
+      "bin": "jobs",
+      "explanation": "«scientist» significa científico: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:people/astronaut}",
+      "name": "astronaut",
+      "bin": "jobs",
+      "explanation": "«astronaut» significa astronauta: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "dentist",
+      "bin": "jobs",
+      "explanation": "«dentist» significa dentista: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "vet",
+      "bin": "jobs",
+      "explanation": "«vet» significa veterinario: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "waiter",
+      "bin": "jobs",
+      "explanation": "«waiter» significa camarero: es una profesión (jobs).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/hospital}",
+      "name": "hospital",
+      "bin": "places",
+      "explanation": "«hospital» significa hospital: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/school}",
+      "name": "school",
+      "bin": "places",
+      "explanation": "«school» significa colegio: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/station}",
+      "name": "station",
+      "bin": "places",
+      "explanation": "«station» significa estación de tren: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/iglesia}",
+      "name": "church",
+      "bin": "places",
+      "explanation": "«church» significa iglesia: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/bank}",
+      "name": "bank",
+      "bin": "places",
+      "explanation": "«bank» significa banco: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/post_office}",
+      "name": "post office",
+      "bin": "places",
+      "explanation": "«post office» significa oficina de correos: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/hotel}",
+      "name": "hotel",
+      "bin": "places",
+      "explanation": "«hotel» significa hotel: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/shop}",
+      "name": "shop",
+      "bin": "places",
+      "explanation": "«shop» significa tienda: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/supermarket}",
+      "name": "supermarket",
+      "bin": "places",
+      "explanation": "«supermarket» significa supermercado: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/stadium}",
+      "name": "stadium",
+      "bin": "places",
+      "explanation": "«stadium» significa estadio: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/museum}",
+      "name": "museum",
+      "bin": "places",
+      "explanation": "«museum» significa museo: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/playground}",
+      "name": "playground",
+      "bin": "places",
+      "explanation": "«playground» significa parque infantil: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/bus_stop}",
+      "name": "bus stop",
+      "bin": "places",
+      "explanation": "«bus stop» significa parada de autobús: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "item": "{img:places/barber}",
+      "name": "hairdresser's",
+      "bin": "places",
+      "explanation": "«hairdresser's» significa peluquería: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "library",
+      "bin": "places",
+      "explanation": "«library» significa biblioteca: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "cinema",
+      "bin": "places",
+      "explanation": "«cinema» significa cine: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "park",
+      "bin": "places",
+      "explanation": "«park» significa parque: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "swimming pool",
+      "bin": "places",
+      "explanation": "«swimming pool» significa piscina: es un lugar de la ciudad (places in town).",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "name": "teacher",
+      "sentence": "Our teacher reads a story every Friday.",
+      "say": "Our teacher reads a story every Friday. Is teacher a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«teacher» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "kitchen",
+      "sentence": "Mum is cooking in the kitchen.",
+      "say": "Mum is cooking in the kitchen. Is kitchen a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«kitchen» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "bike",
+      "sentence": "My bike is red and black.",
+      "say": "My bike is red and black. Is bike a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«bike» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "library",
+      "sentence": "We borrow books from the library.",
+      "say": "We borrow books from the library. Is library a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«library» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "friend",
+      "sentence": "My best friend lives next door.",
+      "say": "My best friend lives next door. Is friend a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«friend» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "garden",
+      "sentence": "There are flowers in the garden.",
+      "say": "There are flowers in the garden. Is garden a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«garden» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "river",
+      "sentence": "The river is very long.",
+      "say": "The river is very long. Is river a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«river» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "breakfast",
+      "sentence": "I have breakfast at eight o'clock.",
+      "say": "I have breakfast at eight o'clock. Is breakfast a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«breakfast» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "dog",
+      "sentence": "The dog is sleeping under the table.",
+      "say": "The dog is sleeping under the table. Is dog a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«dog» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "homework",
+      "sentence": "I do my homework after school.",
+      "say": "I do my homework after school. Is homework a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«homework» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "bridge",
+      "sentence": "We walk across the bridge.",
+      "say": "We walk across the bridge. Is bridge a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«bridge» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "museum",
+      "sentence": "We visit the museum on Saturday.",
+      "say": "We visit the museum on Saturday. Is museum a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«museum» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "window",
+      "sentence": "Please open the window.",
+      "say": "Please open the window. Is window a noun, a verb or an adjective?",
+      "bin": "noun",
+      "explanation": "«window» es un sustantivo (noun): nombra a una persona, un animal, una cosa o un lugar.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "run",
+      "sentence": "I run in the park every morning.",
+      "say": "I run in the park every morning. Is run a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«run» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "swim",
+      "sentence": "Fish swim in the sea.",
+      "say": "Fish swim in the sea. Is swim a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«swim» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "read",
+      "sentence": "We read books in class.",
+      "say": "We read books in class. Is read a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«read» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "play",
+      "sentence": "They play football after school.",
+      "say": "They play football after school. Is play a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«play» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "eat",
+      "sentence": "Pandas eat bamboo.",
+      "say": "Pandas eat bamboo. Is eat a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«eat» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "sleep",
+      "sentence": "Cats sleep a lot.",
+      "say": "Cats sleep a lot. Is sleep a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«sleep» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "write",
+      "sentence": "I write a letter to my grandma.",
+      "say": "I write a letter to my grandma. Is write a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«write» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "jump",
+      "sentence": "Frogs jump very high.",
+      "say": "Frogs jump very high. Is jump a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«jump» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "sing",
+      "sentence": "Birds sing in the trees.",
+      "say": "Birds sing in the trees. Is sing a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«sing» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "drink",
+      "sentence": "We drink water every day.",
+      "say": "We drink water every day. Is drink a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«drink» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "climb",
+      "sentence": "Monkeys climb trees.",
+      "say": "Monkeys climb trees. Is climb a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«climb» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "listen",
+      "sentence": "Please listen to the music.",
+      "say": "Please listen to the music. Is listen a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«listen» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "dance",
+      "sentence": "We dance at the party.",
+      "say": "We dance at the party. Is dance a noun, a verb or an adjective?",
+      "bin": "verb",
+      "explanation": "«dance» es un verbo (verb): dice una acción, lo que alguien hace.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "happy",
+      "sentence": "The children are happy today.",
+      "say": "The children are happy today. Is happy a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«happy» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "tall",
+      "sentence": "My brother is very tall.",
+      "say": "My brother is very tall. Is tall a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«tall» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "cold",
+      "sentence": "It is cold in winter.",
+      "say": "It is cold in winter. Is cold a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«cold» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "big",
+      "sentence": "Elephants are big animals.",
+      "say": "Elephants are big animals. Is big a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«big» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "small",
+      "sentence": "A mouse is a small animal.",
+      "say": "A mouse is a small animal. Is small a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«small» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "fast",
+      "sentence": "Cheetahs are very fast.",
+      "say": "Cheetahs are very fast. Is fast a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«fast» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "beautiful",
+      "sentence": "What a beautiful flower!",
+      "say": "What a beautiful flower! Is beautiful a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«beautiful» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "noisy",
+      "sentence": "The classroom is noisy.",
+      "say": "The classroom is noisy. Is noisy a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«noisy» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "hungry",
+      "sentence": "I am hungry after school.",
+      "say": "I am hungry after school. Is hungry a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«hungry» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "tired",
+      "sentence": "We are tired after the match.",
+      "say": "We are tired after the match. Is tired a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«tired» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "old",
+      "sentence": "My grandad's house is old.",
+      "say": "My grandad's house is old. Is old a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«old» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "funny",
+      "sentence": "The clown is funny.",
+      "say": "The clown is funny. Is funny a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«funny» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "name": "delicious",
+      "sentence": "This cake is delicious.",
+      "say": "This cake is delicious. Is delicious a noun, a verb or an adjective?",
+      "bin": "adjective",
+      "explanation": "«delicious» es un adjetivo (adjective): dice cómo es algo o alguien.",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}

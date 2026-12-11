@@ -40,6 +40,38 @@
     "scarf": {
       "emoji": "🧣",
       "status": "ready"
+    },
+    "shorts": {
+      "emoji": "🩳",
+      "status": "ready"
+    },
+    "boots": {
+      "emoji": "👢",
+      "status": "ready"
+    },
+    "sun_hat": {
+      "emoji": "👒",
+      "status": "ready"
+    },
+    "sandals": {
+      "emoji": "👡",
+      "status": "ready"
+    },
+    "tie": {
+      "emoji": "👔",
+      "status": "ready"
+    },
+    "swimsuit": {
+      "emoji": "🩱",
+      "status": "ready"
+    },
+    "blouse": {
+      "emoji": "👚",
+      "status": "ready"
+    },
+    "shoes": {
+      "emoji": "👞",
+      "status": "ready"
     }
   }
 }

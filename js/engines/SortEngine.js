@@ -28,25 +28,29 @@ class SortEngine extends GameEngine {
 
     // Textos configurables desde el JSON (config.sort); por defecto, los de reciclaje
     const cfg = (this.game.data && this.game.data.config && this.game.data.config.sort) || {};
-    const say = (cfg.say || '¿Dónde va {name}?').split('{name}').join(round.name).split('{sentence}').join(round.sentence || '');
+    // round.say sustituye a la frase hablada; config.sort.lang cambia el idioma de voz y del texto (p. ej. inglés)
+    const say = round.say || (cfg.say || '¿Dónde va {name}?').split('{name}').join(round.name).split('{sentence}').join(round.sentence || '').trim();
+    const lang = cfg.lang || 'es-ES';
+    const langAttr = cfg.lang ? ` lang="${cfg.lang.split('-')[0]}"` : '';
     const binAria = bin => (cfg.binAria || 'Contenedor de {label}').split('{label}').join(bin.label);
     const gridMod = { 2: ' bins-grid--two', 6: ' bins-grid--six' }[this.game.bins.length] || '';
     this.mountRound(this.roundShell({
       prompt: cfg.prompt || '¿Dónde va este residuo?',
       say,
-      body: `<div class="waste-card">
+      lang,
+      body: `<div class="waste-card"${langAttr}>
           ${round.item ? `<span class="waste-emoji" aria-hidden="true">${round.item}</span>` : ''}
           <strong>${round.name}</strong>
           ${round.sentence ? `<p class="sort-sentence">${SortEngine.markWord(round.sentence, round.name)}</p>` : ''}
         </div>
         <div class="bins-grid${gridMod}" id="bins">
           ${this.game.bins.map(bin => `
-            <button class="bin" type="button" data-bin="${bin.id}" style="--bin:${bin.color}" aria-label="${binAria(bin)}">
+            <button class="bin" type="button" data-bin="${bin.id}"${langAttr} style="--bin:${bin.color}" aria-label="${binAria(bin)}">
               <span class="bin-emoji" aria-hidden="true">${bin.emoji}</span>
               <span class="bin-label">${bin.label}</span>
             </button>`).join('')}
         </div>`
-    }), { say });
+    }), { say, lang });
 
     this.stage().querySelectorAll('[data-bin]').forEach(button => {
       button.addEventListener('click', () => this.handleBinClick(button, round));

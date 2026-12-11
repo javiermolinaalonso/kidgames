@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "adf298b41f58b1b3",
+    "hash": "0d76896b4538be55",
     "date": "2026-12-11"
   },
   "contenido.html": {
-    "hash": "f3a77668d507ccab",
+    "hash": "3a3747d50e962b03",
     "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/index.html": {
@@ -96,8 +96,8 @@
     "date": "2026-12-10"
   },
   "cursos/1-primaria/lengua-extranjera/index.html": {
-    "hash": "d1b66027924d4e39",
-    "date": "2026-12-10"
+    "hash": "0c9be4dc97704445",
+    "date": "2026-12-11"
   },
   "cursos/2-primaria/index.html": {
     "hash": "90d4a93d535b77ee",
@@ -124,8 +124,8 @@
     "date": "2026-12-10"
   },
   "cursos/2-primaria/lengua-extranjera/index.html": {
-    "hash": "354d28b1fe4db3f7",
-    "date": "2026-12-10"
+    "hash": "bd88a902fa805fde",
+    "date": "2026-12-11"
   },
   "cursos/3-primaria/index.html": {
     "hash": "eb5c9d6e5fffadf0",
@@ -148,7 +148,7 @@
     "date": "2026-12-10"
   },
   "cursos/4-primaria/index.html": {
-    "hash": "b043c6853c9b49d0",
+    "hash": "9ba01372ab2ee407",
     "date": "2026-12-11"
   },
   "cursos/4-primaria/conocimiento-del-medio/index.html": {
@@ -167,8 +167,12 @@
     "hash": "be569124d0f6894d",
     "date": "2026-12-10"
   },
+  "cursos/4-primaria/lengua-extranjera/index.html": {
+    "hash": "cae3c317ef8a1678",
+    "date": "2026-12-11"
+  },
   "cursos/5-primaria/index.html": {
-    "hash": "40f10d59663b8cb0",
+    "hash": "dbcaba87ed4e731a",
     "date": "2026-12-11"
   },
   "cursos/5-primaria/matematicas/index.html": {
@@ -183,8 +187,12 @@
     "hash": "166190bb05282902",
     "date": "2026-12-11"
   },
+  "cursos/5-primaria/lengua-extranjera/index.html": {
+    "hash": "9bb6f9658c46e2eb",
+    "date": "2026-12-11"
+  },
   "cursos/6-primaria/index.html": {
-    "hash": "2cd557e29f0f60bd",
+    "hash": "9674bce6a0a46405",
     "date": "2026-12-11"
   },
   "cursos/6-primaria/matematicas/index.html": {
@@ -197,6 +205,10 @@
   },
   "cursos/6-primaria/conocimiento-del-medio/index.html": {
     "hash": "c867944b2d45efec",
+    "date": "2026-12-11"
+  },
+  "cursos/6-primaria/lengua-extranjera/index.html": {
+    "hash": "6e941aaee00e51b0",
     "date": "2026-12-11"
   },
   "cursos/1-primaria/calculo-mental.html": {
@@ -528,7 +540,7 @@
     "date": "2026-12-11"
   },
   "cursos/4-primaria/acciones.html": {
-    "hash": "0ab47e956c051f94",
+    "hash": "b52b8d975d5a6389",
     "date": "2026-12-11"
   },
   "cursos/4-primaria/calculo-mental.html": {
@@ -627,8 +639,12 @@
     "hash": "0c12abdaf47972a8",
     "date": "2026-12-11"
   },
+  "cursos/4-primaria/word-sort.html": {
+    "hash": "c6b6421e19322e8f",
+    "date": "2026-12-11"
+  },
   "cursos/5-primaria/acciones.html": {
-    "hash": "eeef5544b328aa41",
+    "hash": "2efbdb67ee0e76aa",
     "date": "2026-12-11"
   },
   "cursos/5-primaria/acentos.html": {
@@ -707,8 +723,12 @@
     "hash": "57a2d668294c653b",
     "date": "2026-12-11"
   },
+  "cursos/5-primaria/word-sort.html": {
+    "hash": "2e46eb91e1117581",
+    "date": "2026-12-11"
+  },
   "cursos/6-primaria/acciones.html": {
-    "hash": "11de1ebc5c8103db",
+    "hash": "4735c95603cbf774",
     "date": "2026-12-11"
   },
   "cursos/6-primaria/acentos.html": {
@@ -781,6 +801,10 @@
   },
   "cursos/6-primaria/valores.html": {
     "hash": "f54e576bc141c704",
+    "date": "2026-12-11"
+  },
+  "cursos/6-primaria/word-sort.html": {
+    "hash": "4399fc344893169b",
     "date": "2026-12-11"
   },
   "cursos/infantil-3-anos/animales.html": {
