@@ -536,7 +536,7 @@ for (const dataId of targets) {
         return;
       }
       if (!r.explanation) err(`${tag} sin explanation`);
-      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html)]);
+      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence]);
       if (seen.has(sig)) err(`${tag} ronda duplicada`); seen.add(sig);
       if (game.mode === 'quiz') {
         if (typeof r.syllables === 'number') { if (!r.word || r.syllables < 1 || r.syllables > 4) err(`${tag} sílabas fuera de 1-4`); }
@@ -556,7 +556,12 @@ for (const dataId of targets) {
           }
         }
       } else if (game.mode === 'sort') {
-        if (!r.item || !r.name || !(d.bins || []).some(b => b.id === r.bin)) err(`${tag} sort inválido`);
+        const bin = (d.bins || []).find(b => b.id === r.bin);
+        if ((!r.item && !r.sentence) || !r.name || !bin) err(`${tag} sort inválido`);
+        else {
+          if (bin.courses) (r.courses || game.courses).forEach(c => { if (!bin.courses.includes(c)) err(`${tag} el contenedor ${bin.id} no está en ${c}`); });
+          if (r.sentence && !new RegExp(`(^|[^\\p{L}])${r.name}(?![\\p{L}])`, 'iu').test(r.sentence)) err(`${tag} la frase no contiene «${r.name}»`);
+        }
       } else if (game.mode === 'coins') {
         if (!r.item || !r.article || !r.emoji || !r.say || !Number.isInteger(r.price) || r.price < 1 || r.price > 20) err(`${tag} coins inválido (precio entero 1-20)`);
       } else if (game.mode === 'move') {
@@ -584,6 +589,9 @@ for (const dataId of targets) {
     }
   }
   if (game.mode === 'sort' && (!d.bins || d.bins.length < 2)) err('faltan bins');
+  if (game.mode === 'sort' && d.bins) for (const c of game.courses) {
+    if (d.bins.filter(b => !b.courses || b.courses.includes(c)).length < 2) err(`curso ${c}: menos de 2 contenedores`);
+  }
   if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 12).forEach(e => console.log('    - ' + e)); if (errors.length > 12) console.log(`    ... y ${errors.length - 12} más`); }
   else console.log(`✓ ${dataId} [${info.join(' ')}]`);
 }
