@@ -188,6 +188,42 @@
     "sheaf": {
       "emoji": "🌾",
       "status": "ready"
+    },
+    "tulipan": {
+      "emoji": "🌷",
+      "status": "ready"
+    },
+    "pino": {
+      "emoji": "🌲",
+      "status": "ready"
+    },
+    "trebol": {
+      "emoji": "🍀",
+      "status": "ready"
+    },
+    "hierba": {
+      "emoji": "🌿",
+      "status": "ready"
+    },
+    "planta_maceta": {
+      "emoji": "🪴",
+      "status": "ready"
+    },
+    "hibisco": {
+      "emoji": "🌺",
+      "status": "ready"
+    },
+    "caracola": {
+      "emoji": "🐚",
+      "status": "ready"
+    },
+    "pluma": {
+      "emoji": "🪶",
+      "status": "ready"
+    },
+    "huellas": {
+      "emoji": "🐾",
+      "status": "ready"
     }
   }
 }

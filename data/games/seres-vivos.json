@@ -1,0 +1,1781 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-11",
+  "id": "seres-vivos",
+  "config": {
+    "roundCount": 8,
+    "sort": {
+      "prompt": "¿En qué grupo va?",
+      "say": "{name}. ¿En qué grupo va?",
+      "binAria": "Grupo: {label}",
+      "hint": "Casi... fíjate bien en cómo es y prueba otra vez."
+    }
+  },
+  "bins": [
+    {
+      "id": "vivo",
+      "label": "Está vivo",
+      "emoji": "{img:symbols/heart}",
+      "color": "#159B57",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "id": "animal",
+      "label": "Animal",
+      "emoji": "{img:nature/huellas}",
+      "color": "#E07A1F",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "id": "planta",
+      "label": "Planta",
+      "emoji": "{img:nature/seedling}",
+      "color": "#159B57",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "id": "inerte",
+      "label": "No está vivo",
+      "emoji": "{img:objects/brick}",
+      "color": "#6B6F80",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "vertebrado",
+      "label": "Vertebrado",
+      "emoji": "{img:nature/bone}",
+      "color": "#3D8BFF",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "id": "invertebrado",
+      "label": "Invertebrado",
+      "emoji": "{img:nature/caracola}",
+      "color": "#D64545",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "id": "mamifero",
+      "label": "Mamífero",
+      "emoji": "{img:objects/biberon}",
+      "color": "#D64545",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "ave",
+      "label": "Ave",
+      "emoji": "{img:nature/pluma}",
+      "color": "#3D8BFF",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "pez",
+      "label": "Pez",
+      "emoji": "{img:objects/fishing_pole}",
+      "color": "#1A9CB0",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "reptil",
+      "label": "Reptil",
+      "emoji": "{img:animals/diablo_espinoso}",
+      "color": "#159B57",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "id": "anfibio",
+      "label": "Anfibio",
+      "emoji": "{img:nature/water}",
+      "color": "#8A5CD6",
+      "courses": [
+        "p4"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "item": "{img:animals/gato}",
+      "name": "Gato",
+      "bin": "vivo",
+      "explanation": "El gato es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/perro}",
+      "name": "Perro",
+      "bin": "vivo",
+      "explanation": "El perro es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/vaca}",
+      "name": "Vaca",
+      "bin": "vivo",
+      "explanation": "La vaca es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/caballo}",
+      "name": "Caballo",
+      "bin": "vivo",
+      "explanation": "El caballo es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/pato}",
+      "name": "Pato",
+      "bin": "vivo",
+      "explanation": "El pato es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/gallina}",
+      "name": "Gallina",
+      "bin": "vivo",
+      "explanation": "La gallina es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/pez}",
+      "name": "Pez",
+      "bin": "vivo",
+      "explanation": "El pez es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/conejo}",
+      "name": "Conejo",
+      "bin": "vivo",
+      "explanation": "El conejo es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/leon}",
+      "name": "León",
+      "bin": "vivo",
+      "explanation": "El león es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/elefante}",
+      "name": "Elefante",
+      "bin": "vivo",
+      "explanation": "El elefante es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/butterfly}",
+      "name": "Mariposa",
+      "bin": "vivo",
+      "explanation": "La mariposa es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/caracol}",
+      "name": "Caracol",
+      "bin": "vivo",
+      "explanation": "El caracol es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/pajaro}",
+      "name": "Pájaro",
+      "bin": "vivo",
+      "explanation": "El pájaro es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/hormiga}",
+      "name": "Hormiga",
+      "bin": "vivo",
+      "explanation": "La hormiga es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/abeja}",
+      "name": "Abeja",
+      "bin": "vivo",
+      "explanation": "La abeja es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/arana}",
+      "name": "Araña",
+      "bin": "vivo",
+      "explanation": "La araña es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/tortuga}",
+      "name": "Tortuga",
+      "bin": "vivo",
+      "explanation": "La tortuga es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "Rana",
+      "bin": "vivo",
+      "explanation": "La rana es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/serpiente}",
+      "name": "Serpiente",
+      "bin": "vivo",
+      "explanation": "La serpiente es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/pinguino}",
+      "name": "Pingüino",
+      "bin": "vivo",
+      "explanation": "El pingüino es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/ballena}",
+      "name": "Ballena",
+      "bin": "vivo",
+      "explanation": "La ballena es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/mariquita}",
+      "name": "Mariquita",
+      "bin": "vivo",
+      "explanation": "La mariquita es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:animals/gusano}",
+      "name": "Gusano",
+      "bin": "vivo",
+      "explanation": "El gusano es un ser vivo: nace, crece, se alimenta y tiene crías.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:people/child}",
+      "name": "Niño",
+      "bin": "vivo",
+      "explanation": "Las personas somos seres vivos: nacemos, crecemos, nos alimentamos y tenemos hijos.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/tree}",
+      "name": "Árbol",
+      "bin": "vivo",
+      "explanation": "El árbol es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/flower}",
+      "name": "Flor",
+      "bin": "vivo",
+      "explanation": "La flor es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/sunflower}",
+      "name": "Girasol",
+      "bin": "vivo",
+      "explanation": "El girasol es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/cactus}",
+      "name": "Cactus",
+      "bin": "vivo",
+      "explanation": "El cactus es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "inf5",
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/palm_tree}",
+      "name": "Palmera",
+      "bin": "vivo",
+      "explanation": "La palmera es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/rose}",
+      "name": "Rosa",
+      "bin": "vivo",
+      "explanation": "La rosa es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/pino}",
+      "name": "Pino",
+      "bin": "vivo",
+      "explanation": "El pino es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/tulipan}",
+      "name": "Tulipán",
+      "bin": "vivo",
+      "explanation": "El tulipán es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/trebol}",
+      "name": "Trébol",
+      "bin": "vivo",
+      "explanation": "El trébol es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:nature/hierba}",
+      "name": "Hierba",
+      "bin": "vivo",
+      "explanation": "La hierba es un ser vivo: nace, crece, necesita agua y luz y da semillas.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:food/mushroom}",
+      "name": "Seta",
+      "bin": "vivo",
+      "explanation": "La seta es un ser vivo: nace, crece y se alimenta. No es una planta ni un animal: es un hongo.",
+      "courses": [
+        "p1"
+      ]
+    },
+    {
+      "item": "{img:objects/rock}",
+      "name": "Piedra",
+      "bin": "inerte",
+      "explanation": "La piedra no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/soccer_ball}",
+      "name": "Pelota",
+      "bin": "inerte",
+      "explanation": "La pelota no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/chair}",
+      "name": "Silla",
+      "bin": "inerte",
+      "explanation": "La silla no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/book}",
+      "name": "Libro",
+      "bin": "inerte",
+      "explanation": "El libro no está vivo: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/cup}",
+      "name": "Taza",
+      "bin": "inerte",
+      "explanation": "La taza no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/pencil}",
+      "name": "Lápiz",
+      "bin": "inerte",
+      "explanation": "El lápiz no está vivo: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/key}",
+      "name": "Llave",
+      "bin": "inerte",
+      "explanation": "La llave no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/umbrella}",
+      "name": "Paraguas",
+      "bin": "inerte",
+      "explanation": "El paraguas no está vivo: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/shoe}",
+      "name": "Zapatilla",
+      "bin": "inerte",
+      "explanation": "La zapatilla no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/clock}",
+      "name": "Reloj",
+      "bin": "inerte",
+      "explanation": "El reloj no está vivo: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/bed}",
+      "name": "Cama",
+      "bin": "inerte",
+      "explanation": "La cama no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/scissors}",
+      "name": "Tijeras",
+      "bin": "inerte",
+      "explanation": "Las tijeras no están vivas: no nacen, no crecen ni se alimentan.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/balloon}",
+      "name": "Globo",
+      "bin": "inerte",
+      "explanation": "El globo no está vivo: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/hat}",
+      "name": "Sombrero",
+      "bin": "inerte",
+      "explanation": "El sombrero no está vivo: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/bicycle}",
+      "name": "Bicicleta",
+      "bin": "inerte",
+      "explanation": "La bicicleta se mueve si alguien pedalea, pero no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "inf5",
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/robot}",
+      "name": "Robot",
+      "bin": "inerte",
+      "explanation": "El robot se mueve, pero no está vivo: lo fabrican las personas y no crece ni se alimenta.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/teddy_bear}",
+      "name": "Osito de peluche",
+      "bin": "inerte",
+      "explanation": "El osito de peluche parece un oso, pero es un juguete: no está vivo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:places/car}",
+      "name": "Coche",
+      "bin": "inerte",
+      "explanation": "El coche se mueve, pero no está vivo: lo fabrican las personas y no crece ni se alimenta.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:transport/bus}",
+      "name": "Autobús",
+      "bin": "inerte",
+      "explanation": "El autobús se mueve, pero no está vivo: lo fabrican las personas y no crece ni se alimenta.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/sun}",
+      "name": "Sol",
+      "bin": "inerte",
+      "explanation": "El sol da luz y calor a los seres vivos, pero él no está vivo.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/cloud}",
+      "name": "Nube",
+      "bin": "inerte",
+      "explanation": "La nube se mueve y cambia de forma, pero no está viva: está hecha de gotitas de agua.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/water}",
+      "name": "Agua",
+      "bin": "inerte",
+      "explanation": "Los seres vivos necesitan agua, pero el agua no está viva.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/mountain}",
+      "name": "Montaña",
+      "bin": "inerte",
+      "explanation": "La montaña no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/kite}",
+      "name": "Cometa",
+      "bin": "inerte",
+      "explanation": "La cometa vuela con el viento, pero no está viva.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/candle}",
+      "name": "Vela",
+      "bin": "inerte",
+      "explanation": "La vela no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:objects/coin}",
+      "name": "Moneda",
+      "bin": "inerte",
+      "explanation": "La moneda no está viva: no nace, no crece ni se alimenta.",
+      "courses": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/gato}",
+      "name": "Gato",
+      "bin": "animal",
+      "explanation": "El gato es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/perro}",
+      "name": "Perro",
+      "bin": "animal",
+      "explanation": "El perro es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/vaca}",
+      "name": "Vaca",
+      "bin": "animal",
+      "explanation": "La vaca es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/caballo}",
+      "name": "Caballo",
+      "bin": "animal",
+      "explanation": "El caballo es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/oveja}",
+      "name": "Oveja",
+      "bin": "animal",
+      "explanation": "La oveja es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/cerdo}",
+      "name": "Cerdo",
+      "bin": "animal",
+      "explanation": "El cerdo es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/leon}",
+      "name": "León",
+      "bin": "animal",
+      "explanation": "El león es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/jirafa}",
+      "name": "Jirafa",
+      "bin": "animal",
+      "explanation": "La jirafa es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/mono}",
+      "name": "Mono",
+      "bin": "animal",
+      "explanation": "El mono es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/pato}",
+      "name": "Pato",
+      "bin": "animal",
+      "explanation": "El pato es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/gallina}",
+      "name": "Gallina",
+      "bin": "animal",
+      "explanation": "La gallina es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/loro}",
+      "name": "Loro",
+      "bin": "animal",
+      "explanation": "El loro es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/pez}",
+      "name": "Pez",
+      "bin": "animal",
+      "explanation": "El pez es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/tortuga}",
+      "name": "Tortuga",
+      "bin": "animal",
+      "explanation": "La tortuga es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "Rana",
+      "bin": "animal",
+      "explanation": "La rana es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/serpiente}",
+      "name": "Serpiente",
+      "bin": "animal",
+      "explanation": "La serpiente es un animal: se mueve por sí mismo y se alimenta comiendo plantas u otros animales.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/butterfly}",
+      "name": "Mariposa",
+      "bin": "animal",
+      "explanation": "La mariposa es pequeña, pero es un animal: se mueve por sí misma y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/hormiga}",
+      "name": "Hormiga",
+      "bin": "animal",
+      "explanation": "La hormiga es pequeña, pero es un animal: se mueve por sí misma y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/abeja}",
+      "name": "Abeja",
+      "bin": "animal",
+      "explanation": "La abeja es pequeña, pero es un animal: se mueve por sí misma y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/caracol}",
+      "name": "Caracol",
+      "bin": "animal",
+      "explanation": "El caracol es pequeño, pero es un animal: se mueve por sí mismo y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/arana}",
+      "name": "Araña",
+      "bin": "animal",
+      "explanation": "La araña es pequeña, pero es un animal: se mueve por sí misma y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/mariquita}",
+      "name": "Mariquita",
+      "bin": "animal",
+      "explanation": "La mariquita es pequeña, pero es un animal: se mueve por sí misma y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/gusano}",
+      "name": "Gusano",
+      "bin": "animal",
+      "explanation": "El gusano es pequeño, pero es un animal: se mueve por sí mismo y busca su comida.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/tree}",
+      "name": "Árbol",
+      "bin": "planta",
+      "explanation": "El árbol es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/flower}",
+      "name": "Flor",
+      "bin": "planta",
+      "explanation": "La flor es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/sunflower}",
+      "name": "Girasol",
+      "bin": "planta",
+      "explanation": "El girasol es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/cactus}",
+      "name": "Cactus",
+      "bin": "planta",
+      "explanation": "El cactus es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/palm_tree}",
+      "name": "Palmera",
+      "bin": "planta",
+      "explanation": "La palmera es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/rose}",
+      "name": "Rosa",
+      "bin": "planta",
+      "explanation": "La rosa es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/tulipan}",
+      "name": "Tulipán",
+      "bin": "planta",
+      "explanation": "El tulipán es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/pino}",
+      "name": "Pino",
+      "bin": "planta",
+      "explanation": "El pino es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/trebol}",
+      "name": "Trébol",
+      "bin": "planta",
+      "explanation": "El trébol es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/hierba}",
+      "name": "Hierba",
+      "bin": "planta",
+      "explanation": "La hierba es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/planta_maceta}",
+      "name": "Planta en maceta",
+      "bin": "planta",
+      "explanation": "Aunque viva en una maceta, es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/hibisco}",
+      "name": "Hibisco",
+      "bin": "planta",
+      "explanation": "El hibisco es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:food/lettuce}",
+      "name": "Lechuga",
+      "bin": "planta",
+      "explanation": "La lechuga es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:nature/sheaf}",
+      "name": "Trigo",
+      "bin": "planta",
+      "explanation": "El trigo es una planta: tiene raíces y fabrica su alimento con la luz del sol.",
+      "courses": [
+        "p2"
+      ]
+    },
+    {
+      "item": "{img:animals/perro}",
+      "name": "Perro",
+      "bin": "vertebrado",
+      "explanation": "El perro es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/gato}",
+      "name": "Gato",
+      "bin": "vertebrado",
+      "explanation": "El gato es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/vaca}",
+      "name": "Vaca",
+      "bin": "vertebrado",
+      "explanation": "La vaca es vertebrada: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/caballo}",
+      "name": "Caballo",
+      "bin": "vertebrado",
+      "explanation": "El caballo es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/conejo}",
+      "name": "Conejo",
+      "bin": "vertebrado",
+      "explanation": "El conejo es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/raton}",
+      "name": "Ratón",
+      "bin": "vertebrado",
+      "explanation": "El ratón es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/elefante}",
+      "name": "Elefante",
+      "bin": "vertebrado",
+      "explanation": "El elefante es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/oso}",
+      "name": "Oso",
+      "bin": "vertebrado",
+      "explanation": "El oso es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/mono}",
+      "name": "Mono",
+      "bin": "vertebrado",
+      "explanation": "El mono es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/ballena}",
+      "name": "Ballena",
+      "bin": "vertebrado",
+      "explanation": "La ballena es vertebrada: tiene un gran esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/delfin}",
+      "name": "Delfín",
+      "bin": "vertebrado",
+      "explanation": "El delfín es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/murcielago}",
+      "name": "Murciélago",
+      "bin": "vertebrado",
+      "explanation": "El murciélago es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:people/child}",
+      "name": "Niño",
+      "bin": "vertebrado",
+      "explanation": "Las personas somos vertebradas: tenemos esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/aguila}",
+      "name": "Águila",
+      "bin": "vertebrado",
+      "explanation": "El águila es vertebrada: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/buho}",
+      "name": "Búho",
+      "bin": "vertebrado",
+      "explanation": "El búho es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/gallina}",
+      "name": "Gallina",
+      "bin": "vertebrado",
+      "explanation": "La gallina es vertebrada: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/pinguino}",
+      "name": "Pingüino",
+      "bin": "vertebrado",
+      "explanation": "El pingüino es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/loro}",
+      "name": "Loro",
+      "bin": "vertebrado",
+      "explanation": "El loro es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/pez}",
+      "name": "Pez",
+      "bin": "vertebrado",
+      "explanation": "El pez es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/tiburon}",
+      "name": "Tiburón",
+      "bin": "vertebrado",
+      "explanation": "El tiburón es vertebrado: tiene esqueleto y columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/pez_globo}",
+      "name": "Pez globo",
+      "bin": "vertebrado",
+      "explanation": "El pez globo es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/tortuga}",
+      "name": "Tortuga",
+      "bin": "vertebrado",
+      "explanation": "La tortuga es vertebrada: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/serpiente}",
+      "name": "Serpiente",
+      "bin": "vertebrado",
+      "explanation": "La serpiente no tiene patas, pero es vertebrada: tiene columna vertebral con muchísimas vértebras.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/cocodrilo}",
+      "name": "Cocodrilo",
+      "bin": "vertebrado",
+      "explanation": "El cocodrilo es vertebrado: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/diablo_espinoso}",
+      "name": "Lagartija",
+      "bin": "vertebrado",
+      "explanation": "La lagartija es vertebrada: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "Rana",
+      "bin": "vertebrado",
+      "explanation": "La rana es vertebrada: tiene esqueleto de huesos con columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/hormiga}",
+      "name": "Hormiga",
+      "bin": "invertebrado",
+      "explanation": "La hormiga es invertebrada: tiene el cuerpo cubierto por una capa dura, sin huesos por dentro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/abeja}",
+      "name": "Abeja",
+      "bin": "invertebrado",
+      "explanation": "La abeja es invertebrada: tiene el cuerpo cubierto por una capa dura, sin huesos por dentro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/arana}",
+      "name": "Araña",
+      "bin": "invertebrado",
+      "explanation": "La araña es invertebrada: tiene ocho patas y una capa dura por fuera, pero ningún hueso.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:nature/butterfly}",
+      "name": "Mariposa",
+      "bin": "invertebrado",
+      "explanation": "La mariposa es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:nature/caterpillar}",
+      "name": "Oruga",
+      "bin": "invertebrado",
+      "explanation": "La oruga es invertebrada: tiene el cuerpo blando y sin huesos; de mayor será una mariposa.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/caracol}",
+      "name": "Caracol",
+      "bin": "invertebrado",
+      "explanation": "El caracol es invertebrado: tiene concha, pero su cuerpo es blando y no tiene huesos.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/gusano}",
+      "name": "Gusano",
+      "bin": "invertebrado",
+      "explanation": "El gusano es invertebrado: tiene el cuerpo blando y alargado, sin ningún hueso.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/mariquita}",
+      "name": "Mariquita",
+      "bin": "invertebrado",
+      "explanation": "La mariquita es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/mosquito}",
+      "name": "Mosquito",
+      "bin": "invertebrado",
+      "explanation": "El mosquito es invertebrado: es un insecto: no tiene huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/mosca}",
+      "name": "Mosca",
+      "bin": "invertebrado",
+      "explanation": "La mosca es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/escarabajo}",
+      "name": "Escarabajo",
+      "bin": "invertebrado",
+      "explanation": "El escarabajo es invertebrado: tiene una capa dura por fuera, pero ningún hueso por dentro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/grillo}",
+      "name": "Grillo",
+      "bin": "invertebrado",
+      "explanation": "El grillo es invertebrado: es un insecto: no tiene huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/cangrejo}",
+      "name": "Cangrejo",
+      "bin": "invertebrado",
+      "explanation": "El cangrejo es invertebrado: tiene un caparazón duro por fuera, pero ningún hueso por dentro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/gamba}",
+      "name": "Gamba",
+      "bin": "invertebrado",
+      "explanation": "La gamba es invertebrada: tiene una cubierta dura por fuera, pero ningún hueso.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/langosta}",
+      "name": "Langosta",
+      "bin": "invertebrado",
+      "explanation": "La langosta es invertebrada: tiene una cubierta dura por fuera, pero ningún hueso.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/pulpo}",
+      "name": "Pulpo",
+      "bin": "invertebrado",
+      "explanation": "El pulpo es invertebrado: tiene el cuerpo blando y sin huesos, por eso cabe por agujeros pequeños.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/calamar}",
+      "name": "Calamar",
+      "bin": "invertebrado",
+      "explanation": "El calamar es invertebrado: tiene el cuerpo blando y sin huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/escorpion}",
+      "name": "Escorpión",
+      "bin": "invertebrado",
+      "explanation": "El escorpión es invertebrado: tiene una capa dura por fuera, pero ningún hueso por dentro.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/cucaracha}",
+      "name": "Cucaracha",
+      "bin": "invertebrado",
+      "explanation": "La cucaracha es invertebrada: es un insecto: no tiene huesos ni columna vertebral.",
+      "courses": [
+        "p3"
+      ]
+    },
+    {
+      "item": "{img:animals/perro}",
+      "name": "Perro",
+      "bin": "mamifero",
+      "explanation": "El perro es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/vaca}",
+      "name": "Vaca",
+      "bin": "mamifero",
+      "explanation": "La vaca es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/caballo}",
+      "name": "Caballo",
+      "bin": "mamifero",
+      "explanation": "El caballo es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/leon}",
+      "name": "León",
+      "bin": "mamifero",
+      "explanation": "El león es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/elefante}",
+      "name": "Elefante",
+      "bin": "mamifero",
+      "explanation": "El elefante es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/jirafa}",
+      "name": "Jirafa",
+      "bin": "mamifero",
+      "explanation": "La jirafa es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/oso}",
+      "name": "Oso",
+      "bin": "mamifero",
+      "explanation": "El oso es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/cebra}",
+      "name": "Cebra",
+      "bin": "mamifero",
+      "explanation": "La cebra es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/ardilla}",
+      "name": "Ardilla",
+      "bin": "mamifero",
+      "explanation": "La ardilla es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/conejo}",
+      "name": "Conejo",
+      "bin": "mamifero",
+      "explanation": "El conejo es un mamífero: tiene pelo y sus crías toman leche de su madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/canguro}",
+      "name": "Canguro",
+      "bin": "mamifero",
+      "explanation": "El canguro es un mamífero: tiene pelo y su cría crece en la bolsa de su madre tomando leche.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/ballena}",
+      "name": "Ballena",
+      "bin": "mamifero",
+      "explanation": "La ballena vive en el mar, pero no es un pez: es un mamífero, respira aire con pulmones y sus crías toman leche.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/delfin}",
+      "name": "Delfín",
+      "bin": "mamifero",
+      "explanation": "El delfín vive en el mar, pero no es un pez: es un mamífero, respira aire con pulmones y sus crías toman leche.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/murcielago}",
+      "name": "Murciélago",
+      "bin": "mamifero",
+      "explanation": "El murciélago vuela, pero no es un ave: es un mamífero, tiene pelo y sus crías toman leche.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/foca}",
+      "name": "Foca",
+      "bin": "mamifero",
+      "explanation": "La foca nada muy bien, pero es un mamífero: respira con pulmones y sus crías toman leche.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:people/child}",
+      "name": "Niño",
+      "bin": "mamifero",
+      "explanation": "Las personas somos mamíferos: tenemos pelo y de bebés tomamos leche de nuestra madre.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/aguila}",
+      "name": "Águila",
+      "bin": "ave",
+      "explanation": "El águila es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/buho}",
+      "name": "Búho",
+      "bin": "ave",
+      "explanation": "El búho es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/gallina}",
+      "name": "Gallina",
+      "bin": "ave",
+      "explanation": "La gallina es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pato}",
+      "name": "Pato",
+      "bin": "ave",
+      "explanation": "El pato es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/loro}",
+      "name": "Loro",
+      "bin": "ave",
+      "explanation": "El loro es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/cisne}",
+      "name": "Cisne",
+      "bin": "ave",
+      "explanation": "El cisne es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/flamenco}",
+      "name": "Flamenco",
+      "bin": "ave",
+      "explanation": "El flamenco es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/paloma}",
+      "name": "Paloma",
+      "bin": "ave",
+      "explanation": "La paloma es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/canario}",
+      "name": "Canario",
+      "bin": "ave",
+      "explanation": "El canario es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pavo_real}",
+      "name": "Pavo real",
+      "bin": "ave",
+      "explanation": "El pavo real es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pinguino}",
+      "name": "Pingüino",
+      "bin": "ave",
+      "explanation": "El pingüino no vuela, pero es un ave: tiene plumas, pico y alas, y nace de un huevo.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pez}",
+      "name": "Pez",
+      "bin": "pez",
+      "explanation": "El pez es un pez: vive en el agua, respira por branquias y nada con aletas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pez_globo}",
+      "name": "Pez globo",
+      "bin": "pez",
+      "explanation": "El pez globo se hincha como una pelota, pero es un pez: vive en el agua, respira por branquias y nada con aletas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/pez_tropical}",
+      "name": "Pez tropical",
+      "bin": "pez",
+      "explanation": "El pez tropical es un pez: vive en el agua, respira por branquias y nada con aletas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/tiburon}",
+      "name": "Tiburón",
+      "bin": "pez",
+      "explanation": "El tiburón es muy grande, pero es un pez: respira por branquias y nada con aletas.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/tortuga}",
+      "name": "Tortuga",
+      "bin": "reptil",
+      "explanation": "La tortuga tiene caparazón, pero es un reptil: tiene la piel con escamas, respira con pulmones y pone huevos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/serpiente}",
+      "name": "Serpiente",
+      "bin": "reptil",
+      "explanation": "La serpiente no tiene patas, pero es un reptil: tiene la piel cubierta de escamas y respira con pulmones.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/cocodrilo}",
+      "name": "Cocodrilo",
+      "bin": "reptil",
+      "explanation": "El cocodrilo pasa mucho tiempo en el agua, pero es un reptil: tiene la piel con escamas duras, respira con pulmones y pone huevos.",
+      "courses": [
+        "p4"
+      ]
+    },
+    {
+      "item": "{img:animals/rana}",
+      "name": "Rana",
+      "bin": "anfibio",
+      "explanation": "La rana es un anfibio: de pequeña es un renacuajo que vive en el agua y de mayor vive también en tierra, con la piel húmeda y sin escamas.",
+      "courses": [
+        "p4"
+      ]
+    }
+  ]
+}

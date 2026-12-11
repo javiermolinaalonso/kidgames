@@ -380,6 +380,10 @@
     "memo": {
       "emoji": "📝",
       "status": "ready"
+    },
+    "biberon": {
+      "emoji": "🍼",
+      "status": "ready"
     }
   }
 }

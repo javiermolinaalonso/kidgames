@@ -376,6 +376,22 @@
     "leopardo": {
       "emoji": "🐆",
       "status": "ready"
+    },
+    "gusano": {
+      "emoji": "🪱",
+      "status": "ready"
+    },
+    "escarabajo": {
+      "emoji": "🪲",
+      "status": "ready"
+    },
+    "mosca": {
+      "emoji": "🪰",
+      "status": "ready"
+    },
+    "cucaracha": {
+      "emoji": "🪳",
+      "status": "ready"
     }
   }
 }
