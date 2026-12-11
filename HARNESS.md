@@ -123,7 +123,7 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 
 | Modo | Clase | Uso |
 |---|---|---|
-| `quiz` | QuizEngine | Preguntas con 2-5 opciones (incluye sílabas, acentos, colores en inglés; 5 opciones en una fila, p. ej. las vocales) |
+| `quiz` | QuizEngine | Preguntas con 2-5 opciones (incluye sílabas, acentos, colores en inglés; 5 opciones en una fila, p. ej. las vocales). Generadores en `js/data/rounds.js`: `config.sequence` (series), `config.clock`, `config.oddOneOut` y `config.calculo` (`generateCalcRounds`: cálculo mental con tipos `add`, `sub`, `double`, `half`, `mul`, `div`, `mul10`, `div10`, `fraction`, `percent`, `combo` por curso en `byCourse[curso].ops`; decimales como enteros escalados con `scale`; distractores ±1, ±10 y errores típicos) |
 | `coins` | CoinsEngine | Pagar importes con monedas de 1, 2 y billete de 5 € |
 | `sort` | SortEngine | Clasificar en contenedores; textos configurables con `config.sort` (`prompt`, `say`, `binAria`, `hint`) |
 | `move` | MoveEngine | Pausas activas con temporizador |

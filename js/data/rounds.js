@@ -870,6 +870,280 @@ function generateSequenceRounds(data, count, courseId) {
 }
 
 /* ==========================================================================
+   Cálculo mental (QuizEngine, config.calculo). Cada curso declara en el JSON sus
+   tipos de operación (byCourse[curso].ops) con sus rangos; el generador crea la
+   operación, la respuesta y tres distractores cercanos (±1, ±10, error típico de
+   llevada, orden de las operaciones...). Los decimales se calculan como enteros
+   escalados (scale: 10 décimas, 100 centésimas) para no arrastrar errores de coma.
+   Para un tipo nuevo: añade su función a CALC_KINDS y sus textos a config.calculo.
+   ========================================================================== */
+
+function pickStep(range, step = 1) {
+  const lo = Math.ceil(range[0] / step), hi = Math.floor(range[1] / step);
+  return hi < lo ? null : randomInt(lo, hi) * step;
+}
+
+function calcDigits(n) {
+  return String(n).split('').reverse().map(Number);
+}
+
+/** Hay llevada en alguna cifra (strict=false) o en las unidades (strict=true). */
+function calcCarries(a, b, unitsOnly) {
+  const da = calcDigits(a), db = calcDigits(b);
+  const len = unitsOnly ? 1 : Math.max(da.length, db.length);
+  for (let i = 0; i < len; i++) if ((da[i] || 0) + (db[i] || 0) >= 10) return true;
+  return false;
+}
+
+function calcBorrows(a, b, unitsOnly) {
+  const da = calcDigits(a), db = calcDigits(b);
+  const len = unitsOnly ? 1 : da.length;
+  for (let i = 0; i < len; i++) if ((da[i] || 0) < (db[i] || 0)) return true;
+  return false;
+}
+
+/** Suma sin llevar: el error típico de olvidar la llevada (8 + 7 = 5, 38 + 45 = 73). */
+function calcSumNoCarry(a, b) {
+  const da = calcDigits(a), db = calcDigits(b);
+  const len = Math.max(da.length, db.length);
+  let out = 0;
+  for (let i = len - 1; i >= 0; i--) out = out * 10 + (((da[i] || 0) + (db[i] || 0)) % 10);
+  return out;
+}
+
+/** Resta «el pequeño del grande» en cada cifra: el error típico de no pedir prestado (52 − 27 = 35). */
+function calcSubNoBorrow(a, b) {
+  const da = calcDigits(a), db = calcDigits(b);
+  let out = 0;
+  for (let i = da.length - 1; i >= 0; i--) out = out * 10 + Math.abs((da[i] || 0) - (db[i] || 0));
+  return out;
+}
+
+/**
+ * Error típico con decimales: operar las cifras sin alinear la coma
+ * (0,5 + 0,25 = 0,30 porque «5 + 25 = 30»). Valores en centésimas.
+ */
+function calcMisaligned(a, b, sign) {
+  const out = [];
+  if (a % 10 === 0 && b % 10 !== 0) out.push(a / 10 + sign * b);
+  if (b % 10 === 0 && a % 10 !== 0) out.push(a + sign * (b / 10));
+  return out;
+}
+
+function calcGcd(a, b) {
+  return b ? calcGcd(b, a % b) : a;
+}
+
+/**
+ * Cada tipo devuelve { key, show, say, answer, explain, vars, typical } o null si no cabe.
+ *  - show/say: claves de plantilla de config.calculo.show / say (o texto directo en expr/spoken)
+ *  - typical: distractores típicos del tipo (en la misma escala que answer)
+ */
+const CALC_KINDS = {
+  add(p) {
+    const step = p.step || 1;
+    const a = pickStep(p.a, step), b = pickStep(p.b, step);
+    if (a === null || b === null) return null;
+    const answer = a + b;
+    if (p.max && answer > p.max) return null;
+    if (p.min && answer < p.min) return null;
+    if (p.carry === true && !calcCarries(a / step, b / step, true)) return null;
+    if (p.carry === false && calcCarries(a / step, b / step, false)) return null;
+    const fill = (10 - (a % 10)) % 10;
+    const bridge = !p.scale && step === 1 && a < 100 && b < 10 && fill > 0 && b > fill;
+    return {
+      key: `${a}+${b}`, op: [a, 'plus', b], answer,
+      explain: p.scale ? 'decimal' : bridge ? 'addBridge' : 'add',
+      vars: { a, b, fill, ten: a + fill, rest: b - fill },
+      typical: p.scale ? (p.scale === 100 ? calcMisaligned(a, b, 1) : []) : [calcSumNoCarry(a, b), answer + 10, answer - 10]
+    };
+  },
+  sub(p) {
+    const step = p.step || 1;
+    const a = pickStep(p.a, step), b = pickStep(p.b, step);
+    if (a === null || b === null) return null;
+    const answer = a - b;
+    if (answer < (p.min || 0)) return null;
+    if (p.borrow === true && !calcBorrows(a / step, b / step, true)) return null;
+    if (p.borrow === false && calcBorrows(a / step, b / step, false)) return null;
+    const down = a % 10;
+    const bridge = !p.scale && step === 1 && a < 100 && b < 10 && down > 0 && b > down;
+    return {
+      key: `${a}-${b}`, op: [a, 'minus', b], answer,
+      explain: p.scale ? 'decimal' : bridge ? 'subBridge' : 'sub',
+      vars: { a, b, down, ten: a - down, rest: b - down },
+      typical: p.scale ? (p.scale === 100 ? calcMisaligned(a, b, -1) : []) : [calcSubNoBorrow(a, b), a + b, answer + 10, answer - 10]
+    };
+  },
+  double(p) {
+    const n = pickInRange(p.n);
+    return { key: `2*${n}`, show: 'double', answer: 2 * n, explain: 'double', vars: { n }, typical: [n + 2, 2 * n + 10, 2 * n - 10, Math.floor(n / 2)] };
+  },
+  half(p) {
+    const n = pickStep(p.n, 2);
+    if (n === null) return null;
+    return { key: `${n}/2`, show: 'half', answer: n / 2, explain: 'half', vars: { n }, typical: [n * 2, n / 2 + 10, n / 2 - 10, n - 2] };
+  },
+  mul(p) {
+    const step = p.step || 1;
+    const a = pickStep(p.a, step), b = pickInRange(p.b);
+    if (a === null) return null;
+    const answer = a * b;
+    const tens = a % 10 === 0 && a >= 10;
+    return {
+      key: `${a}*${b}`, op: [a, 'times', b], answer,
+      explain: tens ? 'mulTens' : 'mul',
+      vars: { a, b, a0: a / 10, small: (a / 10) * b },
+      typical: tens ? [answer * 10, answer / 10, answer + 10, answer - 10] : [answer + a, answer - a, answer + b, a + b]
+    };
+  },
+  div(p) {
+    const b = pickInRange(p.divisor), q = pickInRange(p.quotient);
+    const a = b * q;
+    return { key: `${a}:${b}`, op: [a, 'divide', b], answer: q, explain: 'div', vars: { a, b }, typical: [q + 1, q - 1, q + 2, b] };
+  },
+  mul10(p) {
+    const by = pickOne(p.by), n = pickInRange(p.n);
+    const zeros = String(by).length - 1;
+    const others = [10, 100, 1000].filter(x => x !== by).map(x => n * x);
+    return { key: `${n}*${by}`, op: [n, 'times', by], answer: n * by, explain: 'mul10', vars: { n, by, zeros }, typical: [...others, n + by] };
+  },
+  div10(p) {
+    const by = pickOne(p.by), q = pickInRange(p.q);
+    const a = q * by, zeros = String(by).length - 1;
+    const others = [10, 100, 1000].filter(x => x !== by && a % x === 0).map(x => a / x);
+    return { key: `${a}:${by}`, op: [a, 'divide', by], answer: q, explain: 'div10', vars: { a, by, zeros }, typical: [...others, a * by, q + 10] };
+  },
+  fraction(p) {
+    const [num, den] = pickOne(p.fractions);
+    const n = pickStep(p.n, den);
+    if (n === null) return null;
+    const unit = n / den, answer = unit * num;
+    return {
+      key: `${num}/${den}*${n}`, show: 'fraction', answer,
+      explain: num === 1 ? 'fractionUnit' : 'fraction',
+      vars: { num, den, n, unit },
+      typical: [unit, n - answer, n * num, answer + num, answer + den].filter(x => x !== answer)
+    };
+  },
+  percent(p) {
+    const pct = pickOne(p.percents);
+    const n = pickStep(p.n, 100 / calcGcd(pct, 100));
+    if (n === null) return null;
+    const answer = (n * pct) / 100;
+    const others = [10, 20, 25, 50, 75].filter(x => x !== pct && (n * x) % 100 === 0).map(x => (n * x) / 100);
+    return { key: `${pct}%${n}`, show: 'percent', answer, explain: 'percent', vars: { p: pct, n }, typical: [...others, n - answer, answer + 10] };
+  },
+  combo(p) {
+    const form = pickOne(p.forms);
+    const a = pickInRange(p.a), b = pickInRange(p.b), c = pickInRange(p.c);
+    let op, answer, wrong, first, second, explain = 'combo';
+    if (form === 'a+bxc') { op = [a, 'plus', b, 'times', c]; answer = a + b * c; wrong = (a + b) * c; first = [b, 'times', c, b * c]; second = [a, 'plus', b * c, answer]; }
+    else if (form === 'axb+c') { op = [a, 'times', b, 'plus', c]; answer = a * b + c; wrong = a * (b + c); first = [a, 'times', b, a * b]; second = [a * b, 'plus', c, answer]; }
+    else if (form === 'axb-c') { op = [a, 'times', b, 'minus', c]; answer = a * b - c; wrong = a * (b - c); first = [a, 'times', b, a * b]; second = [a * b, 'minus', c, answer]; }
+    else if (form === 'a-bxc') { op = [a, 'minus', b, 'times', c]; answer = a - b * c; wrong = (a - b) * c; first = [b, 'times', c, b * c]; second = [a, 'minus', b * c, answer]; }
+    else if (form === '(a+b)xc') { op = ['(', a, 'plus', b, ')', 'times', c]; answer = (a + b) * c; wrong = a + b * c; first = [a, 'plus', b, a + b]; second = [a + b, 'times', c, answer]; explain = 'comboParen'; }
+    else if (form === '(a-b)xc') { op = ['(', a, 'minus', b, ')', 'times', c]; answer = (a - b) * c; wrong = a - b * c; first = [a, 'minus', b, a - b]; second = [a - b, 'times', c, answer]; explain = 'comboParen'; }
+    else return null;
+    if (answer < 0 || (form === '(a-b)xc' && a - b < 2)) return null;
+    return { key: `${form}:${a},${b},${c}`, op, answer, explain, vars: { first, second }, typical: [wrong, answer + 10, answer - 10] };
+  }
+};
+
+const CALC_SYMBOLS = { plus: '+', minus: '−', times: '×', divide: ':' };
+
+function formatCalc(value, scale = 1) {
+  return (value / scale).toLocaleString('es-ES', { maximumFractionDigits: 3 });
+}
+
+/** Distractores cercanos: primero los típicos del tipo, luego ±1, ±10 (o ±décima, ±unidad). */
+function calcDistractors(made, scale, step) {
+  const answer = made.answer;
+  const small = scale > 1 ? step : 1;
+  const near = scale > 1
+    ? [answer + small, answer - small, answer + scale / 10, answer - scale / 10, answer + scale, answer - scale, answer + 2 * small, answer - 2 * small]
+    : [answer + 1, answer - 1, answer + 10, answer - 10, answer + 2, answer - 2];
+  const valid = v => Number.isInteger(v) && v >= 0 && v !== answer;
+  const picked = [];
+  const take = v => { if (valid(v) && !picked.includes(v)) picked.push(v); };
+  Cole.shuffle((made.typical || []).slice(0, 2)).forEach(take);
+  Cole.shuffle(near.slice(0, 4)).forEach(take);
+  Cole.shuffle([...(made.typical || []), ...near]).forEach(take);
+  for (let k = 1; picked.length < 3 && k < 100; k++) { take(answer + k * small); take(answer - k * small); }
+  return Cole.shuffle(picked.slice(0, 3));
+}
+
+function fillCalc(text, vars) {
+  return Object.keys(vars).reduce((t, name) => t.split(`{${name}}`).join(vars[name]), text);
+}
+
+function generateCalcRounds(data, count, courseId) {
+  const cfg = data.config.calculo;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.calculo sin nivel para el curso ${courseId}`);
+  const rounds = [];
+  const seen = new Set();
+  // Reparte los tipos de operación: recorre la lista barajada antes de repetir un tipo
+  let order = [];
+
+  for (let i = 0; i < count; i++) {
+    if (!order.length) order = Cole.shuffle(level.ops.slice());
+    const preferred = order.shift();
+    let built = null;
+    for (let attempt = 0; attempt < 300 && !built; attempt++) {
+      const p = attempt < 100 ? preferred : pickOne(level.ops);
+      const made = CALC_KINDS[p.kind](p);
+      if (!made) continue;
+      if (seen.has(made.key) && attempt < 250) continue;
+      built = { p, made };
+    }
+    if (!built) throw new Error(`config.calculo: no se pudo generar una operación para ${courseId}`);
+    const { p, made } = built;
+    seen.add(made.key);
+    const scale = p.scale || 1;
+    const step = p.step || 1;
+    const fmt = v => formatCalc(v, scale);
+    const w = cfg.words;
+    const vars = {};
+    Object.keys(made.vars).forEach(k => {
+      const v = made.vars[k];
+      if (Array.isArray(v)) vars[k] = `${fmt(v[0])} ${CALC_SYMBOLS[v[1]]} ${fmt(v[2])} = ${fmt(v[3])}`;
+      else vars[k] = ['num', 'den', 'zeros', 'p'].includes(k) ? String(v) : fmt(v);
+    });
+    vars.answer = fmt(made.answer);
+    let expr, spoken;
+    if (made.op) {
+      expr = made.op.map(t => (typeof t === 'number' ? fmt(t) : CALC_SYMBOLS[t] || t)).join(' ').replace(/\( /g, '(').replace(/ \)/g, ')');
+      spoken = made.op.map(t => (typeof t === 'number' ? fmt(t) : w[t])).join(' ');
+    } else {
+      expr = fillCalc(cfg.show[made.show], vars);
+      spoken = fillCalc(w[made.show], vars);
+    }
+    if (made.show === 'fraction') {
+      const frac = `<span class="calc-frac"><span>${made.vars.num}</span><span>${made.vars.den}</span></span>`;
+      expr = fillCalc(cfg.show.fraction, { ...vars, frac });
+      spoken = fillCalc(w.fraction, { ...vars, frac: w.fractions[`${made.vars.num}/${made.vars.den}`] });
+    }
+    if (made.vars.zeros !== undefined) vars.zeros = w.zeros[made.vars.zeros];
+    if (made.show === 'percent') vars.part = w.percentParts[made.vars.p];
+    if (p.scale) Object.assign(vars, { ai: String(made.vars.a), bi: String(made.vars.b), ri: String(made.answer), units: w.units[scale], sign: CALC_SYMBOLS[made.op[1]] });
+    const answerLabel = fmt(made.answer);
+    const distractors = calcDistractors(made, scale, step).map(fmt);
+    const prompt = cfg.prompt;
+    const say = fillCalc(cfg.say, { expr: spoken });
+    rounds.push({
+      prompt,
+      say,
+      visual: `<div class="calc" role="img" aria-label="${spoken.replace(/"/g, '')}"><span class="calc-expr">${expr}</span><span class="calc-eq" aria-hidden="true">=</span><span class="calc-blank">?</span></div>`,
+      options: Cole.shuffle([{ label: answerLabel, correct: true }, ...distractors.map(label => ({ label }))]),
+      explanation: fillCalc(cfg.explain[made.explain], vars),
+      meta: { kind: p.kind, key: made.key, answer: made.answer / scale, scale }
+    });
+  }
+  return rounds;
+}
+
+/* ==========================================================================
    Sopa de letras (WordSearchEngine, config.wordsearch). Cada ronda es un tema de
    data.themes con varias palabras escondidas en una cuadrícula. Tamaño, nº de
    palabras, longitudes, direcciones y uso de la Ñ por curso viven en el JSON.
