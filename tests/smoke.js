@@ -54,6 +54,12 @@ pages.push(...guidePages.filter(p => !only || p.includes(only)));
     } else if (!(await page.$('.catalog-card, .game-card, .course-card, .seo-card'))) {
       problems.push('la página no muestra contenido');
     }
+    // catálogo: la ficha ⓘ carga el .game.js del juego al pulsarla
+    if (rel === 'contenido.html' && await page.$('[data-open-curriculum]')) {
+      await page.click('[data-open-curriculum]');
+      const opened = await page.waitForSelector('#cole-modal:not([hidden]) #modal-title', { timeout: 5000 }).catch(() => null);
+      if (!opened) problems.push('la ficha ⓘ no se abre');
+    }
     const unique = [...new Set(problems)];
     if (unique.length) { failures++; console.log(`✗ ${rel}\n    ${unique.slice(0, 4).join('\n    ')}`); }
     await page.close();

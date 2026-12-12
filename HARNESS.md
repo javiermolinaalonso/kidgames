@@ -23,6 +23,7 @@ primaria/
 │   │   ├── visuals.js          # SVG de formas, pizza, mezcla de colores
 │   │   ├── tokens.js           # resolveTokens(): {img:..}, {shape:..}, {swatch:..}...
 │   │   ├── rounds.js           # selección por curso y generadores de rondas aleatorias
+│   │   ├── catalog-index.js    # GENERADO: índice ligero de juegos para portada y catálogo
 │   │   └── upcoming.js         # propuestas futuras (catálogo)
 │   ├── engines/
 │   │   ├── GameEngine.js       # Base: ciclo de ronda, feedback, resultados + registerEngine()
@@ -56,7 +57,9 @@ basta con cambiarla y ejecutar `npm run build`). `tests/check-seo.js` comprueba 
 
 La portada (tarjetas de curso y juegos por área) y el catálogo (`contenido.html`) también salen
 en el HTML: `scripts/lib/catalog.js` los rellena entre marcas `<!-- build:<nombre> -->`; el JS solo
-cambia de etapa y pone las estrellas. El sitemap lleva `<lastmod>`: `scripts/lastmod.json` guarda
+cambia de etapa y pone las estrellas. Estas dos páginas no cargan los `.game.js`: usan `js/data/catalog-index.js`
+(generado, solo `id`, `title`, `emoji`, `area`, `courses` y `level`), y la ficha ⓘ trae el `.game.js`
+y `curriculum.js` al pulsarla (`GameRegistry.loadFull`, `Cole.openCurriculum`). El sitemap lleva `<lastmod>`: `scripts/lastmod.json` guarda
 una huella de lo que se lee en cada página (y de los datos del juego) y la fecha solo cambia si cambia.
 
 **Imágenes para compartir:** `npm run og` dibuja con Chrome una imagen 1200×630 por ficha y por curso

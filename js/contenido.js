@@ -19,12 +19,7 @@
       button.addEventListener('click', () => window.print());
     });
 
-    /* Ficha curricular de cada tarjeta */
-    document.addEventListener('click', event => {
-      const button = event.target.closest('[data-open-curriculum]');
-      if (!button) return;
-      Cole.openCurriculum(button.dataset.openCurriculum);
-    });
+    /* La ficha curricular de cada tarjeta (ⓘ) la abre core.js: carga el .game.js del juego al pulsarla. */
   }
 
   document.addEventListener('DOMContentLoaded', init);

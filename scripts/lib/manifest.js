@@ -10,6 +10,10 @@ const gameFiles = list('js/games', /\.game\.js$/).map(f => `js/games/${f}`);
 const DATA = ['js/data/paths.js', 'js/data/courses.js', 'js/data/areas.js', 'js/data/curriculum.js'];
 const GAME_DATA = ['js/data/visuals.js', 'js/data/tokens.js', 'js/data/rounds.js', 'js/DataProvider.js'];
 const REGISTRY = 'js/games/GameRegistry.js';
+// Índice ligero de juegos (id, título, emoji, área, cursos, nivel) que genera scripts/build.js para la
+// portada y el catálogo: no cargan los 50+ .game.js. La ficha ⓘ trae el .game.js y curriculum.js al pulsarla.
+const CATALOG_INDEX = 'js/data/catalog-index.js';
+const INDEX_FIELDS = ['id', 'title', 'emoji', 'area', 'courses', 'level'];
 
 /** Archivo de motor que registra un modo: registerEngine('modo', Clase) al principio de línea. */
 function engineFile(mode) {
@@ -20,7 +24,8 @@ function engineFile(mode) {
 
 const sets = {
   play: [...DATA, ...GAME_DATA, 'js/core.js', ...engines, REGISTRY, ...gameFiles],
-  list: [...DATA, 'js/core.js', REGISTRY, ...gameFiles]
+  list: [...DATA, 'js/core.js', REGISTRY, ...gameFiles],
+  index: ['js/data/paths.js', 'js/data/courses.js', 'js/data/areas.js', 'js/core.js', REGISTRY, CATALOG_INDEX]
 };
 
 // CSS: orden de la cascada (el de la hoja original, dividida por secciones). Los motores nuevos
@@ -57,4 +62,4 @@ const CSS_ORDERED = [
 ];
 const CSS = [...CSS_ORDERED, ...list('css/engines', /\.css$/).map(f => `css/engines/${f}`).filter(f => !CSS_ORDERED.includes(f))];
 
-module.exports = { CSS, CSS_ORDERED, ROOT, read, list, engines, gameFiles, DATA, GAME_DATA, REGISTRY, engineFile, sets };
+module.exports = { CSS, CSS_ORDERED, ROOT, read, list, engines, gameFiles, DATA, GAME_DATA, REGISTRY, CATALOG_INDEX, INDEX_FIELDS, engineFile, sets };

@@ -10,13 +10,13 @@
  * Añadir un juego  = crear js/games/id.game.js   (se detecta solo).
  */
 const fs = require('fs'), vm = require('vm'), path = require('path');
-const { CSS, ROOT, read, engines, gameFiles, DATA, GAME_DATA, REGISTRY, engineFile, sets } = require('./lib/manifest');
+const { CSS, ROOT, read, engines, gameFiles, DATA, GAME_DATA, REGISTRY, CATALOG_INDEX, INDEX_FIELDS, engineFile, sets } = require('./lib/manifest');
 const CHECK = process.argv.includes('--check');
 
 const pages = {
-  'index.html': [...sets.list, 'js/app.js'],
+  'index.html': [...sets.index, 'js/app.js'],
   'juegos.html': [...sets.list, 'js/app.js'],
-  'contenido.html': [...sets.list, 'js/contenido.js'],
+  'contenido.html': [...sets.index, 'js/contenido.js'],
   'juego.html': sets.play
 };
 
@@ -39,6 +39,16 @@ function write(file, content) {
   changed.push(file);
   if (!CHECK) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, content); }
 }
+
+// --- índice ligero de juegos para la portada y el catálogo (sin fichas curriculares ni textos SEO)
+const indexEntries = Object.values(games).sort((a, b) => a.id.localeCompare(b.id))
+  .map(g => '  ' + JSON.stringify(Object.fromEntries(INDEX_FIELDS.map(k => [k, g[k]]))));
+write(CATALOG_INDEX, `/* GENERADO por scripts/build.js a partir de js/games/*.game.js (no editar).
+   Índice ligero para la portada y el catálogo; la ficha completa se carga al abrir ⓘ (Cole.openCurriculum). */
+GameRegistry.addIndex([
+${indexEntries.join(',\n')}
+]);
+`);
 
 const tag = (src, prefix) => `  <script src="${prefix}${src}" defer></script>`;
 

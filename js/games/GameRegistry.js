@@ -7,6 +7,27 @@
  * GameRegistry - Registro central de juegos.
  * Permite registrar juegos desde archivos individuales y obtenerlos por ID.
  */
+/**
+ * Carga un script de la app una sola vez (ruta relativa a la raíz, ver appUrl en paths.js).
+ * @param {string} path
+ * @returns {Promise<void>}
+ */
+const loadScriptOnce = (() => {
+  const pending = {};
+  return path => {
+    if (!pending[path]) {
+      pending[path] = new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = appUrl(path);
+        script.onload = () => resolve();
+        script.onerror = () => { delete pending[path]; script.remove(); reject(new Error(`No se pudo cargar ${path}`)); };
+        document.head.appendChild(script);
+      });
+    }
+    return pending[path];
+  };
+})();
+
 const GameRegistry = {
   _games: [],
   _byId: {},
@@ -20,12 +41,46 @@ const GameRegistry = {
       console.error('GameRegistry: El juego debe tener un ID');
       return;
     }
-    if (this._byId[game.id]) {
+    const existing = this._byId[game.id];
+    if (existing && !existing.stub) {
       console.warn(`GameRegistry: El juego "${game.id}" ya está registrado`);
       return;
     }
-    this._games.push(game);
+    // La ficha completa sustituye a la entrada del índice ligero, en el mismo sitio de la lista
+    if (existing) this._games[this._games.indexOf(existing)] = game;
+    else this._games.push(game);
     this._byId[game.id] = game;
+  },
+
+  /**
+   * Registra el índice ligero (js/data/catalog-index.js): solo id, título, emoji, área, cursos y nivel.
+   * Basta para las estrellas y «Sorpréndeme»; la ficha completa (.game.js) se carga con loadFull().
+   * @param {Object[]} entries
+   */
+  addIndex(entries) {
+    entries.forEach(entry => {
+      if (!this._byId[entry.id]) this.add({ ...entry, stub: true });
+    });
+  },
+
+  _loading: {},
+
+  /**
+   * Garantiza que el juego tiene su ficha completa (carga js/games/<id>.game.js si solo está en el índice).
+   * @param {string} id
+   * @returns {Promise<Object|null>}
+   */
+  loadFull(id) {
+    const game = this.get(id);
+    if (!game) return Promise.resolve(null);
+    if (!game.stub) return Promise.resolve(game);
+    if (!this._loading[id]) {
+      this._loading[id] = loadScriptOnce(`js/games/${id}.game.js`).then(() => this.get(id), error => {
+        delete this._loading[id];
+        throw error;
+      });
+    }
+    return this._loading[id];
   },
 
   /**
