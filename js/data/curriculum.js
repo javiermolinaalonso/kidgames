@@ -13,6 +13,8 @@
    Textos de búsqueda de la ficha (opcional, campo `seo` del .game.js): pageCopy().
      seo: { title, h1, lead, description, anchor, enCasa: [],
             cursos: { p3: { practica, ejemplos: [{ title, match, only, answer, n }] } } }
+     Si hay `cursos`, solo los cursos listados tienen textos de búsqueda; el resto queda como estaba.
+     ejemplos: con `explain: true` el ejemplo (y su `match`) es la explicación de la ronda, no el enunciado.
      En los textos, {curso}, {duracion} y {practica} se sustituyen por los del curso.
      El nombre del juego en su interfaz sigue siendo game.title.
    ========================================================================== */
@@ -86,6 +88,7 @@ const Curriculum = (() => {
   function pageCopy(game, course) {
     const s = game && game.seo;
     if (!s || !course || !(game.courses || []).includes(course.id)) return null;
+    if (s.cursos && !s.cursos[course.id]) return null;
     const own = (s.cursos && s.cursos[course.id]) || {};
     const vars = { curso: course.name, duracion: game.duration || '', practica: own.practica || '' };
     const fill = t => String(t || '').replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));

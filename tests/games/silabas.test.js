@@ -31,4 +31,14 @@ describe('Detective de sílabas', () => {
     expect(game.courses).toContain('p1');
     expect(game.courses).toContain('p2');
   });
+
+  it('textos de búsqueda solo en 1º: contar sílabas, sin cambiar el nombre', () => {
+    const c = Curriculum.pageCopy(game, COURSE_BY_ID.p1);
+    expect(c.title).toBe('Juego para contar sílabas en 1º de Primaria | ColeJuegos');
+    expect(c.lead).toContain('no se separan por escrito ni se forman palabras');
+    expect(c.lead).toContain('«pelota»');
+    expect(/\{\w+\}/.test(c.title + c.h1 + c.lead + c.description + c.enCasa.join(''))).toBe(false);
+    expect(Curriculum.pageCopy(game, COURSE_BY_ID.p2)).toBe(null);
+    expect(game.title).toBe('Detective de sílabas');
+  });
 });

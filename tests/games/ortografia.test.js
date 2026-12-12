@@ -40,4 +40,16 @@ describe('Cazador de erratas', () => {
     expect(OrtografiaGame.curriculum.source).toContain('educagob');
   });
 
+  it('textos de búsqueda solo en 4º: ortografía b/v, g/j y h, sin llamarlo dictado', () => {
+    const c = Curriculum.pageCopy(OrtografiaGame, COURSE_BY_ID.p4);
+    expect(c.title).toBe('Juego de ortografía para 4º de Primaria | ColeJuegos');
+    const all = c.title + c.h1 + c.lead + c.description + c.enCasa.join('');
+    expect(/dictado/i.test(all)).toBe(false);
+    expect(/\{\w+\}/.test(all)).toBe(false);
+    expect(c.ejemplos.map(e => e.title)).toEqual(['B o V', 'G o J', 'H']);
+    expect(Curriculum.pageCopy(OrtografiaGame, COURSE_BY_ID.p5)).toBe(null);
+    expect(Curriculum.pageCopy(OrtografiaGame, COURSE_BY_ID.p6)).toBe(null);
+    expect(OrtografiaGame.title).toBe('Cazador de erratas');
+  });
+
 });
