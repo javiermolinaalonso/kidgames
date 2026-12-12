@@ -2,7 +2,7 @@
 /**
  * Ejecutor de tests: npm test
  *  1. Sintaxis de todos los .js (node --check)
- *  2. Páginas al día (scripts/build.js --check), SEO de las páginas indexables (tests/check-seo.js) portada (tests/check-home.js), catálogo (tests/check-catalog.js), despliegue (tests/check-deploy.js) y copia de la app Android (tests/check-app.js)
+ *  2. Páginas al día (scripts/build.js --check), SEO de las páginas indexables (tests/check-seo.js) portada (tests/check-home.js), catálogo (tests/check-catalog.js), despliegue (tests/check-deploy.js) copia de la app Android (tests/check-app.js) y app:diff/app:release (tests/check-app-release.js)
  *  3. Datos de los juegos (tests/validate-data.js)
  *  4. Tests unitarios y de motores (tests/**\/*.test.js) en jsdom
  *  5. Contrato: cada juego en cada curso se juega completo hasta los resultados
@@ -52,6 +52,8 @@ async function main() {
   deploy.ok ? ok(deploy.out.replace('✓ ', '')) : bad('\n' + deploy.out);
   const appCopy = sh('tests/check-app.js', []);
   appCopy.ok ? ok(appCopy.out.replace('✓ ', '')) : bad('\n' + appCopy.out);
+  const appRelease = sh('tests/check-app-release.js', []);
+  appRelease.ok ? ok(appRelease.out.replace('✓ ', '')) : bad('\n' + appRelease.out);
 
   const { CSS } = require('../scripts/lib/manifest');
   const onDisk = walk(path.join(ROOT, 'css'), /\.css$/).map(f => path.relative(ROOT, f).split(path.sep).join('/'));

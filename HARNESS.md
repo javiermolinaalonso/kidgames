@@ -247,5 +247,7 @@ Lleva dentro una copia de la web (`app/www/`, no se versiona) que monta `scripts
 publica `pages.yml` (`scripts/lib/deploy.js`), sin estadísticas, con los enlaces a carpetas pasados a `index.html` y
 con `app/web/app-native.js` (puerta para adultos en los enlaces externos y voz con el motor del sistema).
 `tests/check-app.js` lo comprueba en `npm test`. Requisitos, comandos, firma y lista para Google Play:
-**[`app/README.md`](app/README.md)**. Si un cambio de la web añade un recurso externo, un servicio o datos que se
+**[`app/README.md`](app/README.md)**. Qué falta por llegar a la app desde la última versión publicada (etiqueta
+`android-v<versionName>`): `npm run app:diff`; publicar otra: `npm run app:release -- <patch|minor|major>` (ver
+«Publicar una versión nueva» en `app/README.md`). Si un cambio de la web añade un recurso externo, un servicio o datos que se
 envían, revisa también la copia de la app y el apartado de la app en `privacidad.html` (`scripts/lib/legal.js`).

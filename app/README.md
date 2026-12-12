@@ -33,6 +33,8 @@ Desde `app/`, la primera vez: `npm install`.
 | `npm run open` | Abre el proyecto en Android Studio |
 | `npm run apk:debug` | APK de depuración: `android/app/build/outputs/apk/debug/app-debug.apk` |
 | `npm run aab:release` | AAB para Google Play: `android/app/build/outputs/bundle/release/app-release.aab` |
+| `npm run diff` | Qué ha cambiado en la web desde la última versión publicada (igual que `npm run app:diff` en la raíz) |
+| `npm run app:release -- patch` | Publica una versión nueva (ver «Publicar una versión nueva») |
 
 Lo normal tras cambiar la web: `npm run sync && npm run apk:debug`.
 
@@ -91,12 +93,43 @@ Vuelve atrás en la webview; en la portada (o si no hay historial) sale de la ap
    keyPassword=...
    ```
 
-3. Sube `versionCode` (y `versionName`) en `android/app/build.gradle` en cada versión.
-4. `npm run sync && npm run aab:release` → `android/app/build/outputs/bundle/release/app-release.aab`.
-   Sin `keystore.properties`, el AAB sale sin firmar.
-5. En Google Play, activa la firma de apps de Google Play: tu clave es solo de subida.
+3. Cada versión se publica con `npm run app:release` (siguiente apartado), que sube `versionCode` y `versionName`.
+   A mano: `npm run sync && npm run aab:release` → `android/app/build/outputs/bundle/release/app-release.aab`
+   (sin `keystore.properties`, el AAB sale sin firmar; `app:release` en cambio para).
+4. En Google Play, activa la firma de apps de Google Play: tu clave es solo de subida.
 
 No hay CI de publicación: el AAB se genera y se sube a mano.
+
+## Publicar una versión nueva
+
+La app lleva el contenido dentro, así que los cambios de la web no llegan hasta que se publica otra versión.
+
+**Etiquetas**: cada versión que se sube a Play lleva una etiqueta git anotada `android-v<versionName>`
+(por ejemplo, `android-v1.0.1`). La crea `app:release`; no se crean a mano. La primera se creará con el primer
+`app:release` real.
+
+1. **`npm run app:diff`** (raíz; o `npm run diff` en `app/`): compara `HEAD` con la última etiqueta `android-v*`
+   (`--ref=main` para otra rama; `--json` para scripts). Sin etiquetas, lista todo como primera versión. Muestra los
+   juegos nuevos y retirados (`js/games/*.game.js`), los juegos con cambios (datos `data/games/*.json` con el
+   nº de elementos antes → después, y lógica `.game.js`), los cambios comunes (motores, `js/`, `css/`, `img/`,
+   `data/`, páginas, `app/web/`, `scripts/app-web.js` y el código nativo de `android/app/src/`), la versión actual y
+   los días desde la etiqueta. No cuenta lo que no llega a la app: lo que no publica `pages.yml` (tests, docs,
+   `.github/`, `HARNESS.md`...) ni las exclusiones de `scripts/app-web.js` (`robots.txt`, `sitemap.xml`...).
+   **Recomendación**: «publicar» si es la primera versión, hay algún juego nuevo o retirado, cambia un motor o han
+   pasado más de 30 días desde la etiqueta con algún cambio; si no, «sin cambios relevantes».
+2. **`npm run app:release -- <patch|minor|major>`** (raíz o `app/`; primero con `--dry-run`, que lo enseña todo
+   sin cambiar nada):
+   - para, sin tocar nada, si falta `android/keystore.properties`, si no estás en `main` al día con `origin/main`,
+     si hay cambios sin commit o si `npm test` falla;
+   - sube `versionCode` (+1) y `versionName` en `android/app/build.gradle` y `version` en `package.json`;
+   - `npm run sync` y `npm run aab:release` (si fallan, deshace el cambio de versión);
+   - escribe las notas para Play Console en `release-notes/<versionName>.txt` (`<es-ES>…</es-ES>`, ≤ 500 caracteres);
+   - hace commit y crea la etiqueta `android-v<versionName>` en local. **No hace push ni sube nada.**
+3. En Play Console, crea la versión con el AAB (`android/app/build/outputs/bundle/release/app-release.aab`) y pega
+   las notas de `release-notes/<versionName>.txt`.
+4. `git push origin main --follow-tags`.
+
+La lógica está en `scripts/lib/app-release.js` y la prueba `tests/check-app-release.js` (dentro de `npm test`).
 
 ## Lista para Google Play
 

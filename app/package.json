@@ -4,6 +4,9 @@
   "private": true,
   "description": "App Android de ColeJuegos (Capacitor) con la web incluida: funciona sin conexión",
   "scripts": {
+    "diff": "node ../scripts/app-diff.js",
+    "app:diff": "node ../scripts/app-diff.js",
+    "app:release": "node ../scripts/app-release.js",
     "www": "node ../scripts/app-web.js",
     "sync": "npm run www && npx cap sync android",
     "open": "npx cap open android",
