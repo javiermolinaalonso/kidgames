@@ -2,7 +2,7 @@
 /**
  * Ejecutor de tests: npm test
  *  1. Sintaxis de todos los .js (node --check)
- *  2. Páginas al día (scripts/build.js --check), SEO de las páginas indexables (tests/check-seo.js) portada (tests/check-home.js), catálogo (tests/check-catalog.js) y despliegue (tests/check-deploy.js)
+ *  2. Páginas al día (scripts/build.js --check), SEO de las páginas indexables (tests/check-seo.js) portada (tests/check-home.js), catálogo (tests/check-catalog.js), despliegue (tests/check-deploy.js) y copia de la app Android (tests/check-app.js)
  *  3. Datos de los juegos (tests/validate-data.js)
  *  4. Tests unitarios y de motores (tests/**\/*.test.js) en jsdom
  *  5. Contrato: cada juego en cada curso se juega completo hasta los resultados
@@ -35,7 +35,7 @@ function sh(cmd, args) {
 
 async function main() {
   stage('1. Sintaxis');
-  const files = [...walk(path.join(ROOT, 'js'), /\.js$/), ...walk(path.join(ROOT, 'scripts'), /\.js$/), ...walk(path.join(ROOT, 'tests'), /\.js$/)];
+  const files = [...walk(path.join(ROOT, 'js'), /\.js$/), ...walk(path.join(ROOT, 'scripts'), /\.js$/), ...walk(path.join(ROOT, 'tests'), /\.js$/), ...walk(path.join(ROOT, 'app', 'web'), /\.js$/)];
   const syntax = files.filter(f => !sh('--check', [f]).ok);
   syntax.length ? syntax.forEach(f => bad(`error de sintaxis: ${path.relative(ROOT, f)}`)) : ok(`${files.length} archivos`);
 
@@ -50,6 +50,8 @@ async function main() {
   catalogCheck.ok ? ok(catalogCheck.out.replace('✓ ', '')) : bad('\n' + catalogCheck.out);
   const deploy = sh('tests/check-deploy.js', []);
   deploy.ok ? ok(deploy.out.replace('✓ ', '')) : bad('\n' + deploy.out);
+  const appCopy = sh('tests/check-app.js', []);
+  appCopy.ok ? ok(appCopy.out.replace('✓ ', '')) : bad('\n' + appCopy.out);
 
   const { CSS } = require('../scripts/lib/manifest');
   const onDisk = walk(path.join(ROOT, 'css'), /\.css$/).map(f => path.relative(ROOT, f).split(path.sep).join('/'));

@@ -97,6 +97,7 @@ con `seo.guidePage`: HTML sin JavaScript, imprimible (`css/pages/guias.css`), en
 | `npm run test:data` | Solo valida `data/games/*.json` |
 | `npm run smoke` | Navegador real (Chrome, `CHROME_PATH` si no está en la ruta típica) |
 | `npm run new:engine -- <modo> <Nombre>` | Crea motor + test y ejecuta build |
+| `node scripts/app-web.js` | Monta `app/www/`, la copia de la web para la app Android (ver [App Android](#app-android)) |
 
 Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador y los tests lo comprueban).
 
@@ -238,3 +239,13 @@ La hoja de estilos está dividida en `css/base`, `layout`, `pages`, `game`, `eng
 (la cascada) está en `CSS_ORDERED` de `scripts/lib/manifest.js`; `npm run build` escribe los `<link>` de todas las páginas
 y `npm test` falla si hay un `.css` que no esté en el manifiesto. Un motor o tipo de juego nuevo añade su propio
 `css/engines/<modo>.css` (el scaffolder lo crea) y se carga solo, al final. Los `@media` generales siguen en `motion/responsive.css`.
+
+## App Android
+
+La app de Android (Capacitor) vive en `app/` con su propio `package.json`: la web no depende de Capacitor.
+Lleva dentro una copia de la web (`app/www/`, no se versiona) que monta `scripts/app-web.js` a partir de lo que
+publica `pages.yml` (`scripts/lib/deploy.js`), sin estadísticas, con los enlaces a carpetas pasados a `index.html` y
+con `app/web/app-native.js` (puerta para adultos en los enlaces externos y voz con el motor del sistema).
+`tests/check-app.js` lo comprueba en `npm test`. Requisitos, comandos, firma y lista para Google Play:
+**[`app/README.md`](app/README.md)**. Si un cambio de la web añade un recurso externo, un servicio o datos que se
+envían, revisa también la copia de la app y el apartado de la app en `privacidad.html` (`scripts/lib/legal.js`).

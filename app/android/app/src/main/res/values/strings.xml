@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ColeJuegos</string>
+    <string name="title_activity_main">ColeJuegos</string>
+    <string name="package_name">es.colejuegos.app</string>
+    <string name="custom_url_scheme">es.colejuegos.app</string>
+</resources>
