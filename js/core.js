@@ -258,8 +258,19 @@ const Cole = (() => {
    * (Curriculum.curriculumFor); sin curso (catálogo), la general del juego.
    */
   function openCurriculum(gameId, courseId) {
-    const game = GameRegistry.get(gameId);
-    if (!game) return;
+    const entry = GameRegistry.get(gameId);
+    if (!entry) return;
+    // Portada y catálogo solo cargan el índice ligero: la ficha (.game.js) y el currículo se traen al abrirla
+    if (entry.stub || typeof Curriculum === 'undefined') {
+      Promise.all([GameRegistry.loadFull(gameId), typeof Curriculum === 'undefined' ? loadScriptOnce('js/data/curriculum.js') : null])
+        .then(() => { if (!GameRegistry.get(gameId).stub && typeof Curriculum !== 'undefined') openCurriculum(gameId, courseId); })
+        .catch(() => {
+          // sin conexión o archivo que falta: la ficha estática del juego tiene el mismo currículo
+          window.location.href = gameUrl(gameId, courseId || entry.courses[0]);
+        });
+      return;
+    }
+    const game = entry;
     const course = (typeof COURSE_BY_ID !== 'undefined' && COURSE_BY_ID[courseId]) || null;
     const c = Curriculum.curriculumFor(game, course);
     const modal = ensureModal();
@@ -303,7 +314,8 @@ ${c.clave.length ? `
       </div>
 
       <button class="btn btn-primary btn-block" type="button" data-modal-close>Entendido</button>`;
-    lastFocused = document.activeElement;
+    // si ya estaba abierta, el foco al cerrar vuelve al botón que la abrió
+    if (modal.hidden) lastFocused = document.activeElement;
     modal.hidden = false;
     document.body.classList.add('modal-open');
     modal.querySelector('.modal-close').focus();
