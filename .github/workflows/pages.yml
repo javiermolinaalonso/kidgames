@@ -42,7 +42,7 @@ jobs:
           mkdir _site
           cp *.html robots.txt sitemap.xml manifest.webmanifest _site/
           key=$(node -p "require('./package.json').config.indexnow || ''"); [ -n "$key" ] && cp "$key.txt" _site/
-          cp -r css js data cursos img _site/
+          cp -r css js data cursos img guias _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
