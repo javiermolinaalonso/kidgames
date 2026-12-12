@@ -52,10 +52,12 @@ function chosenExamples(game, courseId, groups) {
   const rounds = ((data && data.rounds) || game.rounds || []).filter(r => !r.courses || r.courses.includes(courseId));
   return groups.map(g => {
     const re = g.match ? new RegExp(g.match) : null;
-    const picked = rounds.filter(r => (!g.only || (r.courses && r.courses.length === 1)) && (!re || re.test(plain(r.prompt))));
+    // explain: el ejemplo es la explicación de la ronda (rondas sin enunciado propio o con enunciado genérico)
+    const src = r => plain(g.explain ? r.explanation : r.prompt);
+    const picked = rounds.filter(r => (!g.only || (r.courses && r.courses.length === 1)) && src(r) && (!re || re.test(src(r))));
     const text = r => {
       const ok = (r.options || []).find(o => o.correct);
-      return plain(r.prompt) + (g.answer && ok ? ` Respuesta: ${plain(ok.label)}.` : '');
+      return src(r) + (g.answer && ok ? ` Respuesta: ${plain(ok.label)}.` : '');
     };
     return { title: g.title, items: spread([...new Set(picked.map(text))], g.n || 4) };
   }).filter(g => g.items.length);

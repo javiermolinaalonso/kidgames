@@ -122,6 +122,21 @@ const PRIMER = /criterios-evaluacion-primer-ciclo\.html$/, SEGUNDO = /criterios-
       if (!new RegExp(`<a href="[^"]*${c}/${game}\\.html">[^<]*${skill.toLowerCase()} para`, 'i').test(areaHtml)) err(`la página de ${areaDir} no la enlaza con ancla descriptiva`);
     });
   }
+  // CJ-11: pilotos de un solo curso (sílabas 1º, ortografía 4º); en los demás cursos, ficha general
+  for (const [rel, re, areaDir] of [
+    ['cursos/1-primaria/silabas.html', /<title>Juego para contar sílabas en 1º de Primaria \| ColeJuegos<\/title>/, 'cursos/1-primaria/lengua-castellana/index.html'],
+    ['cursos/4-primaria/ortografia.html', /<title>Juego de ortografía para 4º de Primaria \| ColeJuegos<\/title>/, 'cursos/4-primaria/lengua-castellana/index.html']
+  ]) {
+    const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    if (!re.test(html)) errors.push(`${rel}: título de búsqueda`);
+    if (!/<p class="game-lead">[^<]*sin registro/.test(html)) errors.push(`${rel}: falta la entradilla`);
+    const ex = (html.match(/<h3>Ejemplos de retos[\s\S]*?<\/section>/) || [''])[0];
+    if ([...ex.matchAll(/<li>/g)].length < 3) errors.push(`${rel}: pocos ejemplos`);
+    if (!fs.readFileSync(path.join(ROOT, areaDir), 'utf8').includes(rel.split('/').slice(1).join('/') + '">')) errors.push(`${areaDir}: no enlaza ${rel}`);
+  }
+  for (const rel of ['cursos/2-primaria/silabas.html', 'cursos/5-primaria/ortografia.html', 'cursos/6-primaria/ortografia.html']) {
+    if (fs.readFileSync(path.join(ROOT, rel), 'utf8').includes('class="game-lead"')) errors.push(`${rel}: no debería tener textos de búsqueda`);
+  }
   if (!/Tablas de multiplicar para 3º de Primaria: juego online/.test(fs.readFileSync(path.join(ROOT, 'cursos/3-primaria/tablas.html'), 'utf8'))) errors.push('tablas 3º: título de búsqueda');
   if (!/<title>Juego de comprensión lectora para 2º de Primaria/.test(fs.readFileSync(path.join(ROOT, 'cursos/2-primaria/lectura.html'), 'utf8'))) errors.push('lectura 2º: título de búsqueda');
 }

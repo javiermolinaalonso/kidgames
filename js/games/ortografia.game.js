@@ -42,6 +42,30 @@ const OrtografiaGame = {
     clave: ['CCL', 'CPSAA'],
     source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/lengua-castellana/criterios-evaluacion-segundo-ciclo.html'
   },
+  // Textos de búsqueda solo en 4º (Curriculum.pageCopy): su banco tiene b/v, g/j y h. En 5º y 6º,
+  // ficha general hasta revisar sus bancos. No es un dictado: se elige la palabra bien escrita.
+  seo: {
+    title: 'Juego de ortografía para {curso} | ColeJuegos',
+    h1: 'Ortografía para {curso}: b/v, g/j y h',
+    lead: 'Elige la palabra bien escrita y repasa b/v, g/j y h con reglas como -bir, -aje o hue-. {curso} · {duracion} · sin registro.',
+    description: 'Juego online de ortografía para {curso}: elige la palabra bien escrita y practica {practica}. Gratis, sin registro ni anuncios.',
+    anchor: 'Juego de ortografía para {curso}',
+    enCasa: [
+      'Una partida son 6 palabras y dura unos {duracion}: sirve para repasar antes de escribir un texto o al corregirlo.',
+      'Antes de elegir, decid en voz alta qué regla ayuda: hue- lleva H, -aje lleva J, br- y bl- llevan B.',
+      'Al terminar, apuntad las palabras que han costado y buscadlas en el diccionario.'
+    ],
+    cursos: {
+      p4: {
+        practica: 'b/v, g/j y h, además de ll/y y m antes de p y b',
+        ejemplos: [
+          { title: 'B o V', match: 'se escriben? con [BV]\\b', explain: true, n: 2 },
+          { title: 'G o J', match: 'se escriben? con [GJ]\\b', explain: true, n: 2 },
+          { title: 'H', match: 'se escribe con H|llevan? H', explain: true, n: 2 }
+        ]
+      }
+    }
+  },
   dataSource: 'ortografia',
   roundCount: 6,
   rounds: []
