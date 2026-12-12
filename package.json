@@ -18,6 +18,7 @@
     "test:data": "node tests/validate-data.js",
     "smoke": "node tests/smoke.js",
     "og": "node scripts/og.js",
+    "app:web": "node scripts/app-web.js",
     "new:engine": "node scripts/new-engine.js"
   },
   "devDependencies": {

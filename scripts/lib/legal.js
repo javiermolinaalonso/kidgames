@@ -4,7 +4,7 @@
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-const UPDATED = '10 de diciembre de 2026';
+const UPDATED = '12 de diciembre de 2026';
 
 /** Claves que la web guarda en el navegador (localStorage). Mantener al día con js/. */
 const STORAGE = [
@@ -101,6 +101,9 @@ function legalPages(config, SITE) {
 
     <h3>4. Voz de los juegos</h3>
     <p>Algunos juegos leen en voz alta las instrucciones con la síntesis de voz de tu navegador. Según el navegador y la voz elegida, el fabricante del navegador puede usar un servicio en línea para generar el audio: en ese caso recibe el texto del juego que se lee, nunca datos que tú hayas escrito. Puedes desactivar la voz con el botón «Sonido».</p>
+
+    <h2>App de ColeJuegos para Android</h2>
+    <p>La app para Android lleva los juegos dentro y funciona sin conexión. <strong>No recoge ni envía datos</strong>: no tiene estadísticas de visitas, ni publicidad, ni cuentas, ni servicios de terceros. El progreso se guarda solo en el dispositivo y se borra al borrar los datos de la app o desinstalarla. La voz usa el motor de texto a voz del propio dispositivo. Los enlaces a otros sitios (por ejemplo, Educagob) no se abren dentro de la app: tras una pregunta para personas adultas, se abren en el navegador.</p>
 
     <h2>Menores de edad</h2>
     <p>ColeJuegos está pensado para niños y niñas, y por eso está diseñado para no necesitar ningún dato personal: no hay cuentas, ni chat, ni formularios, ni publicidad. Si escribes a nuestro correo, te pedimos que lo haga una persona adulta.</p>

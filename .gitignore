@@ -4,3 +4,9 @@ node_modules/
 _site/
 .env
 .env.*
+
+# App (Capacitor): copia generada de la web y claves de firma (nunca en el repo)
+app/www/
+*.jks
+*.keystore
+keystore.properties
