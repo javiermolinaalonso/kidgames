@@ -18,6 +18,8 @@
     "test:data": "node tests/validate-data.js",
     "smoke": "node tests/smoke.js",
     "og": "node scripts/og.js",
+    "app:diff": "node scripts/app-diff.js",
+    "app:release": "node scripts/app-release.js",
     "app:web": "node scripts/app-web.js",
     "new:engine": "node scripts/new-engine.js"
   },
