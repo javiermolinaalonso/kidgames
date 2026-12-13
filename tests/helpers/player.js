@@ -12,6 +12,9 @@ function playStep(doc) {
   const q = s => doc.querySelector(s);
   const live = s => doc.querySelector(`${s}:not([disabled])`);
   if (q('.results-emoji')) return { t: 'done' };
+  // robot programable: antes de pasar de ronda, el programa óptimo debe haber recogido el máximo
+  const prg = q('.prg-result');
+  if (prg && prg.dataset.got !== prg.dataset.max) return { t: 'error', msg: `el programa óptimo recoge ${prg.dataset.got} de ${prg.dataset.max}` };
   const next = live('#next-round');
   if (next) { next.click(); return { t: 'next' }; }
   const start = live('#start-game');
@@ -81,6 +84,33 @@ function playStep(doc) {
     if (!key) return { t: 'error', msg: 'la tecla correcta no está disponible' };
     key.click();
     return { t: 'sudoku' };
+  }
+
+  // robot programable: escribe el programa óptimo leyendo el tablero (programMaxCoins de la
+  // página), lo ejecuta, salta la animación y comprueba que recoge el máximo posible
+  if (q('.prg-board')) {
+    const skip = live('#prg-skip');
+    if (skip && !skip.hidden) { skip.click(); return { t: 'program' }; }
+    if (!q('.prg-tile')) {
+      const boardEl = q('.prg-board'), robot = q('#prg-robot');
+      const at = sel => Array.from(doc.querySelectorAll(sel)).map(el => [+el.dataset.x, +el.dataset.y]);
+      const board = {
+        size: +boardEl.dataset.size, maxMoves: +boardEl.dataset.moves,
+        start: { x: +robot.dataset.x, y: +robot.dataset.y, dir: robot.dataset.dir },
+        coins: at('.prg-cell.is-coin'), walls: at('.prg-cell.is-wall')
+      };
+      const { program } = doc.defaultView.programMaxCoins(board, boardEl.dataset.controls);
+      for (const instr of program) {
+        const key = live(`.prg-key[data-instr="${instr}"]`);
+        if (!key) return { t: 'error', msg: `falta el botón ${instr}` };
+        key.click();
+      }
+      if (!program.length) return { t: 'error', msg: 'tablero sin monedas alcanzables' };
+      return { t: 'program' };
+    }
+    const run = live('#prg-run');
+    if (run && !run.hidden) { run.click(); return { t: 'program' }; }
+    return { t: 'wait' };
   }
 
   // mandalas: elige el primero de la galería y pinta cada sección sin pintar
@@ -191,6 +221,12 @@ function inspectRound(doc) {
   if (doc.querySelector('.map-board')) {
     if (!doc.querySelector('.map-board svg')) issues.push('mapa sin SVG');
     else if (!doc.querySelector('.map-feature.is-live, .map-feature.is-correct')) issues.push('mapa sin elementos que tocar');
+  }
+  if (doc.querySelector('.prg-board')) {
+    const keys = doc.querySelectorAll('.prg-key');
+    if (keys.length !== 4) issues.push('el robot no tiene sus 4 instrucciones');
+    if (!doc.querySelector('.prg-cell.is-coin')) issues.push('tablero del robot sin monedas');
+    if (!doc.querySelector('#prg-robot img')) issues.push('robot sin imagen');
   }
   if (doc.querySelector('.clr-gallery') && doc.querySelectorAll('.clr-option').length < 2) issues.push('galería de mandalas vacía');
   if (doc.querySelector('.clr-main') && doc.querySelectorAll('.clr-color').length < 2) issues.push('paleta sin colores');
