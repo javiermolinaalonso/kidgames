@@ -223,15 +223,30 @@ for (const dataId of targets) {
       if (!(lvl.size >= 3 && lvl.size <= 8) || !(lvl.maxMoves >= 1)) err(`${c}: size o maxMoves inválidos`);
       for (const k of ['coins', 'walls']) if (!Array.isArray(lvl[k]) || lvl[k].length !== 2 || lvl[k][0] > lvl[k][1]) err(`${c}: ${k} debe ser [mínimo, máximo]`);
       if (!(lvl.fixed >= 0 && lvl.fixed <= roundCount)) err(`${c}: fixed entre 0 y roundCount`);
+      // repetición (bucles) y meta: opcionales, desactivadas por defecto
+      const rep = lvl.repeat || o.repeat;
+      const repeat = rep && rep.enabled ? rep.max : 1;
+      if (rep && rep.enabled && !(Number.isInteger(rep.max) && rep.max >= 2 && rep.max <= 4)) err(`${c}: repeat.max debe ser un entero entre 2 y 4`);
+      if (repeat > 1) {
+        for (const k of ['tileRepeat', 'timesTitle', 'timesOption', 'removeStep', 'closeTimes']) if (!t[k]) err(`config.program.texts.${k} falta (repetición)`);
+        if (lvl.runs && !(lvl.runs.length === 2 && lvl.runs[0] >= 1 && lvl.runs[0] <= lvl.runs[1] && lvl.runs[1] <= repeat)) err(`${c}: runs debe ser [mínimo, máximo] dentro de 1…repeat.max`);
+      }
+      if (lvl.goal) {
+        if (!t.noGoal) err('config.program.texts.noGoal falta (meta)');
+        if (!/^\{img:[a-z_]+\/[a-z0-9_]+\}$/.test(((o && o.theme) || {}).goal || '')) err('config.program.theme.goal debe ser un token {img:cat/id}');
+      }
       const own = boards.filter(b => !b.courses || b.courses.includes(c));
       if (own.length < 10) err(`${c}: solo ${own.length} tableros fijos (mínimo 10)`);
       let partial = 0;
       own.forEach((b, i) => {
-        R.programValidateBoard(b, lvl.controls).forEach(e => err(`${c} tablero #${i}: ${e}`));
+        R.programValidateBoard(b, lvl.controls, repeat).forEach(e => err(`${c} tablero #${i}: ${e}`));
+        if (!!lvl.goal !== !!b.goal) err(`${c} tablero #${i}: ${lvl.goal ? 'falta la meta (goal)' : 'tiene meta y el nivel no'}`);
+        // con bucles, sin ellos (×1) no se debe poder llegar al máximo dentro del límite
+        if (repeat > 1 && b.coins && R.programMaxCoins(b, lvl.controls, 1).max >= R.programMaxCoins(b, lvl.controls, repeat).max) err(`${c} tablero #${i}: se llega al máximo sin bucles`);
         if (b.size !== lvl.size || b.maxMoves !== lvl.maxMoves) err(`${c} tablero #${i}: tamaño o límite distintos de los del curso`);
         if (b.coins && (b.coins.length < lvl.coins[0] || b.coins.length > lvl.coins[1])) err(`${c} tablero #${i}: ${b.coins.length} monedas fuera de [${lvl.coins}]`);
         if (b.walls && (b.walls.length < lvl.walls[0] || b.walls.length > lvl.walls[1])) err(`${c} tablero #${i}: ${b.walls.length} ladrillos fuera de [${lvl.walls}]`);
-        if (b.coins && R.programMaxCoins(b, lvl.controls).max < b.coins.length) partial++;
+        if (b.coins && R.programMaxCoins(b, lvl.controls, repeat).max < b.coins.length) partial++;
       });
       if (lvl.partial && !partial) err(`${c}: ningún tablero fijo obliga a elegir camino (partial > 0)`);
       if (!lvl.partial && partial) err(`${c}: hay tableros fijos sin todas las monedas alcanzables y partial es 0`);

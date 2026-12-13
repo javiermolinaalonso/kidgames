@@ -215,6 +215,58 @@
 .prg-result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
 .prg-result .prg-result-actions .btn { margin-left: 0; }
 
+/* ---------- Meta (bandera) ---------- */
+.prg-cell.is-goal { background: #E3F4EC; box-shadow: inset 0 0 0 3px #0F7A61; }
+.prg-goal { display: flex; align-items: center; justify-content: center; width: 70%; height: 70%; }
+.prg-goal .prg-sprite { width: 100%; height: 100%; }
+.prg-cell.is-goal.is-reached { background: #BFE8D3; }
+
+/* ---------- Repetición (bucles): ×n en la ficha y selector grande ---------- */
+.prg-tile { position: relative; }
+.prg-tile-times {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  min-width: 1.4rem;
+  padding: 1px 4px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--sun);
+  color: var(--ink);
+  font-size: .8rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+.prg-tile.is-editing { box-shadow: 0 0 0 3px var(--coral); }
+
+.prg-times {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-xs);
+  background: var(--cream);
+  box-shadow: var(--shadow-sm);
+}
+.prg-times[hidden] { display: none; }
+.prg-times-title { margin: 0; font-family: var(--font-display); font-weight: 800; }
+.prg-times-opts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.prg-times-opt {
+  min-height: 3.5rem;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+.prg-times-opt[aria-pressed="true"] { background: var(--sun); border-color: var(--ink); }
+.prg-times-opt:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.prg-times-more { display: flex; flex-wrap: wrap; gap: 8px; }
+.prg-times-more .btn { flex: 1; }
+
 @media (prefers-reduced-motion: reduce) {
   .prg-robot, .prg-relative .prg-robot-dir, .prg-item { transition: none; }
   .prg-robot.is-bump { animation: none; }

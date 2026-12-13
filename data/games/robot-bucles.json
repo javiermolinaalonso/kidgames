@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-13",
+  "id": "robot-bucles",
+  "config": {
+    "roundCount": 5,
+    "program": {
+      "theme": {
+        "robot": "{img:objects/robot}",
+        "item": "{img:objects/star}",
+        "wall": "{img:objects/brick}",
+        "goal": "{img:objects/chequered_flag}"
+      },
+      "texts": {
+        "prompt": "Programa al robot para recoger las estrellas y terminar en la bandera con {moves} movimientos como máximo",
+        "sayAbsolute": "Escribe el programa con las flechas. Pulsa una ficha del programa para repetirla dos, tres o cuatro veces: una ficha repetida cuenta como un solo movimiento. Puedes usar {moves} movimientos como máximo y el robot tiene que terminar en la bandera. Cuando lo tengas, pulsa Adelante.",
+        "sayRelative": "Escribe el programa: avanza y retrocede mueven el robot una casilla, y los giros lo hacen mirar a otro lado sin moverse. Pulsa una ficha del programa para repetirla varias veces: una ficha repetida cuenta como un solo movimiento. Puedes usar {moves} movimientos como máximo y el robot tiene que terminar en la bandera. Cuando lo tengas, pulsa Adelante.",
+        "explain": "Un bucle repite una instrucción varias veces: «avanza ×3» es lo mismo que escribir «avanza» tres veces, pero ocupa un solo hueco del programa. Así los programas son más cortos y más fáciles de leer.",
+        "instructions": {
+          "up": "Arriba",
+          "down": "Abajo",
+          "left": "Izquierda",
+          "right": "Derecha",
+          "forward": "Avanza",
+          "back": "Retrocede",
+          "turnLeft": "Gira a la izquierda",
+          "turnRight": "Gira a la derecha"
+        },
+        "dirs": {
+          "up": "arriba",
+          "right": "la derecha",
+          "down": "abajo",
+          "left": "la izquierda"
+        },
+        "facing": "mirando hacia",
+        "cell": "fila {row}, columna {col}",
+        "boardLabel": "Tablero de {n} por {n}. El robot está en la {start}. Bandera: {goal}. Estrellas: {items}. Ladrillos: {walls}.",
+        "add": "Añadir: {label}",
+        "tile": "Paso {n}: {label}. Pulsa para quitarlo",
+        "program": "Programa del robot",
+        "pad": "Instrucciones",
+        "counter": "Movimientos: {used} / {max}",
+        "collected": "Estrellas recogidas:",
+        "undo": "Borrar la última",
+        "clear": "Borrar todo",
+        "run": "¡Adelante!",
+        "skip": "Ver el final",
+        "retry": "Otra vez",
+        "idle": "Añade instrucciones y pulsa «¡Adelante!».",
+        "empty": "Primero escribe el programa con los botones.",
+        "full": "Has llegado al límite de movimientos. Prueba a repetir fichas para ahorrar huecos.",
+        "running": "El robot está siguiendo el programa…",
+        "stops": {
+          "edge": "¡Alto! El robot iba a salirse del tablero.",
+          "wall": "¡Alto! Hay un ladrillo en el camino.",
+          "repeat": "¡Alto! El robot ya había pasado por esa casilla.",
+          "limit": "¡Alto! El programa tiene demasiados movimientos."
+        },
+        "result": "Has recogido {got} de {max} estrellas posibles.",
+        "resultAll": "¡Has recogido las {max} estrellas posibles y has llegado a la bandera!",
+        "detail": "Has recogido {got} de {max} estrellas posibles en los {n} tableros.",
+        "tileRepeat": "Paso {n}: {label}, {times} veces. Pulsa para elegir cuántas veces",
+        "timesTitle": "¿Cuántas veces? Paso {n}: {label}",
+        "timesOption": "{times} veces",
+        "removeStep": "Quitar paso",
+        "closeTimes": "Listo",
+        "noGoal": "El robot no ha terminado en la bandera, así que esta vez las estrellas no cuentan."
+      },
+      "byCourse": {
+        "p5": {
+          "controls": "relative",
+          "size": 6,
+          "maxMoves": 7,
+          "coins": [
+            4,
+            6
+          ],
+          "walls": [
+            3,
+            6
+          ],
+          "partial": 0,
+          "fixed": 3,
+          "repeat": {
+            "enabled": true,
+            "max": 3
+          },
+          "runs": [
+            1,
+            3
+          ],
+          "goal": true,
+          "slack": 1
+        },
+        "p6": {
+          "controls": "relative",
+          "size": 7,
+          "maxMoves": 8,
+          "coins": [
+            5,
+            7
+          ],
+          "walls": [
+            4,
+            8
+          ],
+          "partial": 0,
+          "fixed": 3,
+          "repeat": {
+            "enabled": true,
+            "max": 4
+          },
+          "runs": [
+            2,
+            4
+          ],
+          "goal": true,
+          "slack": 1
+        }
+      }
+    }
+  },
+  "boards": [
+    {"courses": ["p5"], "size": 6, "start": {"x": 3, "y": 3, "dir": "left"}, "coins": [[4,3],[5,3],[4,4],[5,4],[5,5]], "walls": [[2,3],[0,2],[4,0],[2,5]], "goal": [5,2], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 2, "y": 2, "dir": "down"}, "coins": [[3,1],[4,1],[3,3],[2,1]], "walls": [[2,0],[1,0],[0,1],[1,5]], "goal": [1,3], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 4, "y": 4, "dir": "left"}, "coins": [[0,4],[3,4],[0,3],[1,4],[2,4],[0,5]], "walls": [[3,3],[4,1],[5,3],[0,1]], "goal": [0,2], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 1, "y": 1, "dir": "up"}, "coins": [[2,2],[1,2],[2,0],[1,3],[2,1],[2,3]], "walls": [[2,5],[1,5],[5,0]], "goal": [4,0], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 4, "y": 5, "dir": "left"}, "coins": [[2,4],[2,3],[4,4],[3,3],[4,3]], "walls": [[1,4],[0,5],[5,5],[5,3]], "goal": [2,5], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 2, "y": 0, "dir": "up"}, "coins": [[2,1],[2,2],[1,4],[1,5]], "walls": [[3,1],[5,5],[4,4]], "goal": [2,5], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 1, "y": 0, "dir": "right"}, "coins": [[4,0],[4,1],[2,0],[3,0]], "walls": [[4,2],[3,4],[0,1]], "goal": [5,0], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 3, "y": 5, "dir": "right"}, "coins": [[1,2],[4,4],[3,3],[2,3],[4,5]], "walls": [[0,2],[3,2],[5,3]], "goal": [1,1], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 3, "y": 2, "dir": "right"}, "coins": [[5,3],[4,2],[5,4],[4,5],[3,5],[5,2]], "walls": [[4,3],[5,0],[2,0],[4,1],[0,2]], "goal": [2,4], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 1, "y": 0, "dir": "down"}, "coins": [[0,1],[1,2],[0,2],[0,0]], "walls": [[1,1],[3,3],[2,0],[5,2],[5,5]], "goal": [2,2], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 1, "y": 0, "dir": "right"}, "coins": [[2,1],[0,0],[1,1],[0,1]], "walls": [[0,3],[2,5],[3,1],[2,4]], "goal": [2,0], "maxMoves": 7},
+    {"courses": ["p5"], "size": 6, "start": {"x": 1, "y": 3, "dir": "up"}, "coins": [[1,4],[3,3],[2,4],[4,3],[3,4]], "walls": [[1,2],[0,3],[1,5]], "goal": [5,3], "maxMoves": 7},
+    {"courses": ["p6"], "size": 7, "start": {"x": 2, "y": 6, "dir": "up"}, "coins": [[2,5],[3,3],[4,1],[4,3],[2,3],[5,3]], "walls": [[6,3],[2,1],[5,6],[3,2],[1,0],[4,2],[0,6],[2,2]], "goal": [3,1], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 5, "y": 0, "dir": "down"}, "coins": [[0,0],[0,2],[1,0],[3,0],[2,0],[4,0],[1,2]], "walls": [[2,1],[5,6],[5,3],[3,4],[4,4]], "goal": [2,2], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 2, "y": 6, "dir": "right"}, "coins": [[2,5],[0,3],[2,4],[1,3],[0,2]], "walls": [[5,6],[6,2],[5,4],[0,5],[2,0],[0,1],[4,6]], "goal": [3,2], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 6, "y": 1, "dir": "right"}, "coins": [[2,3],[3,3],[6,3],[2,5],[6,2],[2,4],[4,3]], "walls": [[3,6],[5,4],[0,1],[0,0],[4,1],[1,1],[0,4]], "goal": [0,6], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 4, "y": 1, "dir": "right"}, "coins": [[5,0],[6,2],[4,0],[6,5],[6,0],[6,4]], "walls": [[2,4],[3,1],[2,5],[0,0],[3,5],[2,3],[3,4],[1,5]], "goal": [6,6], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 4, "y": 2, "dir": "right"}, "coins": [[6,5],[6,4],[6,1],[5,6],[4,5],[4,3],[6,6]], "walls": [[5,1],[0,0],[5,3],[0,6],[1,3],[2,4]], "goal": [6,0], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 1, "y": 1, "dir": "left"}, "coins": [[2,2],[2,1],[1,0],[1,4],[2,3],[2,0]], "walls": [[3,0],[3,2],[3,3],[6,4],[3,1]], "goal": [0,4], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 1, "y": 2, "dir": "up"}, "coins": [[1,3],[1,4],[0,6],[0,5],[1,6]], "walls": [[5,0],[6,3],[4,2],[4,4],[5,1],[3,4]], "goal": [3,6], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 3, "y": 1, "dir": "left"}, "coins": [[3,2],[0,4],[3,3],[2,5],[1,5],[3,4],[0,1]], "walls": [[4,1],[6,3],[3,0],[2,6]], "goal": [0,0], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 5, "y": 4, "dir": "left"}, "coins": [[2,2],[2,4],[3,2],[2,3],[4,2],[4,4],[3,4]], "walls": [[2,6],[1,3],[4,0],[2,5],[1,4],[1,2]], "goal": [4,1], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 1, "y": 5, "dir": "left"}, "coins": [[4,3],[3,4],[2,5],[5,3],[3,5]], "walls": [[3,1],[4,5],[2,0],[3,2],[5,2]], "goal": [6,6], "maxMoves": 8},
+    {"courses": ["p6"], "size": 7, "start": {"x": 0, "y": 6, "dir": "left"}, "coins": [[2,3],[2,2],[1,2],[0,4],[0,5],[1,4]], "walls": [[2,1],[3,6],[4,4],[1,0],[2,5],[3,4]], "goal": [0,2], "maxMoves": 8}
+  ]
+}

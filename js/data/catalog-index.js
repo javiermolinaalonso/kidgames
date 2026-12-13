@@ -41,6 +41,7 @@ GameRegistry.addIndex([
   {"id":"reciclaje","title":"Patrulla del reciclaje","emoji":"♻️","area":"inf_de","courses":["inf4","inf5"],"level":2},
   {"id":"reloj","title":"¿Qué hora es?","emoji":"🕒","area":"mat","courses":["p1","p2","p3"],"level":2},
   {"id":"ritmo","title":"Ritmo y figuras musicales","emoji":"🥁","area":"art","courses":["p2","p3","p4"],"level":2},
+  {"id":"robot-bucles","title":"Robot programador: bucles","emoji":"🔁","area":"prog","courses":["p5","p6"],"level":2},
   {"id":"robot-monedas","title":"Robot programador: monedas","emoji":"🤖","area":"prog","courses":["inf5","p1","p2","p3"],"level":2},
   {"id":"seres-vivos","title":"¿Está vivo?","emoji":"🐞","area":"med","courses":["inf5","p1","p2","p3","p4"],"level":2},
   {"id":"series","title":"Series numéricas","emoji":"🔢","area":"mat","courses":["p1","p2","p3","p4","p5","p6"],"level":2},
