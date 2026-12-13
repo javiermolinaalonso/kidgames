@@ -2044,7 +2044,7 @@
       "kind": "debug",
       "code": [
         "edad ← 10",
-        "si edad > 12 entonces",
+        "si edad ≥ 12 entonces",
         "    precio ← 6",
         "si no",
         "    precio ← 6",
