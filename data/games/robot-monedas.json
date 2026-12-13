@@ -1,0 +1,176 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-13",
+  "id": "robot-monedas",
+  "config": {
+    "roundCount": 5,
+    "program": {
+      "theme": {
+        "robot": "{img:objects/robot}",
+        "item": "{img:objects/coin}",
+        "wall": "{img:objects/brick}"
+      },
+      "texts": {
+        "prompt": "Programa al robot para recoger todas las monedas que puedas con {moves} movimientos como máximo",
+        "sayAbsolute": "Escribe el programa con las flechas: cada flecha mueve el robot una casilla. Puedes usar {moves} movimientos como máximo. El robot no puede pasar dos veces por la misma casilla ni atravesar los ladrillos. Cuando lo tengas, pulsa Adelante.",
+        "sayRelative": "Escribe el programa: avanza y retrocede mueven el robot una casilla, y los giros lo hacen mirar a otro lado sin moverse. Fíjate hacia dónde mira. Puedes usar {moves} movimientos como máximo, y los giros también cuentan. Cuando lo tengas, pulsa Adelante.",
+        "explain": "Un programa es una lista de instrucciones en orden: el robot las sigue una a una, sin saltarse ninguna, por eso hay que planear el camino antes de pulsar «¡Adelante!».",
+        "instructions": {
+          "up": "Arriba",
+          "down": "Abajo",
+          "left": "Izquierda",
+          "right": "Derecha",
+          "forward": "Avanza",
+          "back": "Retrocede",
+          "turnLeft": "Gira a la izquierda",
+          "turnRight": "Gira a la derecha"
+        },
+        "dirs": {
+          "up": "arriba",
+          "right": "la derecha",
+          "down": "abajo",
+          "left": "la izquierda"
+        },
+        "facing": "mirando hacia",
+        "cell": "fila {row}, columna {col}",
+        "boardLabel": "Tablero de {n} por {n}. El robot está en la {start}. Monedas: {items}. Ladrillos: {walls}.",
+        "add": "Añadir: {label}",
+        "tile": "Paso {n}: {label}. Pulsa para quitarlo",
+        "program": "Programa del robot",
+        "pad": "Instrucciones",
+        "counter": "Movimientos: {used} / {max}",
+        "collected": "Monedas recogidas:",
+        "undo": "Borrar la última",
+        "clear": "Borrar todo",
+        "run": "¡Adelante!",
+        "skip": "Ver el final",
+        "retry": "Otra vez",
+        "idle": "Añade instrucciones y pulsa «¡Adelante!».",
+        "empty": "Primero escribe el programa con los botones.",
+        "full": "Has llegado al límite de movimientos.",
+        "running": "El robot está siguiendo el programa…",
+        "stops": {
+          "edge": "¡Alto! El robot iba a salirse del tablero.",
+          "wall": "¡Alto! Hay un ladrillo en el camino.",
+          "repeat": "¡Alto! El robot ya había pasado por esa casilla.",
+          "limit": "¡Alto! El programa tiene demasiados movimientos."
+        },
+        "result": "Has recogido {got} de {max} monedas posibles.",
+        "resultAll": "¡Has recogido las {max} monedas posibles!",
+        "detail": "Has recogido {got} de {max} monedas posibles en los {n} tableros."
+      },
+      "byCourse": {
+        "inf5": {
+          "controls": "absolute",
+          "size": 4,
+          "maxMoves": 6,
+          "coins": [
+            2,
+            3
+          ],
+          "walls": [
+            1,
+            2
+          ],
+          "partial": 0,
+          "fixed": 3
+        },
+        "p1": {
+          "controls": "absolute",
+          "size": 5,
+          "maxMoves": 8,
+          "coins": [
+            3,
+            4
+          ],
+          "walls": [
+            2,
+            4
+          ],
+          "partial": 0,
+          "fixed": 3
+        },
+        "p2": {
+          "controls": "relative",
+          "size": 5,
+          "maxMoves": 10,
+          "coins": [
+            4,
+            5
+          ],
+          "walls": [
+            3,
+            5
+          ],
+          "partial": 0.4,
+          "fixed": 3
+        },
+        "p3": {
+          "controls": "relative",
+          "size": 6,
+          "maxMoves": 12,
+          "coins": [
+            5,
+            6
+          ],
+          "walls": [
+            4,
+            7
+          ],
+          "partial": 0.4,
+          "fixed": 3
+        }
+      }
+    }
+  },
+  "boards": [
+    {"courses": ["inf5"], "size": 4, "start": {"x": 3, "y": 2, "dir": "down"}, "coins": [[2,2],[2,3]], "walls": [[1,0]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 0, "y": 3, "dir": "right"}, "coins": [[2,1],[2,3],[3,3]], "walls": [[0,1],[2,2]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 2, "y": 0, "dir": "right"}, "coins": [[0,2],[1,1]], "walls": [[2,3]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 2, "y": 0, "dir": "right"}, "coins": [[1,2],[0,1],[0,2]], "walls": [[0,3],[0,0]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 2, "y": 1, "dir": "down"}, "coins": [[3,0],[3,1],[2,0]], "walls": [[0,3],[1,0]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 2, "y": 0, "dir": "down"}, "coins": [[1,1],[0,2],[0,1]], "walls": [[1,3],[0,0]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 0, "y": 3, "dir": "right"}, "coins": [[1,3],[1,2],[0,1]], "walls": [[1,1],[1,0]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 0, "y": 2, "dir": "up"}, "coins": [[1,3],[2,3]], "walls": [[3,2]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 1, "y": 1, "dir": "down"}, "coins": [[3,0],[3,3],[3,1]], "walls": [[1,0]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 2, "y": 0, "dir": "left"}, "coins": [[2,3],[3,1],[3,3]], "walls": [[1,2]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 0, "y": 0, "dir": "left"}, "coins": [[2,1],[1,1],[3,2]], "walls": [[2,0],[3,3]], "maxMoves": 6},
+    {"courses": ["inf5"], "size": 4, "start": {"x": 1, "y": 2, "dir": "right"}, "coins": [[1,0],[0,0]], "walls": [[1,3],[0,1]], "maxMoves": 6},
+    {"courses": ["p1"], "size": 5, "start": {"x": 3, "y": 2, "dir": "down"}, "coins": [[4,3],[2,3],[3,1]], "walls": [[2,0],[0,2],[2,1]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 2, "y": 2, "dir": "left"}, "coins": [[4,4],[3,4],[4,3],[3,3]], "walls": [[0,0],[4,2],[1,3]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 2, "y": 2, "dir": "right"}, "coins": [[4,2],[3,0],[3,1]], "walls": [[0,0],[2,4],[2,0]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 1, "y": 2, "dir": "left"}, "coins": [[4,4],[4,3],[2,3]], "walls": [[4,2],[2,1],[4,0]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 0, "y": 4, "dir": "down"}, "coins": [[4,2],[1,4],[1,3]], "walls": [[0,2],[3,3],[2,3]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 2, "y": 0, "dir": "right"}, "coins": [[3,0],[3,3],[2,1],[3,1]], "walls": [[1,2],[1,4]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 0, "y": 2, "dir": "right"}, "coins": [[1,3],[0,4],[0,3]], "walls": [[3,1],[4,0]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 0, "y": 1, "dir": "down"}, "coins": [[0,3],[1,1],[0,2],[0,4]], "walls": [[2,4],[3,3]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 0, "y": 0, "dir": "up"}, "coins": [[1,0],[1,3],[3,3]], "walls": [[2,1],[4,1],[4,2]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 3, "y": 3, "dir": "left"}, "coins": [[0,1],[1,1],[1,2],[0,2]], "walls": [[2,0],[4,2]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 4, "y": 2, "dir": "right"}, "coins": [[1,2],[2,1],[2,3]], "walls": [[1,4],[1,3],[3,2],[2,4]], "maxMoves": 8},
+    {"courses": ["p1"], "size": 5, "start": {"x": 0, "y": 0, "dir": "right"}, "coins": [[0,4],[0,1],[1,2],[2,4]], "walls": [[3,4],[4,1],[3,2]], "maxMoves": 8},
+    {"courses": ["p2"], "size": 5, "start": {"x": 4, "y": 1, "dir": "right"}, "coins": [[3,1],[2,0],[1,1],[2,1],[2,2]], "walls": [[1,3],[4,4],[1,4],[4,0],[0,4]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 0, "y": 0, "dir": "down"}, "coins": [[3,1],[0,1],[1,1],[2,4]], "walls": [[3,4],[4,4],[2,0],[0,4],[0,3]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 2, "y": 3, "dir": "up"}, "coins": [[2,4],[3,4],[1,3],[0,2],[3,3]], "walls": [[2,2],[4,1],[2,0]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 3, "y": 4, "dir": "down"}, "coins": [[2,4],[3,3],[4,4],[3,2],[2,1]], "walls": [[4,1],[2,0],[4,0],[4,2],[0,4]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 0, "y": 0, "dir": "down"}, "coins": [[1,1],[0,2],[0,1],[1,0],[1,2]], "walls": [[4,3],[2,0],[4,1]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 1, "y": 0, "dir": "up"}, "coins": [[1,1],[0,0],[2,2],[0,1],[2,1]], "walls": [[2,0],[2,4],[1,2],[0,2]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 2, "y": 3, "dir": "down"}, "coins": [[4,4],[4,3],[3,3],[2,4],[3,4]], "walls": [[3,1],[1,3],[1,1],[4,2]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 2, "y": 4, "dir": "up"}, "coins": [[1,2],[1,4],[0,4],[1,3]], "walls": [[4,2],[0,0],[2,3]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 2, "y": 4, "dir": "left"}, "coins": [[3,4],[3,3],[4,4],[2,3]], "walls": [[0,2],[3,1],[4,2]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 0, "y": 3, "dir": "up"}, "coins": [[1,3],[1,4],[4,3],[0,2]], "walls": [[0,0],[4,2],[2,4],[4,0],[1,2]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 3, "y": 2, "dir": "up"}, "coins": [[3,4],[3,3],[4,3],[4,4],[2,2]], "walls": [[2,4],[0,1],[0,2],[4,2]], "maxMoves": 10},
+    {"courses": ["p2"], "size": 5, "start": {"x": 3, "y": 0, "dir": "down"}, "coins": [[2,2],[4,1],[3,2],[3,1],[4,0]], "walls": [[2,4],[4,4],[2,0],[4,3]], "maxMoves": 10},
+    {"courses": ["p3"], "size": 6, "start": {"x": 5, "y": 1, "dir": "right"}, "coins": [[4,0],[4,1],[5,0],[5,2],[1,0]], "walls": [[4,4],[1,4],[2,3],[0,4],[0,0],[5,4],[5,3]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 5, "y": 4, "dir": "up"}, "coins": [[4,3],[3,3],[2,2],[4,4],[1,5]], "walls": [[3,0],[0,4],[0,3],[5,0],[2,4],[3,4]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 0, "y": 3, "dir": "left"}, "coins": [[2,4],[0,4],[2,5],[0,5],[4,2],[2,2]], "walls": [[5,1],[0,1],[5,5],[3,2],[5,3],[4,0],[4,5]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 0, "y": 5, "dir": "left"}, "coins": [[0,4],[2,4],[2,5],[3,5],[1,2],[5,3]], "walls": [[4,2],[5,4],[3,0],[1,1]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 4, "y": 0, "dir": "right"}, "coins": [[2,2],[4,1],[3,0],[2,1],[2,0],[3,1]], "walls": [[1,1],[3,2],[5,2],[3,4]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 3, "y": 2, "dir": "up"}, "coins": [[3,1],[4,1],[5,0],[5,1],[3,0]], "walls": [[1,1],[5,2],[2,2],[4,4]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 0, "y": 3, "dir": "left"}, "coins": [[1,3],[2,4],[5,4],[4,4],[5,5],[2,3]], "walls": [[3,2],[1,5],[0,1],[0,4]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 0, "y": 0, "dir": "down"}, "coins": [[3,4],[1,2],[2,3],[1,1],[1,3],[0,1]], "walls": [[2,2],[4,2],[4,0],[5,5],[1,4],[3,3],[3,5]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 0, "y": 5, "dir": "left"}, "coins": [[2,4],[3,3],[3,4],[2,3],[1,5],[1,4]], "walls": [[5,5],[1,0],[2,5],[0,1]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 5, "y": 1, "dir": "right"}, "coins": [[4,0],[4,1],[3,1],[3,0],[2,0]], "walls": [[4,3],[2,3],[1,0],[2,4],[3,5],[0,0],[3,4]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 0, "y": 0, "dir": "left"}, "coins": [[2,3],[1,2],[0,1],[4,3],[2,2]], "walls": [[2,1],[1,5],[2,5],[3,2],[0,4],[4,1],[4,2]], "maxMoves": 12},
+    {"courses": ["p3"], "size": 6, "start": {"x": 3, "y": 2, "dir": "up"}, "coins": [[1,3],[0,3],[2,2],[2,3],[1,4],[0,4]], "walls": [[3,0],[5,0],[4,3],[4,4],[0,2]], "maxMoves": 12}
+  ]
+}

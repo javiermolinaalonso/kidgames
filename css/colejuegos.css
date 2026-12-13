@@ -5755,6 +5755,236 @@ html:not(.js) .stage-tabs {
   .mem-face { border-radius: 12px; padding: 4px; }
 }
 
+/* ---- css/engines/program.css ---- */
+/* ==========================================================================
+   ColeJuegos · Estilos del motor "program" (robot programable)
+   ========================================================================== */
+
+.prg-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 26rem) minmax(15rem, 20rem);
+  justify-content: center;
+  align-items: start;
+  gap: 24px;
+}
+
+/* ---------- Tablero ---------- */
+.prg-board-col { display: grid; gap: 10px; justify-items: center; }
+
+.prg-board {
+  --n: 5;
+  position: relative;
+  width: min(26rem, 100%);
+  aspect-ratio: 1;
+  border: 3px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+}
+
+.prg-cells {
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  grid-template-rows: repeat(var(--n), 1fr);
+  width: 100%;
+  height: 100%;
+}
+
+.prg-cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  border-right: 1px solid #E2DACB;
+  border-bottom: 1px solid #E2DACB;
+  background: var(--paper);
+}
+.prg-cell:nth-child(2n) { background: var(--cream); }
+.prg-cell.is-start { background: var(--sky); }
+.prg-cell.is-wall { background: var(--cream-deep); }
+
+.prg-sprite { display: flex; align-items: center; justify-content: center; width: 72%; height: 72%; }
+.prg-sprite .emoji-img { width: 100%; height: 100%; object-fit: contain; }
+.prg-cell.is-wall .prg-sprite { width: 88%; height: 88%; }
+
+.prg-item { display: flex; align-items: center; justify-content: center; width: 70%; height: 70%; transition: opacity .25s, scale .25s; }
+.prg-item .prg-sprite { width: 100%; height: 100%; }
+.prg-cell.is-collected .prg-item { opacity: 0; scale: .2; }
+
+/* huellas: un punto con el número de paso en cada casilla pisada */
+.prg-cell.is-trail { background: var(--butter); }
+.prg-cell.is-trail[data-step]::after {
+  content: attr(data-step);
+  position: absolute;
+  left: 4px;
+  top: 3px;
+  display: grid;
+  place-items: center;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: var(--c);
+  color: #fff;
+  font-size: .72rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.prg-cell.is-crash { background: #FFE1E1; box-shadow: inset 0 0 0 3px #D13438; }
+
+/* robot: se coloca con --x / --y y se desliza de casilla en casilla */
+.prg-robot {
+  --x: 0;
+  --y: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% / var(--n));
+  height: calc(100% / var(--n));
+  translate: calc(var(--x) * 100%) calc(var(--y) * 100%);
+  transition: translate .35s ease-in-out;
+  pointer-events: none;
+}
+.prg-robot-body { display: flex; width: 78%; height: 78%; }
+.prg-robot-body .prg-sprite { width: 100%; height: 100%; }
+
+/* orientación (solo con instrucciones relativas): una flecha junto al robot */
+.prg-robot-dir { display: none; }
+.prg-relative .prg-robot-dir {
+  position: absolute;
+  inset: 0;
+  display: block;
+  rotate: 0deg;
+  transition: rotate .3s ease-in-out;
+}
+.prg-relative .prg-robot-dir::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 1px;
+  translate: -50% 0;
+  border-left: 9px solid transparent;
+  border-right: 9px solid transparent;
+  border-bottom: 13px solid var(--coral);
+  filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff);
+}
+.prg-robot[data-dir="right"] .prg-robot-dir { rotate: 90deg; }
+.prg-robot[data-dir="down"] .prg-robot-dir { rotate: 180deg; }
+.prg-robot[data-dir="left"] .prg-robot-dir { rotate: 270deg; }
+
+.prg-robot.is-bump { animation: prg-bump-up .4s; }
+.prg-robot.is-bump[data-bump="right"] { animation-name: prg-bump-right; }
+.prg-robot.is-bump[data-bump="down"] { animation-name: prg-bump-down; }
+.prg-robot.is-bump[data-bump="left"] { animation-name: prg-bump-left; }
+.prg-robot.is-stopped .prg-robot-body { filter: drop-shadow(0 0 4px #D13438); }
+
+@keyframes prg-bump-up { 50% { transform: translateY(-22%); } }
+@keyframes prg-bump-down { 50% { transform: translateY(22%); } }
+@keyframes prg-bump-left { 50% { transform: translateX(-22%); } }
+@keyframes prg-bump-right { 50% { transform: translateX(22%); } }
+
+.prg-score { margin: 0; font-weight: 700; color: var(--ink-soft); }
+.prg-score strong { color: var(--ink); font-size: 1.15rem; }
+
+/* ---------- Programa ---------- */
+.prg-side { display: grid; gap: 12px; }
+
+.prg-counter {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+.prg-counter.is-full { color: #B4232A; }
+
+.prg-program {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 8px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--paper);
+  list-style: none;
+}
+.prg-step, .prg-slot { width: 2.75rem; height: 2.75rem; }
+.prg-slot { border: 2px dashed #D6CDBB; border-radius: 10px; }
+
+.prg-tile {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 1.45rem;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+}
+.prg-tile:hover:not(:disabled) { background: #FFE1E1; }
+.prg-tile:disabled { cursor: default; color: var(--ink); opacity: 1; }
+.prg-tile.is-current { background: var(--sun); box-shadow: 0 0 0 3px var(--ink); }
+.prg-tile.is-error { background: #FFE1E1; border-color: #D13438; }
+.prg-tile:focus-visible, .prg-key:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* ---------- Botones de instrucciones ---------- */
+.prg-pad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.prg-key {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-height: 3.5rem;
+  padding: 6px 2px;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-display);
+  cursor: pointer;
+  transition: translate .1s;
+}
+.prg-key:active:not(:disabled) { translate: 1px 2px; box-shadow: none; }
+.prg-key:disabled { opacity: .45; cursor: not-allowed; box-shadow: none; }
+.prg-key-icon { font-size: 1.6rem; font-weight: 900; line-height: 1; }
+.prg-key-label { font-size: .78rem; font-weight: 700; line-height: 1.1; }
+/* con flechas absolutas, solo la flecha: la etiqueta queda para el lector de pantalla */
+.prg-absolute .prg-key-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.prg-absolute .prg-key { position: relative; align-content: center; }
+
+.prg-edit { display: flex; flex-wrap: wrap; gap: 8px; }
+.prg-edit .btn { flex: 1; }
+.prg-actions { display: flex; gap: 8px; }
+.prg-actions .btn { flex: 1; justify-content: center; }
+
+.prg-msg { margin: 0; min-height: 1.5em; font-weight: 600; color: var(--ink-soft); }
+.prg-msg.is-warn { color: #B4232A; }
+.prg-msg.is-ok { color: #0F7A61; }
+
+.prg-result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.prg-result .prg-result-actions .btn { margin-left: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .prg-robot, .prg-relative .prg-robot-dir, .prg-item { transition: none; }
+  .prg-robot.is-bump { animation: none; }
+}
+
+/* ---------- Pantallas estrechas: tablero arriba y el programa debajo ---------- */
+@media (max-width: 760px) {
+  .prg-wrap { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .prg-board { width: min(22rem, 100%); }
+  .prg-step, .prg-slot { width: 2.6rem; height: 2.6rem; }
+}
+
 /* ---- css/engines/slide2048.css ---- */
 /* ==========================================================================
    ColeJuegos · Estilos del motor "slide2048" (2048)

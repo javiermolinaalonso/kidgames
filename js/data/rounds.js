@@ -1977,3 +1977,298 @@ function generateMapRounds(data, count, courseId, rng = Math.random) {
     };
   });
 }
+
+/* ==========================================================================
+   Robot programable (ProgramEngine, config.program). El tablero es
+   { size, start: {x, y, dir}, coins: [[x, y]…], walls: [[x, y]…], maxMoves }
+   con x = columna e y = fila desde la esquina de arriba a la izquierda.
+   Reglas comunes a todas las temáticas del motor (funciones puras):
+     1. no se puede pasar dos veces por la misma casilla (tampoco por la salida);
+     2. el programa no admite más instrucciones que maxMoves (los giros cuentan);
+     3. si el robot va a salirse del tablero, chocar con un obstáculo o pisar una
+        casilla ya pisada, se para ahí y el programa termina.
+   Instrucciones absolutas: up, down, left, right (una casilla en esa dirección).
+   Relativas al robot: forward, back (sin girarse), turnLeft, turnRight (sin moverse).
+   ========================================================================== */
+
+const PROGRAM_DIRS = ['up', 'right', 'down', 'left'];
+const PROGRAM_DELTA = { up: [0, -1], right: [1, 0], down: [0, 1], left: [-1, 0] };
+const PROGRAM_SETS = {
+  absolute: ['up', 'down', 'left', 'right'],
+  relative: ['forward', 'back', 'turnLeft', 'turnRight']
+};
+
+/** Generador pseudoaleatorio con semilla (mulberry32): mismos tableros con la misma semilla. */
+function programRng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Orientación tras girar k cuartos de vuelta a la derecha (negativo: a la izquierda). */
+function programTurn(dir, k) {
+  return PROGRAM_DIRS[(PROGRAM_DIRS.indexOf(dir) + k + 4) % 4];
+}
+
+/**
+ * Aplica una instrucción sin comprobar nada.
+ * @returns {{x, y, dir, moved: boolean}} moved = false en los giros (el robot no cambia de casilla)
+ */
+function programApply(state, instr) {
+  if (PROGRAM_DELTA[instr]) {
+    const [dx, dy] = PROGRAM_DELTA[instr];
+    return { x: state.x + dx, y: state.y + dy, dir: instr, moved: true };
+  }
+  if (instr === 'forward' || instr === 'back') {
+    const [dx, dy] = PROGRAM_DELTA[state.dir];
+    const s = instr === 'forward' ? 1 : -1;
+    return { x: state.x + dx * s, y: state.y + dy * s, dir: state.dir, moved: true };
+  }
+  if (instr === 'turnLeft') return { x: state.x, y: state.y, dir: programTurn(state.dir, -1), moved: false };
+  if (instr === 'turnRight') return { x: state.x, y: state.y, dir: programTurn(state.dir, 1), moved: false };
+  throw new Error(`Instrucción no válida: ${instr}`);
+}
+
+/** Casillas del tablero en conjuntos para consultarlas rápido. */
+function programCells(board) {
+  const key = (x, y) => `${x},${y}`;
+  const walls = new Set((board.walls || []).map(([x, y]) => key(x, y)));
+  const coins = new Map((board.coins || []).map(([x, y], i) => [key(x, y), i]));
+  return { key, walls, coins };
+}
+
+/**
+ * ¿Puede el robot entrar en (x, y)? Devuelve el motivo si no puede.
+ * @param {Set<string>} visited casillas ya pisadas ("x,y"), incluida la salida
+ * @returns {'edge'|'wall'|'repeat'|null}
+ */
+function programBlocked(board, visited, x, y, cells = programCells(board)) {
+  if (x < 0 || y < 0 || x >= board.size || y >= board.size) return 'edge';
+  if (cells.walls.has(cells.key(x, y))) return 'wall';
+  if (visited.has(cells.key(x, y))) return 'repeat';
+  return null;
+}
+
+/** ¿Cabe otra instrucción en el programa? (regla del límite de movimientos) */
+function programCanAdd(program, maxMoves) {
+  return program.length < maxMoves;
+}
+
+/**
+ * Ejecuta un programa en un tablero.
+ * @returns {{steps: {x, y, dir, instr, index, moved, coin}[], collected: number[], coins: number,
+ *            stop: null|{reason: 'edge'|'wall'|'repeat'|'limit', index, x, y}, end: {x, y, dir}}}
+ *   steps: un paso por instrucción ejecutada (coin = índice de la moneda recogida o -1);
+ *   stop: dónde y por qué se ha parado antes de terminar el programa.
+ */
+function runProgram(board, program) {
+  const cells = programCells(board);
+  let state = { x: board.start.x, y: board.start.y, dir: board.start.dir };
+  const visited = new Set([cells.key(state.x, state.y)]);
+  const steps = [], collected = [];
+  let stop = null;
+  for (let i = 0; i < program.length; i++) {
+    if (i >= board.maxMoves) { stop = { reason: 'limit', index: i, x: state.x, y: state.y }; break; }
+    const next = programApply(state, program[i]);
+    let coin = -1;
+    if (next.moved) {
+      const why = programBlocked(board, visited, next.x, next.y, cells);
+      if (why) { stop = { reason: why, index: i, x: next.x, y: next.y }; break; }
+      const k = cells.key(next.x, next.y);
+      visited.add(k);
+      if (cells.coins.has(k)) { coin = cells.coins.get(k); collected.push(coin); }
+    }
+    state = { x: next.x, y: next.y, dir: next.dir };
+    steps.push({ ...state, instr: program[i], index: i, moved: next.moved, coin });
+  }
+  return { steps, collected, coins: collected.length, stop, end: state };
+}
+
+/**
+ * Máximo de monedas que se pueden recoger con las mismas reglas (sin repetir casilla y
+ * dentro del límite), por búsqueda en profundidad con poda: se corta una rama si ni
+ * recogiendo una moneda en cada movimiento que queda se mejora lo mejor encontrado.
+ * Con instrucciones relativas no se dan dos giros seguidos: girar dos veces y avanzar
+ * equivale a retroceder, que gasta menos movimientos.
+ * @param {'absolute'|'relative'} controls
+ * @returns {{max: number, program: string[]}} un programa más corto que consigue el máximo
+ */
+function programMaxCoins(board, controls = 'absolute') {
+  const set = PROGRAM_SETS[controls];
+  if (!set) throw new Error(`Controles no válidos: ${controls}`);
+  const n = board.size, total = (board.coins || []).length;
+  const wall = new Uint8Array(n * n), coin = new Uint8Array(n * n), seen = new Uint8Array(n * n);
+  (board.walls || []).forEach(([x, y]) => { wall[y * n + x] = 1; });
+  (board.coins || []).forEach(([x, y]) => { coin[y * n + x] = 1; });
+  const coinList = board.coins || [];
+  let best = { max: 0, program: [] };
+  const path = [];
+  const dfs = (state, left, got, lastTurn) => {
+    if (got > best.max || (got === best.max && path.length < best.program.length)) best = { max: got, program: path.slice() };
+    // poda: ni con una moneda por movimiento restante se supera (o se iguala con menos instrucciones)
+    let near = 0;
+    for (const [cx, cy] of coinList) if (!seen[cy * n + cx] && Math.abs(cx - state.x) + Math.abs(cy - state.y) <= left) near++;
+    const bound = got + Math.min(left, near);
+    if (!left || bound < best.max || (bound === best.max && path.length + Math.max(best.max - got, 0) >= best.program.length)) return;
+    for (const instr of set) {
+      const turn = instr === 'turnLeft' || instr === 'turnRight';
+      if (turn && lastTurn) continue;
+      const next = programApply(state, instr);
+      path.push(instr);
+      if (next.moved) {
+        const { x, y } = next;
+        if (x >= 0 && y >= 0 && x < n && y < n && !wall[y * n + x] && !seen[y * n + x]) {
+          seen[y * n + x] = 1;
+          dfs(next, left - 1, got + coin[y * n + x], false);
+          seen[y * n + x] = 0;
+        }
+      } else {
+        dfs(next, left - 1, got, true);
+      }
+      path.pop();
+    }
+  };
+  seen[board.start.y * n + board.start.x] = 1;
+  dfs({ x: board.start.x, y: board.start.y, dir: board.start.dir }, board.maxMoves, 0, false);
+  return best;
+}
+
+/**
+ * Comprueba un tablero: dentro del tablero, sin casillas repetidas, salida libre y no
+ * encerrada, y al menos una moneda alcanzable con los controles dados.
+ * @returns {string[]} errores (vacío = válido)
+ */
+function programValidateBoard(board, controls = 'absolute') {
+  const errors = [];
+  const n = board && board.size;
+  if (!Number.isInteger(n) || n < 3 || n > 8) return ['size debe ser un entero entre 3 y 8'];
+  const inside = ([x, y]) => Number.isInteger(x) && Number.isInteger(y) && x >= 0 && y >= 0 && x < n && y < n;
+  const s = board.start || {};
+  if (!inside([s.x, s.y])) errors.push('la salida está fuera del tablero');
+  if (!PROGRAM_DIRS.includes(s.dir)) errors.push(`orientación de salida no válida: ${s.dir}`);
+  if (!Number.isInteger(board.maxMoves) || board.maxMoves < 1) errors.push('maxMoves debe ser un entero positivo');
+  const used = new Set([`${s.x},${s.y}`]);
+  for (const [kind, list] of [['walls', board.walls || []], ['coins', board.coins || []]]) {
+    list.forEach(p => {
+      if (!Array.isArray(p) || !inside(p)) { errors.push(`${kind}: casilla fuera del tablero ${JSON.stringify(p)}`); return; }
+      const k = p.join();
+      if (used.has(k)) errors.push(`${kind}: casilla repetida u ocupada ${k}`);
+      used.add(k);
+    });
+  }
+  if (!(board.coins || []).length) errors.push('no hay monedas');
+  if (errors.length) return errors;
+  const cells = programCells(board);
+  const visited = new Set([cells.key(s.x, s.y)]);
+  const free = PROGRAM_DIRS.some(d => !programBlocked(board, visited, s.x + PROGRAM_DELTA[d][0], s.y + PROGRAM_DELTA[d][1], cells));
+  if (!free) errors.push('la salida está encerrada');
+  else if (programMaxCoins(board, controls).max < 1) errors.push('ninguna moneda es alcanzable');
+  return errors;
+}
+
+/**
+ * Crea un tablero aleatorio válido para un nivel.
+ * @param {{size, maxMoves, coins: number[], walls: number[], controls, partial?: number}} level
+ *   coins y walls son [mínimo, máximo]; partial = probabilidad de que el tablero no deje
+ *   coger todas las monedas (hay que elegir el mejor camino). Si no, se pueden coger todas.
+ * @param {Function} rng números en [0, 1)
+ * @returns {Object|null} tablero con su máximo alcanzable en `max`
+ */
+function buildProgramBoard(level, rng = Math.random) {
+  const n = level.size;
+  const pick = ([a, b]) => a + Math.floor(rng() * (b - a + 1));
+  const shuffle = list => {
+    const copy = list.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+  const wantPartial = rng() < (level.partial || 0);
+  const set = PROGRAM_SETS[level.controls];
+  for (let attempt = 0; attempt < 400; attempt++) {
+    const start = { x: Math.floor(rng() * n), y: Math.floor(rng() * n), dir: PROGRAM_DIRS[Math.floor(rng() * 4)] };
+    const free = shuffle(Array.from({ length: n * n }, (_, i) => [i % n, Math.floor(i / n)]).filter(([x, y]) => x !== start.x || y !== start.y));
+    const walls = free.splice(0, pick(level.walls));
+    // un recorrido al azar que cumple las reglas: las monedas se ponen en sus casillas
+    const draft = { size: n, start, coins: [], walls, maxMoves: level.maxMoves };
+    const program = [];
+    for (let k = 0; k < level.maxMoves; k++) {
+      const { end, stop } = runProgram(draft, program);
+      if (stop) break;
+      const lastTurn = /^turn/.test(program[program.length - 1] || '');
+      const options = shuffle(set).filter(instr => {
+        if (/^turn/.test(instr)) return !lastTurn;
+        const next = programApply(end, instr);
+        return !runProgram(draft, program.concat(instr)).stop && (next.x !== start.x || next.y !== start.y);
+      });
+      if (!options.length) break;
+      program.push(options[0]);
+    }
+    const path = runProgram(draft, program).steps.filter(st => st.moved).map(st => [st.x, st.y]);
+    const want = pick(level.coins);
+    const onPath = shuffle(path).slice(0, wantPartial ? want - 1 - Math.floor(rng() * 2) : want);
+    if (onPath.length < (wantPartial ? want - 2 : want)) continue;
+    const used = new Set(onPath.concat(walls).map(p => p.join()));
+    const off = wantPartial ? shuffle(free.filter(p => !used.has(p.join()))).slice(0, want - onPath.length) : [];
+    const coins = onPath.concat(off);
+    const board = { size: n, start, coins, walls, maxMoves: level.maxMoves };
+    if (programValidateBoard(board, level.controls).length) continue;
+    const { max } = programMaxCoins(board, level.controls);
+    if (wantPartial ? max >= coins.length || max < coins.length - 2 : max < coins.length) continue;
+    return { ...board, max };
+  }
+  return null;
+}
+
+/**
+ * Rondas del robot programable: `fixed` tableros fijos del curso (data.boards, revisados
+ * a mano) y el resto generados con semilla. Cada ronda lleva su máximo alcanzable.
+ * @param {number} [seed] semilla del generador (al azar si no se da)
+ */
+function generateProgramRounds(data, courseId, seed = Math.floor(Math.random() * 2 ** 31)) {
+  const cfg = data.config.program;
+  const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
+  if (!level) throw new Error(`config.program sin nivel para el curso ${courseId}`);
+  const rng = programRng(seed);
+  const count = (data.config && data.config.roundCount) || 5;
+  const shuffle = list => {
+    const copy = list.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+  const fixed = shuffle((data.boards || []).filter(b => isAvailableFor(b, courseId))).slice(0, Math.min(level.fixed || 0, count));
+  const boards = fixed.map(b => ({ size: b.size, start: { ...b.start }, coins: b.coins.map(p => p.slice()), walls: (b.walls || []).map(p => p.slice()), maxMoves: b.maxMoves }));
+  while (boards.length < count) {
+    const built = buildProgramBoard(level, rng);
+    if (!built) throw new Error(`config.program: no se pudo generar un tablero para ${courseId}`);
+    delete built.max;
+    boards.push(built);
+  }
+  const t = cfg.texts;
+  const sprite = token => resolveTokens(`<span class="prg-sprite">${token}</span>`);
+  const sprites = { robot: sprite(cfg.theme.robot), item: sprite(cfg.theme.item), wall: sprite(cfg.theme.wall) };
+  return shuffle(boards).map(board => {
+    const max = programMaxCoins(board, level.controls).max;
+    const fill = text => String(text || '').split('{moves}').join(String(board.maxMoves)).split('{coins}').join(String(board.coins.length));
+    return {
+      prompt: fill(t.prompt),
+      say: fill(level.controls === 'relative' ? t.sayRelative : t.sayAbsolute),
+      explanation: fill(t.explain),
+      controls: level.controls,
+      board,
+      max,
+      sprites,
+      texts: t
+    };
+  });
+}

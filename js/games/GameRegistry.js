@@ -183,6 +183,10 @@ const GameRegistry = {
       else if (game.mode === 'sudoku' && data.config && data.config.sudoku) {
         game.rounds = generateSudokuRounds(game.data, course.id);
       }
+      // Robot programable: tableros fijos del curso y generados con semilla, con su máximo alcanzable
+      else if (game.mode === 'program' && data.config && data.config.program) {
+        game.rounds = generateProgramRounds(game.data, course.id);
+      }
       // Colorear mandalas: galería de mandalas del curso, un mandala por partida
       else if (game.mode === 'coloring' && data.config && data.config.coloring) {
         game.rounds = generateColoringRounds(game.data, course.id);

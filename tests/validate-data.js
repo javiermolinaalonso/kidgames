@@ -201,6 +201,46 @@ for (const dataId of targets) {
     else console.log(`✓ ${dataId} [${info.join(' ')}]`);
     continue;
   }
+  if (game.mode === 'program') {
+    // reglas del motor (js/data/rounds.js): validación de tableros y máximo alcanzable
+    const ctx = { Math, console }; vm.createContext(ctx);
+    vm.runInContext(read('js/data/rounds.js') + ';this.R = { programValidateBoard, programMaxCoins, PROGRAM_SETS };', ctx);
+    const R = ctx.R;
+    const o = d.config && d.config.program;
+    const t = (o && o.texts) || {};
+    if (!o) err('falta config.program');
+    for (const k of ['prompt', 'sayAbsolute', 'sayRelative', 'explain', 'facing', 'cell', 'boardLabel', 'add', 'tile', 'program', 'pad', 'counter', 'collected', 'undo', 'clear', 'run', 'skip', 'retry', 'idle', 'empty', 'full', 'running', 'result', 'resultAll', 'detail']) if (!t[k]) err(`config.program.texts.${k} falta`);
+    for (const k of ['edge', 'wall', 'repeat', 'limit']) if (!(t.stops || {})[k]) err(`config.program.texts.stops.${k} falta`);
+    for (const k of ['up', 'right', 'down', 'left']) if (!(t.dirs || {})[k]) err(`config.program.texts.dirs.${k} falta`);
+    for (const k of [...R.PROGRAM_SETS.absolute, ...R.PROGRAM_SETS.relative]) if (!(t.instructions || {})[k]) err(`config.program.texts.instructions.${k} falta`);
+    for (const k of ['robot', 'item', 'wall']) if (!/^\{img:[a-z_]+\/[a-z0-9_]+\}$/.test(((o && o.theme) || {})[k] || '')) err(`config.program.theme.${k} debe ser un token {img:cat/id}`);
+    const boards = d.boards || [];
+    boards.forEach((b, i) => (b.courses || []).forEach(c => { if (!game.courses.includes(c)) err(`boards #${i}: curso ${c} no pertenece al juego`); }));
+    for (const c of game.courses) {
+      const lvl = o && ((o.byCourse && o.byCourse[c]) || o.default);
+      if (!lvl) { err(`sin nivel para ${c}`); continue; }
+      if (!R.PROGRAM_SETS[lvl.controls]) err(`${c}: controls debe ser absolute o relative`);
+      if (!(lvl.size >= 3 && lvl.size <= 8) || !(lvl.maxMoves >= 1)) err(`${c}: size o maxMoves inválidos`);
+      for (const k of ['coins', 'walls']) if (!Array.isArray(lvl[k]) || lvl[k].length !== 2 || lvl[k][0] > lvl[k][1]) err(`${c}: ${k} debe ser [mínimo, máximo]`);
+      if (!(lvl.fixed >= 0 && lvl.fixed <= roundCount)) err(`${c}: fixed entre 0 y roundCount`);
+      const own = boards.filter(b => !b.courses || b.courses.includes(c));
+      if (own.length < 10) err(`${c}: solo ${own.length} tableros fijos (mínimo 10)`);
+      let partial = 0;
+      own.forEach((b, i) => {
+        R.programValidateBoard(b, lvl.controls).forEach(e => err(`${c} tablero #${i}: ${e}`));
+        if (b.size !== lvl.size || b.maxMoves !== lvl.maxMoves) err(`${c} tablero #${i}: tamaño o límite distintos de los del curso`);
+        if (b.coins && (b.coins.length < lvl.coins[0] || b.coins.length > lvl.coins[1])) err(`${c} tablero #${i}: ${b.coins.length} monedas fuera de [${lvl.coins}]`);
+        if (b.walls && (b.walls.length < lvl.walls[0] || b.walls.length > lvl.walls[1])) err(`${c} tablero #${i}: ${b.walls.length} ladrillos fuera de [${lvl.walls}]`);
+        if (b.coins && R.programMaxCoins(b, lvl.controls).max < b.coins.length) partial++;
+      });
+      if (lvl.partial && !partial) err(`${c}: ningún tablero fijo obliga a elegir camino (partial > 0)`);
+      if (!lvl.partial && partial) err(`${c}: hay tableros fijos sin todas las monedas alcanzables y partial es 0`);
+      info.push(`${c}:${own.length}tab·${partial}parc`);
+    }
+    if (errors.length) { totalErrors += errors.length; console.log(`✗ ${dataId} [${info.join(' ')}]`); errors.slice(0, 20).forEach(e => console.log('    - ' + e)); }
+    else console.log(`✓ ${dataId} [${info.join(' ')}]`);
+    continue;
+  }
   if (game.mode === 'sudoku') {
     const o = d.config && d.config.sudoku;
     const t = (o && o.texts) || {};
