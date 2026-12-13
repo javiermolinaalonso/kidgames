@@ -1,0 +1,2112 @@
+{
+  "version": "1.0",
+  "id": "que-hace-el-programa",
+  "config": {
+    "roundCount": 6
+  },
+  "rounds": [
+    {
+      "kind": "trace",
+      "code": [
+        "puntos ← 2",
+        "repetir 3 veces",
+        "    puntos ← puntos + 4",
+        "mostrar puntos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "puntos vale 2 → 6 → 10 → 14. El programa muestra 14.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "monedas ← 5",
+        "monedas ← monedas + 3",
+        "monedas ← monedas - 2",
+        "mostrar monedas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "monedas vale 5 → 8 → 6. El programa muestra 6.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "vidas ← 3",
+        "vidas ← vidas - 1",
+        "vidas ← vidas + 2",
+        "mostrar vidas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "vidas vale 3 → 2 → 4. El programa muestra 4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "pasos ← 0",
+        "repetir 4 veces",
+        "    pasos ← pasos + 2",
+        "mostrar pasos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "pasos vale 0 → 2 → 4 → 6 → 8. El programa muestra 8.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "globos ← 10",
+        "repetir 3 veces",
+        "    globos ← globos - 2",
+        "mostrar globos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "globos vale 10 → 8 → 6 → 4. El programa muestra 4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "a ← 4",
+        "b ← 6",
+        "total ← a + b",
+        "mostrar total"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "11"
+        }
+      ],
+      "explanation": "total guarda a + b, es decir, 4 + 6 = 10. El programa muestra 10.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "x ← 7",
+        "x ← x + x",
+        "mostrar x"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "13"
+        }
+      ],
+      "explanation": "x vale 7 → 14. El programa muestra 14.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "cromos ← 12",
+        "cromos ← cromos - 5",
+        "cromos ← cromos + 4",
+        "mostrar cromos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "11",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "13"
+        }
+      ],
+      "explanation": "cromos vale 12 → 7 → 11. El programa muestra 11.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "agua ← 1",
+        "repetir 5 veces",
+        "    agua ← agua + 1",
+        "mostrar agua"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "agua vale 1 → 2 → 3 → 4 → 5 → 6. El programa muestra 6.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "temperatura ← 20",
+        "si temperatura > 25 entonces",
+        "    temperatura ← temperatura - 5",
+        "mostrar temperatura"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "21"
+        }
+      ],
+      "explanation": "«temperatura > 25» no se cumple (20 > 25 es falso), así que se salta lo de dentro del «si». El programa muestra 20.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "nota ← 8",
+        "si nota > 5 entonces",
+        "    nota ← nota + 1",
+        "mostrar nota"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "«nota > 5» se cumple (8 > 5), así que se hace lo de dentro del «si». nota vale 8 → 9. El programa muestra 9.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "galletas ← 9",
+        "repetir 2 veces",
+        "    galletas ← galletas - 3",
+        "mostrar galletas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "galletas vale 9 → 6 → 3. El programa muestra 3.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 5",
+        "repetir 3 veces",
+        "    n ← n + 5",
+        "mostrar n"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "25"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "n vale 5 → 10 → 15 → 20. El programa muestra 20.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "salto ← 3",
+        "altura ← 0",
+        "repetir 4 veces",
+        "    altura ← altura + salto",
+        "mostrar altura"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "9"
+        }
+      ],
+      "explanation": "altura vale 0 → 3 → 6 → 9 → 12. El programa muestra 12.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "libros ← 6",
+        "libros ← libros + 4",
+        "si libros = 10 entonces",
+        "    libros ← 0",
+        "mostrar libros"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "0",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "«libros = 10» se cumple (10 = 10), así que se hace lo de dentro del «si». libros vale 6 → 10 → 0. El programa muestra 0.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "puntos ← 15",
+        "si puntos < 10 entonces",
+        "    puntos ← puntos + 10",
+        "mostrar puntos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "25"
+        },
+        {
+          "label": "16"
+        }
+      ],
+      "explanation": "«puntos < 10» no se cumple (15 < 10 es falso), así que se salta lo de dentro del «si». El programa muestra 15.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "puntos ← 4",
+        "si puntos < 10 entonces",
+        "    puntos ← puntos + 10",
+        "mostrar puntos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "15"
+        }
+      ],
+      "explanation": "«puntos < 10» se cumple (4 < 10), así que se hace lo de dentro del «si». puntos vale 4 → 14. El programa muestra 14.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "peces ← 2",
+        "repetir 3 veces",
+        "    peces ← peces + 3",
+        "peces ← peces - 1",
+        "mostrar peces"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "13"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "peces vale 2 → 5 → 8 → 11 → 10. El programa muestra 10.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "energía ← 10",
+        "repetir 2 veces",
+        "    energía ← energía - 4",
+        "    energía ← energía + 1",
+        "mostrar energía"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "energía vale 10 → 6 → 7 → 3 → 4. El programa muestra 4.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "a ← 3",
+        "b ← a + 2",
+        "a ← b + a",
+        "mostrar a"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "8",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "a vale 3 → 8. El programa muestra 8.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "total ← 0",
+        "repetir 5 veces",
+        "    total ← total + 3",
+        "mostrar total"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "18"
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "total vale 0 → 3 → 6 → 9 → 12 → 15. El programa muestra 15.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "sillas ← 20",
+        "repetir 4 veces",
+        "    sillas ← sillas - 5",
+        "mostrar sillas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "0",
+          "correct": true
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "sillas vale 20 → 15 → 10 → 5 → 0. El programa muestra 0.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "entradas ← 8",
+        "si entradas > 5 entonces",
+        "    entradas ← entradas - 5",
+        "entradas ← entradas + 2",
+        "mostrar entradas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "«entradas > 5» se cumple (8 > 5), así que se hace lo de dentro del «si». entradas vale 8 → 3 → 5. El programa muestra 5.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "x ← 2",
+        "repetir 3 veces",
+        "    x ← x + x",
+        "mostrar x"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "16",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "32"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "x vale 2 → 4 → 8 → 16. El programa muestra 16.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "fresas ← 4",
+        "fresas ← fresas × 2",
+        "fresas ← fresas + 1",
+        "mostrar fresas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "fresas vale 4 → 8 → 9. El programa muestra 9.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "canicas ← 7",
+        "si canicas = 7 entonces",
+        "    canicas ← canicas + 3",
+        "mostrar canicas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "11"
+        }
+      ],
+      "explanation": "«canicas = 7» se cumple (7 = 7), así que se hace lo de dentro del «si». canicas vale 7 → 10. El programa muestra 10.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "lápices ← 12",
+        "repetir 2 veces",
+        "    lápices ← lápices - 4",
+        "si lápices < 5 entonces",
+        "    lápices ← lápices + 10",
+        "mostrar lápices"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "«lápices < 5» se cumple (4 < 5), así que se hace lo de dentro del «si». lápices vale 12 → 8 → 4 → 14. El programa muestra 14.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "metros ← 0",
+        "repetir 3 veces",
+        "    metros ← metros + 10",
+        "metros ← metros - 5",
+        "mostrar metros"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "25",
+          "correct": true
+        },
+        {
+          "label": "35"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "metros vale 0 → 10 → 20 → 30 → 25. El programa muestra 25.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "ranas ← 1",
+        "repetir 4 veces",
+        "    ranas ← ranas + 2",
+        "mostrar ranas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "11"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "ranas vale 1 → 3 → 5 → 7 → 9. El programa muestra 9.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "caramelos ← 10",
+        "caramelos ← caramelos - 3",
+        "si caramelos > 8 entonces",
+        "    caramelos ← caramelos - 3",
+        "mostrar caramelos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "«caramelos > 8» no se cumple (7 > 8 es falso), así que se salta lo de dentro del «si». caramelos vale 10 → 7. El programa muestra 7.",
+      "courses": [
+        "p5"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "edad ← 11",
+        "si edad ≥ 12 entonces",
+        "    precio ← 8",
+        "si no",
+        "    precio ← 5",
+        "mostrar precio"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "«edad ≥ 12» no se cumple (11 ≥ 12 es falso), así que se hace la parte del «si no». El programa muestra 5.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "nota ← 6",
+        "si nota ≥ 5 entonces",
+        "    puntos ← 10",
+        "si no",
+        "    puntos ← 2",
+        "mostrar puntos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "11"
+        }
+      ],
+      "explanation": "«nota ≥ 5» se cumple (6 ≥ 5), así que se hace lo de dentro del «si». El programa muestra 10.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 0",
+        "repetir 6 veces",
+        "    n ← n + 1",
+        "    si n > 3 entonces",
+        "        mostrar n"
+      ],
+      "prompt": "¿Qué números muestra este programa, en orden?",
+      "say": "¿Qué números muestra este programa, en orden? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "4, 5, 6",
+          "correct": true
+        },
+        {
+          "label": "4, 5, 6, 7"
+        },
+        {
+          "label": "4, 5"
+        },
+        {
+          "label": "1, 2, 3"
+        }
+      ],
+      "explanation": "n vale 0 → 1 → 2 → 3 → 4 → 5 → 6. El programa muestra 4, 5, 6.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 1",
+        "total ← 0",
+        "repetir 4 veces",
+        "    total ← total + n",
+        "    n ← n + 1",
+        "mostrar total"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "10",
+          "correct": true
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "total vale 0 → 1 → 3 → 6 → 10. El programa muestra 10.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 2",
+        "repetir 3 veces",
+        "    n ← n + 3",
+        "    mostrar n"
+      ],
+      "prompt": "¿Qué números muestra este programa, en orden?",
+      "say": "¿Qué números muestra este programa, en orden? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "5, 8, 11",
+          "correct": true
+        },
+        {
+          "label": "3, 6, 9"
+        },
+        {
+          "label": "5, 8, 11, 14"
+        },
+        {
+          "label": "5, 8"
+        }
+      ],
+      "explanation": "n vale 2 → 5 → 8 → 11. El programa muestra 5, 8, 11.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "a ← 9",
+        "b ← 4",
+        "mayor ← b",
+        "si a > b entonces",
+        "    mayor ← a",
+        "mostrar mayor"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "9",
+          "correct": true
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "«a > b» se cumple (9 > 4), así que se hace lo de dentro del «si». mayor vale 4 → 9. El programa muestra 9.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 0",
+        "cuenta ← 0",
+        "repetir 5 veces",
+        "    n ← n + 2",
+        "    cuenta ← cuenta + n",
+        "mostrar cuenta"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "30",
+          "correct": true
+        },
+        {
+          "label": "42"
+        },
+        {
+          "label": "20"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "cuenta vale 0 → 2 → 6 → 12 → 20 → 30. El programa muestra 30.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "x ← 10",
+        "repetir 3 veces",
+        "    si x > 6 entonces",
+        "        x ← x - 3",
+        "mostrar x"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "x vale 10 → 7 → 4. El programa muestra 4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "vidas ← 3",
+        "repetir 4 veces",
+        "    vidas ← vidas - 1",
+        "    si vidas = 1 entonces",
+        "        vidas ← vidas + 2",
+        "mostrar vidas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "3",
+          "correct": true
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "7"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "vidas vale 3 → 2 → 1 → 3 → 2 → 1 → 3. El programa muestra 3.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "paso ← 1",
+        "pos ← 0",
+        "repetir 4 veces",
+        "    pos ← pos + paso",
+        "    paso ← paso × 2",
+        "mostrar pos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "15",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "31"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "pos vale 0 → 1 → 3 → 7 → 15. El programa muestra 15.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "dinero ← 20",
+        "si dinero ≥ 18 entonces",
+        "    dinero ← dinero - 18",
+        "si no",
+        "    dinero ← dinero - 6",
+        "mostrar dinero"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "1"
+        }
+      ],
+      "explanation": "«dinero ≥ 18» se cumple (20 ≥ 18), así que se hace lo de dentro del «si». dinero vale 20 → 2. El programa muestra 2.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "a ← 5",
+        "b ← 8",
+        "aux ← a",
+        "a ← b",
+        "b ← aux",
+        "mostrar b"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "5",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "6"
+        },
+        {
+          "label": "4"
+        }
+      ],
+      "explanation": "b vale 8 → 5. El programa muestra 5.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "t ← 30",
+        "repetir 5 veces",
+        "    t ← t - 4",
+        "si t < 12 entonces",
+        "    t ← 12",
+        "mostrar t"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "26"
+        },
+        {
+          "label": "10"
+        }
+      ],
+      "explanation": "«t < 12» se cumple (10 < 12), así que se hace lo de dentro del «si». t vale 30 → 26 → 22 → 18 → 14 → 10 → 12. El programa muestra 12.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 3",
+        "si n × 2 > 5 entonces",
+        "    n ← n × 2",
+        "si no",
+        "    n ← n + 10",
+        "mostrar n"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "10"
+        },
+        {
+          "label": "13"
+        },
+        {
+          "label": "7"
+        }
+      ],
+      "explanation": "«n × 2 > 5» se cumple (6 > 5), así que se hace lo de dentro del «si». n vale 3 → 6. El programa muestra 6.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "a ← 7",
+        "si a ≠ 7 entonces",
+        "    r ← 1",
+        "si no",
+        "    r ← 2",
+        "mostrar r"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "2",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "«a ≠ 7» no se cumple (7 ≠ 7 es falso), así que se hace la parte del «si no». El programa muestra 2.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "total ← 0",
+        "n ← 5",
+        "repetir 3 veces",
+        "    total ← total + n",
+        "    n ← n - 1",
+        "mostrar total"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "14"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "total vale 0 → 5 → 9 → 12. El programa muestra 12.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "total ← 1",
+        "repetir 4 veces",
+        "    total ← total × 2",
+        "mostrar total"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "16",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "32"
+        },
+        {
+          "label": "8"
+        }
+      ],
+      "explanation": "total vale 1 → 2 → 4 → 8 → 16. El programa muestra 16.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "k ← 0",
+        "repetir 3 veces",
+        "    repetir 2 veces",
+        "        k ← k + 1",
+        "mostrar k"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "6",
+          "correct": true
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "4"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "explanation": "El bucle de dentro suma 1 dos veces en cada una de las 3 vueltas del de fuera: 3 × 2 = 6. El programa muestra 6.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "k ← 0",
+        "repetir 4 veces",
+        "    k ← k + 1",
+        "    repetir 2 veces",
+        "        k ← k + 1",
+        "mostrar k"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "12",
+          "correct": true
+        },
+        {
+          "label": "15"
+        },
+        {
+          "label": "9"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "En cada vuelta k sube 1 y después 2 más (el bucle de dentro): 3 por vuelta. 4 × 3 = 12. El programa muestra 12.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "x ← 1",
+        "repetir 5 veces",
+        "    si x < 4 entonces",
+        "        x ← x + 2",
+        "    x ← x - 1",
+        "mostrar x"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "4",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "5"
+        }
+      ],
+      "explanation": "x vale 1 → 3 → 2 → 4 → 3 → 5 → 4 → 3 → 5 → 4. El programa muestra 4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "sobres ← 4",
+        "cromos ← 0",
+        "repetir sobres veces",
+        "    cromos ← cromos + 5",
+        "mostrar cromos"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "20",
+          "correct": true
+        },
+        {
+          "label": "0"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "21"
+        }
+      ],
+      "explanation": "cromos vale 0 → 5 → 10 → 15 → 20. El programa muestra 20.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "lluvia ← 0",
+        "si lluvia = 1 entonces",
+        "    paraguas ← 1",
+        "si no",
+        "    paraguas ← 0",
+        "mostrar paraguas"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "0",
+          "correct": true
+        },
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        },
+        {
+          "label": "3"
+        }
+      ],
+      "explanation": "«lluvia = 1» no se cumple (0 = 1 es falso), así que se hace la parte del «si no». El programa muestra 0.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "a ← 2",
+        "b ← 3",
+        "repetir 3 veces",
+        "    a ← a + b",
+        "    b ← b + 1",
+        "mostrar a"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "14",
+          "correct": true
+        },
+        {
+          "label": "12"
+        },
+        {
+          "label": "5"
+        },
+        {
+          "label": "20"
+        }
+      ],
+      "explanation": "a vale 2 → 5 → 9 → 14. El programa muestra 14.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "trace",
+      "code": [
+        "n ← 20",
+        "repetir 3 veces",
+        "    si n > 10 entonces",
+        "        n ← n - 8",
+        "    n ← n + 1",
+        "mostrar n"
+      ],
+      "prompt": "¿Qué número muestra este programa?",
+      "say": "¿Qué número muestra este programa? Léelo línea a línea.",
+      "options": [
+        {
+          "label": "7",
+          "correct": true
+        },
+        {
+          "label": "3"
+        },
+        {
+          "label": "8"
+        },
+        {
+          "label": "6"
+        }
+      ],
+      "explanation": "n vale 20 → 12 → 13 → 5 → 6 → 7. El programa muestra 7.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "total ← 0",
+        "repetir 3 veces",
+        "    total ← total + 3",
+        "mostrar total"
+      ],
+      "prompt": "Este programa debería sumar 3 cuatro veces y mostrar 12. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería sumar 3 cuatro veces y mostrar 12. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2",
+          "correct": true
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "repetir 4 veces",
+      "expect": "12",
+      "explanation": "La línea 2 repite solo 3 veces y el programa muestra 9. Con «repetir 4 veces» suma 3 + 3 + 3 + 3 = 12.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "puntos ← 0",
+        "repetir 5 veces",
+        "    puntos ← puntos + 3",
+        "mostrar puntos"
+      ],
+      "prompt": "Este programa debería sumar 2 puntos cinco veces y mostrar 10. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería sumar 2 puntos cinco veces y mostrar 10. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2"
+        },
+        {
+          "label": "Línea 3",
+          "correct": true
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "    puntos ← puntos + 2",
+      "expect": "10",
+      "explanation": "La línea 3 suma 3 en lugar de 2, así que muestra 15. Con «puntos ← puntos + 2» se obtiene 2 × 5 = 10.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "vueltas ← 1",
+        "repetir 4 veces",
+        "    vueltas ← vueltas + 1",
+        "mostrar vueltas"
+      ],
+      "prompt": "Este programa debería contar las vueltas de un bucle de 4 vueltas y mostrar 4. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería contar las vueltas de un bucle de 4 vueltas y mostrar 4. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1",
+          "correct": true
+        },
+        {
+          "label": "Línea 2"
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "vueltas ← 0",
+      "expect": "4",
+      "explanation": "El contador empieza en 1 (línea 1) y termina en 5. Un contador debe empezar en 0: así cuenta 1, 2, 3 y 4.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "puntos ← 9",
+        "si puntos < 7 entonces",
+        "    premio ← 1",
+        "si no",
+        "    premio ← 0",
+        "mostrar premio"
+      ],
+      "prompt": "Con 7 puntos o más hay premio (1); con menos, no (0). Con 9 puntos debería mostrar 1. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Con 7 puntos o más hay premio (1); con menos, no (0). Con 9 puntos debería mostrar 1. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2",
+          "correct": true
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "si puntos ≥ 7 entonces",
+      "expect": "1",
+      "explanation": "La condición de la línea 2 está al revés: pregunta si hay menos de 7 puntos. Debe ser «si puntos ≥ 7 entonces».",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "n ← 0",
+        "repetir 4 veces",
+        "    n ← n + 2",
+        "mostrar n"
+      ],
+      "prompt": "Este programa debería mostrar 2, 4, 6 y 8, uno en cada vuelta. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería mostrar 2, 4, 6 y 8, uno en cada vuelta. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2"
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4",
+          "correct": true
+        }
+      ],
+      "fix": "    mostrar n",
+      "expect": "2, 4, 6, 8",
+      "explanation": "«mostrar n» está fuera del bucle (línea 4), así que solo muestra 8 al final. Con sangría queda dentro del «repetir» y muestra cada valor.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "monedas ← 20",
+        "repetir 4 veces",
+        "    monedas ← monedas + 3",
+        "mostrar monedas"
+      ],
+      "prompt": "Tienes 20 monedas y gastas 3 en cada una de 4 tiendas. Debería mostrar 8. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Tienes 20 monedas y gastas 3 en cada una de 4 tiendas. Debería mostrar 8. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2"
+        },
+        {
+          "label": "Línea 3",
+          "correct": true
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "    monedas ← monedas - 3",
+      "expect": "8",
+      "explanation": "La línea 3 suma en lugar de restar y muestra 32. Gastar es restar: 20 − 3 − 3 − 3 − 3 = 8.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "a ← 4",
+        "b ← 9",
+        "mayor ← a",
+        "si b > a entonces",
+        "    mayor ← a",
+        "mostrar mayor"
+      ],
+      "prompt": "Este programa debería mostrar el mayor de los dos números, que es 9. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería mostrar el mayor de los dos números, que es 9. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        },
+        {
+          "label": "Línea 5",
+          "correct": true
+        },
+        {
+          "label": "Línea 6"
+        }
+      ],
+      "fix": "    mayor ← b",
+      "expect": "9",
+      "explanation": "Si b es mayor que a, el mayor es b. La línea 5 vuelve a guardar a y muestra 4; debe ser «mayor ← b».",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "total ← 0",
+        "n ← 1",
+        "repetir 3 veces",
+        "    total ← total + n",
+        "    n ← n + 1",
+        "mostrar total"
+      ],
+      "prompt": "Este programa debería sumar 2 + 3 + 4 y mostrar 9. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería sumar 2 + 3 + 4 y mostrar 9. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2",
+          "correct": true
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "n ← 2",
+      "expect": "9",
+      "explanation": "n empieza en 1 (línea 2), así que suma 1 + 2 + 3 = 6. Empezando en 2 suma 2 + 3 + 4 = 9.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "total ← 0",
+        "n ← 1",
+        "repetir 4 veces",
+        "    total ← total + 1",
+        "    n ← n + 1",
+        "mostrar total"
+      ],
+      "prompt": "Este programa debería sumar 1 + 2 + 3 + 4 y mostrar 10. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería sumar 1 + 2 + 3 + 4 y mostrar 10. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 2"
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4",
+          "correct": true
+        },
+        {
+          "label": "Línea 5"
+        }
+      ],
+      "fix": "    total ← total + n",
+      "expect": "10",
+      "explanation": "La línea 4 suma siempre 1 y muestra 4. Para sumar los números que va tomando n hay que escribir «total ← total + n».",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "n ← 6",
+        "n ← n + 2",
+        "mostrar n"
+      ],
+      "prompt": "Este programa debería calcular el doble de 6 y mostrar 12. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería calcular el doble de 6 y mostrar 12. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2",
+          "correct": true
+        },
+        {
+          "label": "Línea 3"
+        }
+      ],
+      "fix": "n ← n × 2",
+      "expect": "12",
+      "explanation": "El doble es multiplicar por 2, no sumar 2. La línea 2 da 8; con «n ← n × 2» da 12.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "altura ← 5",
+        "repetir 2 veces",
+        "    altura ← altura + 2",
+        "mostrar altura"
+      ],
+      "prompt": "Una planta mide 5 cm y crece 2 cm cada día. Después de 3 días debería mostrar 11. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Una planta mide 5 cm y crece 2 cm cada día. Después de 3 días debería mostrar 11. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1"
+        },
+        {
+          "label": "Línea 2",
+          "correct": true
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "repetir 3 veces",
+      "expect": "11",
+      "explanation": "El bucle de la línea 2 cuenta solo 2 días y muestra 9. Con 3 vueltas: 5 + 2 + 2 + 2 = 11.",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "edad ← 10",
+        "si edad ≥ 12 entonces",
+        "    precio ← 6",
+        "si no",
+        "    precio ← 6",
+        "mostrar precio"
+      ],
+      "prompt": "La entrada cuesta 3 € a los menores de 12 años y 6 € al resto. Con 10 años debería mostrar 3. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "La entrada cuesta 3 euros a los menores de 12 años y 6 euros al resto. Con 10 años debería mostrar 3. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        },
+        {
+          "label": "Línea 5",
+          "correct": true
+        },
+        {
+          "label": "Línea 6"
+        }
+      ],
+      "fix": "    precio ← 3",
+      "expect": "3",
+      "explanation": "Con 10 años se hace la parte del «si no» (línea 5), que guarda 6. Ahí debe guardar el precio de los menores: «precio ← 3».",
+      "courses": [
+        "p6"
+      ]
+    },
+    {
+      "kind": "debug",
+      "code": [
+        "total ← 5",
+        "repetir 4 veces",
+        "    total ← total + 5",
+        "mostrar total"
+      ],
+      "prompt": "Este programa debería sumar 5 cuatro veces, empezando en 0, y mostrar 20. Pero no lo hace: ¿qué línea tiene el error?",
+      "say": "Este programa debería sumar 5 cuatro veces, empezando en 0, y mostrar 20. Pero no lo hace: ¿qué línea tiene el error?",
+      "keepOrder": true,
+      "options": [
+        {
+          "label": "Línea 1",
+          "correct": true
+        },
+        {
+          "label": "Línea 2"
+        },
+        {
+          "label": "Línea 3"
+        },
+        {
+          "label": "Línea 4"
+        }
+      ],
+      "fix": "total ← 0",
+      "expect": "20",
+      "explanation": "total empieza en 5 (línea 1) y el programa muestra 25. Para sumar desde cero hay que empezar con «total ← 0».",
+      "courses": [
+        "p6"
+      ]
+    }
+  ]
+}

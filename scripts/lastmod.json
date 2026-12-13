@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "056b6731c5a4711e",
+    "hash": "4786691a81ccf865",
     "date": "2026-12-13"
   },
   "contenido.html": {
-    "hash": "942bff27dde8d144",
+    "hash": "f40cec9b345ec975",
     "date": "2026-12-13"
   },
   "sobre.html": {
@@ -196,7 +196,11 @@
     "date": "2026-12-11"
   },
   "cursos/5-primaria/index.html": {
-    "hash": "cfb4e559bb22854f",
+    "hash": "4b6cf82f848ccf39",
+    "date": "2026-12-13"
+  },
+  "cursos/5-primaria/programacion/index.html": {
+    "hash": "a1c986d194f405b9",
     "date": "2026-12-13"
   },
   "cursos/5-primaria/matematicas/index.html": {
@@ -211,16 +215,16 @@
     "hash": "e571caa2d787453a",
     "date": "2026-12-11"
   },
-  "cursos/5-primaria/programacion/index.html": {
-    "hash": "4d1d84133f2a8876",
-    "date": "2026-12-13"
-  },
   "cursos/5-primaria/lengua-extranjera/index.html": {
     "hash": "317afbac27b71bce",
     "date": "2026-12-11"
   },
   "cursos/6-primaria/index.html": {
-    "hash": "b29b9b39c6f79e77",
+    "hash": "31b23d38f1345a02",
+    "date": "2026-12-13"
+  },
+  "cursos/6-primaria/programacion/index.html": {
+    "hash": "f73987fa52a7e144",
     "date": "2026-12-13"
   },
   "cursos/6-primaria/matematicas/index.html": {
@@ -234,10 +238,6 @@
   "cursos/6-primaria/conocimiento-del-medio/index.html": {
     "hash": "8d54a6f571efa7a5",
     "date": "2026-12-11"
-  },
-  "cursos/6-primaria/programacion/index.html": {
-    "hash": "d85a26265af0d31e",
-    "date": "2026-12-13"
   },
   "cursos/6-primaria/lengua-extranjera/index.html": {
     "hash": "c1b93b8c549fca8e",
@@ -700,8 +700,8 @@
     "date": "2026-12-11"
   },
   "cursos/5-primaria/acciones.html": {
-    "hash": "6ef26abbf1a370f9",
-    "date": "2026-12-11"
+    "hash": "a94b16f896c333c6",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/acentos.html": {
     "hash": "8dd1404af693b812",
@@ -716,8 +716,8 @@
     "date": "2026-12-11"
   },
   "cursos/5-primaria/comunidades.html": {
-    "hash": "cdacc8693fef0d5d",
-    "date": "2026-12-11"
+    "hash": "df4d63b7d02af6fd",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/coordenadas.html": {
     "hash": "990c0f84c44bd82e",
@@ -728,16 +728,16 @@
     "date": "2026-12-11"
   },
   "cursos/5-primaria/historia.html": {
-    "hash": "97a7979e2cb038f7",
-    "date": "2026-12-11"
+    "hash": "73f4819c42fade85",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/mandalas.html": {
-    "hash": "f01548611a1666f3",
-    "date": "2026-12-11"
+    "hash": "abfa111c763b8eeb",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/mapa-espana.html": {
-    "hash": "ae93bcb4a5a8194d",
-    "date": "2026-12-11"
+    "hash": "8d44ed508372bedc",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/memory.html": {
     "hash": "4d47eb7767f88868",
@@ -756,15 +756,19 @@
     "date": "2026-12-12"
   },
   "cursos/5-primaria/pausa-activa.html": {
-    "hash": "c6e42c876c176f6f",
-    "date": "2026-12-11"
+    "hash": "2c7574a2ad5c008a",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/problemas.html": {
     "hash": "855dfdb94dff457a",
     "date": "2026-12-11"
   },
+  "cursos/5-primaria/que-hace-el-programa.html": {
+    "hash": "07d5b5ad93ed2df5",
+    "date": "2026-12-13"
+  },
   "cursos/5-primaria/robot-bucles.html": {
-    "hash": "2a87a1358b4cd04e",
+    "hash": "374c3417a5dd16b8",
     "date": "2026-12-13"
   },
   "cursos/5-primaria/series.html": {
@@ -784,16 +788,16 @@
     "date": "2026-12-11"
   },
   "cursos/5-primaria/valores.html": {
-    "hash": "b568ef26e1e5263c",
-    "date": "2026-12-11"
+    "hash": "21e35d27d860a33b",
+    "date": "2026-12-13"
   },
   "cursos/5-primaria/word-sort.html": {
-    "hash": "aff3fbe28df57edb",
-    "date": "2026-12-11"
+    "hash": "7b10f5dfee09ee12",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/acciones.html": {
-    "hash": "fe23cc9b11593199",
-    "date": "2026-12-11"
+    "hash": "914e6f5e787d90ad",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/acentos.html": {
     "hash": "3553d0fbb0e0ed9d",
@@ -808,8 +812,8 @@
     "date": "2026-12-11"
   },
   "cursos/6-primaria/comunidades.html": {
-    "hash": "facae5e4bb275b14",
-    "date": "2026-12-11"
+    "hash": "775d18135abe5ae0",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/coordenadas.html": {
     "hash": "1f049a60536f0be8",
@@ -820,16 +824,16 @@
     "date": "2026-12-11"
   },
   "cursos/6-primaria/historia.html": {
-    "hash": "5d583030948335f9",
-    "date": "2026-12-11"
+    "hash": "faedf7ee8466a52b",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/mandalas.html": {
-    "hash": "7f990a186810a738",
-    "date": "2026-12-11"
+    "hash": "3529d84f9ac88e57",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/mapa-espana.html": {
-    "hash": "f143ac8c6662c75b",
-    "date": "2026-12-11"
+    "hash": "36543a8cd44af720",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/memory.html": {
     "hash": "76353beeace17d3d",
@@ -848,11 +852,15 @@
     "date": "2026-12-12"
   },
   "cursos/6-primaria/pausa-activa.html": {
-    "hash": "935d8d01b5212236",
-    "date": "2026-12-11"
+    "hash": "d1f113e06e5f47b3",
+    "date": "2026-12-13"
+  },
+  "cursos/6-primaria/que-hace-el-programa.html": {
+    "hash": "6132bee0082349f2",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/robot-bucles.html": {
-    "hash": "c2d5f36257df1b47",
+    "hash": "bc1db0ad37a0141f",
     "date": "2026-12-13"
   },
   "cursos/6-primaria/series.html": {
@@ -872,12 +880,12 @@
     "date": "2026-12-11"
   },
   "cursos/6-primaria/valores.html": {
-    "hash": "50ad63da2e1ed2af",
-    "date": "2026-12-11"
+    "hash": "7d45bcb857acef95",
+    "date": "2026-12-13"
   },
   "cursos/6-primaria/word-sort.html": {
-    "hash": "2fd385418aa79507",
-    "date": "2026-12-11"
+    "hash": "33bb14b1b1ade349",
+    "date": "2026-12-13"
   },
   "cursos/infantil-3-anos/animales.html": {
     "hash": "f5d2c8c62e5f2db1",

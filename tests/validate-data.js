@@ -641,7 +641,7 @@ for (const dataId of targets) {
         return;
       }
       if (!r.explanation) err(`${tag} sin explanation`);
-      const sig = JSON.stringify([r.prompt, r.visual, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence, r.bin, r.name]);
+      const sig = JSON.stringify([r.prompt, r.visual, r.code, r.word, r.colour, r.item, r.title, r.price, r.options && r.options.map(o => o.label || o.html), r.sentence, r.bin, r.name]);
       if (seen.has(sig)) err(`${tag} ronda duplicada`); seen.add(sig);
       if (game.mode === 'quiz') {
         if (typeof r.syllables === 'number') { if (!r.word || r.syllables < 1 || r.syllables > 4) err(`${tag} sílabas fuera de 1-4`); }
@@ -651,6 +651,7 @@ for (const dataId of targets) {
           if (!r.say) err(`${tag} sin say`);
         } else {
           if (!r.prompt || !r.say) err(`${tag} sin prompt/say`);
+          if (r.code !== undefined && (!Array.isArray(r.code) || r.code.length < 2 || r.code.some(l => typeof l !== 'string' || !l.trim()))) err(`${tag} code debe ser una lista de líneas`);
           const o = r.options;
           if (!Array.isArray(o) || o.length < 2 || o.length > 5) err(`${tag} options debe tener 2-5`);
           else {
