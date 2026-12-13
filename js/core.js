@@ -284,7 +284,7 @@ const Cole = (() => {
     const others = !course && c.complementaryCourses.length
       ? `Práctica complementaria en ${c.complementaryCourses.map(id => (COURSE_BY_ID[id] || { name: id }).name).join(', ')}: en el currículo básico estatal estos contenidos son de otro ciclo.`
       : '';
-    const note = c.nota || others;
+    const note = c.nota || others || area.note || '';
     content.innerHTML = `
       <div class="modal-eyebrow" style="--pill:${area.color};--pill-soft:${area.soft}">
         <span aria-hidden="true">${area.emoji}</span> Currículo LOMLOE

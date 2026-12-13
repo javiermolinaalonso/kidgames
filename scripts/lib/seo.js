@@ -118,8 +118,10 @@ function createSeo({ SITE, config = {}, courses, areas, games, guides = [], styl
   const gameList = Object.values(games).sort((a, b) => a.title.localeCompare(b.title, 'es'));
   const gamesFor = (courseId, areaId) => gameList.filter(g => g.courses.includes(courseId) && (!areaId || g.area === areaId));
   const areasFor = courseId => [...new Set(gamesFor(courseId).map(g => g.area))];
-  // una página de curso × área solo si tiene al menos 2 juegos (si no, sería casi vacía)
-  const hasAreaPage = (courseId, areaId) => gamesFor(courseId, areaId).length >= 2;
+  // una página de curso × área solo si tiene al menos 2 juegos (si no, sería casi vacía);
+  // un área puede bajar el mínimo con pageMin (Programación, sección propia con pocos juegos)
+  const hasAreaPage = (courseId, areaId) => gamesFor(courseId, areaId).length >= ((areas[areaId] && areas[areaId].pageMin) || 2);
+  const nGames = n => `${n} ${n === 1 ? 'juego' : 'juegos'}`;
   const abs = p => SITE + (p === 'index.html' ? '' : p);
 
   const site = siteGraph(SITE, config);
@@ -333,7 +335,7 @@ ${chosen.map(g => `      <h4>${esc(g.title)}</h4>
     <section>
       <h3>${c.complementary ? 'Referencias del currículo LOMLOE' : 'Qué se practica según el currículo LOMLOE'}</h3>
       <p>${esc(c.etapa)} · ${esc(c.ciclo)} · ${esc(c.area)}.</p>
-${c.nota ? `      <p class="ficha-note">${esc(c.nota)}</p>
+${c.nota || area.note ? `      <p class="ficha-note">${esc(c.nota || area.note)}</p>
 ` : ''}${c.competencias.length ? `      <h4>Competencias específicas</h4>
       <ul>${c.competencias.map(k => `<li><strong>${esc(k.code)}.</strong> ${esc(k.text)}</li>`).join('')}</ul>
 ` : ''}${c.criterios.length ? `      <h4>Criterios de evaluación</h4>
@@ -471,6 +473,18 @@ ${footer(pre)}
     });
   }
 
+  // Aclaración del área en su página (solo las que no son áreas del currículo, con nota en areas.js),
+  // con el enlace a Educagob del área oficial que corresponde a la etapa del curso.
+  const AREA_SOURCES = {
+    Infantil: ['Descubrimiento y exploración del entorno', 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento/criterios-evaluacion-segundo-ciclo.html'],
+    Primaria: ['Matemáticas', 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas.html']
+  };
+  function areaNote(area, course) {
+    if (!area.note) return '';
+    const [name, url] = AREA_SOURCES[course.stage] || AREA_SOURCES.Primaria;
+    return ` ${esc(area.note)} En ${esc(course.stage)} corresponde al <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">área de ${esc(name)} del currículo LOMLOE en Educagob</a>.`;
+  }
+
   function courseAreaPage(course, areaId) {
     const area = areas[areaId], p = paths.courseArea(course, area);
     const label = course.stage === 'Infantil' ? `Infantil ${course.name}` : course.name;
@@ -483,8 +497,10 @@ ${footer(pre)}
     return listingPage({
       p, h1, color: area.color,
       title: `${h1} · ColeJuegos`,
-      description: `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y basados en el currículo LOMLOE.`,
-      lead: `${games.length} juegos de ${esc(area.name)} pensados para ${esc(ageLabel(course))}. Cada uno trae su ficha con las referencias del currículo LOMLOE que practica.${featured.map(([g, c]) => ` Para empezar: <a href="${prefixOf(p)}${paths.game(g.id, course.id)}">${esc(c.anchor)}</a>.`).join('')}`,
+      description: area.note
+        ? `${nGames(games.length)} de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Pensamiento computacional del currículo LOMLOE, gratis y online.`
+        : `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y basados en el currículo LOMLOE.`,
+      lead: `${nGames(games.length)} de ${esc(area.name)} ${games.length === 1 ? 'pensado' : 'pensados'} para ${esc(ageLabel(course))}. ${games.length === 1 ? 'El juego trae' : 'Cada uno trae'} su ficha con las referencias del currículo LOMLOE que practica.${areaNote(area, course)}${featured.map(([g, c]) => ` Para empezar: <a href="${prefixOf(p)}${paths.game(g.id, course.id)}">${esc(c.anchor)}</a>.`).join('')}`,
       crumbs: [['Inicio', 'index.html'], [label, paths.course(course)], [area.name, p]],
       sections: [{ area, courseId: course.id, heading: `${area.name} en ${label}`, games }],
       aside: pre => `

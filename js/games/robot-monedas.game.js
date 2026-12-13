@@ -3,7 +3,7 @@
  * @description Escribe el programa completo con flechas (Infantil 5 años y 1º) o con
  *   avanza/retrocede/giros (2º y 3º) y míralo ejecutarse: recoge el máximo de monedas
  *   sin pasar dos veces por la misma casilla ni chocar con los ladrillos.
- * @area mat (Matemáticas: pensamiento computacional)
+ * @area prog (Programación; en el currículo, pensamiento computacional de Matemáticas e Infantil)
  * @courses inf5, p1, p2, p3
  * @engine ProgramEngine
  * @dataSource robot-monedas (carga datos desde data/games/robot-monedas.json)
@@ -14,7 +14,7 @@ const RobotMonedasGame = {
   title: 'Robot programador: monedas',
   subtitle: 'Escribe el programa y recoge todas las monedas que puedas',
   learn: 'Planifica una secuencia de instrucciones antes de ejecutarla y corrígela si el robot no hace lo que esperabas.',
-  area: 'mat',
+  area: 'prog',
   courses: ['inf5', 'p1', 'p2', 'p3'],
   duration: '5 min',
   level: 2,
