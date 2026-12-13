@@ -24,6 +24,26 @@ pages.push(...['index.html', 'juegos.html?curso=p3', 'contenido.html'].filter(p 
 const guidePages = fs.existsSync(path.join(ROOT, 'guias')) ? fs.readdirSync(path.join(ROOT, 'guias')).filter(f => f.endsWith('.html')).map(f => `guias/${f}`) : [];
 pages.push(...guidePages.filter(p => !only || p.includes(only)));
 
+// marca la pantalla actual y baja la vista hasta su final; devuelve scrollY
+const SCROLL_DOWN = `(() => {
+  const card = document.querySelector('#stage .stage-card');
+  if (!card) return window.scrollY;
+  card.dataset.smokeScreen = '1';
+  window.scrollTo(0, Math.max(0, window.scrollY + card.getBoundingClientRect().bottom - window.innerHeight));
+  return window.scrollY;
+})()`;
+// pantalla nueva (otra tarjeta): el inicio del juego queda a la vista; misma pantalla: no vuelve al
+// inicio del juego (el foco de una casilla, p. ej. en el crucigrama, sí puede desplazarla un poco)
+function checkScroll(before) {
+  const card = document.querySelector('#stage .stage-card');
+  if (!card) return [];
+  const label = ((document.querySelector('.round-kicker') || card.querySelector('h2') || {}).textContent || '').trim();
+  const top = document.getElementById('game-app').getBoundingClientRect().top;
+  if (!card.dataset.smokeScreen) return top < -1 ? [`al cambiar de pantalla la vista se queda abajo (${Math.round(-top)} px) en «${label}»`] : [];
+  const gameTop = window.scrollY + top;
+  return before > gameTop + 1 && window.scrollY <= gameTop + 1 ? [`la vista vuelve arriba dentro de la misma pantalla en «${label}»`] : [];
+}
+
 (async () => {
   const server = createServer();
   await new Promise(r => server.listen(0, r));
@@ -39,13 +59,21 @@ pages.push(...guidePages.filter(p => !only || p.includes(only)));
     page.on('console', m => { if (m.type() === 'error') problems.push(`consola: ${m.text()}`); });
     page.on('requestfailed', r => problems.push(`no carga: ${r.url().replace(base, '')}`));
     page.on('response', r => { if (r.status() >= 400) problems.push(`HTTP ${r.status()}: ${r.url().replace(base, '')}`); });
+    if (gamePages.includes(rel)) {
+      // móvil (390 px) y desplazamiento instantáneo para medir la vista justo después de cada paso
+      await page.setViewport({ width: 390, height: 844 });
+      await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+    }
     await page.goto(base + rel, { waitUntil: 'networkidle0' });
 
     if (gamePages.includes(rel)) {
       for (let i = 0; i < 400; i++) {
+        // la vista baja hasta el final de la pantalla del juego antes de cada paso
+        const before = await page.evaluate(SCROLL_DOWN);
         const step = await page.evaluate(`(${playStep})(document)`);
         if (step.t === 'done') break;
         if (step.t === 'error' || step.t === 'wait') { problems.push(step.msg || 'juego atascado'); break; }
+        problems.push(...await page.evaluate(`(${checkScroll})(${before})`));
         problems.push(...await page.evaluate(`(${inspectRound})(document)`));
       }
       if (!(await page.$('.results-emoji')) && !problems.length) problems.push('no llegó a resultados');
