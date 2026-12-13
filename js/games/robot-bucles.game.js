@@ -39,7 +39,7 @@ const RobotBuclesGame = {
     ],
     saberes: [
       'D. Sentido algebraico, 4. Pensamiento computacional: estrategias para la interpretación, modificación y creación de algoritmos sencillos (secuencias de pasos ordenados, esquemas, simulaciones, patrones repetitivos, bucles, instrucciones anidadas y condicionales, representaciones computacionales, programación por bloques, robótica educativa...).',
-      'C. Sentido espacial, 2. Localización y sistemas de representación: localización y desplazamientos en planos y mapas a partir de puntos de referencia, direcciones y cálculo de distancias: descripción e interpretación con el vocabulario adecuado en soportes físicos y virtuales.'
+      'C. Sentido espacial, 2. Localización y sistemas de representación: localización y desplazamientos en planos y mapas a partir de puntos de referencia (incluidos los puntos cardinales), direcciones y cálculo de distancias (escalas): descripción e interpretación con el vocabulario adecuado en soportes físicos y virtuales.'
     ],
     clave: ['STEM', 'CD', 'CE'],
     source: 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas/criterios-evaluacion-tercer-ciclo.html'
