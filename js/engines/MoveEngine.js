@@ -43,6 +43,7 @@ class MoveEngine extends GameEngine {
         </div>
         <p class="move-safety">Hazlo despacio y en un espacio libre. Si algo te molesta, para y descansa.</p>
       </section>`;
+    this.scrollToGameTop();
 
     this.bindCommonStage();
     Cole.speak(`${round.title}. ${round.detail}`, 'es-ES');
@@ -109,6 +110,7 @@ class MoveEngine extends GameEngine {
           <button class="btn btn-ghost" type="button" data-open-curriculum="${this.game.id}">Ver lo que he aprendido</button>
         </div>
       </section>`;
+    this.scrollToGameTop();
 
     this.bindCommonStage();
     document.getElementById('play-again').addEventListener('click', () => {

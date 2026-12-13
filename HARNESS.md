@@ -116,6 +116,8 @@ Estándar de separación datos / HTML / JS: **`docs/ESTANDAR.md`** (el validador
 2. El motor extiende `GameEngine` y usa los ayudantes de la base en lugar de montar su propio feedback:
    `roundShell()` (esqueleto), `mountRound()` (pintar + voz + foco), `completeRound()` (acierto),
    `registerMistake()` + `showHint()` (fallo con pista), `revealRound()` (solución tras agotar intentos), `isLastRound()`.
+   `mountRound()` y `renderResults()` llaman a `scrollToGameTop()`: al cambiar de pantalla la vista vuelve al inicio
+   del juego (`#game-app`). Si el motor pinta el stage sin `mountRound()`, llámalo él; nunca dentro de una ronda.
 3. Termina el archivo con `registerEngine('order', OrderEngine);`. No hay que tocar `GameRegistry`.
 4. Añade su rama en `tests/helpers/player.js` (`playStep`) para que el contrato juegue sus partidas.
 5. Si necesita rondas generadas aleatoriamente, añade un generador en `js/data/rounds.js` y llámalo desde `GameRegistry` como hacen `generateRandomRounds` / `generateMatchRounds`.

@@ -126,6 +126,22 @@ class GameEngine {
   }
 
   /**
+   * Cambio de pantalla (ronda nueva, resultados, «Jugar otra vez»): si el inicio del juego
+   * quedó por encima de la vista, vuelve a él. El destino es el borde superior de #game-app:
+   * la cabecera del juego queda en su sitio y justo debajo empieza la tarjeta con el contador
+   * y el enunciado de la ronda (también en 390 px). Nunca baja la vista, y dentro de una ronda
+   * (respuestas, pistas, feedback) no se llama. Con prefers-reduced-motion el salto es instantáneo.
+   */
+  scrollToGameTop() {
+    if (!this.root || typeof window.scrollTo !== 'function') return;
+    const current = window.scrollY || window.pageYOffset || 0;
+    const top = Math.max(0, Math.floor(this.root.getBoundingClientRect().top + current));
+    if (current <= top) return;
+    const reduce = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+  }
+
+  /**
    * Vincula eventos comunes del stage: botones de voz y curriculum.
    */
   bindCommonStage() {
@@ -226,6 +242,7 @@ class GameEngine {
    */
   mountRound(html, { say, lang = 'es-ES' } = {}) {
     this.stage().innerHTML = html;
+    this.scrollToGameTop();
     this.bindCommonStage();
     if (say) Cole.speak(say, lang);
     window.requestAnimationFrame(() => {
@@ -365,6 +382,7 @@ class GameEngine {
           <button class="btn btn-ghost" type="button" data-open-curriculum="${this.game.id}">Ver lo que he aprendido</button>
         </div>
       </section>`;
+    this.scrollToGameTop();
 
     this.bindCommonStage();
     document.getElementById('play-again').addEventListener('click', () => {
