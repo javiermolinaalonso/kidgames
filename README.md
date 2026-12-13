@@ -76,7 +76,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🃏 **Memory de parejas** | Infantil 3 años a 6º de Primaria | Matemáticas | Memory | Atención, memoria visual y posición de objetos en el espacio |
 | 🎨 **Colorear mandalas** | Infantil 3 años a 6º de Primaria | Educación Artística | Colorear | Color, forma y simetría radial; expresión creativa |
 | 🧩 **Sudoku** | Infantil 5 años a 6º de Primaria | Matemáticas | Sudoku | Razonamiento lógico, estrategias de resolución y perseverancia |
-| 🤖 **Robot programador: monedas** | Infantil 5 años a 3º de Primaria | Matemáticas | Robot programable | Pensamiento computacional: secuencias de instrucciones, orientación y planificar el mejor camino |
+| 🤖 **Robot programador: monedas** | Infantil 5 años a 3º de Primaria | Programación (pensamiento computacional de Matemáticas e Infantil) | Robot programable | Pensamiento computacional: secuencias de instrucciones, orientación y planificar el mejor camino |
 
 ### Motores de juego
 

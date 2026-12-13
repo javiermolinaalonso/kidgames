@@ -98,6 +98,22 @@ const PRIMER = /criterios-evaluacion-primer-ciclo\.html$/, SEGUNDO = /criterios-
     if (!al.length || !al.every(a => re.test(a.targetUrl))) errors.push(`lectura ${c}: alineación sin el ciclo correcto`);
   }
 }
+// área Programación (issue #80): sección propia, no área oficial; robot-monedas conserva su URL y sale de Matemáticas
+{
+  for (const c of ['infantil-5-anos', '1-primaria', '2-primaria', '3-primaria']) {
+    const rel = `cursos/${c}/programacion/index.html`;
+    if (!fs.existsSync(path.join(ROOT, rel))) { errors.push(`falta ${rel}`); continue; }
+    const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    if (!html.includes(`${c}/robot-monedas.html"`)) errors.push(`${rel}: no enlaza robot-monedas`);
+    if (!html.includes('no un área del currículo oficial') || !/pensamiento computacional/.test(html) || !html.includes('educagob')) errors.push(`${rel}: falta la aclaración curricular con enlace a Educagob`);
+    if (!fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').includes(`<loc>${urlOf(rel)}</loc>`)) errors.push(`sitemap: falta ${urlOf(rel)}`);
+    const mat = path.join(ROOT, `cursos/${c}/matematicas/index.html`);
+    if (fs.existsSync(mat) && fs.readFileSync(mat, 'utf8').includes('robot-monedas.html')) errors.push(`cursos/${c}/matematicas: no debe listar robot-monedas`);
+    const ficha = fs.readFileSync(path.join(ROOT, `cursos/${c}/robot-monedas.html`), 'utf8');
+    if (!ficha.includes('<dt>Área</dt><dd>Programación</dd>') || !ficha.includes('no un área del currículo oficial')) errors.push(`${c}/robot-monedas: ficha sin área Programación o sin aclaración`);
+  }
+  if (!/<h3><span aria-hidden="true">💻<\/span> Programación<\/h3>/.test(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'))) errors.push('portada: falta Programación en «Juegos educativos por área»');
+}
 // fichas con textos de búsqueda (issue CJ-04): h1 con habilidad y curso, entradilla, ejemplos
 // distintos por curso, bloque «En casa y en el aula», nivel anterior/siguiente y enlace desde el área
 {

@@ -13,9 +13,9 @@ describe('Robot programador: monedas', () => {
     expect(data.config.roundCount).toBe(5);
   });
 
-  it('metadatos: motor program, Matemáticas, de Infantil 5 años a 3º', () => {
+  it('metadatos: motor program, área Programación, de Infantil 5 años a 3º', () => {
     expect(RobotMonedasGame.mode).toBe('program');
-    expect(RobotMonedasGame.area).toBe('mat');
+    expect(RobotMonedasGame.area).toBe('prog');
     expect(RobotMonedasGame.level).toBe(2);
     expect(RobotMonedasGame.courses.join()).toBe('inf5,p1,p2,p3');
   });
