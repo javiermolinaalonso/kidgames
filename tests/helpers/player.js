@@ -87,7 +87,8 @@ function playStep(doc) {
   }
 
   // robot programable: escribe el programa óptimo leyendo el tablero (programMaxCoins de la
-  // página), lo ejecuta, salta la animación y comprueba que recoge el máximo posible
+  // página, con meta y bucles si los hay), lo ejecuta, salta la animación y comprueba que
+  // recoge el máximo posible
   if (q('.prg-board')) {
     const skip = live('#prg-skip');
     if (skip && !skip.hidden) { skip.click(); return { t: 'program' }; }
@@ -99,11 +100,22 @@ function playStep(doc) {
         start: { x: +robot.dataset.x, y: +robot.dataset.y, dir: robot.dataset.dir },
         coins: at('.prg-cell.is-coin'), walls: at('.prg-cell.is-wall')
       };
-      const { program } = doc.defaultView.programMaxCoins(board, boardEl.dataset.controls);
-      for (const instr of program) {
+      const goal = at('.prg-cell.is-goal');
+      if (goal.length) board.goal = goal[0];
+      const { program } = doc.defaultView.programMaxCoins(board, boardEl.dataset.controls, +(boardEl.dataset.repeat || 1));
+      for (const entry of program) {
+        const { instr, times } = typeof entry === 'string' ? { instr: entry, times: 1 } : entry;
         const key = live(`.prg-key[data-instr="${instr}"]`);
         if (!key) return { t: 'error', msg: `falta el botón ${instr}` };
         key.click();
+        if (times > 1) {
+          // bucle: pulsa la ficha recién añadida y elige ×times en el selector
+          const tiles = doc.querySelectorAll('.prg-tile');
+          tiles[tiles.length - 1].click();
+          const opt = live(`.prg-times-opt[data-times="${times}"]`);
+          if (!opt) return { t: 'error', msg: `falta el selector ×${times}` };
+          opt.click();
+        }
       }
       if (!program.length) return { t: 'error', msg: 'tablero sin monedas alcanzables' };
       return { t: 'program' };

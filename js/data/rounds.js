@@ -2060,11 +2060,27 @@ function programCanAdd(program, maxMoves) {
 }
 
 /**
- * Ejecuta un programa en un tablero.
- * @returns {{steps: {x, y, dir, instr, index, moved, coin}[], collected: number[], coins: number,
- *            stop: null|{reason: 'edge'|'wall'|'repeat'|'limit', index, x, y}, end: {x, y, dir}}}
- *   steps: un paso por instrucción ejecutada (coin = índice de la moneda recogida o -1);
- *   stop: dónde y por qué se ha parado antes de terminar el programa.
+ * Ficha del programa normalizada. Las fichas son 'forward' o, con repetición (bucles),
+ * { instr: 'forward', times: 3 } («avanza ×3»).
+ * @returns {{instr: string, times: number}}
+ */
+function programStep(entry) {
+  if (typeof entry === 'string') return { instr: entry, times: 1 };
+  const times = entry && Number.isInteger(entry.times) && entry.times > 0 ? entry.times : 1;
+  return { instr: entry && entry.instr, times };
+}
+
+/**
+ * Ejecuta un programa en un tablero. Una ficha con repetición cuenta como un solo
+ * movimiento para el límite, pero cada paso repetido pisa su casilla y puede chocar.
+ * Si el tablero tiene meta (goal: [x, y]), lo recogido solo cuenta si el programa
+ * termina entero con el robot en la meta.
+ * @returns {{steps: {x, y, dir, instr, index, rep, moved, coin}[], collected: number[], coins: number,
+ *            score: number, atGoal: boolean,
+ *            stop: null|{reason: 'edge'|'wall'|'repeat'|'limit', index, rep, x, y}, end: {x, y, dir}}}
+ *   steps: un paso por instrucción ejecutada y por repetición (rep = 0, 1…; coin = índice
+ *   de la moneda recogida o -1); stop: dónde y por qué se ha parado antes de terminar;
+ *   score: monedas que cuentan (todas sin meta; 0 si hay meta y no termina en ella).
  */
 function runProgram(board, program) {
   const cells = programCells(board);
@@ -2072,78 +2088,122 @@ function runProgram(board, program) {
   const visited = new Set([cells.key(state.x, state.y)]);
   const steps = [], collected = [];
   let stop = null;
-  for (let i = 0; i < program.length; i++) {
-    if (i >= board.maxMoves) { stop = { reason: 'limit', index: i, x: state.x, y: state.y }; break; }
-    const next = programApply(state, program[i]);
-    let coin = -1;
-    if (next.moved) {
-      const why = programBlocked(board, visited, next.x, next.y, cells);
-      if (why) { stop = { reason: why, index: i, x: next.x, y: next.y }; break; }
-      const k = cells.key(next.x, next.y);
-      visited.add(k);
-      if (cells.coins.has(k)) { coin = cells.coins.get(k); collected.push(coin); }
+  run: for (let i = 0; i < program.length; i++) {
+    if (i >= board.maxMoves) { stop = { reason: 'limit', index: i, rep: 0, x: state.x, y: state.y }; break; }
+    const { instr, times } = programStep(program[i]);
+    for (let r = 0; r < times; r++) {
+      const next = programApply(state, instr);
+      let coin = -1;
+      if (next.moved) {
+        const why = programBlocked(board, visited, next.x, next.y, cells);
+        if (why) { stop = { reason: why, index: i, rep: r, x: next.x, y: next.y }; break run; }
+        const k = cells.key(next.x, next.y);
+        visited.add(k);
+        if (cells.coins.has(k)) { coin = cells.coins.get(k); collected.push(coin); }
+      }
+      state = { x: next.x, y: next.y, dir: next.dir };
+      steps.push({ ...state, instr, index: i, rep: r, moved: next.moved, coin });
     }
-    state = { x: next.x, y: next.y, dir: next.dir };
-    steps.push({ ...state, instr: program[i], index: i, moved: next.moved, coin });
   }
-  return { steps, collected, coins: collected.length, stop, end: state };
+  const atGoal = !!board.goal && !stop && state.x === board.goal[0] && state.y === board.goal[1];
+  const score = board.goal ? (atGoal ? collected.length : 0) : collected.length;
+  return { steps, collected, coins: collected.length, score, atGoal, stop, end: state };
 }
 
 /**
  * Máximo de monedas que se pueden recoger con las mismas reglas (sin repetir casilla y
  * dentro del límite), por búsqueda en profundidad con poda: se corta una rama si ni
- * recogiendo una moneda en cada movimiento que queda se mejora lo mejor encontrado.
+ * recogiendo una moneda en cada paso que queda se mejora lo mejor encontrado.
  * Con instrucciones relativas no se dan dos giros seguidos: girar dos veces y avanzar
  * equivale a retroceder, que gasta menos movimientos.
+ * Con repetición (repeat > 1) cada ficha puede llevar ×2…×repeat y cuenta como un movimiento;
+ * dos fichas iguales seguidas que caben en una sola no se prueban (gastan uno de más), y los
+ * giros solo se prueban ×1 y ×2 (×3 equivale al giro contrario y ×4 a no girar).
+ * Con meta (board.goal) solo valen los programas que terminan en ella.
  * @param {'absolute'|'relative'} controls
- * @returns {{max: number, program: string[]}} un programa más corto que consigue el máximo
+ * @param {number} [repeat] multiplicador máximo de una ficha (1 = sin bucles)
+ * @returns {{max: number, program: (string|{instr, times})[], reachable?: boolean}} un programa
+ *   más corto que consigue el máximo (fichas de texto sin bucles ni meta, como siempre); con meta,
+ *   reachable = false si no se puede terminar en ella (max 0).
  */
-function programMaxCoins(board, controls = 'absolute') {
+function programMaxCoins(board, controls = 'absolute', repeat = 1) {
   const set = PROGRAM_SETS[controls];
   if (!set) throw new Error(`Controles no válidos: ${controls}`);
-  const n = board.size, total = (board.coins || []).length;
+  const R = Math.max(1, Math.floor(repeat) || 1);
+  const n = board.size;
   const wall = new Uint8Array(n * n), coin = new Uint8Array(n * n), seen = new Uint8Array(n * n);
   (board.walls || []).forEach(([x, y]) => { wall[y * n + x] = 1; });
   (board.coins || []).forEach(([x, y]) => { coin[y * n + x] = 1; });
   const coinList = board.coins || [];
-  let best = { max: 0, program: [] };
+  const hasGoal = !!board.goal;
+  const [gx, gy] = board.goal || [0, 0];
+  const plain = R === 1 && !hasGoal;
+  const entry = (instr, times) => (plain ? instr : { instr, times });
+  let best = { max: hasGoal ? -1 : 0, program: [] };
   const path = [];
-  const dfs = (state, left, got, lastTurn) => {
-    if (got > best.max || (got === best.max && path.length < best.program.length)) best = { max: got, program: path.slice() };
-    // poda: ni con una moneda por movimiento restante se supera (o se iguala con menos instrucciones)
+  const dfs = (state, left, got, last) => {
+    const atGoal = hasGoal && state.x === gx && state.y === gy;
+    if ((!hasGoal || atGoal) && (got > best.max || (got === best.max && path.length < best.program.length))) best = { max: got, program: path.slice() };
+    // con meta, al salir de ella ya no se puede volver (casilla pisada)
+    if (atGoal || !left) return;
+    if (hasGoal && Math.abs(gx - state.x) + Math.abs(gy - state.y) > left * R) return;
+    // poda: ni con una moneda por paso restante se supera (o se iguala con menos instrucciones)
     let near = 0;
-    for (const [cx, cy] of coinList) if (!seen[cy * n + cx] && Math.abs(cx - state.x) + Math.abs(cy - state.y) <= left) near++;
-    const bound = got + Math.min(left, near);
-    if (!left || bound < best.max || (bound === best.max && path.length + Math.max(best.max - got, 0) >= best.program.length)) return;
+    for (const [cx, cy] of coinList) if (!seen[cy * n + cx] && Math.abs(cx - state.x) + Math.abs(cy - state.y) <= left * R) near++;
+    const bound = got + Math.min(left * R, near);
+    const need = Math.max(Math.ceil(Math.max(best.max - got, 0) / R), hasGoal ? 1 : 0);
+    if (bound < best.max || (bound === best.max && path.length + need >= best.program.length)) return;
     for (const instr of set) {
       const turn = instr === 'turnLeft' || instr === 'turnRight';
-      if (turn && lastTurn) continue;
-      const next = programApply(state, instr);
-      path.push(instr);
-      if (next.moved) {
-        const { x, y } = next;
-        if (x >= 0 && y >= 0 && x < n && y < n && !wall[y * n + x] && !seen[y * n + x]) {
-          seen[y * n + x] = 1;
-          dfs(next, left - 1, got + coin[y * n + x], false);
-          seen[y * n + x] = 0;
+      if (turn) {
+        if (last && last.turn) continue;
+        let next = state;
+        for (let t = 1; t <= Math.min(R, 2); t++) {
+          next = programApply(next, instr);
+          path.push(entry(instr, t));
+          dfs(next, left - 1, got, { turn: true });
+          path.pop();
         }
-      } else {
-        dfs(next, left - 1, got, true);
+        continue;
       }
-      path.pop();
+      // casillas que pisaría repitiendo la instrucción hasta R veces (se para al bloquearse)
+      const run = [];
+      let s = state, gain = 0;
+      const gains = [];
+      while (run.length < R) {
+        const next = programApply(s, instr);
+        const { x, y } = next;
+        if (x < 0 || y < 0 || x >= n || y >= n || wall[y * n + x] || seen[y * n + x]) break;
+        seen[y * n + x] = 1;
+        gain += coin[y * n + x];
+        run.push(next);
+        gains.push(gain);
+        s = next;
+      }
+      // de más larga a más corta: encuentra antes los buenos programas y poda más
+      for (let t = run.length; t >= 1; t--) {
+        if (!(last && !last.turn && last.instr === instr && last.times + t <= R)) {
+          path.push(entry(instr, t));
+          dfs(run[t - 1], left - 1, got + gains[t - 1], { turn: false, instr, times: t });
+          path.pop();
+        }
+        seen[run[t - 1].y * n + run[t - 1].x] = 0;
+      }
     }
   };
   seen[board.start.y * n + board.start.x] = 1;
-  dfs({ x: board.start.x, y: board.start.y, dir: board.start.dir }, board.maxMoves, 0, false);
+  dfs({ x: board.start.x, y: board.start.y, dir: board.start.dir }, board.maxMoves, 0, null);
+  if (hasGoal) return best.max < 0 ? { max: 0, program: [], reachable: false } : { ...best, reachable: true };
   return best;
 }
 
 /**
  * Comprueba un tablero: dentro del tablero, sin casillas repetidas, salida libre y no
- * encerrada, y al menos una moneda alcanzable con los controles dados.
+ * encerrada, meta (si la hay) alcanzable y al menos una moneda alcanzable con los
+ * controles y la repetición dados.
  * @returns {string[]} errores (vacío = válido)
  */
-function programValidateBoard(board, controls = 'absolute') {
+function programValidateBoard(board, controls = 'absolute', repeat = 1) {
   const errors = [];
   const n = board && board.size;
   if (!Number.isInteger(n) || n < 3 || n > 8) return ['size debe ser un entero entre 3 y 8'];
@@ -2153,7 +2213,9 @@ function programValidateBoard(board, controls = 'absolute') {
   if (!PROGRAM_DIRS.includes(s.dir)) errors.push(`orientación de salida no válida: ${s.dir}`);
   if (!Number.isInteger(board.maxMoves) || board.maxMoves < 1) errors.push('maxMoves debe ser un entero positivo');
   const used = new Set([`${s.x},${s.y}`]);
-  for (const [kind, list] of [['walls', board.walls || []], ['coins', board.coins || []]]) {
+  const lists = [['walls', board.walls || []], ['coins', board.coins || []]];
+  if (board.goal !== undefined) lists.push(['goal', [board.goal]]);
+  for (const [kind, list] of lists) {
     list.forEach(p => {
       if (!Array.isArray(p) || !inside(p)) { errors.push(`${kind}: casilla fuera del tablero ${JSON.stringify(p)}`); return; }
       const k = p.join();
@@ -2167,7 +2229,11 @@ function programValidateBoard(board, controls = 'absolute') {
   const visited = new Set([cells.key(s.x, s.y)]);
   const free = PROGRAM_DIRS.some(d => !programBlocked(board, visited, s.x + PROGRAM_DELTA[d][0], s.y + PROGRAM_DELTA[d][1], cells));
   if (!free) errors.push('la salida está encerrada');
-  else if (programMaxCoins(board, controls).max < 1) errors.push('ninguna moneda es alcanzable');
+  else {
+    const best = programMaxCoins(board, controls, repeat);
+    if (best.reachable === false) errors.push('la meta no es alcanzable');
+    else if (best.max < 1) errors.push('ninguna moneda es alcanzable');
+  }
   return errors;
 }
 
@@ -2228,14 +2294,89 @@ function buildProgramBoard(level, rng = Math.random) {
 }
 
 /**
+ * Crea un tablero aleatorio válido para un nivel con repetición (bucles): un recorrido al
+ * azar de fichas con multiplicador, las monedas en sus casillas y, si level.goal, la meta
+ * al final. Solo vale si se pueden coger todas las monedas, si sin bucles (×1) no se llega
+ * a ese máximo y si el mejor programa apura el límite (deja como mucho `slack` libres).
+ * @param {{size, maxMoves, coins: number[], walls: number[], controls, repeat: {max},
+ *          runs?: number[], goal?: boolean, slack?: number}} level
+ *   runs = [mínimo, máximo] del multiplicador de los avances del recorrido (tramos largos).
+ * @param {Function} rng números en [0, 1)
+ * @returns {Object|null} tablero con su máximo alcanzable en `max`
+ */
+function buildProgramLoopBoard(level, rng = Math.random) {
+  const n = level.size, R = level.repeat.max;
+  const runs = level.runs || [1, R];
+  const slack = level.slack === undefined ? 1 : level.slack;
+  const pick = ([a, b]) => a + Math.floor(rng() * (b - a + 1));
+  const shuffle = list => {
+    const copy = list.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+  const set = PROGRAM_SETS[level.controls];
+  const isTurn = instr => /^turn/.test(instr);
+  for (let attempt = 0; attempt < 300; attempt++) {
+    const start = { x: Math.floor(rng() * n), y: Math.floor(rng() * n), dir: PROGRAM_DIRS[Math.floor(rng() * 4)] };
+    const free = shuffle(Array.from({ length: n * n }, (_, i) => [i % n, Math.floor(i / n)]).filter(([x, y]) => x !== start.x || y !== start.y));
+    const walls = free.splice(0, pick(level.walls));
+    const draft = { size: n, start, coins: [], walls, maxMoves: level.maxMoves };
+    const program = [];
+    for (let k = 0; k < level.maxMoves; k++) {
+      const prev = program.length ? program[program.length - 1].instr : '';
+      const lastMove = k === level.maxMoves - 1;
+      let chosen = null;
+      for (const instr of shuffle(set)) {
+        if (isTurn(instr)) {
+          if (isTurn(prev) || lastMove) continue;
+          chosen = { instr, times: R > 1 && rng() < 0.2 ? 2 : 1 };
+          break;
+        }
+        if (instr === prev) continue;   // dos iguales seguidas: mejor una ficha con más veces
+        for (let t = pick(runs); t >= 1 && !chosen; t--) {
+          if (!runProgram(draft, program.concat({ instr, times: t })).stop) chosen = { instr, times: t };
+        }
+        if (chosen) break;
+      }
+      if (!chosen) break;
+      program.push(chosen);
+    }
+    while (program.length && isTurn(program[program.length - 1].instr)) program.pop();
+    const path = runProgram(draft, program).steps.filter(st => st.moved).map(st => [st.x, st.y]);
+    if (path.length < 2) continue;
+    const goal = level.goal ? path[path.length - 1] : null;
+    const spots = goal ? path.slice(0, -1) : path;
+    const want = pick(level.coins);
+    if (spots.length < want) continue;
+    const coins = shuffle(spots).slice(0, want);
+    const board = { size: n, start, coins, walls, maxMoves: level.maxMoves };
+    if (goal) board.goal = goal;
+    if (programValidateBoard(board, level.controls, R).length) continue;
+    const best = programMaxCoins(board, level.controls, R);
+    if (best.max < coins.length || best.program.length < level.maxMoves - slack) continue;
+    if (programMaxCoins(board, level.controls, 1).max >= best.max) continue;
+    return { ...board, max: best.max };
+  }
+  return null;
+}
+
+/**
  * Rondas del robot programable: `fixed` tableros fijos del curso (data.boards, revisados
  * a mano) y el resto generados con semilla. Cada ronda lleva su máximo alcanzable.
+ * Con repetición (nivel `repeat: {enabled, max}`, o config.program.repeat; por defecto
+ * desactivada) los tableros generados salen de buildProgramLoopBoard y cada ronda lleva
+ * `repeat` = multiplicador máximo de una ficha (1 = sin bucles).
  * @param {number} [seed] semilla del generador (al azar si no se da)
  */
 function generateProgramRounds(data, courseId, seed = Math.floor(Math.random() * 2 ** 31)) {
   const cfg = data.config.program;
   const level = (cfg.byCourse && cfg.byCourse[courseId]) || cfg.default;
   if (!level) throw new Error(`config.program sin nivel para el curso ${courseId}`);
+  const rep = level.repeat || cfg.repeat;
+  const repeat = rep && rep.enabled ? Math.max(1, rep.max || 1) : 1;
   const rng = programRng(seed);
   const count = (data.config && data.config.roundCount) || 5;
   const shuffle = list => {
@@ -2247,9 +2388,13 @@ function generateProgramRounds(data, courseId, seed = Math.floor(Math.random() *
     return copy;
   };
   const fixed = shuffle((data.boards || []).filter(b => isAvailableFor(b, courseId))).slice(0, Math.min(level.fixed || 0, count));
-  const boards = fixed.map(b => ({ size: b.size, start: { ...b.start }, coins: b.coins.map(p => p.slice()), walls: (b.walls || []).map(p => p.slice()), maxMoves: b.maxMoves }));
+  const boards = fixed.map(b => {
+    const copy = { size: b.size, start: { ...b.start }, coins: b.coins.map(p => p.slice()), walls: (b.walls || []).map(p => p.slice()), maxMoves: b.maxMoves };
+    if (b.goal) copy.goal = b.goal.slice();
+    return copy;
+  });
   while (boards.length < count) {
-    const built = buildProgramBoard(level, rng);
+    const built = repeat > 1 ? buildProgramLoopBoard({ ...level, repeat: { max: repeat } }, rng) : buildProgramBoard(level, rng);
     if (!built) throw new Error(`config.program: no se pudo generar un tablero para ${courseId}`);
     delete built.max;
     boards.push(built);
@@ -2257,8 +2402,9 @@ function generateProgramRounds(data, courseId, seed = Math.floor(Math.random() *
   const t = cfg.texts;
   const sprite = token => resolveTokens(`<span class="prg-sprite">${token}</span>`);
   const sprites = { robot: sprite(cfg.theme.robot), item: sprite(cfg.theme.item), wall: sprite(cfg.theme.wall) };
+  if (cfg.theme.goal) sprites.goal = sprite(cfg.theme.goal);
   return shuffle(boards).map(board => {
-    const max = programMaxCoins(board, level.controls).max;
+    const max = programMaxCoins(board, level.controls, repeat).max;
     const fill = text => String(text || '').split('{moves}').join(String(board.maxMoves)).split('{coins}').join(String(board.coins.length));
     return {
       prompt: fill(t.prompt),
@@ -2267,6 +2413,7 @@ function generateProgramRounds(data, courseId, seed = Math.floor(Math.random() *
       controls: level.controls,
       board,
       max,
+      repeat,
       sprites,
       texts: t
     };
