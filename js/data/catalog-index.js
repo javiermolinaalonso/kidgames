@@ -38,6 +38,7 @@ GameRegistry.addIndex([
   {"id":"pizza","title":"Pizza de fracciones","emoji":"🍕","area":"mat","courses":["p3","p4"],"level":2},
   {"id":"primer-sonido","title":"Phonics: primer sonido","emoji":"🔤","area":"eng","courses":["p1","p2"],"level":1},
   {"id":"problemas","title":"Problemas del día a día","emoji":"🧮","area":"mat","courses":["p3","p4","p5"],"level":2},
+  {"id":"que-hace-el-programa","title":"¿Qué hace este programa?","emoji":"📜","area":"prog","courses":["p5","p6"],"level":2},
   {"id":"reciclaje","title":"Patrulla del reciclaje","emoji":"♻️","area":"inf_de","courses":["inf4","inf5"],"level":2},
   {"id":"reloj","title":"¿Qué hora es?","emoji":"🕒","area":"mat","courses":["p1","p2","p3"],"level":2},
   {"id":"ritmo","title":"Ritmo y figuras musicales","emoji":"🥁","area":"art","courses":["p2","p3","p4"],"level":2},

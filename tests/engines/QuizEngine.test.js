@@ -62,6 +62,23 @@ describe('QuizEngine', () => {
     expect($('#options').classList.contains('options--three')).toBe(true);
   });
 
+  it('round.code pinta el programa escapado y keepOrder mantiene el orden de las opciones', () => {
+    const options = [1, 2, 3, 4].map(n => ({ label: `Línea ${n}`, correct: n === 3 }));
+    startEngine(QuizEngine, 'quiz', [{ prompt: 'P', say: 'P', code: ['x ← 1', 'si x < 2 entonces', '    x ← 5', 'mostrar x'], keepOrder: true, options, explanation: 'E' }]);
+    expect($$('.code-block li').length).toBe(4);
+    expect($('.code-line--cond code').textContent).toBe('si x < 2 entonces');
+    expect($('.code-line--cond code').innerHTML).toContain('&lt;');
+    expect($$('.code-block li')[2].classList.contains('code-indent-1')).toBe(true);
+    expect($$('.code-block li')[3].classList.contains('code-line--out')).toBe(true);
+    expect($$('[data-option]').map(b => b.getAttribute('aria-label')).join()).toBe('Línea 1,Línea 2,Línea 3,Línea 4');
+  });
+
+  it('sin round.code el enunciado no cambia (visual del JSON, sin bloque de programa)', () => {
+    startEngine(QuizEngine, 'quiz', [{ prompt: 'P', say: 'P', visual: '<span class="big-emoji">A</span>', options: [{ label: 'Bien', correct: true }, { label: 'Mal' }], explanation: 'E' }]);
+    expect(!!$('.code-block')).toBe(false);
+    expect($('.round-visual').innerHTML).toBe('<span class="big-emoji">A</span>');
+  });
+
   it('avanza de ronda y muestra resultados al terminar', () => {
     startEngine(QuizEngine, 'quiz', quizRounds());
     byLabel('Bien').click();

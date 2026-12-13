@@ -78,6 +78,7 @@ Para desarrollar: `npm install`, `npm start` y `npm test`. Detalles en `HARNESS.
 | 🧩 **Sudoku** | Infantil 5 años a 6º de Primaria | Matemáticas | Sudoku | Razonamiento lógico, estrategias de resolución y perseverancia |
 | 🤖 **Robot programador: monedas** | Infantil 5 años a 3º de Primaria | Programación (pensamiento computacional de Matemáticas e Infantil) | Robot programable | Pensamiento computacional: secuencias de instrucciones, orientación y planificar el mejor camino |
 | 🔁 **Robot programador: bucles** | 5º y 6º de Primaria | Programación (pensamiento computacional de Matemáticas) | Robot programable | Bucles: repetir instrucciones ×2, ×3 o ×4 para recoger las estrellas y llegar a la bandera con pocos movimientos |
+| 📜 **¿Qué hace este programa?** | 5º y 6º de Primaria | Programación (pensamiento computacional de Matemáticas) | Quiz | Leer algoritmos en pseudocódigo (variables, bucles, condiciones) y encontrar la línea con el error |
 
 ### Motores de juego
 

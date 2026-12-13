@@ -1,0 +1,52 @@
+/* Programa en pseudocódigo dentro de un enunciado de quiz (round.code en QuizEngine) */
+.round-visual .code-block {
+  counter-reset: code-line;
+  width: min(100%, 460px);
+  margin: 0;
+  padding: 12px 12px 12px 0;
+  list-style: none;
+  border: 2.5px solid var(--line);
+  border-radius: var(--radius-xs);
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.code-line {
+  counter-increment: code-line;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 3px 0;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: clamp(1rem, 4.2vw, 1.15rem);
+  line-height: 1.35;
+}
+
+.code-line::before {
+  content: counter(code-line);
+  flex: 0 0 2.2em;
+  text-align: right;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.code-line code {
+  font: inherit;
+  padding: 2px 8px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Sangría visible: desplazamiento por nivel y una guía a la izquierda */
+.code-indent-1 code { margin-left: 1.5em; }
+.code-indent-2 code { margin-left: 3em; }
+.code-indent-3 code { margin-left: 4.5em; }
+.code-indent-1 code, .code-indent-2 code, .code-indent-3 code { border-left: 3px solid rgba(40, 36, 61, .28); border-radius: 0 8px 8px 0; }
+
+/* Color suave por tipo de bloque */
+.code-line--var code { background: var(--sky); }
+.code-line--loop code { background: var(--butter); font-weight: 700; }
+.code-line--cond code { background: var(--lilac); font-weight: 700; }
+.code-line--out code { background: var(--mint); }

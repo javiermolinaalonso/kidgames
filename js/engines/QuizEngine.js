@@ -26,8 +26,11 @@ class QuizEngine extends GameEngine {
    * @returns {Array} Opciones normalizadas y mezcladas
    */
   getOptions(round) {
-    // Formato legacy: opciones HTML directas
-    if (round.options) return Cole.shuffle(round.options.map(option => ({ ...option })));
+    // Formato legacy: opciones HTML directas (keepOrder: en el orden del JSON, p. ej. «Línea 1, Línea 2…»)
+    if (round.options) {
+      const copy = round.options.map(option => ({ ...option }));
+      return round.keepOrder ? copy : Cole.shuffle(copy);
+    }
 
     // Formato data-driven: opciones de habitat
     if (round._useHabitatOptions && this.game.data && this.game.data.habitats) {
@@ -73,6 +76,27 @@ class QuizEngine extends GameEngine {
   }
 
   /**
+   * Enunciado con programa (round.code): lista numerada de líneas de pseudocódigo, con la
+   * sangría (4 espacios por nivel) visible y un color suave por tipo de bloque.
+   * @param {string[]} lines - Líneas del programa
+   * @returns {string} HTML
+   */
+  codeMarkup(lines) {
+    const kind = text => {
+      if (/^repetir /.test(text)) return 'loop';
+      if (/^si( |$)/.test(text)) return 'cond';
+      if (/^mostrar /.test(text)) return 'out';
+      return 'var';
+    };
+    const items = lines.map(line => {
+      const text = line.trim();
+      const indent = Math.min(3, Math.floor((line.length - line.trimStart().length) / 4));
+      return `<li class="code-line code-line--${kind(text)} code-indent-${indent}"><code>${Cole.escapeHTML(text)}</code></li>`;
+    });
+    return `<ol class="code-block" aria-label="Programa de ${lines.length} líneas">${items.join('')}</ol>`;
+  }
+
+  /**
    * Genera HTML para una opción.
    * @param {Object} option - Opción
    * @param {number} index - Índice
@@ -108,7 +132,7 @@ class QuizEngine extends GameEngine {
 
     const round = this.game.rounds[this.roundIndex];
     const options = this.getOptions(round);
-    const visual = round.visual || '';
+    const visual = Array.isArray(round.code) ? this.codeMarkup(round.code) : (round.visual || '');
     let prompt = round.prompt;
     let say = round.say || round.prompt;
     let lang = round.lang || 'es-ES';
