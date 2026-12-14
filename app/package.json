@@ -1,6 +1,6 @@
 {
   "name": "colejuegos-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "App Android de ColeJuegos (Capacitor) con la web incluida: funciona sin conexión",
   "scripts": {
