@@ -310,7 +310,7 @@ ${c.clave.length ? `
 
       <div class="curriculum-note">
         <p><strong>Cómo se juega y qué se aprende.</strong> ${escapeHTML(game.instructions.join(' '))}</p>
-        <p class="curriculum-source">Referencia oficial: <a href="${escapeHTML(c.source)}" target="_blank" rel="noopener noreferrer">Currículo LOMLOE · Educagob</a>. El juego practica una parte de estos contenidos; no sustituye la programación didáctica del centro.</p>
+        <p class="curriculum-source">Referencia oficial: <a href="${escapeHTML(c.source)}" target="_blank" rel="noopener noreferrer">Currículo LOMLOE · Educagob</a>. El juego practica una parte de estos contenidos; no sustituye la programación didáctica del centro. ColeJuegos no es oficial ni representa a ninguna administración pública.</p>
       </div>
 
       <button class="btn btn-primary btn-block" type="button" data-modal-close>Entendido</button>`;

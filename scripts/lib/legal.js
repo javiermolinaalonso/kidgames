@@ -4,7 +4,7 @@
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-const UPDATED = '14 de diciembre de 2026';
+const UPDATED = '17 de diciembre de 2026';
 
 /** Claves que la web guarda en el navegador (localStorage). Mantener al día con js/. */
 const STORAGE = [
@@ -61,6 +61,7 @@ function legalPages(config, SITE) {
 
     <h2>Contenido educativo</h2>
     <p>Las fichas curriculares de cada juego toman como referencia el currículo LOMLOE publicado por el Ministerio de Educación, Formación Profesional y Deportes en <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>. ColeJuegos adapta ese currículo a una experiencia de juego: es un recurso complementario y no sustituye la programación didáctica del centro ni el criterio del profesorado.</p>
+    <p><strong>ColeJuegos no es una web ni una app oficial.</strong> Es un proyecto independiente y sin ánimo de lucro: no está vinculado al Ministerio de Educación, Formación Profesional y Deportes ni a ninguna consejería u otra administración pública, y no las representa. Las fuentes oficiales del currículo son <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>, el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654" target="_blank" rel="noopener noreferrer">Real Decreto 95/2022, de enseñanzas mínimas de la Educación Infantil (BOE)</a> y el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296" target="_blank" rel="noopener noreferrer">Real Decreto 157/2022, de enseñanzas mínimas de la Educación Primaria (BOE)</a>; ante cualquier duda, prevalece siempre el texto oficial.</p>
     <p>Cuidamos que el contenido sea correcto y adecuado a cada edad. Si encuentras un error, escríbenos a ${mailto} y lo corregiremos.</p>
 
     <h2>Propiedad intelectual</h2>
