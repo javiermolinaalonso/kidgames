@@ -23,8 +23,8 @@ const fileOf = p => (p.endsWith('/') ? p + 'index.html' : p);
 // Prefijo relativo hasta la raíz desde una ruta
 const prefixOf = p => '../'.repeat(fileOf(p).split('/').length - 1);
 
-// Ficha curricular por curso: la misma fuente que la ficha modal (js/data/curriculum.js)
-const { forCourse, curriculumFor, alignments, pageCopy } = require('../../js/data/curriculum.js');
+// Datos de cada juego por curso y textos de búsqueda (js/data/curriculum.js)
+const { forCourse, pageCopy } = require('../../js/data/curriculum.js');
 
 /** Hasta n elementos repartidos por la lista (estable entre builds, sin azar) */
 function spread(list, n) {
@@ -209,9 +209,9 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
         <div class="footer-brand"><span aria-hidden="true">🎒</span><span>ColeJuegos</span></div>
         <p class="footer-note">
           Proyecto educativo sin ánimo de lucro. El progreso se guarda únicamente en tu navegador.
-          Referencia curricular: <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>. Imágenes: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener noreferrer">Twemoji</a> © Twitter, Inc. y colaboradores, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC-BY 4.0</a>.
+          Imágenes: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener noreferrer">Twemoji</a> © Twitter, Inc. y colaboradores, <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC-BY 4.0</a>.
         </p>
-        <p class="footer-note footer-disclaimer"><strong>Aviso:</strong> ColeJuegos es un proyecto independiente. No es una web ni una app oficial y no representa al Ministerio de Educación, Formación Profesional y Deportes ni a ninguna otra administración pública. Las referencias curriculares proceden de fuentes oficiales: <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">currículo LOMLOE en Educagob</a>, <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654" target="_blank" rel="noopener noreferrer">Real Decreto 95/2022 (Educación Infantil, BOE)</a> y <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296" target="_blank" rel="noopener noreferrer">Real Decreto 157/2022 (Educación Primaria, BOE)</a>.</p>
+        <p class="footer-note footer-disclaimer"><strong>Aviso:</strong> ColeJuegos es un proyecto independiente y sin ánimo de lucro. No es una web ni una app oficial y no representa a ninguna entidad pública.</p>
       </div>
     </div>
   </footer>`;
@@ -231,7 +231,6 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
   // ---------- ficha de juego (cursos/<curso>/<juego>.html) ----------
   function gamePage(game, courseId, scripts) {
     const course = courses[courseId], area = areas[game.area];
-    const c = curriculumFor(game, course), aligned = alignments(c);
     const p = paths.game(game.id, courseId), pre = prefixOf(p);
     const cname = course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name;
     // textos de búsqueda propios del juego en este curso (seo del .game.js), si los tiene
@@ -270,7 +269,6 @@ ${styles(pre)}${analytics ? '\n' + analytics : ''}`;
           teaches: game.learn,
           about: area.name,
           ...(minutes ? { timeRequired: `PT${minutes}M` } : {}),
-          ...(aligned.length ? { educationalAlignment: aligned } : {}),
           isPartOf: WEBSITE,
           publisher: PUBLISHER
         },
@@ -333,19 +331,6 @@ ${chosen.map(g => `      <h4>${esc(g.title)}</h4>
       ${list(copy.enCasa)}
     </section>
 ` : ''}
-    <section>
-      <h3>${c.complementary ? 'Referencias del currículo LOMLOE' : 'Qué se practica según el currículo LOMLOE'}</h3>
-      <p>${esc(c.etapa)} · ${esc(c.ciclo)} · ${esc(c.area)}.</p>
-${c.nota || area.note ? `      <p class="ficha-note">${esc(c.nota || area.note)}</p>
-` : ''}${c.competencias.length ? `      <h4>Competencias específicas</h4>
-      <ul>${c.competencias.map(k => `<li><strong>${esc(k.code)}.</strong> ${esc(k.text)}</li>`).join('')}</ul>
-` : ''}${c.criterios.length ? `      <h4>Criterios de evaluación</h4>
-      ${list(c.criterios)}
-` : ''}${c.saberes && c.saberes.length ? `      <h4>Saberes básicos</h4>
-      ${list(c.saberes)}
-` : ''}${c.clave && c.clave.length ? `      <p><strong>Competencias clave:</strong> ${c.clave.map(esc).join(', ')}.</p>
-` : ''}${c.source ? `      <p class="ficha-source">Fuente: <a href="${esc(c.source)}" target="_blank" rel="noopener noreferrer">currículo LOMLOE en Educagob</a>. ColeJuegos no es oficial ni representa a ninguna administración pública.</p>
-` : ''}    </section>
 ${classroom.length ? `
     <section class="ficha-classroom">
       <h3>Actividad para el aula</h3>
@@ -454,11 +439,11 @@ ${footer(pre)}
     const areaNames = areaIds.map(a => areas[a].name.toLowerCase());
     const join = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} y ${l[l.length - 1]}` : l[0]);
     const h1 = `Juegos educativos para ${course.stage === 'Infantil' ? `Infantil de ${course.name}` : course.name}`;
-    const description = `${games.length} juegos educativos online y gratis para ${ageLabel(course)}: ${join(areaNames)}. Basados en el currículo LOMLOE, sin registro ni anuncios.`;
+    const description = `${games.length} juegos educativos online y gratis para ${ageLabel(course)}: ${join(areaNames)}. Sin registro ni anuncios.`;
     return listingPage({
       p, h1, description, color: course.color,
       title: `${h1} · Juegos gratis online · ColeJuegos`,
-      lead: `${games.length} juegos cortos para ${esc(ageLabel(course))}, de ${esc(course.stage)}${course.stage === 'Infantil' ? '' : ` (${esc(course.cycle)})`}. ${esc(course.tagline)}: cada juego trabaja una parte del currículo LOMLOE de ${esc(join(areaNames))}. Se juega en el navegador, sin registro ni anuncios. <a href="${prefixOf(p)}juegos.html?curso=${course.id}">Abrir la ludoteca de ${esc(label)}</a> para ver tus estrellas.`,
+      lead: `${games.length} juegos cortos para ${esc(ageLabel(course))}, de ${esc(course.stage)}${course.stage === 'Infantil' ? '' : ` (${esc(course.cycle)})`}. ${esc(course.tagline)}: juegos de ${esc(join(areaNames))}. Se juega en el navegador, sin registro ni anuncios. <a href="${prefixOf(p)}juegos.html?curso=${course.id}">Abrir la ludoteca de ${esc(label)}</a> para ver tus estrellas.`,
       crumbs: [['Inicio', 'index.html'], [label, p]],
       intro: pre => startHere(course, pre),
       sections: areaIds.map(a => ({
@@ -474,16 +459,9 @@ ${footer(pre)}
     });
   }
 
-  // Aclaración del área en su página (solo las que no son áreas del currículo, con nota en areas.js),
-  // con el enlace a Educagob del área oficial que corresponde a la etapa del curso.
-  const AREA_SOURCES = {
-    Infantil: ['Descubrimiento y exploración del entorno', 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento/criterios-evaluacion-segundo-ciclo.html'],
-    Primaria: ['Matemáticas', 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas.html']
-  };
-  function areaNote(area, course) {
-    if (!area.note) return '';
-    const [name, url] = AREA_SOURCES[course.stage] || AREA_SOURCES.Primaria;
-    return ` ${esc(area.note)} En ${esc(course.stage)} corresponde al <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">área de ${esc(name)} del currículo LOMLOE en Educagob</a>.`;
+  // Aclaración del área en su página (solo las que no son áreas del colegio, con nota en areas.js).
+  function areaNote(area) {
+    return area.note ? ` ${esc(area.note)}` : '';
   }
 
   function courseAreaPage(course, areaId) {
@@ -499,9 +477,9 @@ ${footer(pre)}
       p, h1, color: area.color,
       title: `${h1} · ColeJuegos`,
       description: area.note
-        ? `${nGames(games.length)} de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Pensamiento computacional del currículo LOMLOE, gratis y online.`
-        : `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis, online y basados en el currículo LOMLOE.`,
-      lead: `${nGames(games.length)} de ${esc(area.name)} ${games.length === 1 ? 'pensado' : 'pensados'} para ${esc(ageLabel(course))}. ${games.length === 1 ? 'El juego trae' : 'Cada uno trae'} su ficha con las referencias del currículo LOMLOE que practica.${areaNote(area, course)}${featured.map(([g, c]) => ` Para empezar: <a href="${prefixOf(p)}${paths.game(g.id, course.id)}">${esc(c.anchor)}</a>.`).join('')}`,
+        ? `${nGames(games.length)} de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Pensamiento computacional, gratis y online.`
+        : `${games.length} juegos de ${area.name} para ${ageLabel(course)}: ${learn.slice(0, 5).join(', ')}. Gratis y online, sin registro ni anuncios.`,
+      lead: `${nGames(games.length)} de ${esc(area.name)} ${games.length === 1 ? 'pensado' : 'pensados'} para ${esc(ageLabel(course))}. ${games.length === 1 ? 'El juego explica' : 'Cada uno explica'} cómo se juega y qué se practica.${areaNote(area)}${featured.map(([g, c]) => ` Para empezar: <a href="${prefixOf(p)}${paths.game(g.id, course.id)}">${esc(c.anchor)}</a>.`).join('')}`,
       crumbs: [['Inicio', 'index.html'], [label, paths.course(course)], [area.name, p]],
       sections: [{ area, courseId: course.id, heading: `${area.name} en ${label}`, games }],
       aside: pre => `

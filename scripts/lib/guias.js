@@ -9,7 +9,6 @@
  */
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const SABERES_2C = 'https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-primaria/areas/matematicas/criterios-evaluacion-segundo-ciclo.html';
 
 /** Texto visible del estado de revisión (depende solo de guide.review). */
 function reviewNotice(review) {
@@ -40,7 +39,7 @@ const GUIDES = [
 
     <aside class="guide-key">
       <h2>Memorizar no sustituye a construir las tablas</h2>
-      <p>Esta actividad sirve para repasar productos que el grupo ya ha construido en clase. No sustituye ese trabajo: el currículo básico estatal sitúa en el segundo ciclo la «Construcción de las tablas de multiplicar apoyándose en número de veces, suma repetida o disposición en cuadrículas» (saberes básicos de Matemáticas, A. Sentido numérico, 3. Sentido de las operaciones; <a href="${SABERES_2C}" target="_blank" rel="noopener noreferrer">segundo ciclo en Educagob</a>). Por eso la actividad termina pidiendo que se explique cómo se obtiene un producto, no solo cuánto vale.</p>
+      <p>Esta actividad sirve para repasar productos que el grupo ya ha construido en clase. No sustituye ese trabajo: antes de memorizar, las tablas se construyen contando grupos, con sumas repetidas o dibujándolas en cuadrículas. Por eso la actividad termina pidiendo que se explique cómo se obtiene un producto, no solo cuánto vale.</p>
     </aside>
 
     <h2>2. Nivel</h2>
@@ -70,7 +69,7 @@ const GUIDES = [
       <li>${link('tablas', 'p3', 'Tablas de multiplicar para 3º de Primaria')}</li>
       <li>${link('tablas', 'p4', 'Tablas de multiplicar para 4º de Primaria')}</li>
     </ul>
-    <p>Cada ficha explica cómo se juega, muestra ejemplos de retos y recoge las referencias del currículo que practica.</p>
+    <p>Cada ficha explica cómo se juega, muestra ejemplos de retos y explica qué se practica en cada curso.</p>
 
     <h2>6. Adaptación para el alumnado que necesita apoyo</h2>
     <ul>
@@ -94,4 +93,4 @@ const GUIDES = [
   }
 ];
 
-module.exports = { GUIDES, reviewNotice, SABERES_2C };
+module.exports = { GUIDES, reviewNotice };

@@ -3,7 +3,7 @@
  * Portada y catálogo con el índice ligero (issue CJ-10):
  *  - ninguna de las dos carga los js/games/*.game.js: usan js/data/catalog-index.js
  *  - el índice tiene todos los juegos, con los mismos datos que su .game.js
- *  - en el catálogo, ⓘ carga el .game.js y curriculum.js al pulsarlo, abre la ficha completa
+ *  - en el catálogo, ⓘ carga el .game.js al pulsarlo, abre la ficha del juego (sin currículo oficial)
  *    y al cerrarla el foco vuelve al botón
  */
 const fs = require('fs'), path = require('path'), vm = require('vm');
@@ -51,20 +51,21 @@ for (const page of ['index.html', 'contenido.html']) {
     btn.focus();
     btn.click();
     const opened = await until(() => { const m = document.getElementById('cole-modal'); return m && !m.hidden; });
-    check(opened, 'catálogo: ⓘ no abre la ficha curricular');
+    check(opened, 'catálogo: ⓘ no abre la ficha del juego');
     if (opened) {
       const text = document.getElementById('modal-content').textContent;
-      check(/Tablas de multiplicar/.test(text) && /Saberes básicos/.test(text), 'catálogo: la ficha no tiene título o saberes');
+      check(/Tablas de multiplicar/.test(text) && /Cómo se juega/.test(text), 'catálogo: la ficha no tiene título o «Cómo se juega»');
+      check(!/LOMLOE|Educagob|Saberes básicos|currículo/i.test(text), 'catálogo: la ficha cita el currículo oficial');
       check(document.querySelectorAll('script[src*="tablas.game.js"]').length === 1, 'catálogo: tablas.game.js no se carga una sola vez');
       check(document.activeElement === document.querySelector('#cole-modal .modal-close'), 'catálogo: el foco no pasa a la ficha');
       document.querySelector('#cole-modal .modal-close').click();
       check(document.activeElement === btn, 'catálogo: al cerrar, el foco no vuelve al botón ⓘ');
     }
-    // otro juego: curriculum.js ya está, solo se trae su .game.js
+    // otro juego: solo se trae su .game.js
     document.querySelector('[data-open-curriculum="reloj"]').click();
     const second = await until(() => /reloj|hora/i.test(document.getElementById('modal-content').textContent) && !document.getElementById('cole-modal').hidden);
     check(second, 'catálogo: la segunda ficha no se abre');
-    check(document.querySelectorAll('script[src*="curriculum.js"]').length === 1, 'catálogo: curriculum.js se carga más de una vez');
+    check(document.querySelectorAll('script[src*="curriculum.js"]').length === 0, 'catálogo: la ficha ya no necesita curriculum.js');
   }
   window.close();
 

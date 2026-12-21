@@ -1,6 +1,6 @@
 /* ==========================================================================
    ColeJuegos · Núcleo compartido
-   Progreso local, voz, sonidos, modal curricular y utilidades.
+   Progreso local, voz, sonidos, ficha del juego en ventana y utilidades.
    ========================================================================== */
 
 const Cole = (() => {
@@ -213,7 +213,7 @@ const Cole = (() => {
     window.setTimeout(() => layer.remove(), 3800);
   }
 
-  /* ---------- Modal curricular ---------- */
+  /* ---------- Ficha del juego en ventana ---------- */
   let lastFocused = null;
 
   function ensureModal() {
@@ -226,7 +226,7 @@ const Cole = (() => {
     modal.innerHTML = `
       <div class="modal-backdrop" data-modal-close></div>
       <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <button class="modal-close" type="button" aria-label="Cerrar ficha curricular" data-modal-close>✕</button>
+        <button class="modal-close" type="button" aria-label="Cerrar ficha" data-modal-close>✕</button>
         <div id="modal-content"></div>
       </div>`;
     document.body.appendChild(modal);
@@ -254,64 +254,49 @@ const Cole = (() => {
   }
 
   /**
-   * Ficha curricular en ventana. Con curso, la misma ficha que la página del juego en ese curso
-   * (Curriculum.curriculumFor); sin curso (catálogo), la general del juego.
+   * Ficha del juego en ventana: área, curso, duración, qué se aprende y cómo se juega.
+   * Con curso, el título lo indica; sin curso (catálogo), la ficha general del juego.
    */
   function openCurriculum(gameId, courseId) {
     const entry = GameRegistry.get(gameId);
     if (!entry) return;
-    // Portada y catálogo solo cargan el índice ligero: la ficha (.game.js) y el currículo se traen al abrirla
-    if (entry.stub || typeof Curriculum === 'undefined') {
-      Promise.all([GameRegistry.loadFull(gameId), typeof Curriculum === 'undefined' ? loadScriptOnce('js/data/curriculum.js') : null])
-        .then(() => { if (!GameRegistry.get(gameId).stub && typeof Curriculum !== 'undefined') openCurriculum(gameId, courseId); })
+    // Portada y catálogo solo cargan el índice ligero: el .game.js del juego se trae al abrir la ficha
+    if (entry.stub) {
+      GameRegistry.loadFull(gameId)
+        .then(() => { if (!GameRegistry.get(gameId).stub) openCurriculum(gameId, courseId); })
         .catch(() => {
-          // sin conexión o archivo que falta: la ficha estática del juego tiene el mismo currículo
+          // sin conexión o archivo que falta: la página del juego tiene la misma información
           window.location.href = gameUrl(gameId, courseId || entry.courses[0]);
         });
       return;
     }
     const game = entry;
     const course = (typeof COURSE_BY_ID !== 'undefined' && COURSE_BY_ID[courseId]) || null;
-    const c = Curriculum.curriculumFor(game, course);
     const modal = ensureModal();
     const content = modal.querySelector('#modal-content');
-    const area = AREAS[game.area] || { name: c.area, emoji: '📚', color: '#5B5BD6', soft: '#EEEBFF' };
-    const list = (title, items, render) => (items.length ? `
-      <h3>${title}</h3>
-      <ul class="curriculum-list">
-        ${items.map(item => `<li>${render(item)}</li>`).join('')}
-      </ul>` : '');
-    const others = !course && c.complementaryCourses.length
-      ? `Práctica complementaria en ${c.complementaryCourses.map(id => (COURSE_BY_ID[id] || { name: id }).name).join(', ')}: en el currículo básico estatal estos contenidos son de otro ciclo.`
-      : '';
-    const note = c.nota || others || area.note || '';
+    const area = AREAS[game.area] || { name: game.area, emoji: '📚', color: '#5B5BD6', soft: '#EEEBFF' };
+    const courses = (game.courses || []).map(id => (typeof COURSE_BY_ID !== 'undefined' && COURSE_BY_ID[id] ? COURSE_BY_ID[id].name : id));
     content.innerHTML = `
       <div class="modal-eyebrow" style="--pill:${area.color};--pill-soft:${area.soft}">
-        <span aria-hidden="true">${area.emoji}</span> Currículo LOMLOE
+        <span aria-hidden="true">${area.emoji}</span> ${escapeHTML(area.name)}
       </div>
       <h2 id="modal-title">${escapeHTML(game.title)}${course ? ` · ${escapeHTML(course.name)}` : ''}</h2>
       <p class="modal-lead">${escapeHTML(game.subtitle)}</p>
 
       <div class="curriculum-grid">
-        <div class="curriculum-item"><span>Etapa</span><strong>${escapeHTML(c.etapa)}</strong></div>
-        <div class="curriculum-item"><span>Ciclo</span><strong>${escapeHTML(c.ciclo)}</strong></div>
-        <div class="curriculum-item curriculum-item--wide"><span>Área</span><strong>${escapeHTML(c.area)}</strong></div>
+        <div class="curriculum-item"><span>${course ? 'Curso' : 'Cursos'}</span><strong>${escapeHTML(course ? course.name : courses.join(', '))}</strong></div>
+        <div class="curriculum-item"><span>Duración</span><strong>${escapeHTML(game.duration || '')}</strong></div>
+        <div class="curriculum-item curriculum-item--wide"><span>Área</span><strong>${escapeHTML(area.name)}</strong></div>
       </div>
-${note ? `
-      <p class="curriculum-complementary">${escapeHTML(note)}</p>` : ''}
-${list('Competencias específicas', c.competencias, item => `<strong>${escapeHTML(item.code)}</strong> ${escapeHTML(item.text)}`)}
-${list('Criterios de evaluación', c.criterios, escapeHTML)}
-${list('Saberes básicos', c.saberes, escapeHTML)}
-${c.clave.length ? `
-      <h3>Competencias clave</h3>
-      <div class="clave-row">
-        ${c.clave.map(item => `<span class="clave-badge">${escapeHTML(item)}</span>`).join('')}
-      </div>` : ''}
-
-      <div class="curriculum-note">
-        <p><strong>Cómo se juega y qué se aprende.</strong> ${escapeHTML(game.instructions.join(' '))}</p>
-        <p class="curriculum-source">Referencia oficial: <a href="${escapeHTML(c.source)}" target="_blank" rel="noopener noreferrer">Currículo LOMLOE · Educagob</a>. El juego practica una parte de estos contenidos; no sustituye la programación didáctica del centro. ColeJuegos no es oficial ni representa a ninguna administración pública.</p>
-      </div>
+${area.note ? `
+      <p class="curriculum-complementary">${escapeHTML(area.note)}</p>` : ''}
+${game.learn ? `
+      <h3>Qué se aprende</h3>
+      <p>${escapeHTML(game.learn)}</p>` : ''}
+      <h3>Cómo se juega</h3>
+      <ul class="curriculum-list">
+        ${(game.instructions || []).map(item => `<li>${escapeHTML(item)}</li>`).join('')}
+      </ul>
 
       <button class="btn btn-primary btn-block" type="button" data-modal-close>Entendido</button>`;
     // si ya estaba abierta, el foco al cerrar vuelve al botón que la abrió

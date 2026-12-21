@@ -19,7 +19,7 @@
       button.addEventListener('click', () => window.print());
     });
 
-    /* La ficha curricular de cada tarjeta (ⓘ) la abre core.js: carga el .game.js del juego al pulsarla. */
+    /* La ficha de cada tarjeta (ⓘ) la abre core.js: carga el .game.js del juego al pulsarla. */
   }
 
   document.addEventListener('DOMContentLoaded', init);

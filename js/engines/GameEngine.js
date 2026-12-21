@@ -77,7 +77,7 @@ class GameEngine {
             <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="true" aria-label="Silenciar sonidos y voz">
               <span aria-hidden="true">🔊</span><span class="sound-label">Sonido</span>
             </button>
-            <button class="btn btn-icon btn-icon--header" type="button" data-open-curriculum="${this.game.id}" aria-label="Ver ficha curricular" title="Qué se aprende">ⓘ</button>
+            <button class="btn btn-icon btn-icon--header" type="button" data-open-curriculum="${this.game.id}" aria-label="Ver ficha del juego" title="Qué se aprende">ⓘ</button>
           </div>
         </header>
         <main id="stage" class="stage" aria-live="polite"></main>
