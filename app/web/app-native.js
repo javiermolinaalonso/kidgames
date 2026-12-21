@@ -4,7 +4,7 @@
    lo usa.
    - Carpetas → index.html: el servidor local de Capacitor responde la portada
      a cualquier ruta sin extensión, así que "cursos/3-primaria/" no serviría.
-   - Enlaces externos (currículo, licencias, correo): no se abren en la app.
+   - Enlaces externos (fuentes, licencias, correo): no se abren en la app.
      Tras una «puerta para adultos» (una multiplicación) se abren en el
      navegador del sistema (Capacitor lanza un Intent para URLs de fuera).
    ========================================================================== */

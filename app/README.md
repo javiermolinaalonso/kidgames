@@ -47,9 +47,14 @@ Lo normal tras cambiar la web: `npm run sync && npm run apk:debug`.
 - **Fuera** `robots.txt`, `sitemap.xml`, la clave de IndexNow y `404.html`.
 - **Enlaces a carpetas** (`cursos/3-primaria/`) → `cursos/3-primaria/index.html`: el servidor local de Capacitor
   responde la portada a cualquier ruta sin extensión. `app-native.js` hace lo mismo con las URL que se crean en JS.
-- **Enlaces internos absolutos** (`https://colejuegos.es/...`) → relativos. Canonical, Open Graph y JSON-LD no cambian.
-- **Enlaces externos** (Educagob, licencias, correo): **decisión**: no se quitan, porque las fichas citan el
-  currículo oficial y la licencia de Twemoji obliga a atribuir. No se abren dentro de la app: al tocarlos sale una
+- **Enlaces internos absolutos** (`https://colejuegos.es/...`) → relativos. Canonical y Open Graph no cambian.
+- **Sin currículo oficial** (`scripts/lib/app-sanitize.js`): Google Play rechazó la app dos veces por la política de
+  afirmaciones engañosas, porque trata las fichas LOMLOE como «información gubernamental». En la copia se quitan las
+  fichas curriculares, el JSON-LD, las frases y enlaces sobre la LOMLOE, Educagob y el BOE, y los botones ⓘ de ficha;
+  `curriculum` de cada `.game.js` queda vacío y `curriculum.js` solo conserva `pageCopy`. El pie lleva un aviso de app
+  no oficial sin citar a ningún organismo. `app:web` para (y `tests/check-app.js` falla) si queda alguna referencia o
+  si algún JavaScript de la copia no compila. La web no cambia.
+- **Enlaces externos** (licencias, correo): no se quitan, porque la licencia de Twemoji obliga a atribuir. No se abren dentro de la app: al tocarlos sale una
   «puerta para adultos» (una multiplicación) y, si se acierta, se abren en el navegador del sistema (Capacitor lanza
   un Intent para cualquier URL de fuera).
 - **Voz**: la webview de Android no tiene `speechSynthesis`; `app-native.js` lo imita con el plugin
