@@ -158,7 +158,7 @@
             </div>
             <div class="game-actions">
               <a class="btn btn-play" href="${gameUrl(game.id, courseId)}" aria-label="Jugar a ${game.title}">Jugar <span aria-hidden="true">▶</span></a>
-              <button class="btn btn-icon" type="button" data-open-curriculum="${game.id}" aria-label="Ver ficha curricular de ${game.title}" title="Qué se aprende">ⓘ</button>
+              <button class="btn btn-icon" type="button" data-open-curriculum="${game.id}" aria-label="Ver ficha de ${game.title}" title="Qué se aprende">ⓘ</button>
             </div>
           </div>
         </article>`;

@@ -1,6 +1,5 @@
 /* ==========================================================================
    ColeJuegos · Datos de cursos
-   Currículo de referencia: LOMLOE (Educación Infantil y Primaria)
    ========================================================================== */
 
 const COURSES = [

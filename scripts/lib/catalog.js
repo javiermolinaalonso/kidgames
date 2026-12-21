@@ -106,7 +106,7 @@ function createCatalog({ courses, areas, games, upcoming = [], paths }) {
                 <a class="btn btn-play" href="${paths.game(game.id, ordered[0])}" aria-label="Jugar a ${esc(game.title)}">
                   Jugar <span aria-hidden="true">▶</span>
                 </a>
-                <button class="btn btn-icon" type="button" data-open-curriculum="${game.id}" aria-label="Ver ficha curricular de ${esc(game.title)}" title="Qué se aprende">ⓘ</button>
+                <button class="btn btn-icon" type="button" data-open-curriculum="${game.id}" aria-label="Ver ficha de ${esc(game.title)}" title="Qué se aprende">ⓘ</button>
               </div>
             </div>
           </article>`;

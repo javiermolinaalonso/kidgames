@@ -542,7 +542,7 @@ html:not(.js) .stage-tabs {
   font-size: .92rem;
 }
 
-/* ---------- Currículo ---------- */
+/* ---------- Ficha del juego ---------- */
 .curriculum-section {
   padding: 0 0 clamp(52px, 6vw, 84px);
 }

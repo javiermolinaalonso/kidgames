@@ -4,7 +4,7 @@
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-const UPDATED = '17 de diciembre de 2026';
+const UPDATED = '21 de diciembre de 2026';
 
 /** Claves que la web guarda en el navegador (localStorage). Mantener al día con js/. */
 const STORAGE = [
@@ -60,8 +60,8 @@ function legalPages(config, SITE) {
     <p>Recomendamos que los niños y niñas usen la web acompañados de una persona adulta, que puede ajustar el sonido y la duración de las partidas.</p>
 
     <h2>Contenido educativo</h2>
-    <p>Las fichas curriculares de cada juego toman como referencia el currículo LOMLOE publicado por el Ministerio de Educación, Formación Profesional y Deportes en <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>. ColeJuegos adapta ese currículo a una experiencia de juego: es un recurso complementario y no sustituye la programación didáctica del centro ni el criterio del profesorado.</p>
-    <p><strong>ColeJuegos no es una web ni una app oficial.</strong> Es un proyecto independiente y sin ánimo de lucro: no está vinculado al Ministerio de Educación, Formación Profesional y Deportes ni a ninguna consejería u otra administración pública, y no las representa. Las fuentes oficiales del currículo son <a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>, el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654" target="_blank" rel="noopener noreferrer">Real Decreto 95/2022, de enseñanzas mínimas de la Educación Infantil (BOE)</a> y el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296" target="_blank" rel="noopener noreferrer">Real Decreto 157/2022, de enseñanzas mínimas de la Educación Primaria (BOE)</a>; ante cualquier duda, prevalece siempre el texto oficial.</p>
+    <p>ColeJuegos ofrece juegos para practicar destrezas propias de cada curso de Infantil y Primaria. Es un recurso complementario: no sustituye la programación didáctica del centro ni el criterio del profesorado.</p>
+    <p><strong>ColeJuegos no es una web ni una app oficial.</strong> Es un proyecto independiente y sin ánimo de lucro, no está vinculado a ninguna administración pública y no representa a ninguna entidad pública.</p>
     <p>Cuidamos que el contenido sea correcto y adecuado a cada edad. Si encuentras un error, escríbenos a ${mailto} y lo corregiremos.</p>
 
     <h2>Propiedad intelectual</h2>
@@ -69,7 +69,7 @@ function legalPages(config, SITE) {
     <p>Las imágenes de emojis proceden de <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener noreferrer">Twemoji</a>, © Twitter, Inc. y colaboradores, bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC-BY 4.0</a>.</p>
 
     <h2>Responsabilidad y enlaces</h2>
-    <p>Trabajamos para que la web esté disponible y funcione bien, pero no podemos garantizar que no haya interrupciones o errores. Los enlaces a sitios de terceros (por ejemplo, Educagob) se ofrecen como referencia: no controlamos su contenido ni sus políticas.</p>
+    <p>Trabajamos para que la web esté disponible y funcione bien, pero no podemos garantizar que no haya interrupciones o errores. Los enlaces a sitios de terceros se ofrecen como referencia: no controlamos su contenido ni sus políticas.</p>
 
     <h2>Privacidad y cookies</h2>
     <p>ColeJuegos no usa cookies y no pide datos personales. Lo explicamos en la <a href="privacidad.html">política de privacidad</a> y en la <a href="cookies.html">política de cookies</a>.</p>
@@ -104,7 +104,7 @@ function legalPages(config, SITE) {
     <p>Algunos juegos leen en voz alta las instrucciones con la síntesis de voz de tu navegador. Según el navegador y la voz elegida, el fabricante del navegador puede usar un servicio en línea para generar el audio: en ese caso recibe el texto del juego que se lee, nunca datos que tú hayas escrito. Puedes desactivar la voz con el botón «Sonido».</p>
 
     <h2 id="app-android">App de ColeJuegos para Android</h2>
-    <p>La app para Android lleva los juegos dentro y funciona sin conexión. <strong>No recoge ni envía datos</strong>: no tiene estadísticas de visitas, ni publicidad, ni cuentas, ni servicios de terceros. El progreso se guarda solo en el dispositivo y se borra al borrar los datos de la app o desinstalarla. La voz usa el motor de texto a voz del propio dispositivo; según el motor que tengas configurado, su fabricante puede usar un servicio en línea y recibir solo el texto del juego que se lee. Los enlaces a otros sitios (por ejemplo, Educagob) no se abren dentro de la app: tras una pregunta para personas adultas, se abren en el navegador.</p>
+    <p>La app para Android lleva los juegos dentro y funciona sin conexión. <strong>No recoge ni envía datos</strong>: no tiene estadísticas de visitas, ni publicidad, ni cuentas, ni servicios de terceros. El progreso se guarda solo en el dispositivo y se borra al borrar los datos de la app o desinstalarla. La voz usa el motor de texto a voz del propio dispositivo; según el motor que tengas configurado, su fabricante puede usar un servicio en línea y recibir solo el texto del juego que se lee. Los enlaces a otros sitios no se abren dentro de la app: tras una pregunta para personas adultas, se abren en el navegador.</p>
     <p><strong>Permisos:</strong> la app solo declara el permiso de acceso a Internet, que incluye por defecto el entorno con el que está hecha; la app no lo usa para enviar datos. No pide acceso a la cámara, el micrófono, la ubicación, los contactos ni los archivos.</p>
     <p><strong>Google Play:</strong> la app se descarga y se actualiza a través de Google Play, que trata los datos de tu cuenta de Google según su propia <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">política de privacidad</a>. Si en tu dispositivo has aceptado compartir datos de uso y diagnóstico con Google, Google Play puede ofrecernos estadísticas agregadas y anónimas (número de instalaciones, versión de Android, cierres inesperados) que no identifican a nadie. No compartimos ningún dato con terceros.</p>
 
@@ -155,13 +155,12 @@ function legalPages(config, SITE) {
  * Fecha de la última revisión real del contenido (juegos, fichas y textos), no la del build.
  * Cámbiala a mano cuando revises el contenido.
  */
-const REVIEWED = '11 de diciembre de 2026';
+const REVIEWED = '21 de diciembre de 2026';
 
 /** Página «Sobre ColeJuegos»: qué es, cómo se eligen los juegos, contacto y datos. Mismo formato que legalPages. */
 function aboutPage(config, SITE) {
   const owner = esc(config.owner), mail = esc(config.contact);
   const mailto = `<a href="mailto:${mail}">${mail}</a>`;
-  const educagob = '<a href="https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos.html" target="_blank" rel="noopener noreferrer">Educagob</a>';
   const body = `
     <p class="legal-updated">Última revisión del contenido: ${REVIEWED}.</p>
     <h2>Qué es ColeJuegos</h2>
@@ -169,15 +168,15 @@ function aboutPage(config, SITE) {
     <p>Está pensado para que niños y niñas practiquen acompañados de una persona adulta, en casa o en el aula, y para que familias y profesorado encuentren rápido un juego para cada curso. Es un proyecto personal, educativo y sin ánimo de lucro.</p>
 
     <h2>Cómo se eligen y revisan los juegos</h2>
-    <p>Cada juego practica una destreza concreta de uno o varios cursos. Su ficha, en la página del juego, indica la etapa, el ciclo y el área, y las competencias específicas, criterios de evaluación y saberes básicos que practica, tomados del currículo básico estatal LOMLOE que publica el Ministerio en ${educagob}, con un enlace a la fuente. Si un juego practica contenidos que el currículo no sitúa en el ciclo de ese curso, la ficha lo indica como práctica complementaria.</p>
-    <p>Las fichas son referencias para orientar a familias y docentes: el Ministerio no ha revisado ColeJuegos ni lo respalda. Cada comunidad autónoma completa el currículo estatal con el suyo, y los juegos no sustituyen la programación del centro ni el criterio del profesorado.</p>
-    <p>Antes de publicar un juego o un cambio se comprueban de forma automática sus datos y que cada juego se pueda jugar completo en cada curso. Los textos, las respuestas y las fichas se revisan a mano.</p>
+    <p>Cada juego practica una destreza concreta de uno o varios cursos, con una dificultad que se adapta al curso elegido. Su página explica cómo se juega, qué se practica y muestra ejemplos de retos.</p>
+    <p>ColeJuegos es un recurso para orientar y acompañar a familias y docentes: no es oficial, no representa a ninguna entidad pública y no sustituye la programación del centro ni el criterio del profesorado.</p>
+    <p>Antes de publicar un juego o un cambio se comprueban de forma automática sus datos y que cada juego se pueda jugar completo en cada curso. Los textos y las respuestas se revisan a mano.</p>
 
     <h2>Para docentes</h2>
     <p>Además de los juegos, hay una <a href="guias/tablas-3-4-primaria.html">actividad para el aula para repasar las tablas en 3º y 4º de Primaria</a>, con objetivo, material, dinámica, apoyo y reflexión final.</p>
 
     <h2>Si encuentras un error</h2>
-    <p>Si ves una respuesta equivocada, una palabra mal escrita o una referencia del currículo que no corresponde, escríbenos a ${mailto} indicando el juego y el curso, y lo corregiremos. Te pedimos que escriba una persona adulta.</p>
+    <p>Si ves una respuesta equivocada, una palabra mal escrita o un contenido que no corresponde al curso, escríbenos a ${mailto} indicando el juego y el curso, y lo corregiremos. Te pedimos que escriba una persona adulta.</p>
 
     <h2>Qué se guarda y qué servicios reciben peticiones</h2>
     <ul>
@@ -196,7 +195,7 @@ function aboutPage(config, SITE) {
     <p>Más información en el <a href="aviso-legal.html">aviso legal</a>. Las imágenes de emojis son de Twemoji (© Twitter, Inc. y colaboradores, licencia CC-BY 4.0); esa licencia cubre solo esas imágenes.</p>`;
   return {
     p: 'sobre.html', h1: 'Sobre ColeJuegos', title: 'Sobre ColeJuegos: quién lo hace y cómo se eligen los juegos',
-    description: 'Qué es ColeJuegos, cómo se eligen y revisan sus juegos con el currículo LOMLOE como referencia, cómo avisar de un error y qué datos se guardan.',
+    description: 'Qué es ColeJuegos, cómo se eligen y revisan sus juegos, cómo avisar de un error y qué datos se guardan.',
     body
   };
 }
