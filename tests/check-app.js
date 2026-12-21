@@ -16,6 +16,22 @@ const { deployList, deployedFiles } = require('../scripts/lib/deploy');
 const appWeb = require('../scripts/app-web');
 
 const errors = [];
+
+// Limpieza del currículo oficial (scripts/lib/app-sanitize.js): casos sueltos
+{
+  const S = require('../scripts/lib/app-sanitize');
+  const check = (cond, msg) => { if (!cond) errors.push(`app-sanitize: ${msg}`); };
+  const game = "const G = { id: 'x', curriculum: { area: 'Mates', competencias: [{ code: 'CE1', text: 'a } b { c' }], source: 'https://educagob.educacionfpydeportes.gob.es/' }, rounds: [] };";
+  const clean = S.sanitizeJs(game, 'js/games/x.game.js');
+  check(clean === "const G = { id: 'x', curriculum: {}, rounds: [] };", `curriculum no se vacía bien: ${clean}`);
+  const page = '<main><section>\n<h3>Cómo se juega</h3><p>Pulsa.</p></section><section>\n<h3>Qué se practica según el currículo LOMLOE</h3><ul><li>CE2.</li></ul></section></main>';
+  check(S.sanitizeHtml(page) === '<main><section>\n<h3>Cómo se juega</h3><p>Pulsa.</p></section></main>', 'la sección de la ficha curricular sigue en la página');
+  check(!S.FORBIDDEN.test(S.sanitizeHtml('<meta name="description" content="10 juegos para 3º. Basados en el currículo LOMLOE, sin registro ni anuncios.">')), 'la descripción sigue citando la LOMLOE');
+  const Cur = new Function(`${S.appCurriculum(fs.readFileSync(path.join(ROOT, 'js/data/curriculum.js'), 'utf8'))}; return Curriculum;`)();
+  const copy = Cur.pageCopy({ courses: ['p3'], duration: '5 min', seo: { title: 'Juego en {curso}' } }, { id: 'p3', name: '3º' });
+  check(copy && copy.title === 'Juego en 3º', 'pageCopy no funciona en la copia de la app');
+  check(Cur.curriculumFor() === null && Cur.alignments().length === 0, 'la copia de la app no debe tener fichas ni alineaciones');
+}
 const www = fs.mkdtempSync(path.join(os.tmpdir(), 'colejuegos-www-'));
 try {
   appWeb.mount(www);
@@ -53,10 +69,12 @@ try {
     }
   }
   if (!pages.includes('js/app-native.js')) errors.push('falta js/app-native.js');
+  // Google Play rechaza la app si cita el currículo oficial (información gubernamental): ni LOMLOE, ni Educagob, ni BOE.
+  for (const r of appWeb.officialRefs(www)) errors.push(`${r.file}:${r.line}: ${r.text.slice(0, 120)}`);
   var count = pages.length;
 } finally {
   fs.rmSync(www, { recursive: true, force: true });
 }
 
 if (errors.length) { console.log([...new Set(errors)].slice(0, 30).map(e => '  ' + e).join('\n')); process.exit(1); }
-console.log(`✓ copia de la app: ${count} archivos, sin estadísticas ni enlaces rotos`);
+console.log(`✓ copia de la app: ${count} archivos, sin estadísticas, enlaces rotos ni referencias al currículo oficial`);
